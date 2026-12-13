@@ -1,0 +1,78 @@
+{
+  "metas": [
+    {
+      "id": "hol-cable-bobs",
+      "type": "series",
+      "name": "01 BOBS · Bob's Burgers",
+      "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1561755/img",
+      "description": "ON NOW, till 4:00 AM CT: Bob's Burgers · On the Fort Day of Christmas\n4:00 AM: Bob's Burgers · Bob Rest Ye Merry Gentle-Mannequins\n4:30 AM: Bob's Burgers · Yachty or Nice\n5:00 AM: Bob's Burgers · The Plight Before Christmas\n01 BOBS · Bob's Burgers, all day · Christmas"
+    },
+    {
+      "id": "hol-cable-toon",
+      "type": "series",
+      "name": "02 TOON · American Dad!",
+      "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0397306/img",
+      "description": "ON NOW, till 4:15 AM CT: American Dad! · Into the Jingleverse\n4:15 AM: Mike Tyson Mysteries · The Christmas Episode\n4:30 AM: The Simpsons · Simpsons Christmas Stories\n5:00 AM: American Dad! · Santa, Schmanta\n02 TOON · Cartoons · Christmas"
+    },
+    {
+      "id": "hol-cable-laff",
+      "type": "series",
+      "name": "03 LAFF · Will & Grace",
+      "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0157246/img",
+      "description": "ON NOW, till 4:00 AM CT: Will & Grace · Christmas Break\n4:00 AM: Friends · The One Where Rachel Quits\n4:30 AM: Just Shoot Me! · Jesus, It's Christmas\n5:00 AM: The Fresh Prince of Bel-Air · 'Twas the Night Before Christening\n03 LAFF · Sitcoms · Christmas"
+    },
+    {
+      "id": "hol-cable-cops",
+      "type": "series",
+      "name": "04 COPS · ER",
+      "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0108757/img",
+      "description": "ON NOW, till 4:00 AM CT: ER · How the Finch Stole Christmas\n4:00 AM: JAG · Answered Prayers\n5:00 AM: Jake and the Fatman · Have Yourself a Merry Little Christmas\n6:00 AM: House · It's A Wonderful Lie\n04 COPS · Cops, docs and lawyers · Christmas"
+    },
+    {
+      "id": "hol-cable-myst",
+      "type": "series",
+      "name": "05 MYST · Psych",
+      "poster": "https://images.metahub.space/poster/medium/tt0491738/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0491738/img",
+      "description": "ON NOW, till 4:00 AM CT: Psych · The Polarizing Express\n4:00 AM: Jonathan Creek · Black Canary\n6:00 AM: Murdoch Mysteries · The Christmas List\n7:00 AM: A Nero Wolfe Mystery · Christmas Party\n05 MYST · Mysteries · Christmas"
+    },
+    {
+      "id": "hol-cable-zone",
+      "type": "series",
+      "name": "06 ZONE · Grimm",
+      "poster": "https://images.metahub.space/poster/medium/tt1830617/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt1830617/img",
+      "description": "ON NOW, till 4:30 AM CT: Grimm · Let Your Hair Down\n4:30 AM: Quantum Leap · Promised Land\n5:30 AM: Touched by an Angel · An Angel on the Roof\n6:00 AM: The X-Files · How The Ghosts Stole Christmas\n06 ZONE · Spooky and sci-fi · Christmas"
+    },
+    {
+      "id": "tt3234078",
+      "type": "movie",
+      "name": "07 SLAY · Gingerdead Man vs. Evil Bong",
+      "poster": "https://images.metahub.space/poster/medium/tt3234078/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt3234078/img",
+      "releaseInfo": "2013",
+      "description": "ON NOW, till 4:00 AM CT: Gingerdead Man vs. Evil Bong (2013)\n4:00 AM: I Trapped the Devil (2019)\n6:00 AM: 13 Slays Till X-Mas (2020)\n8:00 AM: The Right to Be Happy (1916)\n07 SLAY · Holiday horror movies · Christmas"
+    },
+    {
+      "id": "tt0038765",
+      "type": "movie",
+      "name": "08 FLIX · My Reputation",
+      "poster": "https://images.metahub.space/poster/medium/tt0038765/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0038765/img",
+      "releaseInfo": "1946",
+      "description": "ON NOW, till 4:00 AM CT: My Reputation (1946)\n4:00 AM: The Curse of the Cat People (1944)\n6:00 AM: We're No Angels (1955)\n8:00 AM: And So They Were Married (1936)\n08 FLIX · Holiday movies · Christmas"
+    }
+  ]
+}

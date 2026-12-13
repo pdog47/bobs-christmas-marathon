@@ -8,6 +8,7 @@ Static Stremio addons on GitHub Pages (public repo `pdog47/bobs-christmas-marath
 | Bob's Burgers Christmas Marathon | `/manifest.json` | `build.py` | frozen, original single-show addon |
 | Christmas Marathons | `/christmas/manifest.json` | `build_christmas.py` (data `christmas-src/`) | frozen, superseded by holidays |
 | Holiday Marathons | `/holidays/manifest.json` | `build_holidays.py` (data `holidays-src/`) | active |
+| Holiday Cable | `/cable/manifest.json` | `build_cable.py` (same data, plus `holidays/status.json`) | new, not yet checked in Stremio |
 
 Install URL: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.json
 
@@ -17,10 +18,21 @@ Install URL: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.
 - Holiday table and date rules live in `build_holidays.py` (`HOLIDAY`). Hanukkah uses a Hebrew calendar calc (`--selftest`). Test any date with `--date YYYY-MM-DD`, then rebuild with no flag before committing.
 - Rows without a `skip` extra send the full list (no 100 cap). Rows with `skip` are paged by 100.
 
+## holiday cable
+- Fake 24/7 channels: 01 BOBS, 02 TOON, 03 LAFF, 04 COPS, 05 MYST, 06 ZONE, 07 SLAY (holiday horror), 08 FLIX (holiday movies). One row, Holiday Cable: On Now.
+- Follows the current holiday from `holidays/status.json`. A channel with nothing for that holiday borrows from the next holiday, then Christmas, then Halloween.
+- Each broadcast day (6 AM to 6 AM Central) has a seeded schedule, so any rebuild gives the same grid. Show channel and slot length live in `SHOW_SLOTS`; a new show with no entry lands on COPS with a warning.
+- Movie channel tiles are the real movie (plays directly). Show channel tiles are `hol-cable-*` series whose videos start with what's on now.
+- `.github/workflows/cable.yml` rebuilds every 15 min (5 min lookahead) and commits only when the lineup changes. `cable/guide.json` has the full day grid.
+- Slot lengths are defaults (15/30/60/120) until `python fetch_runtimes.py` fills `holidays-src/runtimes.json` (Cinemeta for movies, TVmaze for episodes).
+- Preview any time: `python build_cable.py --at 2026-12-24T21:10`, then rebuild with no flag before committing.
+- Channel guide idea from papaserf/now-showing (MIT). No code copied.
+
 ## data files (`holidays-src/`)
 - `episodes.json`: `shows_imdb` {show: tt} and `episodes` {holidayKey: {show: [{id "tt:S:E", s, e, title, released, how}]}}.
 - `movies.json`: [{id, type, name, year, holidays[], group horror|movie|classic|truecrime, src}].
 - `movie-meta.json`: Cinemeta description/rating/genres per movie (refresh: `python fetch_movie_meta.py`).
+- `runtimes.json` (optional): minutes per movie id / episode id, used by Holiday Cable.
 - `thumbs.json`: working thumbnail per episode (metahub, else TVmaze; refresh: `python fetch_thumbs.py`).
 After editing episodes or movies: run the two fetch scripts, then `python build_holidays.py`, then commit and push.
 

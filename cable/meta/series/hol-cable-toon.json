@@ -1,0 +1,448 @@
+{
+  "meta": {
+    "id": "hol-cable-toon",
+    "type": "series",
+    "name": "02 TOON · Cartoons",
+    "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
+    "background": "https://images.metahub.space/background/medium/tt0397306/img",
+    "description": "ON NOW, till 4:15 AM CT: American Dad! · Into the Jingleverse\n4:15 AM: Mike Tyson Mysteries · The Christmas Episode\n4:30 AM: The Simpsons · Simpsons Christmas Stories\n5:00 AM: American Dad! · Santa, Schmanta\n02 TOON · Cartoons · Christmas",
+    "genres": [
+      "Christmas",
+      "Holiday Cable"
+    ],
+    "videos": [
+      {
+        "id": "tt0397306:20:22",
+        "title": "ON NOW · American Dad! · Into the Jingleverse",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/20/22/w780.jpg",
+        "released": "2023-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt3038546:4:11",
+        "title": "4:15 AM · Mike Tyson Mysteries · The Christmas Episode",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt3038546/4/11/w780.jpg",
+        "released": "2019-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:17:9",
+        "title": "4:30 AM · The Simpsons · Simpsons Christmas Stories",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/17/9/w780.jpg",
+        "released": "2005-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0397306:15:1",
+        "title": "5:00 AM · American Dad! · Santa, Schmanta",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/15/1/w780.jpg",
+        "released": "2017-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0278877:2:11",
+        "title": "5:30 AM · Sealab 2021 · Feast of Alvis",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0278877/2/11/w780.jpg",
+        "released": "2002-12-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0839188:3:4",
+        "title": "5:45 AM · Metalocalypse · Dethmas",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0839188/3/4/w780.jpg",
+        "released": "2009-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt7658402:2:10",
+        "title": "6:00 AM · Harley Quinn · Dye Hard",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt7658402/2/10/w780.jpg",
+        "released": "2020-06-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt0397306:14:7",
+        "title": "6:30 AM · American Dad! · Ninety North, Zero West",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/14/7/w780.jpg",
+        "released": "2016-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:22:8",
+        "title": "7:00 AM · The Simpsons · The Fight Before Christmas",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/22/8/w780.jpg",
+        "released": "2010-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:19:9",
+        "title": "7:30 AM · Family Guy · The First No L",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/19/9/w780.jpg",
+        "released": "2020-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0397306:6:9",
+        "title": "8:00 AM · American Dad! · Rapture's Delight",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/6/9/w780.jpg",
+        "released": "2009-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:22:9",
+        "title": "8:30 AM · Family Guy · The Return of The King (Of Queens)",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/22/9/w780.jpg",
+        "released": "2023-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:32:10",
+        "title": "9:00 AM · The Simpsons · A Springfield Summer Christmas for Christmas",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/32/10/w780.jpg",
+        "released": "2020-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt12074628:2:8",
+        "title": "9:30 AM · Smiling Friends · Pim Finally Turns Green",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/2/8/w780.jpg",
+        "released": "2024-06-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:9:2",
+        "title": "9:45 AM · King of the Hill · Ms. Wakefield",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/9/2/w780.jpg",
+        "released": "2004-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt12074628:3:8",
+        "title": "10:15 AM · Smiling Friends · The Glep Ep",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/3/8/w780.jpg",
+        "released": "2025-11-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:6:4",
+        "title": "10:30 AM · King of the Hill · The Father, the Son, and J.C.",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/6/4/w780.jpg",
+        "released": "2001-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:7:15",
+        "title": "11:00 AM · South Park · It's Christmas in Canada",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/7/15/w780.jpg",
+        "released": "2003-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:17:9",
+        "title": "11:30 AM · The Simpsons · Simpsons Christmas Stories",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/17/9/w780.jpg",
+        "released": "2005-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0149460:4:2",
+        "title": "12:00 PM · Futurama · A Tale of Two Santas",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://episodes.metahub.space/tt0149460/4/2/w780.jpg",
+        "released": "2001-12-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt2861424:1:3",
+        "title": "12:30 PM · Rick and Morty · Anatomy Park",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://episodes.metahub.space/tt2861424/1/3/w780.jpg",
+        "released": "2013-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt9610166:2:1",
+        "title": "1:00 PM · HouseBroken · Who's Found Themselves in One of Those Magical Christmas Life Swap Switcheroos?",
+        "season": 1,
+        "episode": 22,
+        "thumbnail": "https://episodes.metahub.space/tt9610166/2/1/w780.jpg",
+        "released": "2022-12-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt0397306:12:6",
+        "title": "1:30 PM · American Dad! · Dreaming of a White Porsche Christmas",
+        "season": 1,
+        "episode": 23,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/12/6/w780.jpg",
+        "released": "2014-12-02T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:18:10",
+        "title": "2:00 PM · South Park · #HappyHolograms",
+        "season": 1,
+        "episode": 24,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/18/10/w780.jpg",
+        "released": "2014-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:25:8",
+        "title": "2:30 PM · The Simpsons · White Christmas Blues",
+        "season": 1,
+        "episode": 25,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/25/8/w780.jpg",
+        "released": "2013-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt4326894:1:6",
+        "title": "3:00 PM · F Is for Family · O Holy Moly Night",
+        "season": 1,
+        "episode": 26,
+        "thumbnail": "https://episodes.metahub.space/tt4326894/1/6/w780.jpg",
+        "released": "2015-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt8235236:1:10",
+        "title": "3:30 PM · Paradise PD · Christmas in Paradise",
+        "season": 1,
+        "episode": 27,
+        "thumbnail": "https://episodes.metahub.space/tt8235236/1/10/w780.jpg",
+        "released": "2018-08-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0305011:1:11",
+        "title": "4:00 PM · Clone High · Snowflake Day: A Very Special Holiday Episode",
+        "season": 1,
+        "episode": 28,
+        "thumbnail": "https://episodes.metahub.space/tt0305011/1/11/w780.jpg",
+        "released": "2003-04-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt8036272:1:10",
+        "title": "4:30 PM · Tuca & Bertie · SweetBeak",
+        "season": 1,
+        "episode": 29,
+        "thumbnail": "https://episodes.metahub.space/tt8036272/1/10/w780.jpg",
+        "released": "2019-05-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt0297494:1:18",
+        "title": "5:00 PM · Aqua Teen Hunger Force · Cybernetic Ghost of Christmas Past from the Future",
+        "season": 1,
+        "episode": 30,
+        "thumbnail": "https://episodes.metahub.space/tt0297494/1/18/w780.jpg",
+        "released": "2002-12-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:32:16",
+        "title": "5:15 PM · The Simpsons · Manger Things",
+        "season": 1,
+        "episode": 31,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/32/16/w780.jpg",
+        "released": "2021-03-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:11:8",
+        "title": "5:45 PM · Family Guy · Jesus, Mary and Joseph",
+        "season": 1,
+        "episode": 32,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/11/8/w780.jpg",
+        "released": "2012-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0457146:11:9",
+        "title": "6:15 PM · Squidbillies · The War on The War on Christmas",
+        "season": 1,
+        "episode": 33,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/373/934900.jpg",
+        "released": "2017-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0297494:1:17",
+        "title": "6:30 PM · Aqua Teen Hunger Force · Mail Order Bride",
+        "season": 1,
+        "episode": 34,
+        "thumbnail": "https://episodes.metahub.space/tt0297494/1/17/w780.jpg",
+        "released": "2002-12-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:28:10",
+        "title": "6:45 PM · The Simpsons · The Nightmare After Krustmas",
+        "season": 1,
+        "episode": 35,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/28/10/w780.jpg",
+        "released": "2016-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0457146:2:14",
+        "title": "7:15 PM · Squidbillies · Rebel With a Claus",
+        "season": 1,
+        "episode": 36,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/373/934807.jpg",
+        "released": "2006-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0397306:8:7",
+        "title": "7:30 PM · American Dad! · Season's Beatings",
+        "season": 1,
+        "episode": 37,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/8/7/w780.jpg",
+        "released": "2011-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:13:6",
+        "title": "8:00 PM · Family Guy · The 2000-Year-Old Virgin",
+        "season": 1,
+        "episode": 38,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/13/6/w780.jpg",
+        "released": "2014-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:14:18",
+        "title": "8:30 PM · The Simpsons · Dude, Where's My Ranch?",
+        "season": 1,
+        "episode": 39,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/14/18/w780.jpg",
+        "released": "2003-04-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:0:61",
+        "title": "9:00 PM · Family Guy · Gift of the White Guy",
+        "season": 1,
+        "episode": 40,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/609/1523259.jpg",
+        "released": "2024-11-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt2861424:4:5",
+        "title": "9:30 PM · Rick and Morty · Rattlestar Ricklactica",
+        "season": 1,
+        "episode": 41,
+        "thumbnail": "https://episodes.metahub.space/tt2861424/4/5/w780.jpg",
+        "released": "2019-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0397306:19:22",
+        "title": "10:00 PM · American Dad! · The Grounch",
+        "season": 1,
+        "episode": 42,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/19/22/w780.jpg",
+        "released": "2022-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:18:9",
+        "title": "10:30 PM · The Simpsons · Kill Gil, Vol. 1 & 2",
+        "season": 1,
+        "episode": 43,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/18/9/w780.jpg",
+        "released": "2006-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:2:11",
+        "title": "11:00 PM · King of the Hill · The Unbearable Blindness of Laying",
+        "season": 1,
+        "episode": 44,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/2/11/w780.jpg",
+        "released": "1997-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt12074628:1:8",
+        "title": "11:30 PM · Smiling Friends · Charlie Dies and Doesn't Come Back",
+        "season": 1,
+        "episode": 45,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/1/8/w780.jpg",
+        "released": "2022-01-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:18:9",
+        "title": "11:45 PM · Family Guy · Christmas is Coming",
+        "season": 1,
+        "episode": 46,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/18/9/w780.jpg",
+        "released": "2019-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:23:10",
+        "title": "12:15 AM · South Park · Christmas Snow",
+        "season": 1,
+        "episode": 47,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/23/10/w780.jpg",
+        "released": "2019-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:7:11",
+        "title": "12:45 AM · The Simpsons · Marge Be Not Proud",
+        "season": 1,
+        "episode": 48,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/7/11/w780.jpg",
+        "released": "1995-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:3:15",
+        "title": "1:15 AM · South Park · Mr. Hankey's Christmas Classics",
+        "season": 1,
+        "episode": 49,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/3/15/w780.jpg",
+        "released": "1999-12-02T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:15:9",
+        "title": "1:45 AM · Family Guy · How the Griffin Stole Christmas",
+        "season": 1,
+        "episode": 50,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/15/9/w780.jpg",
+        "released": "2016-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:8:14",
+        "title": "2:15 AM · South Park · Woodland Critter Christmas",
+        "season": 1,
+        "episode": 51,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/8/14/w780.jpg",
+        "released": "2004-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:29:9",
+        "title": "2:45 AM · The Simpsons · Gone Boy",
+        "season": 1,
+        "episode": 52,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/29/9/w780.jpg",
+        "released": "2017-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118298:3:4",
+        "title": "3:15 AM · Daria · Depth Takes a Holiday",
+        "season": 1,
+        "episode": 53,
+        "thumbnail": "https://episodes.metahub.space/tt0118298/3/4/w780.jpg",
+        "released": "1999-03-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:5:8",
+        "title": "3:45 AM · King of the Hill · 'Twas the Nut Before Christmas",
+        "season": 1,
+        "episode": 54,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/5/8/w780.jpg",
+        "released": "2000-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

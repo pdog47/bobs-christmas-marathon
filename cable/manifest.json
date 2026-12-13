@@ -1,0 +1,35 @@
+{
+  "id": "community.preston.holiday-cable",
+  "version": "1.0.0",
+  "name": "Holiday Cable",
+  "description": "Fake 24/7 holiday cable channels. The On Now row shows what's playing on each channel right now.",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "series"
+      ],
+      "idPrefixes": [
+        "hol-cable-"
+      ]
+    }
+  ],
+  "types": [
+    "series",
+    "movie"
+  ],
+  "idPrefixes": [
+    "hol-cable-"
+  ],
+  "behaviorHints": {
+    "configurable": false
+  },
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "hol-cable-now",
+      "name": "Holiday Cable: On Now"
+    }
+  ]
+}

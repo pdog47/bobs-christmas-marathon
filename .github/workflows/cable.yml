@@ -1,0 +1,34 @@
+name: Rebuild Holiday Cable
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cable
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build cable addon
+        run: python build_cable.py
+      - name: Commit if the lineup changed
+        run: |
+          git add cable
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898978+github-actions[bot]@users.noreply.github.com"
+            git commit -m "cable: on now"
+            git pull --rebase origin main
+            git push
+          fi
