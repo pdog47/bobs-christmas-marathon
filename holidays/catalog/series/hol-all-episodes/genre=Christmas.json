@@ -12,78 +12,12 @@
       ]
     },
     {
-      "id": "hol-christmas-30-rock",
+      "id": "hol-christmas-the-simpsons",
       "type": "series",
-      "name": "30 Rock · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+      "name": "The Simpsons · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "5 Christmas episodes from 30 Rock.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-3rd-rock-from-the-sun",
-      "type": "series",
-      "name": "3rd Rock from the Sun · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
-      "posterShape": "poster",
-      "description": "1 Christmas episodes from 3rd Rock from the Sun.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-alf",
-      "type": "series",
-      "name": "ALF · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from ALF.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-american-dad",
-      "type": "series",
-      "name": "American Dad! · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
-      "posterShape": "poster",
-      "description": "14 Christmas episodes from American Dad!.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-aqua-teen-hunger-force",
-      "type": "series",
-      "name": "Aqua Teen Hunger Force · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
-      "posterShape": "poster",
-      "description": "4 Christmas episodes from Aqua Teen Hunger Force.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-big-mouth",
-      "type": "series",
-      "name": "Big Mouth · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
-      "posterShape": "poster",
-      "description": "1 Christmas episodes from Big Mouth.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-bless-the-harts",
-      "type": "series",
-      "name": "Bless the Harts · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt9068332/img",
-      "posterShape": "poster",
-      "description": "1 Christmas episodes from Bless the Harts.",
+      "description": "24 Christmas episodes from The Simpsons.",
       "genres": [
         "Christmas"
       ]
@@ -100,12 +34,133 @@
       ]
     },
     {
-      "id": "hol-christmas-bojack-horseman",
+      "id": "hol-christmas-american-dad",
       "type": "series",
-      "name": "BoJack Horseman · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+      "name": "American Dad! · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
       "posterShape": "poster",
-      "description": "1 Christmas episodes from BoJack Horseman.",
+      "description": "14 Christmas episodes from American Dad!.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-family-guy",
+      "type": "series",
+      "name": "Family Guy · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+      "posterShape": "poster",
+      "description": "14 Christmas episodes from Family Guy.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-friends",
+      "type": "series",
+      "name": "Friends · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
+      "posterShape": "poster",
+      "description": "11 Christmas episodes from Friends.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-south-park",
+      "type": "series",
+      "name": "South Park · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+      "posterShape": "poster",
+      "description": "10 Christmas episodes from South Park.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-frasier",
+      "type": "series",
+      "name": "Frasier · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+      "posterShape": "poster",
+      "description": "8 Christmas episodes from Frasier.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-king-of-the-hill",
+      "type": "series",
+      "name": "King of the Hill · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
+      "posterShape": "poster",
+      "description": "7 Christmas episodes from King of the Hill.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-office",
+      "type": "series",
+      "name": "The Office · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
+      "posterShape": "poster",
+      "description": "7 Christmas episodes from The Office.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-seinfeld",
+      "type": "series",
+      "name": "Seinfeld · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0098904/img",
+      "posterShape": "poster",
+      "description": "6 Christmas episodes from Seinfeld.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-will-grace",
+      "type": "series",
+      "name": "Will & Grace · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+      "posterShape": "poster",
+      "description": "6 Christmas episodes from Will & Grace.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-wings",
+      "type": "series",
+      "name": "Wings · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0098948/img",
+      "posterShape": "poster",
+      "description": "6 Christmas episodes from Wings.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-30-rock",
+      "type": "series",
+      "name": "30 Rock · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+      "posterShape": "poster",
+      "description": "5 Christmas episodes from 30 Rock.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-aqua-teen-hunger-force",
+      "type": "series",
+      "name": "Aqua Teen Hunger Force · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
+      "posterShape": "poster",
+      "description": "4 Christmas episodes from Aqua Teen Hunger Force.",
       "genres": [
         "Christmas"
       ]
@@ -133,17 +188,6 @@
       ]
     },
     {
-      "id": "hol-christmas-clone-high",
-      "type": "series",
-      "name": "Clone High · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0305011/img",
-      "posterShape": "poster",
-      "description": "1 Christmas episodes from Clone High.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
       "id": "hol-christmas-community",
       "type": "series",
       "name": "Community · Christmas",
@@ -155,23 +199,67 @@
       ]
     },
     {
-      "id": "hol-christmas-daria",
+      "id": "hol-christmas-futurama",
       "type": "series",
-      "name": "Daria · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0118298/img",
+      "name": "Futurama · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
       "posterShape": "poster",
-      "description": "2 Christmas episodes from Daria.",
+      "description": "4 Christmas episodes from Futurama.",
       "genres": [
         "Christmas"
       ]
     },
     {
-      "id": "hol-christmas-dr-katz-professional-therapist",
+      "id": "hol-christmas-my-name-is-earl",
       "type": "series",
-      "name": "Dr. Katz, Professional Therapist · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0111942/img",
+      "name": "My Name Is Earl · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0460091/img",
       "posterShape": "poster",
-      "description": "1 Christmas episodes from Dr. Katz, Professional Therapist.",
+      "description": "4 Christmas episodes from My Name Is Earl.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-night-court",
+      "type": "series",
+      "name": "Night Court · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+      "posterShape": "poster",
+      "description": "4 Christmas episodes from Night Court.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-superstore",
+      "type": "series",
+      "name": "Superstore · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+      "posterShape": "poster",
+      "description": "4 Christmas episodes from Superstore.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-cleveland-show",
+      "type": "series",
+      "name": "The Cleveland Show · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
+      "posterShape": "poster",
+      "description": "4 Christmas episodes from The Cleveland Show.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-fresh-prince-of-bel-air",
+      "type": "series",
+      "name": "The Fresh Prince of Bel-Air · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+      "posterShape": "poster",
+      "description": "4 Christmas episodes from The Fresh Prince of Bel-Air.",
       "genres": [
         "Christmas"
       ]
@@ -188,17 +276,6 @@
       ]
     },
     {
-      "id": "hol-christmas-family-guy",
-      "type": "series",
-      "name": "Family Guy · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
-      "posterShape": "poster",
-      "description": "14 Christmas episodes from Family Guy.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
       "id": "hol-christmas-family-ties",
       "type": "series",
       "name": "Family Ties · Christmas",
@@ -210,34 +287,265 @@
       ]
     },
     {
-      "id": "hol-christmas-frasier",
+      "id": "hol-christmas-just-shoot-me",
       "type": "series",
-      "name": "Frasier · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+      "name": "Just Shoot Me! · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0118364/img",
       "posterShape": "poster",
-      "description": "8 Christmas episodes from Frasier.",
+      "description": "3 Christmas episodes from Just Shoot Me!.",
       "genres": [
         "Christmas"
       ]
     },
     {
-      "id": "hol-christmas-friends",
+      "id": "hol-christmas-newsradio",
       "type": "series",
-      "name": "Friends · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
+      "name": "NewsRadio · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0112095/img",
       "posterShape": "poster",
-      "description": "11 Christmas episodes from Friends.",
+      "description": "3 Christmas episodes from NewsRadio.",
       "genres": [
         "Christmas"
       ]
     },
     {
-      "id": "hol-christmas-futurama",
+      "id": "hol-christmas-parks-and-recreation",
       "type": "series",
-      "name": "Futurama · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+      "name": "Parks and Recreation · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
       "posterShape": "poster",
-      "description": "4 Christmas episodes from Futurama.",
+      "description": "3 Christmas episodes from Parks and Recreation.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-rick-and-morty",
+      "type": "series",
+      "name": "Rick and Morty · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Rick and Morty.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-scrubs",
+      "type": "series",
+      "name": "Scrubs · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0285403/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Scrubs.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-smiling-friends",
+      "type": "series",
+      "name": "Smiling Friends · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Smiling Friends.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-cosby-show",
+      "type": "series",
+      "name": "The Cosby Show · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0086687/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from The Cosby Show.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-x-files",
+      "type": "series",
+      "name": "The X-Files · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from The X-Files.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-alf",
+      "type": "series",
+      "name": "ALF · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from ALF.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-daria",
+      "type": "series",
+      "name": "Daria · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0118298/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Daria.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-housebroken",
+      "type": "series",
+      "name": "HouseBroken · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt9610166/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from HouseBroken.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-squidbillies",
+      "type": "series",
+      "name": "Squidbillies · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Squidbillies.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-st-denis-medical",
+      "type": "series",
+      "name": "St. Denis Medical · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt21433690/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from St. Denis Medical.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-golden-girls",
+      "type": "series",
+      "name": "The Golden Girls · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0088526/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from The Golden Girls.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-great-north",
+      "type": "series",
+      "name": "The Great North · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt9140632/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from The Great North.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-universal-basic-guys",
+      "type": "series",
+      "name": "Universal Basic Guys · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt23469464/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Universal Basic Guys.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-up-all-night",
+      "type": "series",
+      "name": "Up All Night · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1843323/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Up All Night.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-veronica-s-closet",
+      "type": "series",
+      "name": "Veronica's Closet · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Veronica's Closet.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-3rd-rock-from-the-sun",
+      "type": "series",
+      "name": "3rd Rock from the Sun · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from 3rd Rock from the Sun.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-big-mouth",
+      "type": "series",
+      "name": "Big Mouth · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Big Mouth.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-bless-the-harts",
+      "type": "series",
+      "name": "Bless the Harts · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt9068332/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Bless the Harts.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-bojack-horseman",
+      "type": "series",
+      "name": "BoJack Horseman · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from BoJack Horseman.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-clone-high",
+      "type": "series",
+      "name": "Clone High · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0305011/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Clone High.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-dr-katz-professional-therapist",
+      "type": "series",
+      "name": "Dr. Katz, Professional Therapist · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0111942/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Dr. Katz, Professional Therapist.",
       "genres": [
         "Christmas"
       ]
@@ -260,39 +568,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt7658402/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from Harley Quinn.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-housebroken",
-      "type": "series",
-      "name": "HouseBroken · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt9610166/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from HouseBroken.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-just-shoot-me",
-      "type": "series",
-      "name": "Just Shoot Me! · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0118364/img",
-      "posterShape": "poster",
-      "description": "3 Christmas episodes from Just Shoot Me!.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-king-of-the-hill",
-      "type": "series",
-      "name": "King of the Hill · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
-      "posterShape": "poster",
-      "description": "7 Christmas episodes from King of the Hill.",
       "genres": [
         "Christmas"
       ]
@@ -342,56 +617,12 @@
       ]
     },
     {
-      "id": "hol-christmas-my-name-is-earl",
-      "type": "series",
-      "name": "My Name Is Earl · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0460091/img",
-      "posterShape": "poster",
-      "description": "4 Christmas episodes from My Name Is Earl.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-newsradio",
-      "type": "series",
-      "name": "NewsRadio · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0112095/img",
-      "posterShape": "poster",
-      "description": "3 Christmas episodes from NewsRadio.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-night-court",
-      "type": "series",
-      "name": "Night Court · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
-      "posterShape": "poster",
-      "description": "4 Christmas episodes from Night Court.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
       "id": "hol-christmas-paradise-pd",
       "type": "series",
       "name": "Paradise PD · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt8235236/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from Paradise PD.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-parks-and-recreation",
-      "type": "series",
-      "name": "Parks and Recreation · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
-      "posterShape": "poster",
-      "description": "3 Christmas episodes from Parks and Recreation.",
       "genres": [
         "Christmas"
       ]
@@ -408,34 +639,12 @@
       ]
     },
     {
-      "id": "hol-christmas-rick-and-morty",
-      "type": "series",
-      "name": "Rick and Morty · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
-      "posterShape": "poster",
-      "description": "3 Christmas episodes from Rick and Morty.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
       "id": "hol-christmas-robot-chicken",
       "type": "series",
       "name": "Robot Chicken · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from Robot Chicken.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-scrubs",
-      "type": "series",
-      "name": "Scrubs · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0285403/img",
-      "posterShape": "poster",
-      "description": "3 Christmas episodes from Scrubs.",
       "genres": [
         "Christmas"
       ]
@@ -452,67 +661,12 @@
       ]
     },
     {
-      "id": "hol-christmas-seinfeld",
-      "type": "series",
-      "name": "Seinfeld · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0098904/img",
-      "posterShape": "poster",
-      "description": "6 Christmas episodes from Seinfeld.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-smiling-friends",
-      "type": "series",
-      "name": "Smiling Friends · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
-      "posterShape": "poster",
-      "description": "3 Christmas episodes from Smiling Friends.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
       "id": "hol-christmas-solar-opposites",
       "type": "series",
       "name": "Solar Opposites · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt8910922/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from Solar Opposites.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-south-park",
-      "type": "series",
-      "name": "South Park · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
-      "posterShape": "poster",
-      "description": "10 Christmas episodes from South Park.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-squidbillies",
-      "type": "series",
-      "name": "Squidbillies · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from Squidbillies.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-st-denis-medical",
-      "type": "series",
-      "name": "St. Denis Medical · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt21433690/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from St. Denis Medical.",
       "genres": [
         "Christmas"
       ]
@@ -540,17 +694,6 @@
       ]
     },
     {
-      "id": "hol-christmas-superstore",
-      "type": "series",
-      "name": "Superstore · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
-      "posterShape": "poster",
-      "description": "4 Christmas episodes from Superstore.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
       "id": "hol-christmas-the-boondocks",
       "type": "series",
       "name": "The Boondocks · Christmas",
@@ -562,100 +705,12 @@
       ]
     },
     {
-      "id": "hol-christmas-the-cleveland-show",
-      "type": "series",
-      "name": "The Cleveland Show · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
-      "posterShape": "poster",
-      "description": "4 Christmas episodes from The Cleveland Show.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-the-cosby-show",
-      "type": "series",
-      "name": "The Cosby Show · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0086687/img",
-      "posterShape": "poster",
-      "description": "3 Christmas episodes from The Cosby Show.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-the-fresh-prince-of-bel-air",
-      "type": "series",
-      "name": "The Fresh Prince of Bel-Air · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
-      "posterShape": "poster",
-      "description": "4 Christmas episodes from The Fresh Prince of Bel-Air.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-the-golden-girls",
-      "type": "series",
-      "name": "The Golden Girls · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0088526/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from The Golden Girls.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-the-great-north",
-      "type": "series",
-      "name": "The Great North · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt9140632/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from The Great North.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
       "id": "hol-christmas-the-michael-j-fox-show",
       "type": "series",
       "name": "The Michael J. Fox Show · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt2338232/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from The Michael J. Fox Show.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-the-office",
-      "type": "series",
-      "name": "The Office · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
-      "posterShape": "poster",
-      "description": "7 Christmas episodes from The Office.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-the-simpsons",
-      "type": "series",
-      "name": "The Simpsons · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
-      "posterShape": "poster",
-      "description": "24 Christmas episodes from The Simpsons.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-the-x-files",
-      "type": "series",
-      "name": "The X-Files · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
-      "posterShape": "poster",
-      "description": "3 Christmas episodes from The X-Files.",
       "genres": [
         "Christmas"
       ]
@@ -683,67 +738,12 @@
       ]
     },
     {
-      "id": "hol-christmas-universal-basic-guys",
-      "type": "series",
-      "name": "Universal Basic Guys · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt23469464/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from Universal Basic Guys.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-up-all-night",
-      "type": "series",
-      "name": "Up All Night · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt1843323/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from Up All Night.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-veronica-s-closet",
-      "type": "series",
-      "name": "Veronica's Closet · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
-      "posterShape": "poster",
-      "description": "2 Christmas episodes from Veronica's Closet.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
       "id": "hol-christmas-whitney",
       "type": "series",
       "name": "Whitney · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt1850458/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from Whitney.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-will-grace",
-      "type": "series",
-      "name": "Will & Grace · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
-      "posterShape": "poster",
-      "description": "6 Christmas episodes from Will & Grace.",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "id": "hol-christmas-wings",
-      "type": "series",
-      "name": "Wings · Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0098948/img",
-      "posterShape": "poster",
-      "description": "6 Christmas episodes from Wings.",
       "genres": [
         "Christmas"
       ]

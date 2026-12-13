@@ -327,7 +327,7 @@ def main():
         byshow = episodes.get(key, {})
         if byshow:
             ids = [(f"hol-{key}-mix", f"{HOLIDAY[key][1]} Episodes: All Shows", None)]
-            ids += [(f"hol-{key}-{slugify(nm)}", f"{nm} · {HOLIDAY[key][1]}", nm) for nm in sorted(byshow, key=str.casefold)]
+            ids += [(f"hol-{key}-{slugify(nm)}", f"{nm} · {HOLIDAY[key][1]}", nm) for nm in sorted(byshow, key=lambda s: (-len(byshow[s]), s.casefold()))]
             for sid, name, show_name in ids:
                 meta = json.loads((OUTPUT / "meta/series" / f"{sid}.json").read_text(encoding="utf-8"))["meta"]
                 desc = meta["description"]

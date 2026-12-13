@@ -23,6 +23,28 @@
       ]
     },
     {
+      "id": "hol-stpatricks-cheers",
+      "type": "series",
+      "name": "Cheers · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+      "posterShape": "poster",
+      "description": "2 St Patricks Day episodes from Cheers.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-the-simpsons",
+      "type": "series",
+      "name": "The Simpsons · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "posterShape": "poster",
+      "description": "2 St Patricks Day episodes from The Simpsons.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
       "id": "hol-stpatricks-alf",
       "type": "series",
       "name": "ALF · St Patricks Day",
@@ -45,17 +67,6 @@
       ]
     },
     {
-      "id": "hol-stpatricks-cheers",
-      "type": "series",
-      "name": "Cheers · St Patricks Day",
-      "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
-      "posterShape": "poster",
-      "description": "2 St Patricks Day episodes from Cheers.",
-      "genres": [
-        "St Patricks Day"
-      ]
-    },
-    {
       "id": "hol-stpatricks-futurama",
       "type": "series",
       "name": "Futurama · St Patricks Day",
@@ -73,17 +84,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
       "posterShape": "poster",
       "description": "1 St Patricks Day episodes from Superstore.",
-      "genres": [
-        "St Patricks Day"
-      ]
-    },
-    {
-      "id": "hol-stpatricks-the-simpsons",
-      "type": "series",
-      "name": "The Simpsons · St Patricks Day",
-      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
-      "posterShape": "poster",
-      "description": "2 St Patricks Day episodes from The Simpsons.",
       "genres": [
         "St Patricks Day"
       ]

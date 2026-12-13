@@ -12,6 +12,17 @@
       ]
     },
     {
+      "id": "hol-july4-the-simpsons",
+      "type": "series",
+      "name": "The Simpsons · Fourth of July",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "posterShape": "poster",
+      "description": "3 Fourth of July episodes from The Simpsons.",
+      "genres": [
+        "Fourth of July"
+      ]
+    },
+    {
       "id": "hol-july4-futurama",
       "type": "series",
       "name": "Futurama · Fourth of July",
@@ -40,17 +51,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
       "posterShape": "poster",
       "description": "1 Fourth of July episodes from South Park.",
-      "genres": [
-        "Fourth of July"
-      ]
-    },
-    {
-      "id": "hol-july4-the-simpsons",
-      "type": "series",
-      "name": "The Simpsons · Fourth of July",
-      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
-      "posterShape": "poster",
-      "description": "3 Fourth of July episodes from The Simpsons.",
       "genres": [
         "Fourth of July"
       ]
