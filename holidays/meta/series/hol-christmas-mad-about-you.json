@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-mad-about-you",
+    "type": "series",
+    "name": "Mad About You · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+    "background": "https://images.metahub.space/background/medium/tt0103484/img",
+    "description": "1 Christmas episodes from Mad About You.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0103484:1:11",
+        "title": "S1E11 · Met Someone",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/1/11/w780.jpg",
+        "released": "1992-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

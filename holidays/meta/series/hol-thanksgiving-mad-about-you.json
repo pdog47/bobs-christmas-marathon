@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-mad-about-you",
+    "type": "series",
+    "name": "Mad About You · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+    "background": "https://images.metahub.space/background/medium/tt0103484/img",
+    "description": "4 Thanksgiving episodes from Mad About You.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0103484:1:9",
+        "title": "S1E9 · Riding Backwards",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/1/9/w780.jpg",
+        "released": "1992-11-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0103484:3:8",
+        "title": "S3E8 · Giblets for Murray",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/3/8/w780.jpg",
+        "released": "1994-11-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0103484:5:7",
+        "title": "S5E7 · Outbreak",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/5/7/w780.jpg",
+        "released": "1996-11-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0103484:7:7",
+        "title": "S7E7 · The Thanksgiving Show",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/7/7/w780.jpg",
+        "released": "1998-11-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

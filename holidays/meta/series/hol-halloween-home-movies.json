@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-home-movies",
+    "type": "series",
+    "name": "Home Movies · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0197159/img",
+    "background": "https://images.metahub.space/background/medium/tt0197159/img",
+    "description": "1 Halloween episodes from Home Movies.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0197159:3:13",
+        "title": "S3E13 · Coffins & Cradles",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0197159/3/13/w780.jpg",
+        "released": "2003-05-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

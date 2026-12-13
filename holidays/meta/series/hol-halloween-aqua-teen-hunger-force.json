@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-aqua-teen-hunger-force",
+    "type": "series",
+    "name": "Aqua Teen Hunger Force · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
+    "background": "https://images.metahub.space/background/medium/tt0297494/img",
+    "description": "1 Halloween episodes from Aqua Teen Hunger Force.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0297494:2:15",
+        "title": "S2E15 · The Shaving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0297494/2/15/w780.jpg",
+        "released": "2003-10-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

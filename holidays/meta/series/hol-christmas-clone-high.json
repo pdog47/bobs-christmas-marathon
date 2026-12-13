@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-clone-high",
+    "type": "series",
+    "name": "Clone High · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0305011/img",
+    "background": "https://images.metahub.space/background/medium/tt0305011/img",
+    "description": "1 Christmas episodes from Clone High.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0305011:1:11",
+        "title": "S1E11 · Snowflake Day: A Very Special Holiday Episode",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0305011/1/11/w780.jpg",
+        "released": "2003-04-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-the-michael-j-fox-show",
+    "type": "series",
+    "name": "The Michael J. Fox Show · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt2338232/img",
+    "background": "https://images.metahub.space/background/medium/tt2338232/img",
+    "description": "1 Thanksgiving episodes from The Michael J. Fox Show.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt2338232:1:10",
+        "title": "S1E10 · Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2338232/1/10/w780.jpg",
+        "released": "2013-11-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-veronica-s-closet",
+    "type": "series",
+    "name": "Veronica's Closet · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
+    "background": "https://images.metahub.space/background/medium/tt0118506/img",
+    "description": "1 St Patricks Day episodes from Veronica's Closet.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0118506:2:17",
+        "title": "S2E17 · Veronica Falls Hard",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118506/2/17/w780.jpg",
+        "released": "1999-03-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

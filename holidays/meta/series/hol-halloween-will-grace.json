@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-will-grace",
+    "type": "series",
+    "name": "Will & Grace · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+    "background": "https://images.metahub.space/background/medium/tt0157246/img",
+    "description": "2 Halloween episodes from Will & Grace.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0157246:1:5",
+        "title": "S1E5 · Boo! Humbug",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/1/5/w780.jpg",
+        "released": "1998-10-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:5:5",
+        "title": "S5E5 · It's the Gay Pumpkin, Charlie Brown",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/5/5/w780.jpg",
+        "released": "2002-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

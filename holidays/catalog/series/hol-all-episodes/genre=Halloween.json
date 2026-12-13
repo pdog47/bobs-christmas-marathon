@@ -6,7 +6,7 @@
       "name": "Halloween Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "108 Halloween episodes from 19 shows.",
+      "description": "152 Halloween episodes from 48 shows.",
       "genres": [
         "Halloween"
       ]
@@ -23,6 +23,28 @@
       ]
     },
     {
+      "id": "hol-halloween-3rd-rock-from-the-sun",
+      "type": "series",
+      "name": "3rd Rock from the Sun · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from 3rd Rock from the Sun.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-alf",
+      "type": "series",
+      "name": "ALF · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from ALF.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-american-dad",
       "type": "series",
       "name": "American Dad! · Halloween",
@@ -34,12 +56,45 @@
       ]
     },
     {
+      "id": "hol-halloween-aqua-teen-hunger-force",
+      "type": "series",
+      "name": "Aqua Teen Hunger Force · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Aqua Teen Hunger Force.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-beavis-and-butt-head",
+      "type": "series",
+      "name": "Beavis and Butt-Head · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0105950/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Beavis and Butt-Head.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-big-mouth",
       "type": "series",
       "name": "Big Mouth · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from Big Mouth.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-bless-the-harts",
+      "type": "series",
+      "name": "Bless the Harts · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt9068332/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Bless the Harts.",
       "genres": [
         "Halloween"
       ]
@@ -100,6 +155,28 @@
       ]
     },
     {
+      "id": "hol-halloween-duncanville",
+      "type": "series",
+      "name": "Duncanville · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt9073898/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from Duncanville.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-f-is-for-family",
+      "type": "series",
+      "name": "F Is for Family · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from F Is for Family.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-family-guy",
       "type": "series",
       "name": "Family Guy · Halloween",
@@ -133,12 +210,78 @@
       ]
     },
     {
+      "id": "hol-halloween-great-news",
+      "type": "series",
+      "name": "Great News · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt4955480/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Great News.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-home-movies",
+      "type": "series",
+      "name": "Home Movies · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0197159/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Home Movies.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-inside-job",
+      "type": "series",
+      "name": "Inside Job · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt10231312/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Inside Job.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-just-shoot-me",
+      "type": "series",
+      "name": "Just Shoot Me! · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0118364/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Just Shoot Me!.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-king-of-the-hill",
       "type": "series",
       "name": "King of the Hill · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
       "posterShape": "poster",
       "description": "2 Halloween episodes from King of the Hill.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-mad-about-you",
+      "type": "series",
+      "name": "Mad About You · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Mad About You.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-moral-orel",
+      "type": "series",
+      "name": "Moral Orel · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0476922/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Moral Orel.",
       "genres": [
         "Halloween"
       ]
@@ -155,12 +298,67 @@
       ]
     },
     {
+      "id": "hol-halloween-newsradio",
+      "type": "series",
+      "name": "NewsRadio · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0112095/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from NewsRadio.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-night-court",
+      "type": "series",
+      "name": "Night Court · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+      "posterShape": "poster",
+      "description": "5 Halloween episodes from Night Court.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-parks-and-recreation",
       "type": "series",
       "name": "Parks and Recreation · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
       "posterShape": "poster",
       "description": "4 Halloween episodes from Parks and Recreation.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-perfect-harmony",
+      "type": "series",
+      "name": "Perfect Harmony · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt10329046/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Perfect Harmony.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-robot-chicken",
+      "type": "series",
+      "name": "Robot Chicken · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Robot Chicken.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-smiling-friends",
+      "type": "series",
+      "name": "Smiling Friends · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from Smiling Friends.",
       "genres": [
         "Halloween"
       ]
@@ -177,6 +375,17 @@
       ]
     },
     {
+      "id": "hol-halloween-squidbillies",
+      "type": "series",
+      "name": "Squidbillies · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Squidbillies.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-superstore",
       "type": "series",
       "name": "Superstore · Halloween",
@@ -188,12 +397,56 @@
       ]
     },
     {
+      "id": "hol-halloween-the-boondocks",
+      "type": "series",
+      "name": "The Boondocks · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0373732/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from The Boondocks.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-the-cleveland-show",
+      "type": "series",
+      "name": "The Cleveland Show · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from The Cleveland Show.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-the-cosby-show",
+      "type": "series",
+      "name": "The Cosby Show · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0086687/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from The Cosby Show.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-the-fresh-prince-of-bel-air",
       "type": "series",
       "name": "The Fresh Prince of Bel-Air · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
       "posterShape": "poster",
       "description": "2 Halloween episodes from The Fresh Prince of Bel-Air.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-the-great-north",
+      "type": "series",
+      "name": "The Great North · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt9140632/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from The Great North.",
       "genres": [
         "Halloween"
       ]
@@ -216,6 +469,72 @@
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
       "description": "40 Halloween episodes from The Simpsons.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-tuca-bertie",
+      "type": "series",
+      "name": "Tuca & Bertie · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt8036272/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Tuca & Bertie.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-undateable",
+      "type": "series",
+      "name": "Undateable · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt2788780/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Undateable.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-velma",
+      "type": "series",
+      "name": "Velma · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt14153790/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Velma.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-whitney",
+      "type": "series",
+      "name": "Whitney · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1850458/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Whitney.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-will-grace",
+      "type": "series",
+      "name": "Will & Grace · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Will & Grace.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-wings",
+      "type": "series",
+      "name": "Wings · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0098948/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Wings.",
       "genres": [
         "Halloween"
       ]

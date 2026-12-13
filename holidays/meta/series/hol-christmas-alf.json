@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-alf",
+    "type": "series",
+    "name": "ALF · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+    "background": "https://images.metahub.space/background/medium/tt0090390/img",
+    "description": "2 Christmas episodes from ALF.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0090390:1:12",
+        "title": "S1E12 · Oh, Tannerbaum",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0090390/1/12/w780.jpg",
+        "released": "1986-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0090390:2:13",
+        "title": "S2E13 · ALF's Special Christmas (2)",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0090390/2/13/w780.jpg",
+        "released": "1987-12-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

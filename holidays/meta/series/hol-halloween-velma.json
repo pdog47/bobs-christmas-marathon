@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-velma",
+    "type": "series",
+    "name": "Velma · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt14153790/img",
+    "background": "https://images.metahub.space/background/medium/tt14153790/img",
+    "description": "1 Halloween episodes from Velma.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt14153790:2:11",
+        "title": "S2E11 · This Halloween Needs To Be More Special!",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt14153790/2/11/w780.jpg",
+        "released": "2024-10-03T00:00:00.000Z"
+      }
+    ]
+  }
+}

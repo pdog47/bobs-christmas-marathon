@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-duncanville",
+    "type": "series",
+    "name": "Duncanville · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt9073898/img",
+    "background": "https://images.metahub.space/background/medium/tt9073898/img",
+    "description": "3 Halloween episodes from Duncanville.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt9073898:1:4",
+        "title": "S1E4 · Witch Day",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt9073898/1/4/w780.jpg",
+        "released": "2020-03-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt9073898:2:12",
+        "title": "S2E12 · Witch Day 2",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt9073898/2/12/w780.jpg",
+        "released": "2021-08-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt9073898:3:12",
+        "title": "S3E12 · Witch Day 3",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt9073898/3/12/w780.jpg",
+        "released": "2022-10-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

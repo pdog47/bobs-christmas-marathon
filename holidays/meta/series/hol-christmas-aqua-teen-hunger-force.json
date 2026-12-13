@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-aqua-teen-hunger-force",
+    "type": "series",
+    "name": "Aqua Teen Hunger Force · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
+    "background": "https://images.metahub.space/background/medium/tt0297494/img",
+    "description": "4 Christmas episodes from Aqua Teen Hunger Force.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0297494:1:17",
+        "title": "S1E17 · Mail Order Bride",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0297494/1/17/w780.jpg",
+        "released": "2002-12-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0297494:1:18",
+        "title": "S1E18 · Cybernetic Ghost of Christmas Past from the Future",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0297494/1/18/w780.jpg",
+        "released": "2002-12-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0297494:3:11",
+        "title": "S3E11 · T-Shirt of the Living Dead",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0297494/3/11/w780.jpg",
+        "released": "2004-10-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0297494:7:1",
+        "title": "S7E1 · A PE Christmas",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0297494/7/1/w780.jpg",
+        "released": "2009-12-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

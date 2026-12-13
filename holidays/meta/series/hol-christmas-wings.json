@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-christmas-wings",
+    "type": "series",
+    "name": "Wings · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0098948/img",
+    "background": "https://images.metahub.space/background/medium/tt0098948/img",
+    "description": "6 Christmas episodes from Wings.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0098948:2:11",
+        "title": "S2E11 · A Terminal Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0098948/2/11/w780.jpg",
+        "released": "1990-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098948:4:10",
+        "title": "S4E10 · The Customer's Usually Right",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0098948/4/10/w780.jpg",
+        "released": "1992-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098948:5:11",
+        "title": "S5E11 · Happy Holidays",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0098948/5/11/w780.jpg",
+        "released": "1993-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098948:6:11",
+        "title": "S6E11 · Insanity Claus",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0098948/6/11/w780.jpg",
+        "released": "1994-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098948:7:10",
+        "title": "S7E10 · 'Twas the Heist Before Christmas",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0098948/7/10/w780.jpg",
+        "released": "1995-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098948:8:11",
+        "title": "S8E11 · All About Christmas Eve",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0098948/8/11/w780.jpg",
+        "released": "1996-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

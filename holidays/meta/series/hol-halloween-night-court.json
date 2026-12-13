@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-halloween-night-court",
+    "type": "series",
+    "name": "Night Court · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+    "background": "https://images.metahub.space/background/medium/tt0086770/img",
+    "description": "5 Halloween episodes from Night Court.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0086770:3:5",
+        "title": "S3E5 · Halloween, Too",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/3/5/w780.jpg",
+        "released": "1985-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:4:4",
+        "title": "S4E4 · Halloween II: The Return of Leon",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/4/4/w780.jpg",
+        "released": "1986-10-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:5:5",
+        "title": "S5E5 · Safe",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/5/5/w780.jpg",
+        "released": "1987-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:7:4",
+        "title": "S7E4 · Come Back to the Five and Dime, Stephen King, Stephen King",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/7/4/w780.jpg",
+        "released": "1989-10-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:8:5",
+        "title": "S8E5 · Death Takes a Halloween",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/8/5/w780.jpg",
+        "released": "1990-10-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

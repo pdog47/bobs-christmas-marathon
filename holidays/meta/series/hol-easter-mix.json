@@ -5,7 +5,7 @@
     "name": "Easter Episodes: All Shows",
     "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
     "background": "https://images.metahub.space/background/medium/tt0096697/img",
-    "description": "15 Easter episodes from 9 shows.",
+    "description": "17 Easter episodes from 11 shows.",
     "genres": [
       "Easter"
     ],
@@ -19,10 +19,18 @@
         "released": "1996-04-08T00:00:00.000Z"
       },
       {
+        "id": "tt0112095:3:19",
+        "title": "NewsRadio · S3E19 · Office Feud",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0112095/3/19/w780.jpg",
+        "released": "1997-03-19T00:00:00.000Z"
+      },
+      {
         "id": "tt0096697:10:18",
         "title": "The Simpsons · S10E18 · Simpsons Bible Stories",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt0096697/10/18/w780.jpg",
         "released": "1999-04-05T00:00:00.000Z"
       },
@@ -30,7 +38,7 @@
         "id": "tt0096697:17:7",
         "title": "The Simpsons · S17E7 · The Last of the Red Hat Mamas",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0096697/17/7/w780.jpg",
         "released": "2005-11-28T00:00:00.000Z"
       },
@@ -38,7 +46,7 @@
         "id": "tt0121955:11:5",
         "title": "South Park · S11E5 · Fantastic Easter Special",
         "season": 1,
-        "episode": 4,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt0121955/11/5/w780.jpg",
         "released": "2007-04-05T00:00:00.000Z"
       },
@@ -46,7 +54,7 @@
         "id": "tt0121955:13:3",
         "title": "South Park · S13E3 · Margaritaville",
         "season": 1,
-        "episode": 5,
+        "episode": 6,
         "thumbnail": "https://episodes.metahub.space/tt0121955/13/3/w780.jpg",
         "released": "2009-03-26T00:00:00.000Z"
       },
@@ -54,7 +62,7 @@
         "id": "tt0182576:8:2",
         "title": "Family Guy · S8E2 · Family Goy",
         "season": 1,
-        "episode": 6,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt0182576/8/2/w780.jpg",
         "released": "2009-10-05T00:00:00.000Z"
       },
@@ -62,7 +70,7 @@
         "id": "tt0121955:16:4",
         "title": "South Park · S16E4 · Jewpacabra",
         "season": 1,
-        "episode": 7,
+        "episode": 8,
         "thumbnail": "https://episodes.metahub.space/tt0121955/16/4/w780.jpg",
         "released": "2012-04-05T00:00:00.000Z"
       },
@@ -70,7 +78,7 @@
         "id": "tt0096697:24:16",
         "title": "The Simpsons · S24E16 · Dark Knight Court",
         "season": 1,
-        "episode": 8,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt0096697/24/16/w780.jpg",
         "released": "2013-03-18T00:00:00.000Z"
       },
@@ -78,7 +86,7 @@
         "id": "tt0397306:13:15",
         "title": "American Dad! · S13E15 · Daesong Heavy Industries",
         "season": 1,
-        "episode": 9,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt0397306/13/15/w780.jpg",
         "released": "2016-05-10T00:00:00.000Z"
       },
@@ -86,7 +94,7 @@
         "id": "tt0397306:13:16",
         "title": "American Dad! · S13E16 · Daesong Heavy Industries II: Return to Innocence",
         "season": 1,
-        "episode": 10,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt0397306/13/16/w780.jpg",
         "released": "2016-05-17T00:00:00.000Z"
       },
@@ -94,7 +102,7 @@
         "id": "tt1561755:7:16",
         "title": "Bob's Burgers · S7E16 · Eggs for Days",
         "season": 1,
-        "episode": 11,
+        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt1561755/7/16/w780.jpg",
         "released": "2017-04-03T00:00:00.000Z"
       },
@@ -102,7 +110,7 @@
         "id": "tt4477976:4:16",
         "title": "Superstore · S4E16 · Easter",
         "season": 1,
-        "episode": 12,
+        "episode": 13,
         "thumbnail": "https://episodes.metahub.space/tt4477976/4/16/w780.jpg",
         "released": "2019-04-19T00:00:00.000Z"
       },
@@ -110,7 +118,7 @@
         "id": "tt2467372:7:11",
         "title": "Brooklyn Nine-Nine · S7E11 · Valloweaster",
         "season": 1,
-        "episode": 13,
+        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt2467372/7/11/w780.jpg",
         "released": "2020-04-10T00:00:00.000Z"
       },
@@ -118,15 +126,23 @@
         "id": "tt4477976:6:2",
         "title": "Superstore · S6E2 · California (2)",
         "season": 1,
-        "episode": 14,
+        "episode": 15,
         "thumbnail": "https://episodes.metahub.space/tt4477976/6/2/w780.jpg",
         "released": "2020-11-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt9068332:2:16",
+        "title": "Bless the Harts · S2E16 · Easter's 11",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt9068332/2/16/w780.jpg",
+        "released": "2021-04-05T00:00:00.000Z"
       },
       {
         "id": "tt2861424:8:4",
         "title": "Rick and Morty · S8E4 · The Last Temptation of Jerry",
         "season": 1,
-        "episode": 15,
+        "episode": 17,
         "thumbnail": "https://episodes.metahub.space/tt2861424/8/4/w780.jpg",
         "released": "2025-06-16T00:00:00.000Z"
       }

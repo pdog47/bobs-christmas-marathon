@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-wings",
+    "type": "series",
+    "name": "Wings · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0098948/img",
+    "background": "https://images.metahub.space/background/medium/tt0098948/img",
+    "description": "1 Halloween episodes from Wings.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0098948:8:6",
+        "title": "S8E6 · The Gift of Life",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0098948/8/6/w780.jpg",
+        "released": "1996-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

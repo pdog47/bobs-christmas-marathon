@@ -1,95 +1,46 @@
 {
   "metas": [
     {
-      "id": "tt0082522",
+      "id": "tt34609685",
       "type": "movie",
-      "name": "Home Sweet Home",
-      "poster": "https://images.metahub.space/poster/medium/tt0082522/img",
-      "releaseInfo": "1981"
+      "name": "Gobblefoot",
+      "poster": "https://images.metahub.space/poster/medium/tt34609685/img",
+      "releaseInfo": "2025"
     },
     {
-      "id": "tt0090917",
+      "id": "tt37594278",
       "type": "movie",
-      "name": "Deadly Friend",
-      "poster": "https://images.metahub.space/poster/medium/tt0090917/img",
-      "releaseInfo": "1986"
+      "name": "The Priest: Thanksgiving Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt37594278/img",
+      "releaseInfo": "2025"
     },
     {
-      "id": "tt0085253",
+      "id": "tt26421126",
       "type": "movie",
-      "name": "Blood Rage",
-      "poster": "https://images.metahub.space/poster/medium/tt0085253/img",
-      "releaseInfo": "1987"
+      "name": "Amityville Turkey Day",
+      "poster": "https://images.metahub.space/poster/medium/tt26421126/img",
+      "releaseInfo": "2024"
     },
     {
-      "id": "tt0101497",
+      "id": "tt1448754",
       "type": "movie",
-      "name": "The Boneyard",
-      "poster": "https://images.metahub.space/poster/medium/tt0101497/img",
-      "releaseInfo": "1991"
+      "name": "Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
+      "releaseInfo": "2023"
     },
     {
-      "id": "tt0118350",
+      "id": "tt6205888",
       "type": "movie",
-      "name": "Intensity",
-      "poster": "https://images.metahub.space/poster/medium/tt0118350/img",
-      "releaseInfo": "1997"
+      "name": "My Apocalyptic Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt6205888/img",
+      "releaseInfo": "2022"
     },
     {
-      "id": "tt0142074",
+      "id": "tt11649338",
       "type": "movie",
-      "name": "Alien Abduction: Incident in Lake County",
-      "poster": "https://images.metahub.space/poster/medium/tt0142074/img",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "tt0357507",
-      "type": "movie",
-      "name": "Boogeyman",
-      "poster": "https://images.metahub.space/poster/medium/tt0357507/img",
-      "releaseInfo": "2005"
-    },
-    {
-      "id": "tt0814343",
-      "type": "movie",
-      "name": "Séance",
-      "poster": "https://images.metahub.space/poster/medium/tt0814343/img",
-      "releaseInfo": "2006"
-    },
-    {
-      "id": "tt0462322",
-      "type": "movie",
-      "name": "Grindhouse",
-      "poster": "https://images.metahub.space/poster/medium/tt0462322/img",
-      "releaseInfo": "2007"
-    },
-    {
-      "id": "tt1129441",
-      "type": "movie",
-      "name": "ThanksKilling",
-      "poster": "https://images.metahub.space/poster/medium/tt1129441/img",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tt2027136",
-      "type": "movie",
-      "name": "Kristy",
-      "poster": "https://images.metahub.space/poster/medium/tt2027136/img",
-      "releaseInfo": "2014"
-    },
-    {
-      "id": "tt5886046",
-      "type": "movie",
-      "name": "Escape Room",
-      "poster": "https://images.metahub.space/poster/medium/tt5886046/img",
-      "releaseInfo": "2019"
-    },
-    {
-      "id": "tt4332232",
-      "type": "movie",
-      "name": "Fractured",
-      "poster": "https://images.metahub.space/poster/medium/tt4332232/img",
-      "releaseInfo": "2019"
+      "name": "Black Friday",
+      "poster": "https://images.metahub.space/poster/medium/tt11649338/img",
+      "releaseInfo": "2021"
     },
     {
       "id": "tt10809006",
@@ -106,11 +57,193 @@
       "releaseInfo": "2020"
     },
     {
-      "id": "tt1448754",
+      "id": "tt4332232",
       "type": "movie",
-      "name": "Thanksgiving",
-      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
-      "releaseInfo": "2023"
+      "name": "Fractured",
+      "poster": "https://images.metahub.space/poster/medium/tt4332232/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt5886046",
+      "type": "movie",
+      "name": "Escape Room",
+      "poster": "https://images.metahub.space/poster/medium/tt5886046/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt7461200",
+      "type": "movie",
+      "name": "The Oath",
+      "poster": "https://images.metahub.space/poster/medium/tt7461200/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt7642602",
+      "type": "movie",
+      "name": "Pilgrim",
+      "poster": "https://images.metahub.space/poster/medium/tt7642602/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt4922524",
+      "type": "movie",
+      "name": "Flesh and Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt4922524/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt5109302",
+      "type": "movie",
+      "name": "Ghost Note",
+      "poster": "https://images.metahub.space/poster/medium/tt5109302/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt6689414",
+      "type": "movie",
+      "name": "Grandma Werewolf",
+      "poster": "https://images.metahub.space/poster/medium/tt6689414/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt7566944",
+      "type": "movie",
+      "name": "Derelicts",
+      "poster": "https://images.metahub.space/poster/medium/tt7566944/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt2027136",
+      "type": "movie",
+      "name": "Kristy",
+      "poster": "https://images.metahub.space/poster/medium/tt2027136/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt2106675",
+      "type": "movie",
+      "name": "ThanksKilling 3",
+      "poster": "https://images.metahub.space/poster/medium/tt2106675/img",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt1129441",
+      "type": "movie",
+      "name": "ThanksKilling",
+      "poster": "https://images.metahub.space/poster/medium/tt1129441/img",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt1267319",
+      "type": "movie",
+      "name": "Home Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt1267319/img",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt0462322",
+      "type": "movie",
+      "name": "Grindhouse",
+      "poster": "https://images.metahub.space/poster/medium/tt0462322/img",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt0814343",
+      "type": "movie",
+      "name": "Séance",
+      "poster": "https://images.metahub.space/poster/medium/tt0814343/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0878717",
+      "type": "movie",
+      "name": "ThanXgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0878717/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0357507",
+      "type": "movie",
+      "name": "Boogeyman",
+      "poster": "https://images.metahub.space/poster/medium/tt0357507/img",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "tt0260866",
+      "type": "movie",
+      "name": "Don't Say a Word",
+      "poster": "https://images.metahub.space/poster/medium/tt0260866/img",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "tt0221111",
+      "type": "movie",
+      "name": "Dead or Alive",
+      "poster": "https://images.metahub.space/poster/medium/tt0221111/img",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tt0142074",
+      "type": "movie",
+      "name": "Alien Abduction: Incident in Lake County",
+      "poster": "https://images.metahub.space/poster/medium/tt0142074/img",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "tt0118350",
+      "type": "movie",
+      "name": "Intensity",
+      "poster": "https://images.metahub.space/poster/medium/tt0118350/img",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "tt0101497",
+      "type": "movie",
+      "name": "The Boneyard",
+      "poster": "https://images.metahub.space/poster/medium/tt0101497/img",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "tt0095322",
+      "type": "movie",
+      "name": "Hostile Takeover",
+      "poster": "https://images.metahub.space/poster/medium/tt0095322/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0085253",
+      "type": "movie",
+      "name": "Blood Rage",
+      "poster": "https://images.metahub.space/poster/medium/tt0085253/img",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "tt0090917",
+      "type": "movie",
+      "name": "Deadly Friend",
+      "poster": "https://images.metahub.space/poster/medium/tt0090917/img",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "tt0082522",
+      "type": "movie",
+      "name": "Home Sweet Home",
+      "poster": "https://images.metahub.space/poster/medium/tt0082522/img",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "tt0077681",
+      "type": "movie",
+      "name": "The Hills Have Eyes",
+      "poster": "https://images.metahub.space/poster/medium/tt0077681/img",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "tt0132888",
+      "type": "movie",
+      "name": "Blood Freak",
+      "poster": "https://images.metahub.space/poster/medium/tt0132888/img",
+      "releaseInfo": "1972"
     }
   ]
 }

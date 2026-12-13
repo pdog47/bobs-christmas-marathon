@@ -1,8 +1,8 @@
 {
   "id": "community.preston.holiday-marathons",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Holiday Marathons",
-  "description": "Rotating holiday rows with horror for every holiday.",
+  "description": "Rotating holiday episodes, horror, and regular holiday movies across 39 holidays.",
   "resources": [
     "catalog",
     {
@@ -38,6 +38,11 @@
     },
     {
       "type": "movie",
+      "id": "hol-now-movies",
+      "name": "Holiday Now: Movies"
+    },
+    {
+      "type": "movie",
       "id": "hol-next-horror",
       "name": "Coming Up: Horror"
     },
@@ -53,7 +58,9 @@
             "Groundhog Day",
             "Valentines Day",
             "Presidents Day",
+            "Pi Day",
             "Mardi Gras",
+            "Spring Break",
             "St Patricks Day",
             "April Fools",
             "Easter",
@@ -62,20 +69,76 @@
             "Arbor Day",
             "Walpurgis and May Day",
             "Cinco de Mayo",
+            "Prom Night",
             "Mothers Day",
             "Memorial Day",
+            "Graduation",
             "Fathers Day",
+            "Wedding Day",
             "Juneteenth",
             "Midsummer",
+            "Summer Camp",
             "Fourth of July",
             "Labor Day",
             "Friday the 13th",
             "Halloween",
+            "Dia de los Muertos",
             "Election Day",
             "Thanksgiving",
+            "Black Friday",
             "Hanukkah",
             "Christmas",
-            "Christmas Classics",
+            "Birthdays"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "hol-all-nonhorror",
+      "name": "Holiday Movies: All",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "New Years",
+            "Groundhog Day",
+            "Super Bowl Sunday",
+            "Valentines Day",
+            "Leap Day",
+            "Presidents Day",
+            "Pi Day",
+            "Mardi Gras",
+            "Spring Break",
+            "St Patricks Day",
+            "Easter",
+            "420",
+            "Earth Day",
+            "Cinco de Mayo",
+            "Prom Night",
+            "Mothers Day",
+            "Memorial Day",
+            "Graduation",
+            "Fathers Day",
+            "Wedding Day",
+            "Juneteenth",
+            "Summer Camp",
+            "Fourth of July",
+            "Back to School",
+            "Labor Day",
+            "Halloween",
+            "Dia de los Muertos",
+            "Veterans Day",
+            "Election Day",
+            "Thanksgiving",
+            "Black Friday",
+            "Hanukkah",
+            "Christmas",
+            "Birthdays",
             "Christmas True Crime"
           ],
           "isRequired": false

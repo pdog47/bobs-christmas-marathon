@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-the-cleveland-show",
+    "type": "series",
+    "name": "The Cleveland Show · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
+    "background": "https://images.metahub.space/background/medium/tt1195935/img",
+    "description": "4 Thanksgiving episodes from The Cleveland Show.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt1195935:1:7",
+        "title": "S1E7 · A Brown Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/1/7/w780.jpg",
+        "released": "2009-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:2:7",
+        "title": "S2E7 · Another Bad Thanksgiving",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/2/7/w780.jpg",
+        "released": "2010-11-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:4:3",
+        "title": "S4E3 · A General Thanksgiving Episode",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/4/3/w780.jpg",
+        "released": "2012-11-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:4:4",
+        "title": "S4E4 · Turkey Pot Die",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/4/4/w780.jpg",
+        "released": "2012-11-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

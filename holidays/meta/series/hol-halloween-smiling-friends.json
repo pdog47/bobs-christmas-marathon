@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-smiling-friends",
+    "type": "series",
+    "name": "Smiling Friends · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+    "background": "https://images.metahub.space/background/medium/tt12074628/img",
+    "description": "3 Halloween episodes from Smiling Friends.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt12074628:1:4",
+        "title": "S1E4 · A Silly Halloween Special",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/1/4/w780.jpg",
+        "released": "2022-01-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt12074628:2:4",
+        "title": "S2E4 · Erm, the Boss Finds Love?",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/2/4/w780.jpg",
+        "released": "2024-05-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt12074628:3:4",
+        "title": "S3E4 · Curse of the Green Halloween Witch",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/3/4/w780.jpg",
+        "released": "2025-11-02T00:00:00.000Z"
+      }
+    ]
+  }
+}

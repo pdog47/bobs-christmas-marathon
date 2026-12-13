@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-the-golden-girls",
+    "type": "series",
+    "name": "The Golden Girls · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0088526/img",
+    "background": "https://images.metahub.space/background/medium/tt0088526/img",
+    "description": "1 Valentines Day episodes from The Golden Girls.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0088526:4:15",
+        "title": "S4E15 · Valentine's Day",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0088526/4/15/w780.jpg",
+        "released": "1989-02-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-the-boondocks",
+    "type": "series",
+    "name": "The Boondocks · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0373732/img",
+    "background": "https://images.metahub.space/background/medium/tt0373732/img",
+    "description": "1 Halloween episodes from The Boondocks.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0373732:2:4",
+        "title": "S2E4 · Stinkmeaner Strikes Back",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0373732/2/4/w780.jpg",
+        "released": "2007-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

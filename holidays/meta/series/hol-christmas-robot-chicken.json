@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-robot-chicken",
+    "type": "series",
+    "name": "Robot Chicken · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
+    "background": "https://images.metahub.space/background/medium/tt0437745/img",
+    "description": "1 Christmas episodes from Robot Chicken.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0437745:10:11",
+        "title": "S10E11 · Robot Chicken's Santa's Dead (Spoiler Alert) Holiday Murder Thing Special",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0437745/10/11/w780.jpg",
+        "released": "2019-12-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-family-ties",
+    "type": "series",
+    "name": "Family Ties · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0083413/img",
+    "background": "https://images.metahub.space/background/medium/tt0083413/img",
+    "description": "1 Thanksgiving episodes from Family Ties.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0083413:1:8",
+        "title": "S1E8 · No Nukes Is Good Nukes",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083413/1/8/w780.jpg",
+        "released": "1982-11-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

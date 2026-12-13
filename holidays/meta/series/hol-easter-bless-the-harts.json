@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-easter-bless-the-harts",
+    "type": "series",
+    "name": "Bless the Harts · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt9068332/img",
+    "background": "https://images.metahub.space/background/medium/tt9068332/img",
+    "description": "1 Easter episodes from Bless the Harts.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt9068332:2:16",
+        "title": "S2E16 · Easter's 11",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt9068332/2/16/w780.jpg",
+        "released": "2021-04-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

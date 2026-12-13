@@ -6,7 +6,7 @@
       "name": "Easter Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "15 Easter episodes from 9 shows.",
+      "description": "17 Easter episodes from 11 shows.",
       "genres": [
         "Easter"
       ]
@@ -18,6 +18,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
       "posterShape": "poster",
       "description": "2 Easter episodes from American Dad!.",
+      "genres": [
+        "Easter"
+      ]
+    },
+    {
+      "id": "hol-easter-bless-the-harts",
+      "type": "series",
+      "name": "Bless the Harts · Easter",
+      "poster": "https://images.metahub.space/poster/medium/tt9068332/img",
+      "posterShape": "poster",
+      "description": "1 Easter episodes from Bless the Harts.",
       "genres": [
         "Easter"
       ]
@@ -51,6 +62,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
       "posterShape": "poster",
       "description": "1 Easter episodes from Family Guy.",
+      "genres": [
+        "Easter"
+      ]
+    },
+    {
+      "id": "hol-easter-newsradio",
+      "type": "series",
+      "name": "NewsRadio · Easter",
+      "poster": "https://images.metahub.space/poster/medium/tt0112095/img",
+      "posterShape": "poster",
+      "description": "1 Easter episodes from NewsRadio.",
       "genres": [
         "Easter"
       ]

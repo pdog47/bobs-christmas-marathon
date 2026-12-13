@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-f-is-for-family",
+    "type": "series",
+    "name": "F Is for Family · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+    "background": "https://images.metahub.space/background/medium/tt4326894/img",
+    "description": "1 Thanksgiving episodes from F Is for Family.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt4326894:5:4",
+        "title": "S5E4 · Thank You So Much",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4326894/5/4/w780.jpg",
+        "released": "2021-11-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

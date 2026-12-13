@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-3rd-rock-from-the-sun",
+    "type": "series",
+    "name": "3rd Rock from the Sun · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+    "background": "https://images.metahub.space/background/medium/tt0115082/img",
+    "description": "1 Valentines Day episodes from 3rd Rock from the Sun.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0115082:5:11",
+        "title": "S5E11 · Dick Puts the 'ID' in Cupid",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0115082/5/11/w780.jpg",
+        "released": "2000-02-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

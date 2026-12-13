@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-will-grace",
+    "type": "series",
+    "name": "Will & Grace · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+    "background": "https://images.metahub.space/background/medium/tt0157246/img",
+    "description": "1 Valentines Day episodes from Will & Grace.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0157246:7:16",
+        "title": "S7E16 · Dance Cards and Greeting Cards",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/7/16/w780.jpg",
+        "released": "2005-02-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-mad-about-you",
+    "type": "series",
+    "name": "Mad About You · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+    "background": "https://images.metahub.space/background/medium/tt0103484/img",
+    "description": "1 Halloween episodes from Mad About You.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0103484:2:6",
+        "title": "S2E6 · The Unplanned Child",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/2/6/w780.jpg",
+        "released": "1993-10-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

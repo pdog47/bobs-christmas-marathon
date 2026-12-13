@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-newsradio",
+    "type": "series",
+    "name": "NewsRadio · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0112095/img",
+    "background": "https://images.metahub.space/background/medium/tt0112095/img",
+    "description": "3 Christmas episodes from NewsRadio.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0112095:2:10",
+        "title": "S2E10 · Xmas Story",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0112095/2/10/w780.jpg",
+        "released": "1995-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0112095:3:10",
+        "title": "S3E10 · Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0112095/3/10/w780.jpg",
+        "released": "1996-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0112095:4:8",
+        "title": "S4E8 · Stupid Holiday Charity Talent Show",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0112095/4/8/w780.jpg",
+        "released": "1997-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

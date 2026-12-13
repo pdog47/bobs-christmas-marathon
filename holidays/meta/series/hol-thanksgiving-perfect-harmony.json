@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-perfect-harmony",
+    "type": "series",
+    "name": "Perfect Harmony · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt10329046/img",
+    "background": "https://images.metahub.space/background/medium/tt10329046/img",
+    "description": "1 Thanksgiving episodes from Perfect Harmony.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt10329046:1:9",
+        "title": "S1E9 · Thanks-taking",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt10329046/1/9/w780.jpg",
+        "released": "2019-11-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

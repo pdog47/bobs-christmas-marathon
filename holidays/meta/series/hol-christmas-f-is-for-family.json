@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-f-is-for-family",
+    "type": "series",
+    "name": "F Is for Family · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+    "background": "https://images.metahub.space/background/medium/tt4326894/img",
+    "description": "3 Christmas episodes from F Is for Family.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt4326894:1:6",
+        "title": "S1E6 · O Holy Moly Night",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4326894/1/6/w780.jpg",
+        "released": "2015-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt4326894:5:7",
+        "title": "S5E7 · A Very Merry F***ing Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt4326894/5/7/w780.jpg",
+        "released": "2021-11-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt4326894:5:8",
+        "title": "S5E8 · Bye Bye, Frankie",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt4326894/5/8/w780.jpg",
+        "released": "2021-11-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

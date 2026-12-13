@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-christmas-will-grace",
+    "type": "series",
+    "name": "Will & Grace · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+    "background": "https://images.metahub.space/background/medium/tt0157246/img",
+    "description": "6 Christmas episodes from Will & Grace.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0157246:4:12",
+        "title": "S4E12 · Jingle Balls",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/4/12/w780.jpg",
+        "released": "2001-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:5:11",
+        "title": "S5E11 · All About Christmas Eve",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/5/11/w780.jpg",
+        "released": "2002-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:6:10",
+        "title": "S6E10 · Fanilow",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/6/10/w780.jpg",
+        "released": "2003-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:7:12",
+        "title": "S7E12 · Christmas Break",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/7/12/w780.jpg",
+        "released": "2004-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:8:9",
+        "title": "S8E9 · A Little Christmas Queer",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/8/9/w780.jpg",
+        "released": "2005-12-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:9:7",
+        "title": "S9E7 · A Gay Olde Christmas",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/9/7/w780.jpg",
+        "released": "2017-12-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

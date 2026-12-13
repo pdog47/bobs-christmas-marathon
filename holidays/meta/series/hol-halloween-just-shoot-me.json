@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-just-shoot-me",
+    "type": "series",
+    "name": "Just Shoot Me! · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0118364/img",
+    "background": "https://images.metahub.space/background/medium/tt0118364/img",
+    "description": "1 Halloween episodes from Just Shoot Me!.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0118364:7:4",
+        "title": "S7E4 · Halloween? Halloween!",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118364/7/4/w780.jpg",
+        "released": "2002-10-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

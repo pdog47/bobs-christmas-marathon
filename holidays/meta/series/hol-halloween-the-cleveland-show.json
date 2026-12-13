@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-the-cleveland-show",
+    "type": "series",
+    "name": "The Cleveland Show · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
+    "background": "https://images.metahub.space/background/medium/tt1195935/img",
+    "description": "3 Halloween episodes from The Cleveland Show.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1195935:2:4",
+        "title": "S2E4 · It's the Great Pancake, Cleveland Brown",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/2/4/w780.jpg",
+        "released": "2010-11-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:3:3",
+        "title": "S3E3 · Nightmare on Grace Street",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/3/3/w780.jpg",
+        "released": "2011-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:4:1",
+        "title": "S4E1 · Escape From Goochland",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/4/1/w780.jpg",
+        "released": "2012-10-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

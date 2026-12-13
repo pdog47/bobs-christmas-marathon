@@ -6,7 +6,7 @@
       "name": "Valentines Day Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
-      "description": "47 Valentines Day episodes from 17 shows.",
+      "description": "57 Valentines Day episodes from 25 shows.",
       "genres": [
         "Valentines Day"
       ]
@@ -18,6 +18,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
       "posterShape": "poster",
       "description": "4 Valentines Day episodes from 30 Rock.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-3rd-rock-from-the-sun",
+      "type": "series",
+      "name": "3rd Rock from the Sun · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from 3rd Rock from the Sun.",
       "genres": [
         "Valentines Day"
       ]
@@ -144,6 +155,28 @@
       ]
     },
     {
+      "id": "hol-valentines-mad-about-you",
+      "type": "series",
+      "name": "Mad About You · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+      "posterShape": "poster",
+      "description": "2 Valentines Day episodes from Mad About You.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-night-court",
+      "type": "series",
+      "name": "Night Court · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Night Court.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
       "id": "hol-valentines-parks-and-recreation",
       "type": "series",
       "name": "Parks and Recreation · Valentines Day",
@@ -177,6 +210,28 @@
       ]
     },
     {
+      "id": "hol-valentines-the-cleveland-show",
+      "type": "series",
+      "name": "The Cleveland Show · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
+      "posterShape": "poster",
+      "description": "2 Valentines Day episodes from The Cleveland Show.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-the-golden-girls",
+      "type": "series",
+      "name": "The Golden Girls · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0088526/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from The Golden Girls.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
       "id": "hol-valentines-the-office",
       "type": "series",
       "name": "The Office · Valentines Day",
@@ -194,6 +249,39 @@
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
       "description": "6 Valentines Day episodes from The Simpsons.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-up-all-night",
+      "type": "series",
+      "name": "Up All Night · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1843323/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Up All Night.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-veronica-s-closet",
+      "type": "series",
+      "name": "Veronica's Closet · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Veronica's Closet.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-will-grace",
+      "type": "series",
+      "name": "Will & Grace · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Will & Grace.",
       "genres": [
         "Valentines Day"
       ]

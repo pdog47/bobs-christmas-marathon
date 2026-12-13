@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-st-denis-medical",
+    "type": "series",
+    "name": "St. Denis Medical · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt21433690/img",
+    "background": "https://images.metahub.space/background/medium/tt21433690/img",
+    "description": "2 Christmas episodes from St. Denis Medical.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt21433690:1:6",
+        "title": "S1E6 · Ho-Ho-Hollo",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt21433690/1/6/w780.jpg",
+        "released": "2024-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt21433690:3:7",
+        "title": "S3E7 · Santa Would've Been Perfect for This Party",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt21433690/3/7/w780.jpg",
+        "released": "2026-12-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

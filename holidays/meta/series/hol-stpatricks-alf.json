@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-alf",
+    "type": "series",
+    "name": "ALF · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+    "background": "https://images.metahub.space/background/medium/tt0090390/img",
+    "description": "1 St Patricks Day episodes from ALF.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0090390:3:19",
+        "title": "S3E19 · Superstition",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0090390/3/19/w780.jpg",
+        "released": "1989-02-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

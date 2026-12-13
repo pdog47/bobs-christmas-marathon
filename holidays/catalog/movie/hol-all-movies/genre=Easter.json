@@ -1,46 +1,130 @@
 {
   "metas": [
     {
-      "id": "tt0059440",
+      "id": "tt32986431",
       "type": "movie",
-      "name": "At Midnight I'll Take Your Soul",
-      "poster": "https://images.metahub.space/poster/medium/tt0059440/img",
-      "releaseInfo": "1964"
+      "name": "Queens of the Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt32986431/img",
+      "releaseInfo": "2025"
     },
     {
-      "id": "tt0094919",
+      "id": "tt27367467",
       "type": "movie",
-      "name": "Critters 2: The Main Course",
-      "poster": "https://images.metahub.space/poster/medium/tt0094919/img",
-      "releaseInfo": "1988"
+      "name": "Easter Evil",
+      "poster": "https://images.metahub.space/poster/medium/tt27367467/img",
+      "releaseInfo": "2024"
     },
     {
-      "id": "tt0095740",
+      "id": "tt29372176",
       "type": "movie",
-      "name": "Nightmare Beach",
-      "poster": "https://images.metahub.space/poster/medium/tt0095740/img",
-      "releaseInfo": "1989"
+      "name": "Easter Bloody Easter",
+      "poster": "https://images.metahub.space/poster/medium/tt29372176/img",
+      "releaseInfo": "2024"
     },
     {
-      "id": "tt0142804",
+      "id": "tt15502356",
       "type": "movie",
-      "name": "Resurrection",
-      "poster": "https://images.metahub.space/poster/medium/tt0142804/img",
-      "releaseInfo": "1999"
+      "name": "Family Dinner",
+      "poster": "https://images.metahub.space/poster/medium/tt15502356/img",
+      "releaseInfo": "2022"
     },
     {
-      "id": "tt0780506",
+      "id": "tt21844302",
       "type": "movie",
-      "name": "Easter Bunny, Kill! Kill!",
-      "poster": "https://images.metahub.space/poster/medium/tt0780506/img",
-      "releaseInfo": "2006"
+      "name": "Easter Bunny Massacre: The Bloody Trail",
+      "poster": "https://images.metahub.space/poster/medium/tt21844302/img",
+      "releaseInfo": "2022"
     },
     {
-      "id": "tt1278340",
+      "id": "tt14546664",
       "type": "movie",
-      "name": "Dead Snow",
-      "poster": "https://images.metahub.space/poster/medium/tt1278340/img",
-      "releaseInfo": "2009"
+      "name": "Easter Bunny Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt14546664/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt12063522",
+      "type": "movie",
+      "name": "Easter Bunny Bloodbath 2: No More Tears",
+      "poster": "https://images.metahub.space/poster/medium/tt12063522/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt12092784",
+      "type": "movie",
+      "name": "Easter Holocaust",
+      "poster": "https://images.metahub.space/poster/medium/tt12092784/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt14015144",
+      "type": "movie",
+      "name": "Feaster Sunday",
+      "poster": "https://images.metahub.space/poster/medium/tt14015144/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt6236780",
+      "type": "movie",
+      "name": "Rottentail",
+      "poster": "https://images.metahub.space/poster/medium/tt6236780/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt3629032",
+      "type": "movie",
+      "name": "Bunnyman Vengeance",
+      "poster": "https://images.metahub.space/poster/medium/tt3629032/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt4419364",
+      "type": "movie",
+      "name": "Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt2043801",
+      "type": "movie",
+      "name": "The Bunnyman Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt2043801/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt3028144",
+      "type": "movie",
+      "name": "The Night Before Easter",
+      "poster": "https://images.metahub.space/poster/medium/tt3028144/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt3463878",
+      "type": "movie",
+      "name": "Easter Sunday",
+      "poster": "https://images.metahub.space/poster/medium/tt3463878/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt4065066",
+      "type": "movie",
+      "name": "Beaster Day: Here Comes Peter Cottonhell",
+      "poster": "https://images.metahub.space/poster/medium/tt4065066/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt1308748",
+      "type": "movie",
+      "name": "Bunnyman",
+      "poster": "https://images.metahub.space/poster/medium/tt1308748/img",
+      "releaseInfo": "2011"
     },
     {
       "id": "tt1734067",
@@ -57,46 +141,60 @@
       "releaseInfo": "2010"
     },
     {
-      "id": "tt4065066",
+      "id": "tt1278340",
       "type": "movie",
-      "name": "Beaster Day: Here Comes Peter Cottonhell",
-      "poster": "https://images.metahub.space/poster/medium/tt4065066/img",
-      "releaseInfo": "2014"
+      "name": "Dead Snow",
+      "poster": "https://images.metahub.space/poster/medium/tt1278340/img",
+      "releaseInfo": "2009"
     },
     {
-      "id": "tt4419364",
+      "id": "tt0780506",
       "type": "movie",
-      "name": "Holidays",
-      "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
-      "releaseInfo": "2016"
+      "name": "Easter Bunny, Kill! Kill!",
+      "poster": "https://images.metahub.space/poster/medium/tt0780506/img",
+      "releaseInfo": "2006"
     },
     {
-      "id": "tt6236780",
+      "id": "tt0163983",
       "type": "movie",
-      "name": "Rottentail",
-      "poster": "https://images.metahub.space/poster/medium/tt6236780/img",
-      "releaseInfo": "2018"
+      "name": "Bless the Child",
+      "poster": "https://images.metahub.space/poster/medium/tt0163983/img",
+      "releaseInfo": "2000"
     },
     {
-      "id": "tt8456656",
+      "id": "tt0142804",
       "type": "movie",
-      "name": "Happy Horror Days",
-      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020"
+      "name": "Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt0142804/img",
+      "releaseInfo": "1999"
     },
     {
-      "id": "tt27367467",
+      "id": "tt0105470",
       "type": "movie",
-      "name": "Easter Evil",
-      "poster": "https://images.metahub.space/poster/medium/tt27367467/img",
-      "releaseInfo": "2024"
+      "name": "Stepfather 3",
+      "poster": "https://images.metahub.space/poster/medium/tt0105470/img",
+      "releaseInfo": "1992"
     },
     {
-      "id": "tt29372176",
+      "id": "tt0095740",
       "type": "movie",
-      "name": "Easter Bloody Easter",
-      "poster": "https://images.metahub.space/poster/medium/tt29372176/img",
-      "releaseInfo": "2024"
+      "name": "Nightmare Beach",
+      "poster": "https://images.metahub.space/poster/medium/tt0095740/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0094919",
+      "type": "movie",
+      "name": "Critters 2: The Main Course",
+      "poster": "https://images.metahub.space/poster/medium/tt0094919/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0059440",
+      "type": "movie",
+      "name": "At Midnight I'll Take Your Soul",
+      "poster": "https://images.metahub.space/poster/medium/tt0059440/img",
+      "releaseInfo": "1964"
     }
   ]
 }

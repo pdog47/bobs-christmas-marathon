@@ -26,7 +26,53 @@
   "Harley Quinn": "tt7658402",
   "Daria": "tt0118298",
   "Bob's Burgers": "tt1561755",
-  "The X-Files": "tt0106179"
+  "The X-Files": "tt0106179",
+  "3rd Rock from the Sun": "tt0115082",
+  "ALF": "tt0090390",
+  "Great News": "tt4955480",
+  "Just Shoot Me!": "tt0118364",
+  "Mad About You": "tt0103484",
+  "NewsRadio": "tt0112095",
+  "Perfect Harmony": "tt10329046",
+  "Undateable": "tt2788780",
+  "Whitney": "tt1850458",
+  "Wings": "tt0098948",
+  "Aqua Teen Hunger Force": "tt0297494",
+  "The Boondocks": "tt0373732",
+  "Moral Orel": "tt0476922",
+  "Robot Chicken": "tt0437745",
+  "Squidbillies": "tt0457146",
+  "Smiling Friends": "tt12074628",
+  "Tuca & Bertie": "tt8036272",
+  "The Cosby Show": "tt0086687",
+  "Night Court": "tt0086770",
+  "Will & Grace": "tt0157246",
+  "Beavis and Butt-Head": "tt0105950",
+  "Bless the Harts": "tt9068332",
+  "The Cleveland Show": "tt1195935",
+  "Duncanville": "tt9073898",
+  "F Is for Family": "tt4326894",
+  "The Great North": "tt9140632",
+  "Home Movies": "tt0197159",
+  "Inside Job": "tt10231312",
+  "Velma": "tt14153790",
+  "Family Ties": "tt0083413",
+  "The Michael J. Fox Show": "tt2338232",
+  "Unbreakable Kimmy Schmidt": "tt3339966",
+  "Up All Night": "tt1843323",
+  "Veronica's Closet": "tt0118506",
+  "Dr. Katz, Professional Therapist": "tt0111942",
+  "The Golden Girls": "tt0088526",
+  "Clone High": "tt0305011",
+  "HouseBroken": "tt9610166",
+  "Paradise PD": "tt8235236",
+  "Universal Basic Guys": "tt23469464",
+  "Metalocalypse": "tt0839188",
+  "Mike Tyson Mysteries": "tt3038546",
+  "Sealab 2021": "tt0278877",
+  "Stroker & Hoop": "tt0420939",
+  "Superjail!": "tt1031283",
+  "St. Denis Medical": "tt21433690"
  },
  "episodes": {
   "halloween": {
@@ -1039,6 +1085,460 @@
      "how": "title",
      "released": "2025-11-01"
     }
+   ],
+   "3rd Rock from the Sun": [
+    {
+     "id": "tt0115082:3:5",
+     "s": 3,
+     "e": 5,
+     "title": "Scaredy Dick",
+     "wiki": "Scaredy Dick",
+     "how": "title",
+     "released": "1997-10-29"
+    }
+   ],
+   "ALF": [
+    {
+     "id": "tt0090390:2:6",
+     "s": 2,
+     "e": 6,
+     "title": "Some Enchanted Evening",
+     "wiki": "Some Enchanted Evening",
+     "how": "title",
+     "released": "1987-10-26"
+    }
+   ],
+   "Great News": [
+    {
+     "id": "tt4955480:2:5",
+     "s": 2,
+     "e": 5,
+     "title": "Night of the Living Screen",
+     "wiki": "Night of the Living Screen",
+     "how": "title",
+     "released": "2017-10-27"
+    }
+   ],
+   "Just Shoot Me!": [
+    {
+     "id": "tt0118364:7:4",
+     "s": 7,
+     "e": 4,
+     "title": "Halloween? Halloween!",
+     "wiki": "Halloween? Halloween!",
+     "how": "title",
+     "released": "2002-10-29"
+    }
+   ],
+   "Mad About You": [
+    {
+     "id": "tt0103484:2:6",
+     "s": 2,
+     "e": 6,
+     "title": "The Unplanned Child",
+     "wiki": "The Unplanned Child",
+     "how": "title",
+     "released": "1993-10-29"
+    }
+   ],
+   "NewsRadio": [
+    {
+     "id": "tt0112095:3:5",
+     "s": 3,
+     "e": 5,
+     "title": "Halloween",
+     "wiki": "Halloween",
+     "how": "title",
+     "released": "1996-10-30"
+    }
+   ],
+   "Perfect Harmony": [
+    {
+     "id": "tt10329046:1:6",
+     "s": 1,
+     "e": 6,
+     "title": "Halle-Boo-Yah",
+     "wiki": "Halle-Boo-Yah!",
+     "how": "title",
+     "released": "2019-11-01"
+    }
+   ],
+   "Undateable": [
+    {
+     "id": "tt2788780:3:5",
+     "s": 3,
+     "e": 5,
+     "title": "Halloween Walks Into a Bar",
+     "wiki": "Halloween Walks Into a Bar",
+     "how": "title",
+     "released": "2015-10-31"
+    }
+   ],
+   "Whitney": [
+    {
+     "id": "tt1850458:1:5",
+     "s": 1,
+     "e": 5,
+     "title": "The Wire",
+     "wiki": "The Wire",
+     "how": "title",
+     "released": "2011-10-28"
+    }
+   ],
+   "Wings": [
+    {
+     "id": "tt0098948:8:6",
+     "s": 8,
+     "e": 6,
+     "title": "The Gift of Life",
+     "wiki": "The Gift of Life",
+     "how": "title",
+     "released": "1996-10-30"
+    }
+   ],
+   "Aqua Teen Hunger Force": [
+    {
+     "id": "tt0297494:2:15",
+     "s": 2,
+     "e": 15,
+     "title": "The Shaving",
+     "wiki": "The Shaving",
+     "how": "title",
+     "released": "2003-10-27"
+    }
+   ],
+   "The Boondocks": [
+    {
+     "id": "tt0373732:2:4",
+     "s": 2,
+     "e": 4,
+     "title": "Stinkmeaner Strikes Back",
+     "wiki": "Stinkmeaner Strikes Back",
+     "how": "title",
+     "released": "2007-10-30"
+    }
+   ],
+   "Moral Orel": [
+    {
+     "id": "tt0476922:1:7",
+     "s": 1,
+     "e": 7,
+     "title": "God-Fearing",
+     "wiki": "God-Fearing",
+     "how": "title",
+     "released": "2006-02-28"
+    }
+   ],
+   "Robot Chicken": [
+    {
+     "id": "tt0437745:11:13",
+     "s": 11,
+     "e": 13,
+     "title": "Happy Russian Deathdog Dolloween 2 U",
+     "wiki": "Happy Russian Deathdog Dolloween 2 U",
+     "how": "title",
+     "released": "2021-09-25"
+    }
+   ],
+   "Squidbillies": [
+    {
+     "id": "tt0457146:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "The Tiniest Princess",
+     "wiki": "The Tiniest Princess",
+     "how": "title",
+     "released": "2006-10-29"
+    },
+    {
+     "id": "tt0457146:10:8",
+     "s": 10,
+     "e": 8,
+     "title": "Squash B'gosh",
+     "wiki": "Squash B'Gosh",
+     "how": "title",
+     "released": "2016-10-30"
+    }
+   ],
+   "Smiling Friends": [
+    {
+     "id": "tt12074628:1:4",
+     "s": 1,
+     "e": 4,
+     "title": "A Silly Halloween Special",
+     "wiki": "A Silly Halloween Special",
+     "how": "title",
+     "released": "2022-01-10"
+    },
+    {
+     "id": "tt12074628:2:4",
+     "s": 2,
+     "e": 4,
+     "title": "Erm, the Boss Finds Love?",
+     "wiki": "Erm, the Boss Finds Love?",
+     "how": "title",
+     "released": "2024-05-27"
+    },
+    {
+     "id": "tt12074628:3:4",
+     "s": 3,
+     "e": 4,
+     "title": "Curse of the Green Halloween Witch",
+     "wiki": "Curse of the Green Halloween Witch",
+     "how": "title",
+     "released": "2025-11-02"
+    }
+   ],
+   "Tuca & Bertie": [
+    {
+     "id": "tt8036272:2:8",
+     "s": 2,
+     "e": 8,
+     "title": "Corpse Week",
+     "wiki": "Corpse Week",
+     "how": "title",
+     "released": "2021-08-01"
+    }
+   ],
+   "The Cosby Show": [
+    {
+     "id": "tt0086687:2:6",
+     "s": 2,
+     "e": 6,
+     "title": "Halloween",
+     "wiki": "Halloween",
+     "how": "title",
+     "released": "1985-10-31"
+    },
+    {
+     "id": "tt0086687:4:4",
+     "s": 4,
+     "e": 4,
+     "title": "Cliff's Mistake",
+     "wiki": "Cliff's Mistake",
+     "how": "title",
+     "released": "1987-10-15"
+    }
+   ],
+   "Night Court": [
+    {
+     "id": "tt0086770:3:5",
+     "s": 3,
+     "e": 5,
+     "title": "Halloween, Too",
+     "wiki": "Halloween, Too",
+     "how": "title",
+     "released": "1985-10-31"
+    },
+    {
+     "id": "tt0086770:4:4",
+     "s": 4,
+     "e": 4,
+     "title": "Halloween II: The Return of Leon",
+     "wiki": "Halloween II: The Return of Leon",
+     "how": "title",
+     "released": "1986-10-30"
+    },
+    {
+     "id": "tt0086770:5:5",
+     "s": 5,
+     "e": 5,
+     "title": "Safe",
+     "wiki": "Safe",
+     "how": "title",
+     "released": "1987-10-29"
+    },
+    {
+     "id": "tt0086770:7:4",
+     "s": 7,
+     "e": 4,
+     "title": "Come Back to the Five and Dime, Stephen King, Stephen King",
+     "wiki": "Come Back to the Five and Dime, Stephen King, Stephen King",
+     "how": "title",
+     "released": "1989-10-25"
+    },
+    {
+     "id": "tt0086770:8:5",
+     "s": 8,
+     "e": 5,
+     "title": "Death Takes a Halloween",
+     "wiki": "Death Takes a Halloween",
+     "how": "title",
+     "released": "1990-10-26"
+    }
+   ],
+   "Will & Grace": [
+    {
+     "id": "tt0157246:1:5",
+     "s": 1,
+     "e": 5,
+     "title": "Boo! Humbug",
+     "wiki": "Boo! Humbug",
+     "how": "title",
+     "released": "1998-10-27"
+    },
+    {
+     "id": "tt0157246:5:5",
+     "s": 5,
+     "e": 5,
+     "title": "It's the Gay Pumpkin, Charlie Brown",
+     "wiki": "It's the Gay Pumpkin, Charlie Brown",
+     "how": "title",
+     "released": "2002-11-01"
+    }
+   ],
+   "Beavis and Butt-Head": [
+    {
+     "id": "tt0105950:6:1",
+     "s": 6,
+     "e": 1,
+     "title": "Bungholio: Lord of the Harvest",
+     "wiki": "Bungholio: Lord of the Harvest",
+     "how": "title",
+     "released": "1995-11-01"
+    }
+   ],
+   "Bless the Harts": [
+    {
+     "id": "tt9068332:1:4",
+     "s": 1,
+     "e": 4,
+     "title": "Cremains of the Day",
+     "wiki": "Cremains of the Day",
+     "how": "title",
+     "released": "2019-10-21"
+    },
+    {
+     "id": "tt9068332:2:4",
+     "s": 2,
+     "e": 4,
+     "title": "Dead Mall",
+     "wiki": "Dead Mall",
+     "how": "title",
+     "released": "2020-11-02"
+    }
+   ],
+   "The Cleveland Show": [
+    {
+     "id": "tt1195935:2:4",
+     "s": 2,
+     "e": 4,
+     "title": "It's the Great Pancake, Cleveland Brown",
+     "wiki": "It's the Great Pancake, Cleveland Brown",
+     "how": "title",
+     "released": "2010-11-08"
+    },
+    {
+     "id": "tt1195935:3:3",
+     "s": 3,
+     "e": 3,
+     "title": "Nightmare on Grace Street",
+     "wiki": "Nightmare on Grace Street",
+     "how": "title",
+     "released": "2011-10-31"
+    },
+    {
+     "id": "tt1195935:4:1",
+     "s": 4,
+     "e": 1,
+     "title": "Escape From Goochland",
+     "wiki": "Escape from Goochland",
+     "how": "title",
+     "released": "2012-10-08"
+    }
+   ],
+   "Duncanville": [
+    {
+     "id": "tt9073898:1:4",
+     "s": 1,
+     "e": 4,
+     "title": "Witch Day",
+     "wiki": "Witch Day",
+     "how": "title",
+     "released": "2020-03-09"
+    },
+    {
+     "id": "tt9073898:2:12",
+     "s": 2,
+     "e": 12,
+     "title": "Witch Day 2",
+     "wiki": "Witch Day 2",
+     "how": "title",
+     "released": "2021-08-31"
+    },
+    {
+     "id": "tt9073898:3:12",
+     "s": 3,
+     "e": 12,
+     "title": "Witch Day 3",
+     "wiki": "Witch Day 3",
+     "how": "title",
+     "released": "2022-10-19"
+    }
+   ],
+   "F Is for Family": [
+    {
+     "id": "tt4326894:1:4",
+     "s": 1,
+     "e": 4,
+     "title": "'F' is for Halloween",
+     "wiki": "'F' is for Halloween",
+     "how": "title",
+     "released": "2015-12-18"
+    }
+   ],
+   "The Great North": [
+    {
+     "id": "tt9140632:2:3",
+     "s": 2,
+     "e": 3,
+     "title": "The Yawn of the Dead Adventure",
+     "wiki": "The Yawn of the Dead Adventure",
+     "how": "title",
+     "released": "2021-10-11"
+    },
+    {
+     "id": "tt9140632:3:6",
+     "s": 3,
+     "e": 6,
+     "title": "Blood Actually Adventure",
+     "wiki": "Blood Actually Adventure",
+     "how": "title",
+     "released": "2022-10-31"
+    }
+   ],
+   "Home Movies": [
+    {
+     "id": "tt0197159:3:13",
+     "s": 3,
+     "e": 13,
+     "title": "Coffins & Cradles",
+     "wiki": "Coffins and Cradles",
+     "how": "fuzzy",
+     "released": "2003-05-25"
+    }
+   ],
+   "Inside Job": [
+    {
+     "id": "tt10231312:2:6",
+     "s": 2,
+     "e": 6,
+     "title": null,
+     "wiki": "Rontagion",
+     "how": "title",
+     "released": "2022-11-18"
+    }
+   ],
+   "Velma": [
+    {
+     "id": "tt14153790:2:11",
+     "s": 2,
+     "e": 11,
+     "title": "This Halloween Needs To Be More Special!",
+     "wiki": "This Halloween Needs To Be More Special!",
+     "how": "title",
+     "released": "2024-10-03"
+    }
    ]
   },
   "thanksgiving": {
@@ -1604,6 +2104,332 @@
      "how": "title",
      "released": "2025-11-27"
     }
+   ],
+   "3rd Rock from the Sun": [
+    {
+     "id": "tt0115082:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "Gobble, Gobble, Dick, Dick",
+     "wiki": "Gobble, Gobble, Dick, Dick",
+     "how": "title",
+     "released": "1996-11-24"
+    }
+   ],
+   "ALF": [
+    {
+     "id": "tt0090390:3:8",
+     "s": 3,
+     "e": 8,
+     "title": "Turkey in the Straw (2)",
+     "wiki": "Turkey in the Straw",
+     "how": "title",
+     "released": "1988-11-15"
+    }
+   ],
+   "Family Ties": [
+    {
+     "id": "tt0083413:1:8",
+     "s": 1,
+     "e": 8,
+     "title": "No Nukes Is Good Nukes",
+     "wiki": "No Nukes Is Good Nukes",
+     "how": "title",
+     "released": "1982-11-24"
+    }
+   ],
+   "Just Shoot Me!": [
+    {
+     "id": "tt0118364:5:7",
+     "s": 5,
+     "e": 7,
+     "title": "The First Thanksgiving",
+     "wiki": "The First Thanksgiving",
+     "how": "title",
+     "released": "2000-11-23"
+    }
+   ],
+   "The Michael J. Fox Show": [
+    {
+     "id": "tt2338232:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Thanksgiving",
+     "wiki": "Thanksgiving",
+     "how": "title",
+     "released": "2013-11-22"
+    }
+   ],
+   "Perfect Harmony": [
+    {
+     "id": "tt10329046:1:9",
+     "s": 1,
+     "e": 9,
+     "title": "Thanks-taking",
+     "wiki": "Thanks-Talking",
+     "how": "fuzzy",
+     "released": "2019-11-22"
+    }
+   ],
+   "Unbreakable Kimmy Schmidt": [
+    {
+     "id": "tt3339966:2:13",
+     "s": 2,
+     "e": 13,
+     "title": "Kimmy Finds Her Mom!",
+     "wiki": "Kimmy Finds Her Mom",
+     "how": "title",
+     "released": "2016-04-15"
+    }
+   ],
+   "Up All Night": [
+    {
+     "id": "tt1843323:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "Thanksgiving",
+     "wiki": "Thanksgiving",
+     "how": "title",
+     "released": "2012-11-16"
+    }
+   ],
+   "The Cosby Show": [
+    {
+     "id": "tt0086687:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Bon Jour Sondra",
+     "wiki": "Bon Jour, Sondra",
+     "how": "title",
+     "released": "1984-11-22"
+    },
+    {
+     "id": "tt0086687:6:9",
+     "s": 6,
+     "e": 9,
+     "title": "Cliff's Wet Adventure",
+     "wiki": "Cliff's Wet Adventure",
+     "how": "title",
+     "released": "1989-11-16"
+    }
+   ],
+   "Mad About You": [
+    {
+     "id": "tt0103484:1:9",
+     "s": 1,
+     "e": 9,
+     "title": "Riding Backwards",
+     "wiki": "Riding Backwards",
+     "how": "title",
+     "released": "1992-11-19"
+    },
+    {
+     "id": "tt0103484:3:8",
+     "s": 3,
+     "e": 8,
+     "title": "Giblets for Murray",
+     "wiki": "Giblets for Murray",
+     "how": "title",
+     "released": "1994-11-18"
+    },
+    {
+     "id": "tt0103484:5:7",
+     "s": 5,
+     "e": 7,
+     "title": "Outbreak",
+     "wiki": "Outbreak",
+     "how": "title",
+     "released": "1996-11-20"
+    },
+    {
+     "id": "tt0103484:7:7",
+     "s": 7,
+     "e": 7,
+     "title": "The Thanksgiving Show",
+     "wiki": "The Thanksgiving Show",
+     "how": "title",
+     "released": "1998-11-25"
+    }
+   ],
+   "Night Court": [
+    {
+     "id": "tt0086770:2:8",
+     "s": 2,
+     "e": 8,
+     "title": "Harry and the Madam",
+     "wiki": "Harry and the Madam",
+     "how": "title",
+     "released": "1984-11-22"
+    },
+    {
+     "id": "tt0086770:6:6",
+     "s": 6,
+     "e": 6,
+     "title": "The Last Temptation of Mac",
+     "wiki": "The Last Temptation of Mac",
+     "how": "title",
+     "released": "1988-11-23"
+    }
+   ],
+   "Veronica's Closet": [
+    {
+     "id": "tt0118506:1:8",
+     "s": 1,
+     "e": 8,
+     "title": "Veronica's First Thanksgiving",
+     "wiki": "Veronica's First Thanksgiving",
+     "how": "title",
+     "released": "1997-11-20"
+    },
+    {
+     "id": "tt0118506:2:8",
+     "s": 2,
+     "e": 8,
+     "title": "Veronica's Thanksgiving that Keeps on Giving",
+     "wiki": "Veronica's Thanksgiving That Keeps On Giving",
+     "how": "title",
+     "released": "1998-11-19"
+    },
+    {
+     "id": "tt0118506:3:7",
+     "s": 3,
+     "e": 7,
+     "title": "Veronica's Got All the Right Stuffing",
+     "wiki": "Veronica's Got All the Right Stuffing",
+     "how": "title",
+     "released": "1999-11-22"
+    }
+   ],
+   "Will & Grace": [
+    {
+     "id": "tt0157246:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "Homo for the Holidays",
+     "wiki": "Homo for the Holidays",
+     "how": "title",
+     "released": "1999-11-26"
+    },
+    {
+     "id": "tt0157246:3:9",
+     "s": 3,
+     "e": 9,
+     "title": "Lows in the Mid-Eighties (2)",
+     "wiki": "Lows in the Mid-Eighties",
+     "how": "title",
+     "released": "2000-11-24"
+    },
+    {
+     "id": "tt0157246:4:10",
+     "s": 4,
+     "e": 10,
+     "title": "Moveable Feast (2)",
+     "wiki": "Moveable Feast",
+     "how": "title",
+     "released": "2001-11-23"
+    },
+    {
+     "id": "tt0157246:7:11",
+     "s": 7,
+     "e": 11,
+     "title": "Queens for a Day (2)",
+     "wiki": "Queens for a Day",
+     "how": "title",
+     "released": "2004-11-26"
+    }
+   ],
+   "Dr. Katz, Professional Therapist": [
+    {
+     "id": "tt0111942:5:18",
+     "s": 5,
+     "e": 18,
+     "title": "Thanksgiving",
+     "wiki": "Thanksgiving",
+     "how": "title",
+     "released": "1998-11-23"
+    }
+   ],
+   "Aqua Teen Hunger Force": [
+    {
+     "id": "tt0297494:2:21",
+     "s": 2,
+     "e": 21,
+     "title": "The Dressing",
+     "wiki": "The Dressing",
+     "how": "title",
+     "released": "2003-12-15"
+    }
+   ],
+   "Squidbillies": [
+    {
+     "id": "tt0457146:10:9",
+     "s": 10,
+     "e": 9,
+     "title": "Thanks-Taking",
+     "wiki": "Thank-Taking",
+     "how": "fuzzy",
+     "released": "2016-11-20"
+    }
+   ],
+   "F Is for Family": [
+    {
+     "id": "tt4326894:5:4",
+     "s": 5,
+     "e": 4,
+     "title": "Thank You So Much",
+     "wiki": "Thank You So Much",
+     "how": "title",
+     "released": "2021-11-25"
+    }
+   ],
+   "Bless the Harts": [
+    {
+     "id": "tt9068332:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "Mega Lo Memories: Part Deux",
+     "wiki": "Mega Lo Memories: Part Deux",
+     "how": "title",
+     "released": "2020-11-23"
+    }
+   ],
+   "The Cleveland Show": [
+    {
+     "id": "tt1195935:1:7",
+     "s": 1,
+     "e": 7,
+     "title": "A Brown Thanksgiving",
+     "wiki": "A Brown Thanksgiving",
+     "how": "title",
+     "released": "2009-11-23"
+    },
+    {
+     "id": "tt1195935:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "Another Bad Thanksgiving",
+     "wiki": "Another Bad Thanksgiving",
+     "how": "title",
+     "released": "2010-11-29"
+    },
+    {
+     "id": "tt1195935:4:3",
+     "s": 4,
+     "e": 3,
+     "title": "A General Thanksgiving Episode",
+     "wiki": "A General Thanksgiving Episode",
+     "how": "title",
+     "released": "2012-11-19"
+    },
+    {
+     "id": "tt1195935:4:4",
+     "s": 4,
+     "e": 4,
+     "title": "Turkey Pot Die",
+     "wiki": "Turkey Pot Die",
+     "how": "title",
+     "released": "2012-11-26"
+    }
    ]
   },
   "valentines": {
@@ -2063,6 +2889,112 @@
      "how": "title",
      "released": "2019-03-29"
     }
+   ],
+   "3rd Rock from the Sun": [
+    {
+     "id": "tt0115082:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "Dick Puts the 'ID' in Cupid",
+     "wiki": "Dick Puts the 'ID' in Cupid",
+     "how": "title",
+     "released": "2000-02-08"
+    }
+   ],
+   "The Cleveland Show": [
+    {
+     "id": "tt1195935:2:13",
+     "s": 2,
+     "e": 13,
+     "title": "A Short Story and a Tall Tale",
+     "wiki": "A Short Story and a Tall Tale",
+     "how": "title",
+     "released": "2011-02-14"
+    },
+    {
+     "id": "tt1195935:4:9",
+     "s": 4,
+     "e": 9,
+     "title": "Here Comes the Bribe",
+     "wiki": "Here Comes the Bribe",
+     "how": "title",
+     "released": "2013-02-11"
+    }
+   ],
+   "The Golden Girls": [
+    {
+     "id": "tt0088526:4:15",
+     "s": 4,
+     "e": 15,
+     "title": "Valentine's Day",
+     "wiki": "Valentine's Day",
+     "how": "title",
+     "released": "1989-02-11"
+    }
+   ],
+   "Mad About You": [
+    {
+     "id": "tt0103484:1:16",
+     "s": 1,
+     "e": 16,
+     "title": "Love Among the Tiles",
+     "wiki": "Love Among the Tiles",
+     "how": "title",
+     "released": "1993-02-14"
+    },
+    {
+     "id": "tt0103484:7:12",
+     "s": 7,
+     "e": 12,
+     "title": "Valentine's Day",
+     "wiki": "Valentine's Day",
+     "how": "title",
+     "released": "1999-02-09"
+    }
+   ],
+   "Night Court": [
+    {
+     "id": "tt0086770:2:18",
+     "s": 2,
+     "e": 18,
+     "title": "Billie's Valentine",
+     "wiki": "Billie's Valentine",
+     "how": "title",
+     "released": "1985-02-14"
+    }
+   ],
+   "Up All Night": [
+    {
+     "id": "tt1843323:1:15",
+     "s": 1,
+     "e": 15,
+     "title": "Day After Valentine's Day",
+     "wiki": "Day After Valentine's Day",
+     "how": "title",
+     "released": "2012-02-10"
+    }
+   ],
+   "Veronica's Closet": [
+    {
+     "id": "tt0118506:3:13",
+     "s": 3,
+     "e": 13,
+     "title": "Veronica's Candy Panties (a.k.a. Veronica's Sticky Situation)",
+     "wiki": "Veronica's Candy Panties",
+     "how": "title",
+     "released": "2000-01-25"
+    }
+   ],
+   "Will & Grace": [
+    {
+     "id": "tt0157246:7:16",
+     "s": 7,
+     "e": 16,
+     "title": "Dance Cards and Greeting Cards",
+     "wiki": "Dance Cards & Greeting Cards",
+     "how": "fuzzy",
+     "released": "2005-02-11"
+    }
    ]
   },
   "stpatricks": {
@@ -2157,6 +3089,28 @@
      "wiki": "Playdate",
      "how": "title",
      "released": "2020-03-20"
+    }
+   ],
+   "ALF": [
+    {
+     "id": "tt0090390:3:19",
+     "s": 3,
+     "e": 19,
+     "title": "Superstition",
+     "wiki": "Superstition",
+     "how": "title",
+     "released": "1989-02-27"
+    }
+   ],
+   "Veronica's Closet": [
+    {
+     "id": "tt0118506:2:17",
+     "s": 2,
+     "e": 17,
+     "title": "Veronica Falls Hard",
+     "wiki": "Veronica Falls Hard",
+     "how": "title",
+     "released": "1999-03-11"
     }
    ]
   },
@@ -2312,6 +3266,28 @@
      "wiki": "The Last Temptation of Jerry",
      "how": "title",
      "released": "2025-06-16"
+    }
+   ],
+   "NewsRadio": [
+    {
+     "id": "tt0112095:3:19",
+     "s": 3,
+     "e": 19,
+     "title": "Office Feud",
+     "wiki": "Office Feud",
+     "how": "title",
+     "released": "1997-03-19"
+    }
+   ],
+   "Bless the Harts": [
+    {
+     "id": "tt9068332:2:16",
+     "s": 2,
+     "e": 16,
+     "title": "Easter's 11",
+     "wiki": "Easter's 11",
+     "how": "title",
+     "released": "2021-04-05"
     }
    ]
   },
@@ -3776,6 +4752,806 @@
      "title": "How The Ghosts Stole Christmas",
      "released": "1998-12-14",
      "how": "christmas-v1"
+    }
+   ],
+   "Bless the Harts": [
+    {
+     "id": "tt9068332:1:9",
+     "s": 1,
+     "e": 9,
+     "title": "Miracle on Culpepper Slims Boulevard",
+     "wiki": "Miracle on Culpepper Slims Boulevard",
+     "how": "title",
+     "released": "2019-12-16"
+    }
+   ],
+   "The Cleveland Show": [
+    {
+     "id": "tt1195935:1:9",
+     "s": 1,
+     "e": 9,
+     "title": "A Cleveland Brown Christmas",
+     "wiki": "A Cleveland Brown Christmas",
+     "how": "title",
+     "released": "2009-12-14"
+    },
+    {
+     "id": "tt1195935:2:8",
+     "s": 2,
+     "e": 8,
+     "title": "Murray Christmas",
+     "wiki": "Murray Christmas",
+     "how": "title",
+     "released": "2010-12-06"
+    },
+    {
+     "id": "tt1195935:3:7",
+     "s": 3,
+     "e": 7,
+     "title": "Die Semi-Hard",
+     "wiki": "Die Semi-Hard",
+     "how": "title",
+     "released": "2011-12-12"
+    },
+    {
+     "id": "tt1195935:4:6",
+     "s": 4,
+     "e": 6,
+     "title": "'Tis the Cleveland to Be Sorry",
+     "wiki": "'Tis the Cleveland to Be Sorry",
+     "how": "title",
+     "released": "2012-12-17"
+    }
+   ],
+   "Clone High": [
+    {
+     "id": "tt0305011:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "Snowflake Day: A Very Special Holiday Episode",
+     "wiki": "Snowflake Day: A Very Special Holiday Episode",
+     "how": "title",
+     "released": "2003-04-13"
+    }
+   ],
+   "Dr. Katz, Professional Therapist": [
+    {
+     "id": "tt0111942:2:4",
+     "s": 2,
+     "e": 4,
+     "title": "Office Management",
+     "wiki": "Office Management",
+     "how": "title",
+     "released": "1995-12-17"
+    }
+   ],
+   "F Is for Family": [
+    {
+     "id": "tt4326894:1:6",
+     "s": 1,
+     "e": 6,
+     "title": "O Holy Moly Night",
+     "wiki": "O Holy Moly Night",
+     "how": "title",
+     "released": "2015-12-18"
+    },
+    {
+     "id": "tt4326894:5:7",
+     "s": 5,
+     "e": 7,
+     "title": "A Very Merry F***ing Christmas",
+     "wiki": "A Very Merry F***ing Christmas",
+     "how": "title",
+     "released": "2021-11-25"
+    },
+    {
+     "id": "tt4326894:5:8",
+     "s": 5,
+     "e": 8,
+     "title": "Bye Bye, Frankie",
+     "wiki": "Bye Bye, Frankie",
+     "how": "title",
+     "released": "2021-11-25"
+    }
+   ],
+   "The Great North": [
+    {
+     "id": "tt9140632:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "Dip the Halls Adventure",
+     "wiki": "Dip the Halls Adventure",
+     "how": "title",
+     "released": "2021-12-20"
+    },
+    {
+     "id": "tt9140632:3:10",
+     "s": 3,
+     "e": 10,
+     "title": "Xmas With The Skanks Adventure",
+     "wiki": "Xmas With the Skanks Adventure",
+     "how": "title",
+     "released": "2022-12-12"
+    }
+   ],
+   "HouseBroken": [
+    {
+     "id": "tt9610166:2:1",
+     "s": 2,
+     "e": 1,
+     "title": "Who's Found Themselves in One of Those Magical Christmas Life Swap Switcheroos?",
+     "wiki": "Who's Found Themselves in One of Those Magical Christmas Life Swap Switcheroos?",
+     "how": "title",
+     "released": "2022-12-05"
+    },
+    {
+     "id": "tt9610166:2:2",
+     "s": 2,
+     "e": 2,
+     "title": "Who's Having a Merry Trashmas?",
+     "wiki": "Who's Having a Merry Trashmas?",
+     "how": "title",
+     "released": "2022-12-05"
+    }
+   ],
+   "Paradise PD": [
+    {
+     "id": "tt8235236:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Christmas in Paradise",
+     "wiki": "Christmas in Paradise",
+     "how": "title",
+     "released": "2018-08-31"
+    }
+   ],
+   "Tuca & Bertie": [
+    {
+     "id": "tt8036272:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "SweetBeak",
+     "wiki": "SweetBeak",
+     "how": "title",
+     "released": "2019-05-03"
+    }
+   ],
+   "Universal Basic Guys": [
+    {
+     "id": "tt23469464:3:11",
+     "s": 3,
+     "e": 11,
+     "title": "Father Christmas",
+     "wiki": "Father Christmas",
+     "how": "title",
+     "released": "2026-12-14"
+    },
+    {
+     "id": "tt23469464:3:12",
+     "s": 3,
+     "e": 12,
+     "title": "Mother Christmas",
+     "wiki": "Mother Christmas",
+     "how": "title",
+     "released": "2026-12-21"
+    }
+   ],
+   "Aqua Teen Hunger Force": [
+    {
+     "id": "tt0297494:1:17",
+     "s": 1,
+     "e": 17,
+     "title": "Mail Order Bride",
+     "wiki": "Mail Order Bride",
+     "how": "title",
+     "released": "2002-12-23"
+    },
+    {
+     "id": "tt0297494:1:18",
+     "s": 1,
+     "e": 18,
+     "title": "Cybernetic Ghost of Christmas Past from the Future",
+     "wiki": "Cybernetic Ghost of Christmas Past from the Future",
+     "how": "title",
+     "released": "2002-12-30"
+    },
+    {
+     "id": "tt0297494:3:11",
+     "s": 3,
+     "e": 11,
+     "title": "T-Shirt of the Living Dead",
+     "wiki": "T-shirt of the Dead",
+     "how": "se",
+     "released": "2004-10-11"
+    },
+    {
+     "id": "tt0297494:7:1",
+     "s": 7,
+     "e": 1,
+     "title": "A PE Christmas",
+     "wiki": "A PE Christmas",
+     "how": "title",
+     "released": "2009-12-14"
+    }
+   ],
+   "The Boondocks": [
+    {
+     "id": "tt0373732:1:7",
+     "s": 1,
+     "e": 7,
+     "title": "A Huey Freeman Christmas",
+     "wiki": "A Huey Freeman Christmas",
+     "how": "title",
+     "released": "2005-12-19"
+    }
+   ],
+   "Metalocalypse": [
+    {
+     "id": "tt0839188:3:4",
+     "s": 3,
+     "e": 4,
+     "title": "Dethmas",
+     "wiki": "Dethmas",
+     "how": "title",
+     "released": "2009-12-06"
+    }
+   ],
+   "Mike Tyson Mysteries": [
+    {
+     "id": "tt3038546:4:11",
+     "s": 4,
+     "e": 11,
+     "title": "The Christmas Episode",
+     "wiki": "The Christmas Episode",
+     "how": "title",
+     "released": "2019-12-10"
+    }
+   ],
+   "Moral Orel": [
+    {
+     "id": "tt0476922:1:1",
+     "s": 1,
+     "e": 1,
+     "title": "The Best Christmas Ever",
+     "wiki": "The Best Christmas Ever",
+     "how": "title",
+     "released": "2005-12-14"
+    }
+   ],
+   "Robot Chicken": [
+    {
+     "id": "tt0437745:10:11",
+     "s": 10,
+     "e": 11,
+     "title": "Robot Chicken's Santa's Dead (Spoiler Alert) Holiday Murder Thing Special",
+     "wiki": "Robot Chicken's Santa's Dead (Spoiler Alert) Holiday Murder Thing Special",
+     "how": "title",
+     "released": "2019-12-11"
+    }
+   ],
+   "Sealab 2021": [
+    {
+     "id": "tt0278877:2:11",
+     "s": 2,
+     "e": 11,
+     "title": "Feast of Alvis",
+     "wiki": "Feast of Alvis",
+     "how": "title",
+     "released": "2002-12-29"
+    }
+   ],
+   "Smiling Friends": [
+    {
+     "id": "tt12074628:1:8",
+     "s": 1,
+     "e": 8,
+     "title": "Charlie Dies and Doesn't Come Back",
+     "wiki": "Charlie Dies and Doesn't Come Back",
+     "how": "title",
+     "released": "2022-01-10"
+    },
+    {
+     "id": "tt12074628:2:8",
+     "s": 2,
+     "e": 8,
+     "title": "Pim Finally Turns Green",
+     "wiki": "Pim Finally Turns Green",
+     "how": "title",
+     "released": "2024-06-24"
+    },
+    {
+     "id": "tt12074628:3:8",
+     "s": 3,
+     "e": 8,
+     "title": "The Glep Ep",
+     "wiki": "The Glep Ep",
+     "how": "title",
+     "released": "2025-11-30"
+    }
+   ],
+   "Squidbillies": [
+    {
+     "id": "tt0457146:2:14",
+     "s": 2,
+     "e": 14,
+     "title": "Rebel With a Claus",
+     "wiki": "Rebel with a Claus",
+     "how": "title",
+     "released": "2006-12-24"
+    },
+    {
+     "id": "tt0457146:11:9",
+     "s": 11,
+     "e": 9,
+     "title": "The War on The War on Christmas",
+     "wiki": "The War on The War on Christmas",
+     "how": "title",
+     "released": "2017-12-10"
+    }
+   ],
+   "Stroker & Hoop": [
+    {
+     "id": "tt0420939:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "I Saw Stroker Killing Santa (a.k.a. A Cold, Dead, White Christmas)",
+     "wiki": "I Saw Stroker Killing Santa Claus (a.k.a. A Cold, Dead, White Christmas)",
+     "how": "fuzzy",
+     "released": "2005-12-04"
+    }
+   ],
+   "Superjail!": [
+    {
+     "id": "tt1031283:1:7",
+     "s": 1,
+     "e": 7,
+     "title": "Mr. Grumpy-Pants",
+     "wiki": "Mr. Grumpy-Pants",
+     "how": "title",
+     "released": "2008-11-09"
+    }
+   ],
+   "3rd Rock from the Sun": [
+    {
+     "id": "tt0115082:2:12",
+     "s": 2,
+     "e": 12,
+     "title": "Jolly Old St. Dick",
+     "wiki": "Jolly Old St. Dick",
+     "how": "title",
+     "released": "1996-12-15"
+    }
+   ],
+   "ALF": [
+    {
+     "id": "tt0090390:1:12",
+     "s": 1,
+     "e": 12,
+     "title": "Oh, Tannerbaum",
+     "wiki": "Oh, Tannerbaum",
+     "how": "title",
+     "released": "1986-12-22"
+    },
+    {
+     "id": "tt0090390:2:13",
+     "s": 2,
+     "e": 13,
+     "title": "ALF's Special Christmas (2)",
+     "wiki": "ALF's Special Christmas",
+     "how": "title",
+     "released": "1987-12-14"
+    }
+   ],
+   "The Cosby Show": [
+    {
+     "id": "tt0086687:1:13",
+     "s": 1,
+     "e": 13,
+     "title": "Father's Day",
+     "wiki": "Father's Day",
+     "how": "title",
+     "released": "1984-12-20"
+    },
+    {
+     "id": "tt0086687:6:12",
+     "s": 6,
+     "e": 12,
+     "title": "Getting to Know You",
+     "wiki": "Getting to Know You",
+     "how": "title",
+     "released": "1989-12-14"
+    },
+    {
+     "id": "tt0086687:8:12",
+     "s": 8,
+     "e": 12,
+     "title": "Clair's Place",
+     "wiki": "Clair's Place",
+     "how": "title",
+     "released": "1991-12-19"
+    }
+   ],
+   "Family Ties": [
+    {
+     "id": "tt0083413:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "A Christmas Story",
+     "wiki": "A Christmas Story",
+     "how": "title",
+     "released": "1982-12-15"
+    },
+    {
+     "id": "tt0083413:2:9",
+     "s": 2,
+     "e": 9,
+     "title": "A Keaton Christmas Carol",
+     "wiki": "A Keaton Christmas Carol",
+     "how": "title",
+     "released": "1983-12-14"
+    },
+    {
+     "id": "tt0083413:6:17",
+     "s": 6,
+     "e": 17,
+     "title": "Miracle in Columbus",
+     "wiki": "Miracle in Columbus",
+     "how": "title",
+     "released": "1987-12-20"
+    }
+   ],
+   "The Golden Girls": [
+    {
+     "id": "tt0088526:2:11",
+     "s": 2,
+     "e": 11,
+     "title": "'Twas the Nightmare Before Christmas",
+     "wiki": "'Twas the Nightmare Before Christmas",
+     "how": "title",
+     "released": "1986-12-20"
+    },
+    {
+     "id": "tt0088526:5:12",
+     "s": 5,
+     "e": 12,
+     "title": "Have Yourself a Very Little Christmas",
+     "wiki": "Have Yourself a Very Little Christmas",
+     "how": "title",
+     "released": "1989-12-16"
+    }
+   ],
+   "Great News": [
+    {
+     "id": "tt4955480:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "A Christmas Carol Wendelson",
+     "wiki": "A Christmas Carol Wendelson",
+     "how": "title",
+     "released": "2017-12-22"
+    }
+   ],
+   "Just Shoot Me!": [
+    {
+     "id": "tt0118364:2:9",
+     "s": 2,
+     "e": 9,
+     "title": "Jesus, It's Christmas",
+     "wiki": "Jesus, It's Christmas",
+     "how": "title",
+     "released": "1997-12-16"
+    },
+    {
+     "id": "tt0118364:3:10",
+     "s": 3,
+     "e": 10,
+     "title": "How the Finch Stole Christmas",
+     "wiki": "How the Finch Stole Christmas",
+     "how": "title",
+     "released": "1998-12-15"
+    },
+    {
+     "id": "tt0118364:6:9",
+     "s": 6,
+     "e": 9,
+     "title": "Christmas? Christmas!",
+     "wiki": "Christmas? Christmas!",
+     "how": "title",
+     "released": "2001-12-13"
+    }
+   ],
+   "Mad About You": [
+    {
+     "id": "tt0103484:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "Met Someone",
+     "wiki": "Met Someone",
+     "how": "title",
+     "released": "1992-12-17"
+    }
+   ],
+   "The Michael J. Fox Show": [
+    {
+     "id": "tt2338232:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "Christmas",
+     "wiki": "Christmas",
+     "how": "title",
+     "released": "2013-12-13"
+    }
+   ],
+   "NewsRadio": [
+    {
+     "id": "tt0112095:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "Xmas Story",
+     "wiki": "Xmas Story",
+     "how": "title",
+     "released": "1995-12-19"
+    },
+    {
+     "id": "tt0112095:3:10",
+     "s": 3,
+     "e": 10,
+     "title": "Christmas",
+     "wiki": "Christmas",
+     "how": "title",
+     "released": "1996-12-18"
+    },
+    {
+     "id": "tt0112095:4:8",
+     "s": 4,
+     "e": 8,
+     "title": "Stupid Holiday Charity Talent Show",
+     "wiki": "Stupid Holiday Charity Talent Show",
+     "how": "title",
+     "released": "1997-12-16"
+    }
+   ],
+   "Night Court": [
+    {
+     "id": "tt0086770:1:2",
+     "s": 1,
+     "e": 2,
+     "title": "Santa Goes Downtown",
+     "wiki": "Santa Goes Downtown",
+     "how": "title",
+     "released": "1984-01-11"
+    },
+    {
+     "id": "tt0086770:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "Let It Snow",
+     "wiki": "Let It Snow",
+     "how": "title",
+     "released": "1987-12-17"
+    },
+    {
+     "id": "tt0086770:6:9",
+     "s": 6,
+     "e": 9,
+     "title": "The Night Court Before Christmas",
+     "wiki": "The Night Court Before Christmas",
+     "how": "title",
+     "released": "1988-12-21"
+    },
+    {
+     "id": "tt0086770:9:11",
+     "s": 9,
+     "e": 11,
+     "title": "Santa on the Lamb",
+     "wiki": "Santa on the Lam",
+     "how": "fuzzy",
+     "released": "1991-12-11"
+    }
+   ],
+   "Perfect Harmony": [
+    {
+     "id": "tt10329046:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Merry Jaxmas",
+     "wiki": "Merry Jaxmas",
+     "how": "title",
+     "released": "2019-12-13"
+    }
+   ],
+   "St. Denis Medical": [
+    {
+     "id": "tt21433690:1:6",
+     "s": 1,
+     "e": 6,
+     "title": "Ho-Ho-Hollo",
+     "wiki": "Ho-Ho-Hollo",
+     "how": "title",
+     "released": "2024-12-18"
+    },
+    {
+     "id": "tt21433690:3:7",
+     "s": 3,
+     "e": 7,
+     "title": "Santa Would've Been Perfect for This Party",
+     "wiki": "Santa Would've Been Perfect for This Party!",
+     "how": "title",
+     "released": "2026-12-22"
+    }
+   ],
+   "Undateable": [
+    {
+     "id": "tt2788780:3:9",
+     "s": 3,
+     "e": 9,
+     "title": "A Box of Puppies Walks Into a Bar",
+     "wiki": "A Box of Puppies Walks Into a Bar",
+     "how": "title",
+     "released": "2015-12-12"
+    }
+   ],
+   "Up All Night": [
+    {
+     "id": "tt1843323:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "First Christmas",
+     "wiki": "First Christmas",
+     "how": "title",
+     "released": "2011-12-08"
+    },
+    {
+     "id": "tt1843323:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "First Snow",
+     "wiki": "First Snow",
+     "how": "title",
+     "released": "2012-12-14"
+    }
+   ],
+   "Veronica's Closet": [
+    {
+     "id": "tt0118506:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Veronica's Christmas Song",
+     "wiki": "Veronica's Christmas Song",
+     "how": "title",
+     "released": "1997-12-18"
+    },
+    {
+     "id": "tt0118506:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "Veronica's Secret Santa",
+     "wiki": "Veronica's Secret Santa",
+     "how": "title",
+     "released": "1998-12-17"
+    }
+   ],
+   "Whitney": [
+    {
+     "id": "tt1850458:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Christmas is Cummings",
+     "wiki": "Christmas Is Cummings",
+     "how": "title",
+     "released": "2011-12-09"
+    }
+   ],
+   "Will & Grace": [
+    {
+     "id": "tt0157246:4:12",
+     "s": 4,
+     "e": 12,
+     "title": "Jingle Balls",
+     "wiki": "Jingle Balls",
+     "how": "title",
+     "released": "2001-12-14"
+    },
+    {
+     "id": "tt0157246:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "All About Christmas Eve",
+     "wiki": "All About Christmas Eve",
+     "how": "title",
+     "released": "2002-12-13"
+    },
+    {
+     "id": "tt0157246:6:10",
+     "s": 6,
+     "e": 10,
+     "title": "Fanilow",
+     "wiki": "Fanilow",
+     "how": "title",
+     "released": "2003-12-12"
+    },
+    {
+     "id": "tt0157246:7:12",
+     "s": 7,
+     "e": 12,
+     "title": "Christmas Break",
+     "wiki": "Christmas Break",
+     "how": "title",
+     "released": "2004-12-10"
+    },
+    {
+     "id": "tt0157246:8:9",
+     "s": 8,
+     "e": 9,
+     "title": "A Little Christmas Queer",
+     "wiki": "A Little Christmas Queer",
+     "how": "title",
+     "released": "2005-12-09"
+    },
+    {
+     "id": "tt0157246:9:7",
+     "s": 9,
+     "e": 7,
+     "title": "A Gay Olde Christmas",
+     "wiki": "A Gay Olde Christmas",
+     "how": "title",
+     "released": "2017-12-06"
+    }
+   ],
+   "Wings": [
+    {
+     "id": "tt0098948:2:11",
+     "s": 2,
+     "e": 11,
+     "title": "A Terminal Christmas",
+     "wiki": "A Terminal Christmas",
+     "how": "title",
+     "released": "1990-12-21"
+    },
+    {
+     "id": "tt0098948:4:10",
+     "s": 4,
+     "e": 10,
+     "title": "The Customer's Usually Right",
+     "wiki": "The Customer's Usually Right",
+     "how": "title",
+     "released": "1992-12-17"
+    },
+    {
+     "id": "tt0098948:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "Happy Holidays",
+     "wiki": "Happy Holidays",
+     "how": "title",
+     "released": "1993-12-16"
+    },
+    {
+     "id": "tt0098948:6:11",
+     "s": 6,
+     "e": 11,
+     "title": "Insanity Claus",
+     "wiki": "Insanity Claus",
+     "how": "title",
+     "released": "1994-12-13"
+    },
+    {
+     "id": "tt0098948:7:10",
+     "s": 7,
+     "e": 10,
+     "title": "'Twas the Heist Before Christmas",
+     "wiki": "Twas the Heist Before Christmas",
+     "how": "title",
+     "released": "1995-12-19"
+    },
+    {
+     "id": "tt0098948:8:11",
+     "s": 8,
+     "e": 11,
+     "title": "All About Christmas Eve",
+     "wiki": "All About Christmas Eve",
+     "how": "title",
+     "released": "1996-12-18"
     }
    ]
   }

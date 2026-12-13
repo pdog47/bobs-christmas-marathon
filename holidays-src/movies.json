@@ -137,7 +137,8 @@
   "name": "Macario",
   "year": 1960,
   "holidays": [
-   "halloween"
+   "halloween",
+   "muertos"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -170,7 +171,8 @@
   "name": "At Midnight I'll Take Your Soul",
   "year": 1964,
   "holidays": [
-   "easter"
+   "easter",
+   "muertos"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -689,7 +691,8 @@
   "name": "Silver Bullet",
   "year": 1985,
   "holidays": [
-   "july4"
+   "july4",
+   "halloween"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -878,7 +881,8 @@
   "name": "Nightmare Beach",
   "year": 1989,
   "holidays": [
-   "easter"
+   "easter",
+   "springbreak"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -1233,7 +1237,8 @@
   "name": "Bless the Child",
   "year": 2000,
   "holidays": [
-   "christmas"
+   "christmas",
+   "easter"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -1354,7 +1359,8 @@
   "name": "All Souls Day: Dia de los Muertos",
   "year": 2005,
   "holidays": [
-   "halloween"
+   "halloween",
+   "muertos"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -2199,7 +2205,8 @@
   "name": "Midsommar",
   "year": 2019,
   "holidays": [
-   "midsummer"
+   "midsummer",
+   "birthday"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -2210,7 +2217,8 @@
   "name": "Fractured",
   "year": 2019,
   "holidays": [
-   "thanksgiving"
+   "thanksgiving",
+   "midsummer"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -2507,7 +2515,8 @@
   "name": "Thanksgiving",
   "year": 2023,
   "holidays": [
-   "thanksgiving"
+   "thanksgiving",
+   "blackfriday"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -2617,7 +2626,8 @@
   "name": "Terrifier 3",
   "year": 2024,
   "holidays": [
-   "christmas"
+   "christmas",
+   "halloween"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -2683,7 +2693,8 @@
   "name": "Friday the 13th",
   "year": 1980,
   "holidays": [
-   "friday13"
+   "friday13",
+   "summercamp"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -3776,5 +3787,5965 @@
   ],
   "group": "truecrime",
   "src": "search"
+ },
+ {
+  "id": "tt2603308",
+  "type": "movie",
+  "name": "Countdown",
+  "year": 2012,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt4082644",
+  "type": "movie",
+  "name": "Canaries",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt1836953",
+  "type": "movie",
+  "name": "The Eve",
+  "year": 2015,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt5737582",
+  "type": "movie",
+  "name": "Midnighters",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt9805504",
+  "type": "movie",
+  "name": "Break",
+  "year": 2019,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt7029854",
+  "type": "movie",
+  "name": "The Mansion",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt27166743",
+  "type": "movie",
+  "name": "Amityville Ripper",
+  "year": 2023,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt13723064",
+  "type": "movie",
+  "name": "All My Friends Are Dead",
+  "year": 2020,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt3079568",
+  "type": "movie",
+  "name": "Minutes to Midnight",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt12597710",
+  "type": "movie",
+  "name": "Time's Up",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt11569658",
+  "type": "movie",
+  "name": "Snow Falls",
+  "year": 2023,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt4982166",
+  "type": "movie",
+  "name": "The Night of the Virgin",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt23854314",
+  "type": "movie",
+  "name": "Terror Train 2",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt6304610",
+  "type": "movie",
+  "name": "Long Night in a Dead City",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt1762358",
+  "type": "movie",
+  "name": "The Millennium Bug",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt2049554",
+  "type": "movie",
+  "name": "The Exhibitionists",
+  "year": 2012,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt3390170",
+  "type": "movie",
+  "name": "You Better Watch Out!",
+  "year": 2013,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt0298127",
+  "type": "movie",
+  "name": "Resolution",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt0489842",
+  "type": "movie",
+  "name": "Sickness House",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/new-year-s"
+ },
+ {
+  "id": "tt0094752",
+  "type": "movie",
+  "name": "Black Roses",
+  "year": 1988,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt4952536",
+  "type": "movie",
+  "name": "Cupid's Guillotine",
+  "year": 2017,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt21880158",
+  "type": "movie",
+  "name": "Axes and Os",
+  "year": 2024,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt0099611",
+  "type": "movie",
+  "name": "Frankenhooker",
+  "year": 1990,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt0116361",
+  "type": "movie",
+  "name": "Freeway",
+  "year": 1996,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt3908142",
+  "type": "movie",
+  "name": "The Love Witch",
+  "year": 2016,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt0092147",
+  "type": "movie",
+  "name": "Vamp",
+  "year": 1986,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt0098089",
+  "type": "movie",
+  "name": "Phantom of the Mall: Eric's Revenge",
+  "year": 1989,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt0093608",
+  "type": "movie",
+  "name": "Nekromantik",
+  "year": 1988,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt0111361",
+  "type": "movie",
+  "name": "Tammy and the T-Rex",
+  "year": 1994,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/valentine-s-day"
+ },
+ {
+  "id": "tt1581336",
+  "type": "movie",
+  "name": "President's Day",
+  "year": 2010,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/president-s-day"
+ },
+ {
+  "id": "tt0112625",
+  "type": "movie",
+  "name": "Candyman: Farewell to the Flesh",
+  "year": 1995,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt0422401",
+  "type": "movie",
+  "name": "Hatchet",
+  "year": 2006,
+  "holidays": [
+   "mardigras",
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt0219653",
+  "type": "movie",
+  "name": "Dracula 2000",
+  "year": 2000,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt0443435",
+  "type": "movie",
+  "name": "Autopsy",
+  "year": 2008,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt7657364",
+  "type": "movie",
+  "name": "Gothic Harvest",
+  "year": 2018,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt0462341",
+  "type": "movie",
+  "name": "Hoodoo for Voodoo",
+  "year": 2006,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt6843652",
+  "type": "movie",
+  "name": "Fat Tuesday",
+  "year": 2018,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt0107684",
+  "type": "movie",
+  "name": "Night Trap",
+  "year": 1993,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt0075166",
+  "type": "movie",
+  "name": "The Savage Bees",
+  "year": 1976,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mardi-gras"
+ },
+ {
+  "id": "tt4791458",
+  "type": "movie",
+  "name": "Pi Day Die Day",
+  "year": 2016,
+  "holidays": [
+   "piday"
+  ],
+  "group": "horror",
+  "src": "https://www.wikipedia.org/wiki/Pi_Day_Die_Day"
+ },
+ {
+  "id": "tt1525366",
+  "type": "movie",
+  "name": "Grabbers",
+  "year": 2012,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/st-patrick-s-day"
+ },
+ {
+  "id": "tt33834350",
+  "type": "movie",
+  "name": "St. Patrick's Day Massacre",
+  "year": 2025,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/st-patrick-s-day"
+ },
+ {
+  "id": "tt1308748",
+  "type": "movie",
+  "name": "Bunnyman",
+  "year": 2011,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt2043801",
+  "type": "movie",
+  "name": "The Bunnyman Massacre",
+  "year": 2014,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt3629032",
+  "type": "movie",
+  "name": "Bunnyman Vengeance",
+  "year": 2017,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt12063522",
+  "type": "movie",
+  "name": "Easter Bunny Bloodbath 2: No More Tears",
+  "year": 2020,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt14546664",
+  "type": "movie",
+  "name": "Easter Bunny Massacre",
+  "year": 2021,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt21844302",
+  "type": "movie",
+  "name": "Easter Bunny Massacre: The Bloody Trail",
+  "year": 2022,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt12092784",
+  "type": "movie",
+  "name": "Easter Holocaust",
+  "year": 2020,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt3463878",
+  "type": "movie",
+  "name": "Easter Sunday",
+  "year": 2014,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt3028144",
+  "type": "movie",
+  "name": "The Night Before Easter",
+  "year": 2014,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt14015144",
+  "type": "movie",
+  "name": "Feaster Sunday",
+  "year": 2020,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt15502356",
+  "type": "movie",
+  "name": "Family Dinner",
+  "year": 2022,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt0105470",
+  "type": "movie",
+  "name": "Stepfather 3",
+  "year": 1992,
+  "holidays": [
+   "easter",
+   "fathersday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt32986431",
+  "type": "movie",
+  "name": "Queens of the Dead",
+  "year": 2025,
+  "holidays": [
+   "easter"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/easter"
+ },
+ {
+  "id": "tt19637512",
+  "type": "movie",
+  "name": "Arbor Day",
+  "year": 1990,
+  "holidays": [
+   "arborday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/arbor-day"
+ },
+ {
+  "id": "tt26470109",
+  "type": "movie",
+  "name": "Oddity",
+  "year": 2024,
+  "holidays": [
+   "mayday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/walpurgisnacht"
+ },
+ {
+  "id": "tt0091829",
+  "type": "movie",
+  "name": "Rawhead Rex",
+  "year": 1986,
+  "holidays": [
+   "mayday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/walpurgisnacht"
+ },
+ {
+  "id": "tt0081186",
+  "type": "movie",
+  "name": "Mother's Day",
+  "year": 1980,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mother-s-day"
+ },
+ {
+  "id": "tt1434435",
+  "type": "movie",
+  "name": "Mother's Day",
+  "year": 2010,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mother-s-day"
+ },
+ {
+  "id": "tt0111127",
+  "type": "movie",
+  "name": "Serial Mom",
+  "year": 1994,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mother-s-day"
+ },
+ {
+  "id": "tt0847212",
+  "type": "movie",
+  "name": "Mother's Day Massacre",
+  "year": 2007,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/mother-s-day"
+ },
+ {
+  "id": "tt0095611",
+  "type": "movie",
+  "name": "Memorial Valley Massacre",
+  "year": 1988,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/memorial-day"
+ },
+ {
+  "id": "tt3869392",
+  "type": "movie",
+  "name": "Abandoned Dead",
+  "year": 2015,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/memorial-day"
+ },
+ {
+  "id": "tt26899693",
+  "type": "movie",
+  "name": "Attack of the Meth Gator",
+  "year": 2023,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/memorial-day"
+ },
+ {
+  "id": "tt1713476",
+  "type": "movie",
+  "name": "The Bay",
+  "year": 2012,
+  "holidays": [
+   "july4"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/independence-day"
+ },
+ {
+  "id": "tt4045450",
+  "type": "movie",
+  "name": "I Know What You Did Last Summer",
+  "year": 2025,
+  "holidays": [
+   "july4"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/independence-day"
+ },
+ {
+  "id": "tt9821834",
+  "type": "movie",
+  "name": "Re-Elected",
+  "year": 2020,
+  "holidays": [
+   "july4"
+  ],
+  "group": "horror",
+  "src": "https://www.fangoria.com/have-a-fearful-fourth-of-july-10-scary-independence-day-films/"
+ },
+ {
+  "id": "tt0443706",
+  "type": "movie",
+  "name": "Zodiac",
+  "year": 2007,
+  "holidays": [
+   "july4"
+  ],
+  "group": "horror",
+  "src": "https://www.fangoria.com/have-a-fearful-fourth-of-july-10-scary-independence-day-films/"
+ },
+ {
+  "id": "tt1595025",
+  "type": "movie",
+  "name": "The Victorville Massacre",
+  "year": 2011,
+  "holidays": [
+   "laborday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/labor-day"
+ },
+ {
+  "id": "tt2106675",
+  "type": "movie",
+  "name": "ThanksKilling 3",
+  "year": 2012,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt11649338",
+  "type": "movie",
+  "name": "Black Friday",
+  "year": 2021,
+  "holidays": [
+   "thanksgiving",
+   "blackfriday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt1267319",
+  "type": "movie",
+  "name": "Home Movie",
+  "year": 2008,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt4922524",
+  "type": "movie",
+  "name": "Flesh and Blood",
+  "year": 2017,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt7642602",
+  "type": "movie",
+  "name": "Pilgrim",
+  "year": 2018,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt0221111",
+  "type": "movie",
+  "name": "Dead or Alive",
+  "year": 1999,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt6689414",
+  "type": "movie",
+  "name": "Grandma Werewolf",
+  "year": 2017,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt0077681",
+  "type": "movie",
+  "name": "The Hills Have Eyes",
+  "year": 1977,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt26421126",
+  "type": "movie",
+  "name": "Amityville Turkey Day",
+  "year": 2024,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt0132888",
+  "type": "movie",
+  "name": "Blood Freak",
+  "year": 1972,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt7566944",
+  "type": "movie",
+  "name": "Derelicts",
+  "year": 2017,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt5109302",
+  "type": "movie",
+  "name": "Ghost Note",
+  "year": 2017,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt34609685",
+  "type": "movie",
+  "name": "Gobblefoot",
+  "year": 2025,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt6205888",
+  "type": "movie",
+  "name": "My Apocalyptic Thanksgiving",
+  "year": 2022,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt37594278",
+  "type": "movie",
+  "name": "The Priest: Thanksgiving Massacre",
+  "year": 2025,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt7461200",
+  "type": "movie",
+  "name": "The Oath",
+  "year": 2018,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt0878717",
+  "type": "movie",
+  "name": "ThanXgiving",
+  "year": 2006,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt0095322",
+  "type": "movie",
+  "name": "Hostile Takeover",
+  "year": 1988,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt0260866",
+  "type": "movie",
+  "name": "Don't Say a Word",
+  "year": 2001,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/thanksgiving"
+ },
+ {
+  "id": "tt0082498",
+  "type": "movie",
+  "name": "Happy Birthday to Me",
+  "year": 1981,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt0082084",
+  "type": "movie",
+  "name": "Bloody Birthday",
+  "year": 1981,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt5308322",
+  "type": "movie",
+  "name": "Happy Death Day",
+  "year": 2017,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt8155288",
+  "type": "movie",
+  "name": "Happy Death Day 2U",
+  "year": 2019,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt0094862",
+  "type": "movie",
+  "name": "Child's Play",
+  "year": 1988,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt8663516",
+  "type": "movie",
+  "name": "Child's Play",
+  "year": 2019,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt1780798",
+  "type": "movie",
+  "name": "Clown",
+  "year": 2014,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt2126362",
+  "type": "movie",
+  "name": "Stitches",
+  "year": 2012,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt0872230",
+  "type": "movie",
+  "name": "My Soul to Take",
+  "year": 2010,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt5159414",
+  "type": "movie",
+  "name": "Escape Room",
+  "year": 2017,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt0402063",
+  "type": "movie",
+  "name": "The Birthday",
+  "year": 2004,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt21149558",
+  "type": "movie",
+  "name": "Happy Birthday",
+  "year": 2022,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt0070423",
+  "type": "movie",
+  "name": "The Mutations",
+  "year": 1974,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt23468450",
+  "type": "movie",
+  "name": "Longlegs",
+  "year": 2024,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/birthday"
+ },
+ {
+  "id": "tt0074285",
+  "type": "movie",
+  "name": "Carrie",
+  "year": 1976,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0081383",
+  "type": "movie",
+  "name": "Prom Night",
+  "year": 1980,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0083133",
+  "type": "movie",
+  "name": "Student Bodies",
+  "year": 1981,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0926063",
+  "type": "movie",
+  "name": "Dance of the Dead",
+  "year": 2008,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt1316536",
+  "type": "movie",
+  "name": "The Loved Ones",
+  "year": 2009,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt1131734",
+  "type": "movie",
+  "name": "Jennifer's Body",
+  "year": 2009,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt3859272",
+  "type": "movie",
+  "name": "Tragedy Girls",
+  "year": 2017,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt3397992",
+  "type": "movie",
+  "name": "Prom Ride",
+  "year": 2015,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0961722",
+  "type": "movie",
+  "name": "Cabin Fever 2: Spring Fever",
+  "year": 2009,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt1701990",
+  "type": "movie",
+  "name": "Detention",
+  "year": 2011,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0075342",
+  "type": "movie",
+  "name": "The Town That Dreaded Sundown",
+  "year": 1976,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0082951",
+  "type": "movie",
+  "name": "The Prowler",
+  "year": 1981,
+  "holidays": [
+   "prom",
+   "graduation"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0093176",
+  "type": "movie",
+  "name": "Hello Mary Lou: Prom Night II",
+  "year": 1987,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0926129",
+  "type": "movie",
+  "name": "Prom Night",
+  "year": 2008,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0098136",
+  "type": "movie",
+  "name": "Prom Night III: The Last Kiss",
+  "year": 1990,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0105179",
+  "type": "movie",
+  "name": "Prom Night IV: Deliver Us from Evil",
+  "year": 1991,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0110978",
+  "type": "movie",
+  "name": "Texas Chainsaw Massacre: The Next Generation",
+  "year": 1994,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0365296",
+  "type": "movie",
+  "name": "Hair High",
+  "year": 2004,
+  "holidays": [
+   "prom"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/13-horror-movies-about-prom/"
+ },
+ {
+  "id": "tt0082467",
+  "type": "movie",
+  "name": "Graduation Day",
+  "year": 1981,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/graduation-day"
+ },
+ {
+  "id": "tt13361442",
+  "type": "movie",
+  "name": "Last of the Grads",
+  "year": 2021,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/graduation-day"
+ },
+ {
+  "id": "tt0464154",
+  "type": "movie",
+  "name": "Piranha 3D",
+  "year": 2010,
+  "holidays": [
+   "springbreak"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/best-spring-break-horror-movies/"
+ },
+ {
+  "id": "tt0331953",
+  "type": "movie",
+  "name": "Club Dread",
+  "year": 2004,
+  "holidays": [
+   "springbreak"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/best-spring-break-horror-movies/"
+ },
+ {
+  "id": "tt0458480",
+  "type": "movie",
+  "name": "Simon Says",
+  "year": 2006,
+  "holidays": [
+   "springbreak"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/best-spring-break-horror-movies/"
+ },
+ {
+  "id": "tt0264323",
+  "type": "movie",
+  "name": "2001 Maniacs",
+  "year": 2005,
+  "holidays": [
+   "springbreak"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/best-spring-break-horror-movies/"
+ },
+ {
+  "id": "tt0207093",
+  "type": "movie",
+  "name": "Shallow Grave",
+  "year": 1987,
+  "holidays": [
+   "springbreak"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/best-spring-break-horror-movies/"
+ },
+ {
+  "id": "tt0103077",
+  "type": "movie",
+  "name": "There's Nothing Out There",
+  "year": 1991,
+  "holidays": [
+   "springbreak"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/best-spring-break-horror-movies/"
+ },
+ {
+  "id": "tt0134167",
+  "type": "movie",
+  "name": "Twisted Nightmare",
+  "year": 1987,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://whatculture.com/film/10-best-summer-camp-horror-movies"
+ },
+ {
+  "id": "tt0082696",
+  "type": "movie",
+  "name": "Madman",
+  "year": 1981,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://whatculture.com/film/10-best-summer-camp-horror-movies"
+ },
+ {
+  "id": "tt0092744",
+  "type": "movie",
+  "name": "Cheerleader Camp",
+  "year": 1988,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://whatculture.com/film/10-best-summer-camp-horror-movies"
+ },
+ {
+  "id": "tt2118624",
+  "type": "movie",
+  "name": "The Final Girls",
+  "year": 2015,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://whatculture.com/film/10-best-summer-camp-horror-movies"
+ },
+ {
+  "id": "tt2190838",
+  "type": "movie",
+  "name": "Stage Fright",
+  "year": 2014,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://whatculture.com/film/10-best-summer-camp-horror-movies"
+ },
+ {
+  "id": "tt8998472",
+  "type": "movie",
+  "name": "You Might Be the Killer",
+  "year": 2018,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://whatculture.com/film/10-best-summer-camp-horror-movies"
+ },
+ {
+  "id": "tt0086320",
+  "type": "movie",
+  "name": "Sleepaway Camp",
+  "year": 1983,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/?p=337145"
+ },
+ {
+  "id": "tt0082118",
+  "type": "movie",
+  "name": "The Burning",
+  "year": 1981,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/?p=337145"
+ },
+ {
+  "id": "tt0096118",
+  "type": "movie",
+  "name": "Sleepaway Camp II: Unhappy Campers",
+  "year": 1988,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/?p=337145"
+ },
+ {
+  "id": "tt0082592",
+  "type": "movie",
+  "name": "Just Before Dawn",
+  "year": 1981,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/?p=337145"
+ },
+ {
+  "id": "tt0094070",
+  "type": "movie",
+  "name": "Summer Camp Nightmare",
+  "year": 1986,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "horror",
+  "src": "https://www.joblo.com/?p=337145"
+ },
+ {
+  "id": "tt7798634",
+  "type": "movie",
+  "name": "Ready or Not",
+  "year": 2019,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt1649444",
+  "type": "movie",
+  "name": "[REC] 3: Genesis",
+  "year": 2012,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt0144120",
+  "type": "movie",
+  "name": "Bride of Chucky",
+  "year": 1998,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt4935158",
+  "type": "movie",
+  "name": "Demon",
+  "year": 2015,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt12873562",
+  "type": "movie",
+  "name": "The Invitation",
+  "year": 2022,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt0069029",
+  "type": "movie",
+  "name": "The Blood Spattered Bride",
+  "year": 1972,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt0064904",
+  "type": "movie",
+  "name": "Hatchet for the Honeymoon",
+  "year": 1970,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt0080850",
+  "type": "movie",
+  "name": "He Knows You're Alone",
+  "year": 1980,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt0070547",
+  "type": "movie",
+  "name": "The Devil's Wedding Night",
+  "year": 1973,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt2554274",
+  "type": "movie",
+  "name": "Crimson Peak",
+  "year": 2015,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt13976876",
+  "type": "movie",
+  "name": "Courtney Gets Possessed",
+  "year": 2022,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt30493168",
+  "type": "movie",
+  "name": "Prey for the Bride",
+  "year": 2024,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt0022913",
+  "type": "movie",
+  "name": "Freaks",
+  "year": 1932,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt0026138",
+  "type": "movie",
+  "name": "Bride of Frankenstein",
+  "year": 1935,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt0098385",
+  "type": "movie",
+  "name": "Stepfather II: Make Room for Daddy",
+  "year": 1989,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "horror",
+  "src": "https://creepycatalog.com/20-scary-horror-movies-about-getting-married/"
+ },
+ {
+  "id": "tt1268809",
+  "type": "movie",
+  "name": "Night of the Demons",
+  "year": 2009,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt1999890",
+  "type": "movie",
+  "name": "Hell Fest",
+  "year": 2018,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt1958043",
+  "type": "movie",
+  "name": "The Houses October Built",
+  "year": 2014,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt7068818",
+  "type": "movie",
+  "name": "The Houses October Built 2",
+  "year": 2017,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt7606636",
+  "type": "movie",
+  "name": "Trick or Treat",
+  "year": 2019,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt4267026",
+  "type": "movie",
+  "name": "Hell House LLC",
+  "year": 2015,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt6535880",
+  "type": "movie",
+  "name": "Haunt",
+  "year": 2019,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt0082235",
+  "type": "movie",
+  "name": "Dark Night of the Scarecrow",
+  "year": 1981,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt6264182",
+  "type": "movie",
+  "name": "Candy Corn",
+  "year": 2019,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt6561576",
+  "type": "movie",
+  "name": "Bad Candy",
+  "year": 2020,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt3390550",
+  "type": "movie",
+  "name": "The Barn",
+  "year": 2016,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt7208564",
+  "type": "movie",
+  "name": "Blood Fest",
+  "year": 2018,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt0878695",
+  "type": "movie",
+  "name": "Murder Party",
+  "year": 2007,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt3104078",
+  "type": "movie",
+  "name": "WNUF Halloween Special",
+  "year": 2013,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt0200659",
+  "type": "movie",
+  "name": "Ghostwatch",
+  "year": 1992,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt9100018",
+  "type": "movie",
+  "name": "Cobweb",
+  "year": 2023,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt1922777",
+  "type": "movie",
+  "name": "Sinister",
+  "year": 2012,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt34379050",
+  "type": "movie",
+  "name": "Night of the Reaper",
+  "year": 2025,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt0094886",
+  "type": "movie",
+  "name": "Clownhouse",
+  "year": 1989,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt0090930",
+  "type": "movie",
+  "name": "Demons 2",
+  "year": 1986,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt4483220",
+  "type": "movie",
+  "name": "The Funhouse Massacre",
+  "year": 2015,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt2988852",
+  "type": "movie",
+  "name": "The Scarehouse",
+  "year": 2014,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt3305844",
+  "type": "movie",
+  "name": "Hellions",
+  "year": 2015,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt1861343",
+  "type": "movie",
+  "name": "Hayride",
+  "year": 2012,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt0810444",
+  "type": "movie",
+  "name": "The Pumpkin Karver",
+  "year": 2006,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt2872810",
+  "type": "movie",
+  "name": "Mischief Night",
+  "year": 2013,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt13899250",
+  "type": "movie",
+  "name": "Bloodline Killer",
+  "year": 2024,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt32743167",
+  "type": "movie",
+  "name": "Carved",
+  "year": 2024,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt26533869",
+  "type": "movie",
+  "name": "The Jester",
+  "year": 2023,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt11685140",
+  "type": "movie",
+  "name": "Strix",
+  "year": 2021,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt0067977",
+  "type": "movie",
+  "name": "When Michael Calls",
+  "year": 1972,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt0318040",
+  "type": "movie",
+  "name": "Evil Breed: The Legend of Samhain",
+  "year": 2003,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt3635788",
+  "type": "movie",
+  "name": "Halloweed",
+  "year": 2016,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt3827684",
+  "type": "movie",
+  "name": "The Hollow",
+  "year": 2016,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt1002992",
+  "type": "movie",
+  "name": "House of Fears",
+  "year": 2007,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt4180532",
+  "type": "movie",
+  "name": "Black Pumpkin",
+  "year": 2018,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt3856188",
+  "type": "movie",
+  "name": "Harvest of the Dead",
+  "year": 2015,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt0106449",
+  "type": "movie",
+  "name": "Body Bags",
+  "year": 1993,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt0138510",
+  "type": "movie",
+  "name": "Idle Hands",
+  "year": 1999,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt0102690",
+  "type": "movie",
+  "name": "Popcorn",
+  "year": 1991,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt0086896",
+  "type": "movie",
+  "name": "Angel",
+  "year": 1984,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/halloween"
+ },
+ {
+  "id": "tt5183500",
+  "type": "movie",
+  "name": "The Terror of Hallow's Eve",
+  "year": 2017,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt2036376",
+  "type": "movie",
+  "name": "Girls Against Boys",
+  "year": 2012,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt0109809",
+  "type": "movie",
+  "name": "FleshEater",
+  "year": 1988,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt0384286",
+  "type": "movie",
+  "name": "Cry Wolf",
+  "year": 2005,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Halloween"
+ },
+ {
+  "id": "tt0141109",
+  "type": "movie",
+  "name": "Jack Frost",
+  "year": 1998,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt11628854",
+  "type": "movie",
+  "name": "Silent Night",
+  "year": 2021,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt12003946",
+  "type": "movie",
+  "name": "Violent Night",
+  "year": 2022,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt7136736",
+  "type": "movie",
+  "name": "The Elf",
+  "year": 2016,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt0085385",
+  "type": "movie",
+  "name": "Curtains",
+  "year": 1983,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt5201934",
+  "type": "movie",
+  "name": "Secret Santa",
+  "year": 2015,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt3526622",
+  "type": "movie",
+  "name": "Slay Belles",
+  "year": 2018,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt6228890",
+  "type": "movie",
+  "name": "Christmas Blood",
+  "year": 2017,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt23060796",
+  "type": "movie",
+  "name": "There's Something in the Barn",
+  "year": 2023,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt11140488",
+  "type": "movie",
+  "name": "The Wolf of Snow Hollow",
+  "year": 2020,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt6998650",
+  "type": "movie",
+  "name": "Christmas Presence",
+  "year": 2018,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt1692235",
+  "type": "movie",
+  "name": "A Cadaver Christmas",
+  "year": 2011,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt1954334",
+  "type": "movie",
+  "name": "Christmas with the Dead",
+  "year": 2012,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt2431074",
+  "type": "movie",
+  "name": "Christmas Slay",
+  "year": 2015,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt22037872",
+  "type": "movie",
+  "name": "Santa Isn't Real",
+  "year": 2023,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt4602554",
+  "type": "movie",
+  "name": "Sick for Toys",
+  "year": 2018,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt5123344",
+  "type": "movie",
+  "name": "The 12 Slays of Christmas",
+  "year": 2016,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt13665354",
+  "type": "movie",
+  "name": "13 Slays Till X-Mas",
+  "year": 2020,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt18938222",
+  "type": "movie",
+  "name": "The Christmas Tapes",
+  "year": 2022,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt28361249",
+  "type": "movie",
+  "name": "Yule Log",
+  "year": 2023,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt13046014",
+  "type": "movie",
+  "name": "The Fright Before Christmas",
+  "year": 2020,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt19872770",
+  "type": "movie",
+  "name": "Hell on the Shelf",
+  "year": 2021,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt11525390",
+  "type": "movie",
+  "name": "Hellblazers",
+  "year": 2022,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt5565200",
+  "type": "movie",
+  "name": "Let's Kill Grandpa This Christmas",
+  "year": 2017,
+  "holidays": [
+   "christmas"
+  ],
+  "group": "horror",
+  "src": "https://holidayhorrordatabase.com/holiday/christmas"
+ },
+ {
+  "id": "tt0069113",
+  "type": "movie",
+  "name": "The Poseidon Adventure",
+  "year": 1972,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt0113101",
+  "type": "movie",
+  "name": "Four Rooms",
+  "year": 1995,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt1598822",
+  "type": "movie",
+  "name": "New Year's Eve",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt8122018",
+  "type": "movie",
+  "name": "Happy New Year, Colin Burstead",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt0098635",
+  "type": "movie",
+  "name": "When Harry Met Sally...",
+  "year": 1989,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt0108160",
+  "type": "movie",
+  "name": "Sleepless in Seattle",
+  "year": 1993,
+  "holidays": [
+   "newyear",
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt0243155",
+  "type": "movie",
+  "name": "Bridget Jones's Diary",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt0240772",
+  "type": "movie",
+  "name": "Ocean's Eleven",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt0109830",
+  "type": "movie",
+  "name": "Forrest Gump",
+  "year": 1994,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://editorial.rottentomatoes.com/guide/new-years-eve-movies"
+ },
+ {
+  "id": "tt0027260",
+  "type": "movie",
+  "name": "After the Thin Man",
+  "year": 1936,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/exactly-13-great-years-eve-130000001.html"
+ },
+ {
+  "id": "tt0030241",
+  "type": "movie",
+  "name": "Holiday",
+  "year": 1938,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/exactly-13-great-years-eve-130000001.html"
+ },
+ {
+  "id": "tt0039761",
+  "type": "movie",
+  "name": "Repeat Performance",
+  "year": 1947,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/exactly-13-great-years-eve-130000001.html"
+ },
+ {
+  "id": "tt0100142",
+  "type": "movie",
+  "name": "Metropolitan",
+  "year": 1990,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/exactly-13-great-years-eve-130000001.html"
+ },
+ {
+  "id": "tt0105130",
+  "type": "movie",
+  "name": "Peter's Friends",
+  "year": 1992,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/exactly-13-great-years-eve-130000001.html"
+ },
+ {
+  "id": "tt0114558",
+  "type": "movie",
+  "name": "Strange Days",
+  "year": 1995,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/exactly-13-great-years-eve-130000001.html"
+ },
+ {
+  "id": "tt0100140",
+  "type": "movie",
+  "name": "Mermaids",
+  "year": 1990,
+  "holidays": [
+   "newyear",
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt0043014",
+  "type": "movie",
+  "name": "Sunset Boulevard",
+  "year": 1950,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt0114885",
+  "type": "movie",
+  "name": "Waiting to Exhale",
+  "year": 1995,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt0114924",
+  "type": "movie",
+  "name": "While You Were Sleeping",
+  "year": 1995,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt2402927",
+  "type": "movie",
+  "name": "Carol",
+  "year": 2015,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt0294870",
+  "type": "movie",
+  "name": "Rent",
+  "year": 2005,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt0071562",
+  "type": "movie",
+  "name": "The Godfather Part II",
+  "year": 1974,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt9866072",
+  "type": "movie",
+  "name": "Holidate",
+  "year": 2020,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt0244970",
+  "type": "movie",
+  "name": "Someone Like You",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt0113845",
+  "type": "movie",
+  "name": "Money Train",
+  "year": 1995,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/lifestyle/ring-2026-17-years-eve-172900592.html"
+ },
+ {
+  "id": "tt0107048",
+  "type": "movie",
+  "name": "Groundhog Day",
+  "year": 1993,
+  "holidays": [
+   "groundhog"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Groundhog_Day_(film)"
+ },
+ {
+  "id": "tt0817230",
+  "type": "movie",
+  "name": "Valentine's Day",
+  "year": 2010,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
+ },
+ {
+  "id": "tt0053291",
+  "type": "movie",
+  "name": "Some Like It Hot",
+  "year": 1959,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
+ },
+ {
+  "id": "tt0062301",
+  "type": "movie",
+  "name": "The St. Valentine's Day Massacre",
+  "year": 1967,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
+ },
+ {
+  "id": "tt0338013",
+  "type": "movie",
+  "name": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
+ },
+ {
+  "id": "tt0050105",
+  "type": "movie",
+  "name": "An Affair to Remember",
+  "year": 1957,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
+ },
+ {
+  "id": "tt0073540",
+  "type": "movie",
+  "name": "Picnic at Hanging Rock",
+  "year": 1975,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
+ },
+ {
+  "id": "tt2910274",
+  "type": "movie",
+  "name": "Obvious Child",
+  "year": 2014,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
+ },
+ {
+  "id": "tt0762105",
+  "type": "movie",
+  "name": "I Hate Valentine's Day",
+  "year": 2009,
+  "holidays": [
+   "valentines"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
+ },
+ {
+  "id": "tt0075765",
+  "type": "movie",
+  "name": "Black Sunday",
+  "year": 1977,
+  "holidays": [
+   "superbowl"
+  ],
+  "group": "movie",
+  "src": "https://cinemablend.com/movies/movies-tv-shows-that-revolve-around-super-bowl"
+ },
+ {
+  "id": "tt0109040",
+  "type": "movie",
+  "name": "Ace Ventura: Pet Detective",
+  "year": 1994,
+  "holidays": [
+   "superbowl"
+  ],
+  "group": "movie",
+  "src": "https://cinemablend.com/movies/movies-tv-shows-that-revolve-around-super-bowl"
+ },
+ {
+  "id": "tt0077663",
+  "type": "movie",
+  "name": "Heaven Can Wait",
+  "year": 1978,
+  "holidays": [
+   "superbowl"
+  ],
+  "group": "movie",
+  "src": "https://cinemablend.com/movies/movies-tv-shows-that-revolve-around-super-bowl"
+ },
+ {
+  "id": "tt11729298",
+  "type": "movie",
+  "name": "American Underdog",
+  "year": 2021,
+  "holidays": [
+   "superbowl"
+  ],
+  "group": "movie",
+  "src": "https://cinemablend.com/movies/movies-tv-shows-that-revolve-around-super-bowl"
+ },
+ {
+  "id": "tt18079362",
+  "type": "movie",
+  "name": "80 for Brady",
+  "year": 2023,
+  "holidays": [
+   "superbowl"
+  ],
+  "group": "movie",
+  "src": "https://cinemablend.com/movies/movies-tv-shows-that-revolve-around-super-bowl"
+ },
+ {
+  "id": "tt0074119",
+  "type": "movie",
+  "name": "All the President's Men",
+  "year": 1976,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/films-and-tv-shows-to-watch-presidents-day"
+ },
+ {
+  "id": "tt0102138",
+  "type": "movie",
+  "name": "JFK",
+  "year": 1991,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/films-and-tv-shows-to-watch-presidents-day"
+ },
+ {
+  "id": "tt0116996",
+  "type": "movie",
+  "name": "Mars Attacks!",
+  "year": 1996,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/films-and-tv-shows-to-watch-presidents-day"
+ },
+ {
+  "id": "tt0119942",
+  "type": "movie",
+  "name": "Primary Colors",
+  "year": 1998,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/films-and-tv-shows-to-watch-presidents-day"
+ },
+ {
+  "id": "tt0146309",
+  "type": "movie",
+  "name": "Thirteen Days",
+  "year": 2000,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/films-and-tv-shows-to-watch-presidents-day"
+ },
+ {
+  "id": "tt0443272",
+  "type": "movie",
+  "name": "Lincoln",
+  "year": 2012,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/films-and-tv-shows-to-watch-presidents-day"
+ },
+ {
+  "id": "tt1327773",
+  "type": "movie",
+  "name": "The Butler",
+  "year": 2013,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/films-and-tv-shows-to-watch-presidents-day"
+ },
+ {
+  "id": "tt6266538",
+  "type": "movie",
+  "name": "Vice",
+  "year": 2018,
+  "holidays": [
+   "presidentsday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/films-and-tv-shows-to-watch-presidents-day"
+ },
+ {
+  "id": "tt1216492",
+  "type": "movie",
+  "name": "Leap Year",
+  "year": 2010,
+  "holidays": [
+   "leapday"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Leap_Year_(2010_film)"
+ },
+ {
+  "id": "tt0064276",
+  "type": "movie",
+  "name": "Easy Rider",
+  "year": 1969,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "movie",
+  "src": "https://www.highonfilms.com/movies-set-during-mardi-gras-festivities/"
+ },
+ {
+  "id": "tt0051908",
+  "type": "movie",
+  "name": "Mardi Gras",
+  "year": 1958,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "movie",
+  "src": "https://www.highonfilms.com/movies-set-during-mardi-gras-festivities/"
+ },
+ {
+  "id": "tt0088272",
+  "type": "movie",
+  "name": "Tightrope",
+  "year": 1984,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "movie",
+  "src": "https://www.highonfilms.com/movies-set-during-mardi-gras-festivities/"
+ },
+ {
+  "id": "tt1656186",
+  "type": "movie",
+  "name": "Stolen",
+  "year": 2012,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "movie",
+  "src": "https://www.highonfilms.com/movies-set-during-mardi-gras-festivities/"
+ },
+ {
+  "id": "tt3393786",
+  "type": "movie",
+  "name": "Jack Reacher: Never Go Back",
+  "year": 2016,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "movie",
+  "src": "https://www.highonfilms.com/movies-set-during-mardi-gras-festivities/"
+ },
+ {
+  "id": "tt0045468",
+  "type": "movie",
+  "name": "Abbott and Costello Go to Mars",
+  "year": 1953,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "movie",
+  "src": "https://www.highonfilms.com/movies-set-during-mardi-gras-festivities/"
+ },
+ {
+  "id": "tt0035885",
+  "type": "movie",
+  "name": "Flesh and Fantasy",
+  "year": 1943,
+  "holidays": [
+   "mardigras"
+  ],
+  "group": "movie",
+  "src": "https://www.highonfilms.com/movies-set-during-mardi-gras-festivities/"
+ },
+ {
+  "id": "tt0268978",
+  "type": "movie",
+  "name": "A Beautiful Mind",
+  "year": 2001,
+  "holidays": [
+   "piday"
+  ],
+  "group": "movie",
+  "src": "https://www.inverse.com/article/12798-9-perfect-movies-for-pi-day"
+ },
+ {
+  "id": "tt0478087",
+  "type": "movie",
+  "name": "21",
+  "year": 2008,
+  "holidays": [
+   "piday"
+  ],
+  "group": "movie",
+  "src": "https://www.inverse.com/article/12798-9-perfect-movies-for-pi-day"
+ },
+ {
+  "id": "tt2084970",
+  "type": "movie",
+  "name": "The Imitation Game",
+  "year": 2014,
+  "holidays": [
+   "piday"
+  ],
+  "group": "movie",
+  "src": "https://www.inverse.com/article/12798-9-perfect-movies-for-pi-day"
+ },
+ {
+  "id": "tt0377107",
+  "type": "movie",
+  "name": "Proof",
+  "year": 2005,
+  "holidays": [
+   "piday"
+  ],
+  "group": "movie",
+  "src": "https://www.inverse.com/article/12798-9-perfect-movies-for-pi-day"
+ },
+ {
+  "id": "tt0144117",
+  "type": "movie",
+  "name": "The Boondock Saints",
+  "year": 1999,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt0166396",
+  "type": "movie",
+  "name": "Waking Ned Devine",
+  "year": 1998,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt3544112",
+  "type": "movie",
+  "name": "Sing Street",
+  "year": 2016,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt0274636",
+  "type": "movie",
+  "name": "The Luck of the Irish",
+  "year": 2001,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt0407887",
+  "type": "movie",
+  "name": "The Departed",
+  "year": 2006,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt0907657",
+  "type": "movie",
+  "name": "Once",
+  "year": 2006,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt0217505",
+  "type": "movie",
+  "name": "Gangs of New York",
+  "year": 2002,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt2381111",
+  "type": "movie",
+  "name": "Brooklyn",
+  "year": 2015,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt0045061",
+  "type": "movie",
+  "name": "The Quiet Man",
+  "year": 1952,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt3229518",
+  "type": "movie",
+  "name": "The Irish Pub",
+  "year": 2013,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://slashfilm.com/1807544/best-movies-st-patricks-day"
+ },
+ {
+  "id": "tt21957774",
+  "type": "movie",
+  "name": "Irish Wish",
+  "year": 2024,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/articles/13-best-st-patricks-day-120000117.html"
+ },
+ {
+  "id": "tt11813216",
+  "type": "movie",
+  "name": "The Banshees of Inisherin",
+  "year": 2022,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/articles/13-best-st-patricks-day-120000117.html"
+ },
+ {
+  "id": "tt12789558",
+  "type": "movie",
+  "name": "Belfast",
+  "year": 2021,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/articles/13-best-st-patricks-day-120000117.html"
+ },
+ {
+  "id": "tt15109082",
+  "type": "movie",
+  "name": "The Quiet Girl",
+  "year": 2022,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/articles/13-best-st-patricks-day-120000117.html"
+ },
+ {
+  "id": "tt5198068",
+  "type": "movie",
+  "name": "Wolfwalkers",
+  "year": 2020,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/articles/13-best-st-patricks-day-120000117.html"
+ },
+ {
+  "id": "tt0397078",
+  "type": "movie",
+  "name": "Just My Luck",
+  "year": 2006,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/articles/13-best-st-patricks-day-120000117.html"
+ },
+ {
+  "id": "tt27196021",
+  "type": "movie",
+  "name": "Small Things Like These",
+  "year": 2024,
+  "holidays": [
+   "stpatricks"
+  ],
+  "group": "movie",
+  "src": "https://www.aol.com/articles/13-best-st-patricks-day-120000117.html"
+ },
+ {
+  "id": "tt0040308",
+  "type": "movie",
+  "name": "Easter Parade",
+  "year": 1948,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt1411704",
+  "type": "movie",
+  "name": "Hop",
+  "year": 2011,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt0241303",
+  "type": "movie",
+  "name": "Chocolat",
+  "year": 2000,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt0098384",
+  "type": "movie",
+  "name": "Steel Magnolias",
+  "year": 1989,
+  "holidays": [
+   "easter",
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt11952606",
+  "type": "movie",
+  "name": "Easter Sunday",
+  "year": 2022,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt4902904",
+  "type": "movie",
+  "name": "The Resurrection of Gavin Stone",
+  "year": 2017,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt1446192",
+  "type": "movie",
+  "name": "Rise of the Guardians",
+  "year": 2012,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt9876418",
+  "type": "movie",
+  "name": "Easter Under Wraps",
+  "year": 2019,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt5480340",
+  "type": "movie",
+  "name": "Ice Age: The Great Egg-Scapade",
+  "year": 2016,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt0198033",
+  "type": "movie",
+  "name": "Yogi the Easter Bear",
+  "year": 1994,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt0070239",
+  "type": "movie",
+  "name": "Jesus Christ Superstar",
+  "year": 1973,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt0052618",
+  "type": "movie",
+  "name": "Ben-Hur",
+  "year": 1959,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt3231054",
+  "type": "movie",
+  "name": "Risen",
+  "year": 2016,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt1002563",
+  "type": "movie",
+  "name": "The Young Messiah",
+  "year": 2016,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt0079470",
+  "type": "movie",
+  "name": "Monty Python's Life of Brian",
+  "year": 1979,
+  "holidays": [
+   "easter"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/easter-movies"
+ },
+ {
+  "id": "tt0078446",
+  "type": "movie",
+  "name": "Up in Smoke",
+  "year": 1978,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0910936",
+  "type": "movie",
+  "name": "Pineapple Express",
+  "year": 2008,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0113118",
+  "type": "movie",
+  "name": "Friday",
+  "year": 1995,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0120693",
+  "type": "movie",
+  "name": "Half Baked",
+  "year": 1998,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0242423",
+  "type": "movie",
+  "name": "Dude, Where's My Car?",
+  "year": 2000,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0366551",
+  "type": "movie",
+  "name": "Harold & Kumar Go to White Castle",
+  "year": 2004,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0456554",
+  "type": "movie",
+  "name": "Grandma's Boy",
+  "year": 2006,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0278488",
+  "type": "movie",
+  "name": "How High",
+  "year": 2001,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0261392",
+  "type": "movie",
+  "name": "Jay and Silent Bob Strike Back",
+  "year": 2001,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0106677",
+  "type": "movie",
+  "name": "Dazed and Confused",
+  "year": 1993,
+  "holidays": [
+   "420",
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0118715",
+  "type": "movie",
+  "name": "The Big Lebowski",
+  "year": 1998,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0120669",
+  "type": "movie",
+  "name": "Fear and Loathing in Las Vegas",
+  "year": 1998,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0247745",
+  "type": "movie",
+  "name": "Super Troopers",
+  "year": 2001,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0109445",
+  "type": "movie",
+  "name": "Clerks",
+  "year": 1994,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0478311",
+  "type": "movie",
+  "name": "Knocked Up",
+  "year": 2007,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt1637725",
+  "type": "movie",
+  "name": "Ted",
+  "year": 2012,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt1791528",
+  "type": "movie",
+  "name": "Inherent Vice",
+  "year": 2014,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt3316948",
+  "type": "movie",
+  "name": "American Ultra",
+  "year": 2015,
+  "holidays": [
+   "420"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0083929",
+  "type": "movie",
+  "name": "Fast Times at Ridgemont High",
+  "year": 1982,
+  "holidays": [
+   "420",
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://www.slashfilm.com/785131/the-15-best-stoner-movies-ever-made"
+ },
+ {
+  "id": "tt0195685",
+  "type": "movie",
+  "name": "Erin Brockovich",
+  "year": 2000,
+  "holidays": [
+   "earthday"
+  ],
+  "group": "movie",
+  "src": "https://www.thewrap.com/earth-day-environmental-movies-to-watch-streaming"
+ },
+ {
+  "id": "tt0910970",
+  "type": "movie",
+  "name": "WALL·E",
+  "year": 2008,
+  "holidays": [
+   "earthday"
+  ],
+  "group": "movie",
+  "src": "https://www.thewrap.com/earth-day-environmental-movies-to-watch-streaming"
+ },
+ {
+  "id": "tt0499549",
+  "type": "movie",
+  "name": "Avatar",
+  "year": 2009,
+  "holidays": [
+   "earthday"
+  ],
+  "group": "movie",
+  "src": "https://www.thewrap.com/earth-day-environmental-movies-to-watch-streaming"
+ },
+ {
+  "id": "tt1482459",
+  "type": "movie",
+  "name": "The Lorax",
+  "year": 2012,
+  "holidays": [
+   "earthday"
+  ],
+  "group": "movie",
+  "src": "https://www.thewrap.com/earth-day-environmental-movies-to-watch-streaming"
+ },
+ {
+  "id": "tt3967856",
+  "type": "movie",
+  "name": "Okja",
+  "year": 2017,
+  "holidays": [
+   "earthday"
+  ],
+  "group": "movie",
+  "src": "https://www.thewrap.com/earth-day-environmental-movies-to-watch-streaming"
+ },
+ {
+  "id": "tt9071322",
+  "type": "movie",
+  "name": "Dark Waters",
+  "year": 2019,
+  "holidays": [
+   "earthday"
+  ],
+  "group": "movie",
+  "src": "https://www.thewrap.com/earth-day-environmental-movies-to-watch-streaming"
+ },
+ {
+  "id": "tt8969332",
+  "type": "movie",
+  "name": "The Biggest Little Farm",
+  "year": 2018,
+  "holidays": [
+   "earthday"
+  ],
+  "group": "movie",
+  "src": "https://www.thewrap.com/earth-day-environmental-movies-to-watch-streaming"
+ },
+ {
+  "id": "tt11286314",
+  "type": "movie",
+  "name": "Don't Look Up",
+  "year": 2021,
+  "holidays": [
+   "earthday"
+  ],
+  "group": "movie",
+  "src": "https://www.thewrap.com/earth-day-environmental-movies-to-watch-streaming"
+ },
+ {
+  "id": "tt2380307",
+  "type": "movie",
+  "name": "Coco",
+  "year": 2017,
+  "holidays": [
+   "cinco",
+   "muertos"
+  ],
+  "group": "movie",
+  "src": "https://www.deseret.com/entertainment/2025/05/05/family-friendly-cinco-de-mayo-movies"
+ },
+ {
+  "id": "tt2262227",
+  "type": "movie",
+  "name": "The Book of Life",
+  "year": 2014,
+  "holidays": [
+   "cinco",
+   "muertos"
+  ],
+  "group": "movie",
+  "src": "https://www.deseret.com/entertainment/2025/05/05/family-friendly-cinco-de-mayo-movies"
+ },
+ {
+  "id": "tt0457510",
+  "type": "movie",
+  "name": "Nacho Libre",
+  "year": 2006,
+  "holidays": [
+   "cinco"
+  ],
+  "group": "movie",
+  "src": "https://www.deseret.com/entertainment/2025/05/05/family-friendly-cinco-de-mayo-movies"
+ },
+ {
+  "id": "tt2097298",
+  "type": "movie",
+  "name": "McFarland, USA",
+  "year": 2015,
+  "holidays": [
+   "cinco"
+  ],
+  "group": "movie",
+  "src": "https://www.deseret.com/entertainment/2025/05/05/family-friendly-cinco-de-mayo-movies"
+ },
+ {
+  "id": "tt0120094",
+  "type": "movie",
+  "name": "Selena",
+  "year": 1997,
+  "holidays": [
+   "cinco"
+  ],
+  "group": "movie",
+  "src": "https://www.deseret.com/entertainment/2025/05/05/family-friendly-cinco-de-mayo-movies"
+ },
+ {
+  "id": "tt0120746",
+  "type": "movie",
+  "name": "The Mask of Zorro",
+  "year": 1998,
+  "holidays": [
+   "cinco"
+  ],
+  "group": "movie",
+  "src": "https://www.deseret.com/entertainment/2025/05/05/family-friendly-cinco-de-mayo-movies"
+ },
+ {
+  "id": "tt0092086",
+  "type": "movie",
+  "name": "¡Three Amigos!",
+  "year": 1986,
+  "holidays": [
+   "cinco"
+  ],
+  "group": "movie",
+  "src": "https://www.deseret.com/entertainment/2025/05/05/family-friendly-cinco-de-mayo-movies"
+ },
+ {
+  "id": "tt0120686",
+  "type": "movie",
+  "name": "Stepmom",
+  "year": 1998,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0086425",
+  "type": "movie",
+  "name": "Terms of Endearment",
+  "year": 1983,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt4925292",
+  "type": "movie",
+  "name": "Lady Bird",
+  "year": 2017,
+  "holidays": [
+   "mothersday",
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0322330",
+  "type": "movie",
+  "name": "Freaky Friday",
+  "year": 2003,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0795421",
+  "type": "movie",
+  "name": "Mamma Mia!",
+  "year": 2008,
+  "holidays": [
+   "mothersday",
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt4824302",
+  "type": "movie",
+  "name": "Mother's Day",
+  "year": 2016,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt4651520",
+  "type": "movie",
+  "name": "Bad Moms",
+  "year": 2016,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0110367",
+  "type": "movie",
+  "name": "Little Women",
+  "year": 1994,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt1217209",
+  "type": "movie",
+  "name": "Brave",
+  "year": 2012,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt8097030",
+  "type": "movie",
+  "name": "Turning Red",
+  "year": 2022,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt6710474",
+  "type": "movie",
+  "name": "Everything Everywhere All at Once",
+  "year": 2022,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0085970",
+  "type": "movie",
+  "name": "Mr. Mom",
+  "year": 1983,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0107282",
+  "type": "movie",
+  "name": "The Joy Luck Club",
+  "year": 1993,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0037913",
+  "type": "movie",
+  "name": "Mildred Pierce",
+  "year": 1945,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt8521876",
+  "type": "movie",
+  "name": "Yes Day",
+  "year": 2021,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0296166",
+  "type": "movie",
+  "name": "Real Women Have Curves",
+  "year": 2002,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0103074",
+  "type": "movie",
+  "name": "Thelma & Louise",
+  "year": 1991,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0878804",
+  "type": "movie",
+  "name": "The Blind Side",
+  "year": 2009,
+  "holidays": [
+   "mothersday"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0120815",
+  "type": "movie",
+  "name": "Saving Private Ryan",
+  "year": 1998,
+  "holidays": [
+   "memorialday",
+   "veteransday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0418689",
+  "type": "movie",
+  "name": "Flags of Our Fathers",
+  "year": 2006,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0265086",
+  "type": "movie",
+  "name": "Black Hawk Down",
+  "year": 2001,
+  "holidays": [
+   "memorialday",
+   "veteransday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0091763",
+  "type": "movie",
+  "name": "Platoon",
+  "year": 1986,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0887912",
+  "type": "movie",
+  "name": "The Hurt Locker",
+  "year": 2008,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt2179136",
+  "type": "movie",
+  "name": "American Sniper",
+  "year": 2014,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt1091191",
+  "type": "movie",
+  "name": "Lone Survivor",
+  "year": 2013,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0036868",
+  "type": "movie",
+  "name": "The Best Years of Our Lives",
+  "year": 1946,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0066206",
+  "type": "movie",
+  "name": "Patton",
+  "year": 1970,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0056197",
+  "type": "movie",
+  "name": "The Longest Day",
+  "year": 1962,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt6048922",
+  "type": "movie",
+  "name": "Greyhound",
+  "year": 2020,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0100133",
+  "type": "movie",
+  "name": "Memphis Belle",
+  "year": 1990,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0075784",
+  "type": "movie",
+  "name": "A Bridge Too Far",
+  "year": 1977,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0034167",
+  "type": "movie",
+  "name": "Sergeant York",
+  "year": 1941,
+  "holidays": [
+   "memorialday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0035575",
+  "type": "movie",
+  "name": "Yankee Doodle Dandy",
+  "year": 1942,
+  "holidays": [
+   "memorialday",
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-memorial-day-movies"
+ },
+ {
+  "id": "tt0068646",
+  "type": "movie",
+  "name": "The Godfather",
+  "year": 1972,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0056592",
+  "type": "movie",
+  "name": "To Kill a Mockingbird",
+  "year": 1962,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0079417",
+  "type": "movie",
+  "name": "Kramer vs. Kramer",
+  "year": 1979,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt1389137",
+  "type": "movie",
+  "name": "We Bought a Zoo",
+  "year": 2011,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0097576",
+  "type": "movie",
+  "name": "Indiana Jones and the Last Crusade",
+  "year": 1989,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0266543",
+  "type": "movie",
+  "name": "Finding Nemo",
+  "year": 2003,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0101862",
+  "type": "movie",
+  "name": "Father of the Bride",
+  "year": 1991,
+  "holidays": [
+   "fathersday",
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0264464",
+  "type": "movie",
+  "name": "Catch Me If You Can",
+  "year": 2002,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0097351",
+  "type": "movie",
+  "name": "Field of Dreams",
+  "year": 1989,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt1821549",
+  "type": "movie",
+  "name": "Nebraska",
+  "year": 2013,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt9620288",
+  "type": "movie",
+  "name": "King Richard",
+  "year": 2021,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0265666",
+  "type": "movie",
+  "name": "The Royal Tenenbaums",
+  "year": 2001,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0085995",
+  "type": "movie",
+  "name": "National Lampoon's Vacation",
+  "year": 1983,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt0040522",
+  "type": "movie",
+  "name": "Bicycle Thieves",
+  "year": 1948,
+  "holidays": [
+   "fathersday"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/fathers-day-movies"
+ },
+ {
+  "id": "tt11394158",
+  "type": "movie",
+  "name": "Miss Juneteenth",
+  "year": 2020,
+  "holidays": [
+   "juneteenth"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/45-best-mothers-day-movies-020000329.html"
+ },
+ {
+  "id": "tt0116629",
+  "type": "movie",
+  "name": "Independence Day",
+  "year": 1996,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-fourth-of-july-movies"
+ },
+ {
+  "id": "tt0108037",
+  "type": "movie",
+  "name": "The Sandlot",
+  "year": 1993,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-fourth-of-july-movies"
+ },
+ {
+  "id": "tt0096969",
+  "type": "movie",
+  "name": "Born on the Fourth of July",
+  "year": 1989,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-fourth-of-july-movies"
+ },
+ {
+  "id": "tt0031679",
+  "type": "movie",
+  "name": "Mr. Smith Goes to Washington",
+  "year": 1939,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-fourth-of-july-movies"
+ },
+ {
+  "id": "tt0368891",
+  "type": "movie",
+  "name": "National Treasure",
+  "year": 2004,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-fourth-of-july-movies"
+ },
+ {
+  "id": "tt0118571",
+  "type": "movie",
+  "name": "Air Force One",
+  "year": 1997,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-fourth-of-july-movies"
+ },
+ {
+  "id": "tt0104694",
+  "type": "movie",
+  "name": "A League of Their Own",
+  "year": 1992,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-fourth-of-july-movies"
+ },
+ {
+  "id": "tt0458339",
+  "type": "movie",
+  "name": "Captain America: The First Avenger",
+  "year": 2011,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/film/best-fourth-of-july-movies"
+ },
+ {
+  "id": "tt0068156",
+  "type": "movie",
+  "name": "1776",
+  "year": 1972,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/fourth-of-july-movies"
+ },
+ {
+  "id": "tt0097441",
+  "type": "movie",
+  "name": "Glory",
+  "year": 1989,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/fourth-of-july-movies"
+ },
+ {
+  "id": "tt1628841",
+  "type": "movie",
+  "name": "Independence Day: Resurgence",
+  "year": 2016,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/fourth-of-july-movies"
+ },
+ {
+  "id": "tt0187393",
+  "type": "movie",
+  "name": "The Patriot",
+  "year": 2000,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/fourth-of-july-movies"
+ },
+ {
+  "id": "tt4846340",
+  "type": "movie",
+  "name": "Hidden Figures",
+  "year": 2016,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/fourth-of-july-movies"
+ },
+ {
+  "id": "tt0349825",
+  "type": "movie",
+  "name": "Miracle",
+  "year": 2004,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/fourth-of-july-movies"
+ },
+ {
+  "id": "tt0112346",
+  "type": "movie",
+  "name": "The American President",
+  "year": 1995,
+  "holidays": [
+   "july4",
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/fourth-of-july-movies"
+ },
+ {
+  "id": "tt1745960",
+  "type": "movie",
+  "name": "Top Gun: Maverick",
+  "year": 2022,
+  "holidays": [
+   "july4"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/fourth-of-july-movies"
+ },
+ {
+  "id": "tt1967545",
+  "type": "movie",
+  "name": "Labor Day",
+  "year": 2013,
+  "holidays": [
+   "laborday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/movies-to-watch-labor-day"
+ },
+ {
+  "id": "tt0098627",
+  "type": "movie",
+  "name": "Weekend at Bernie's",
+  "year": 1989,
+  "holidays": [
+   "laborday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/movies-to-watch-labor-day"
+ },
+ {
+  "id": "tt0092005",
+  "type": "movie",
+  "name": "Stand by Me",
+  "year": 1986,
+  "holidays": [
+   "laborday",
+   "summercamp"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/movies-to-watch-labor-day"
+ },
+ {
+  "id": "tt0092890",
+  "type": "movie",
+  "name": "Dirty Dancing",
+  "year": 1987,
+  "holidays": [
+   "laborday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/movies-to-watch-labor-day"
+ },
+ {
+  "id": "tt0043924",
+  "type": "movie",
+  "name": "A Place in the Sun",
+  "year": 1951,
+  "holidays": [
+   "laborday"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/movies-to-watch-labor-day"
+ },
+ {
+  "id": "tt0048491",
+  "type": "movie",
+  "name": "Picnic",
+  "year": 1955,
+  "holidays": [
+   "laborday"
+  ],
+  "group": "movie",
+  "src": "https://time.com/3197094/labor-day-movies/"
+ },
+ {
+  "id": "tt0050839",
+  "type": "movie",
+  "name": "Peyton Place",
+  "year": 1957,
+  "holidays": [
+   "laborday"
+  ],
+  "group": "movie",
+  "src": "https://time.com/3197094/labor-day-movies/"
+ },
+ {
+  "id": "tt0107120",
+  "type": "movie",
+  "name": "Hocus Pocus",
+  "year": 1993,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt11909878",
+  "type": "movie",
+  "name": "Hocus Pocus 2",
+  "year": 2022,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0173886",
+  "type": "movie",
+  "name": "Halloweentown",
+  "year": 1998,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0060550",
+  "type": "movie",
+  "name": "It's the Great Pumpkin, Charlie Brown",
+  "year": 1966,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0385880",
+  "type": "movie",
+  "name": "Monster House",
+  "year": 2006,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt1663143",
+  "type": "movie",
+  "name": "Fun Size",
+  "year": 2012,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0120791",
+  "type": "movie",
+  "name": "Practical Magic",
+  "year": 1998,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt15289240",
+  "type": "movie",
+  "name": "The Curse of Bridge Hollow",
+  "year": 2022,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0128801",
+  "type": "movie",
+  "name": "Under Wraps",
+  "year": 1997,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0101272",
+  "type": "movie",
+  "name": "The Addams Family",
+  "year": 1991,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0112642",
+  "type": "movie",
+  "name": "Casper",
+  "year": 1995,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0094721",
+  "type": "movie",
+  "name": "Beetlejuice",
+  "year": 1988,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0327597",
+  "type": "movie",
+  "name": "Coraline",
+  "year": 2009,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt1623288",
+  "type": "movie",
+  "name": "ParaNorman",
+  "year": 2012,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0467421",
+  "type": "movie",
+  "name": "Twitches",
+  "year": 2005,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0313634",
+  "type": "movie",
+  "name": "The Scream Team",
+  "year": 2002,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt2326087",
+  "type": "movie",
+  "name": "Girl Vs. Monster",
+  "year": 2012,
+  "holidays": [
+   "halloween"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/33-halloween-movies-not-scary-161100119.html"
+ },
+ {
+  "id": "tt0191173",
+  "type": "movie",
+  "name": "The Halloween Tree",
+  "year": 1993,
+  "holidays": [
+   "muertos"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Day_of_the_Dead_films"
+ },
+ {
+  "id": "tt2379713",
+  "type": "movie",
+  "name": "Spectre",
+  "year": 2015,
+  "holidays": [
+   "muertos"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Day_of_the_Dead_films"
+ },
+ {
+  "id": "tt0088322",
+  "type": "movie",
+  "name": "Under the Volcano",
+  "year": 1984,
+  "holidays": [
+   "muertos"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Day_of_the_Dead_films"
+ },
+ {
+  "id": "tt0041113",
+  "type": "movie",
+  "name": "All the King's Men",
+  "year": 1949,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt0056218",
+  "type": "movie",
+  "name": "The Manchurian Candidate",
+  "year": 1962,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt0068334",
+  "type": "movie",
+  "name": "The Candidate",
+  "year": 1972,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt0106673",
+  "type": "movie",
+  "name": "Dave",
+  "year": 1993,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt0118798",
+  "type": "movie",
+  "name": "Bulworth",
+  "year": 1998,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt0126886",
+  "type": "movie",
+  "name": "Election",
+  "year": 1999,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt0483726",
+  "type": "movie",
+  "name": "Man of the Year",
+  "year": 2006,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt1124035",
+  "type": "movie",
+  "name": "The Ides of March",
+  "year": 2011,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt1790886",
+  "type": "movie",
+  "name": "The Campaign",
+  "year": 2012,
+  "holidays": [
+   "electionday"
+  ],
+  "group": "movie",
+  "src": "https://theweek.com/articles/470727/celebrate-election-day-10-great-electionthemed-movies"
+ },
+ {
+  "id": "tt0078788",
+  "type": "movie",
+  "name": "Apocalypse Now",
+  "year": 1979,
+  "holidays": [
+   "veteransday"
+  ],
+  "group": "movie",
+  "src": "https://www.themanual.com/culture/8-movies-to-watch-on-veterans-day/"
+ },
+ {
+  "id": "tt0104257",
+  "type": "movie",
+  "name": "A Few Good Men",
+  "year": 1992,
+  "holidays": [
+   "veteransday"
+  ],
+  "group": "movie",
+  "src": "https://www.themanual.com/culture/8-movies-to-watch-on-veterans-day/"
+ },
+ {
+  "id": "tt0093058",
+  "type": "movie",
+  "name": "Full Metal Jacket",
+  "year": 1987,
+  "holidays": [
+   "veteransday"
+  ],
+  "group": "movie",
+  "src": "https://www.themanual.com/culture/8-movies-to-watch-on-veterans-day/"
+ },
+ {
+  "id": "tt0277434",
+  "type": "movie",
+  "name": "We Were Soldiers",
+  "year": 2002,
+  "holidays": [
+   "veteransday"
+  ],
+  "group": "movie",
+  "src": "https://www.themanual.com/culture/8-movies-to-watch-on-veterans-day/"
+ },
+ {
+  "id": "tt0203019",
+  "type": "movie",
+  "name": "Men of Honor",
+  "year": 2000,
+  "holidays": [
+   "veteransday"
+  ],
+  "group": "movie",
+  "src": "https://www.themanual.com/culture/8-movies-to-watch-on-veterans-day/"
+ },
+ {
+  "id": "tt0942385",
+  "type": "movie",
+  "name": "Tropic Thunder",
+  "year": 2008,
+  "holidays": [
+   "veteransday"
+  ],
+  "group": "movie",
+  "src": "https://www.themanual.com/culture/8-movies-to-watch-on-veterans-day/"
+ },
+ {
+  "id": "tt0093748",
+  "type": "movie",
+  "name": "Planes, Trains & Automobiles",
+  "year": 1987,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0091167",
+  "type": "movie",
+  "name": "Hannah and Her Sisters",
+  "year": 1986,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0113321",
+  "type": "movie",
+  "name": "Home for the Holidays",
+  "year": 1995,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0119349",
+  "type": "movie",
+  "name": "The Ice Storm",
+  "year": 1997,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0311648",
+  "type": "movie",
+  "name": "Pieces of April",
+  "year": 2003,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0106220",
+  "type": "movie",
+  "name": "Addams Family Values",
+  "year": 1993,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0105323",
+  "type": "movie",
+  "name": "Scent of a Woman",
+  "year": 1992,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt4266638",
+  "type": "movie",
+  "name": "Krisha",
+  "year": 2015,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt1621039",
+  "type": "movie",
+  "name": "Free Birds",
+  "year": 2013,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt8946378",
+  "type": "movie",
+  "name": "Knives Out",
+  "year": 2019,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0064002",
+  "type": "movie",
+  "name": "Alice's Restaurant",
+  "year": 1969,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0101786",
+  "type": "movie",
+  "name": "Dutch",
+  "year": 1991,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt1392214",
+  "type": "movie",
+  "name": "Prisoners",
+  "year": 2013,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt10023286",
+  "type": "movie",
+  "name": "The Humans",
+  "year": 2021,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt5536736",
+  "type": "movie",
+  "name": "The Meyerowitz Stories",
+  "year": 2017,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt2872462",
+  "type": "movie",
+  "name": "Mistress America",
+  "year": 2015,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0765429",
+  "type": "movie",
+  "name": "American Gangster",
+  "year": 2007,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0085244",
+  "type": "movie",
+  "name": "The Big Chill",
+  "year": 1983,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt1201167",
+  "type": "movie",
+  "name": "Funny People",
+  "year": 2009,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://nofilmschool.com/best-thanksgiving-movies"
+ },
+ {
+  "id": "tt0039628",
+  "type": "movie",
+  "name": "Miracle on 34th Street",
+  "year": 1947,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/best-thanksgiving-movies-ever-131350460.html"
+ },
+ {
+  "id": "tt0119324",
+  "type": "movie",
+  "name": "The House of Yes",
+  "year": 1997,
+  "holidays": [
+   "thanksgiving"
+  ],
+  "group": "movie",
+  "src": "https://www.yahoo.com/lifestyle/best-thanksgiving-movies-ever-131350460.html"
+ },
+ {
+  "id": "tt1114740",
+  "type": "movie",
+  "name": "Paul Blart: Mall Cop",
+  "year": 2009,
+  "holidays": [
+   "blackfriday"
+  ],
+  "group": "movie",
+  "src": "https://cordcuttersnews.com/doorbusters-and-disasters-the-wild-world-of-black-friday-on-screen/"
+ },
+ {
+  "id": "tt0090633",
+  "type": "movie",
+  "name": "An American Tail",
+  "year": 1986,
+  "holidays": [
+   "hanukkah"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Hanukkah_film"
+ },
+ {
+  "id": "tt0271263",
+  "type": "movie",
+  "name": "Eight Crazy Nights",
+  "year": 2002,
+  "holidays": [
+   "hanukkah"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Hanukkah_film"
+ },
+ {
+  "id": "tt0317640",
+  "type": "movie",
+  "name": "The Hebrew Hammer",
+  "year": 2003,
+  "holidays": [
+   "hanukkah"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Hanukkah_film"
+ },
+ {
+  "id": "tt0382142",
+  "type": "movie",
+  "name": "Full-Court Miracle",
+  "year": 2003,
+  "holidays": [
+   "hanukkah"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Hanukkah_film"
+ },
+ {
+  "id": "tt13342190",
+  "type": "movie",
+  "name": "Love, Lights, Hanukkah!",
+  "year": 2020,
+  "holidays": [
+   "hanukkah"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Hanukkah_film"
+ },
+ {
+  "id": "tt0088128",
+  "type": "movie",
+  "name": "Sixteen Candles",
+  "year": 1984,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_birthdays"
+ },
+ {
+  "id": "tt0337563",
+  "type": "movie",
+  "name": "13 Going on 30",
+  "year": 2004,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_birthdays"
+ },
+ {
+  "id": "tt0119174",
+  "type": "movie",
+  "name": "The Game",
+  "year": 1997,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_birthdays"
+ },
+ {
+  "id": "tt1711425",
+  "type": "movie",
+  "name": "21 & Over",
+  "year": 2013,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_birthdays"
+ },
+ {
+  "id": "tt8169446",
+  "type": "movie",
+  "name": "Wine Country",
+  "year": 2019,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_birthdays"
+ },
+ {
+  "id": "tt6663582",
+  "type": "movie",
+  "name": "The Spy Who Dumped Me",
+  "year": 2018,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_birthdays"
+ },
+ {
+  "id": "tt0100201",
+  "type": "movie",
+  "name": "Mr. Destiny",
+  "year": 1990,
+  "holidays": [
+   "birthday"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_birthdays"
+ },
+ {
+  "id": "tt0091790",
+  "type": "movie",
+  "name": "Pretty in Pink",
+  "year": 1986,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0160862",
+  "type": "movie",
+  "name": "She's All That",
+  "year": 1999,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0151738",
+  "type": "movie",
+  "name": "Never Been Kissed",
+  "year": 1999,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0092718",
+  "type": "movie",
+  "name": "Can't Buy Me Love",
+  "year": 1987,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt10161886",
+  "type": "movie",
+  "name": "The Prom",
+  "year": 2020,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt5315212",
+  "type": "movie",
+  "name": "Senior Year",
+  "year": 2022,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0277371",
+  "type": "movie",
+  "name": "Not Another Teen Movie",
+  "year": 2001,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0155776",
+  "type": "movie",
+  "name": "Jawbreaker",
+  "year": 1999,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0332375",
+  "type": "movie",
+  "name": "Saved!",
+  "year": 2004,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt2531344",
+  "type": "movie",
+  "name": "Blockers",
+  "year": 2018,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt1659337",
+  "type": "movie",
+  "name": "The Perks of Being a Wallflower",
+  "year": 2012,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt1232829",
+  "type": "movie",
+  "name": "21 Jump Street",
+  "year": 2012,
+  "holidays": [
+   "prom",
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0164114",
+  "type": "movie",
+  "name": "Drive Me Crazy",
+  "year": 1999,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0202402",
+  "type": "movie",
+  "name": "Whatever It Takes",
+  "year": 2000,
+  "holidays": [
+   "prom"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
+ },
+ {
+  "id": "tt0306841",
+  "type": "movie",
+  "name": "The Lizzie McGuire Movie",
+  "year": 2003,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://collider.com/best-movies-about-graduation-booksmart-superbad/"
+ },
+ {
+  "id": "tt1489887",
+  "type": "movie",
+  "name": "Booksmart",
+  "year": 2019,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://collider.com/best-movies-about-graduation-booksmart-superbad/"
+ },
+ {
+  "id": "tt0061722",
+  "type": "movie",
+  "name": "The Graduate",
+  "year": 1967,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://collider.com/best-movies-about-graduation-booksmart-superbad/"
+ },
+ {
+  "id": "tt0829482",
+  "type": "movie",
+  "name": "Superbad",
+  "year": 2007,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://collider.com/best-movies-about-graduation-booksmart-superbad/"
+ },
+ {
+  "id": "tt0113537",
+  "type": "movie",
+  "name": "Kicking and Screaming",
+  "year": 1995,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://collider.com/best-movies-about-graduation-booksmart-superbad/"
+ },
+ {
+  "id": "tt0069704",
+  "type": "movie",
+  "name": "American Graffiti",
+  "year": 1973,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://collider.com/best-movies-about-graduation-booksmart-superbad/"
+ },
+ {
+  "id": "tt0162346",
+  "type": "movie",
+  "name": "Ghost World",
+  "year": 2001,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://collider.com/best-movies-about-graduation-booksmart-superbad/"
+ },
+ {
+  "id": "tt0098258",
+  "type": "movie",
+  "name": "Say Anything",
+  "year": 1989,
+  "holidays": [
+   "graduation"
+  ],
+  "group": "movie",
+  "src": "https://collider.com/best-movies-about-graduation-booksmart-superbad/"
+ },
+ {
+  "id": "tt1478338",
+  "type": "movie",
+  "name": "Bridesmaids",
+  "year": 2011,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0119738",
+  "type": "movie",
+  "name": "My Best Friend's Wedding",
+  "year": 1997,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0396269",
+  "type": "movie",
+  "name": "Wedding Crashers",
+  "year": 2005,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0109831",
+  "type": "movie",
+  "name": "Four Weddings and a Funeral",
+  "year": 1994,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0120888",
+  "type": "movie",
+  "name": "The Wedding Singer",
+  "year": 1998,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0259446",
+  "type": "movie",
+  "name": "My Big Fat Greek Wedding",
+  "year": 2002,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0265343",
+  "type": "movie",
+  "name": "Monsoon Wedding",
+  "year": 2001,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0110598",
+  "type": "movie",
+  "name": "Muriel's Wedding",
+  "year": 1994,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0209475",
+  "type": "movie",
+  "name": "The Wedding Planner",
+  "year": 2001,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0163187",
+  "type": "movie",
+  "name": "Runaway Bride",
+  "year": 1999,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0988595",
+  "type": "movie",
+  "name": "27 Dresses",
+  "year": 2008,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt1084950",
+  "type": "movie",
+  "name": "Rachel Getting Married",
+  "year": 2008,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0104438",
+  "type": "movie",
+  "name": "Honeymoon in Vegas",
+  "year": 1992,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0866439",
+  "type": "movie",
+  "name": "Made of Honor",
+  "year": 2008,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt0369735",
+  "type": "movie",
+  "name": "Monster-in-Law",
+  "year": 2005,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://www.purewow.com/entertainment/best-wedding-movies"
+ },
+ {
+  "id": "tt3104988",
+  "type": "movie",
+  "name": "Crazy Rich Asians",
+  "year": 2018,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_weddings"
+ },
+ {
+  "id": "tt9686790",
+  "type": "movie",
+  "name": "Shotgun Wedding",
+  "year": 2022,
+  "holidays": [
+   "wedding"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Category:Films_about_weddings"
+ },
+ {
+  "id": "tt2101441",
+  "type": "movie",
+  "name": "Spring Breakers",
+  "year": 2012,
+  "holidays": [
+   "springbreak"
+  ],
+  "group": "movie",
+  "src": "https://time.com/5529215/best-spring-break-movies/"
+ },
+ {
+  "id": "tt1453405",
+  "type": "movie",
+  "name": "Monsters University",
+  "year": 2013,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt1196141",
+  "type": "movie",
+  "name": "Diary of a Wimpy Kid",
+  "year": 2010,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt0112508",
+  "type": "movie",
+  "name": "Billy Madison",
+  "year": 1995,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt2096673",
+  "type": "movie",
+  "name": "Inside Out",
+  "year": 2015,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt0145487",
+  "type": "movie",
+  "name": "Spider-Man",
+  "year": 2002,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt0077631",
+  "type": "movie",
+  "name": "Grease",
+  "year": 1978,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt0097165",
+  "type": "movie",
+  "name": "Dead Poets Society",
+  "year": 1989,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt0241527",
+  "type": "movie",
+  "name": "Harry Potter and the Sorcerer's Stone",
+  "year": 2001,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt0377092",
+  "type": "movie",
+  "name": "Mean Girls",
+  "year": 2004,
+  "holidays": [
+   "backtoschool"
+  ],
+  "group": "movie",
+  "src": "https://www.fatherly.com/entertainment/best-movies-about-first-day-school-grease-harry-potter-mean-girls-footloose"
+ },
+ {
+  "id": "tt0046345",
+  "type": "movie",
+  "name": "Summer with Monika",
+  "year": 1953,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/uk/news/5-midsummer-movies-to-watch-on-the-longest-day-of-the-year-061924"
+ },
+ {
+  "id": "tt0067144",
+  "type": "movie",
+  "name": "The Go-Between",
+  "year": 1971,
+  "holidays": [
+   "summercamp"
+  ],
+  "group": "movie",
+  "src": "https://www.timeout.com/uk/news/5-midsummer-movies-to-watch-on-the-longest-day-of-the-year-061924"
  }
 ]

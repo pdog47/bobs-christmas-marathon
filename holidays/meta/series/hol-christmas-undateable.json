@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-undateable",
+    "type": "series",
+    "name": "Undateable · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt2788780/img",
+    "background": "https://images.metahub.space/background/medium/tt2788780/img",
+    "description": "1 Christmas episodes from Undateable.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt2788780:3:9",
+        "title": "S3E9 · A Box of Puppies Walks Into a Bar",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2788780/3/9/w780.jpg",
+        "released": "2015-12-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

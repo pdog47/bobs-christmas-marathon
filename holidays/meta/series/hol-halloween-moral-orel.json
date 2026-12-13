@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-moral-orel",
+    "type": "series",
+    "name": "Moral Orel · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0476922/img",
+    "background": "https://images.metahub.space/background/medium/tt0476922/img",
+    "description": "1 Halloween episodes from Moral Orel.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0476922:1:7",
+        "title": "S1E7 · God-Fearing",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0476922/1/7/w780.jpg",
+        "released": "2006-02-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

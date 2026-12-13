@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-the-great-north",
+    "type": "series",
+    "name": "The Great North · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt9140632/img",
+    "background": "https://images.metahub.space/background/medium/tt9140632/img",
+    "description": "2 Halloween episodes from The Great North.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt9140632:2:3",
+        "title": "S2E3 · The Yawn of the Dead Adventure",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt9140632/2/3/w780.jpg",
+        "released": "2021-10-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt9140632:3:6",
+        "title": "S3E6 · Blood Actually Adventure",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt9140632/3/6/w780.jpg",
+        "released": "2022-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

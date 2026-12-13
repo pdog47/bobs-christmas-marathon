@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-3rd-rock-from-the-sun",
+    "type": "series",
+    "name": "3rd Rock from the Sun · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+    "background": "https://images.metahub.space/background/medium/tt0115082/img",
+    "description": "1 Christmas episodes from 3rd Rock from the Sun.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0115082:2:12",
+        "title": "S2E12 · Jolly Old St. Dick",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0115082/2/12/w780.jpg",
+        "released": "1996-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

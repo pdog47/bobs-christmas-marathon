@@ -24,9 +24,13 @@ VIDEO_ID = re.compile(r"tt\d+:\d+:\d+\Z")
 HOLIDAYS = [
     ("newyear", "New Years", "fixed", (12, 31), 5, 1),
     ("groundhog", "Groundhog Day", "fixed", (2, 2), 3, 0),
+    ("superbowl", "Super Bowl Sunday", "nth", (2, 6, 2), 3, 0),
     ("valentines", "Valentines Day", "fixed", (2, 14), 10, 0),
+    ("leapday", "Leap Day", "leapday", None, 2, 0),
     ("presidentsday", "Presidents Day", "nth", (2, 0, 3), 3, 0),
+    ("piday", "Pi Day", "fixed", (3, 14), 1, 0),
     ("mardigras", "Mardi Gras", "easter_offset", -47, 5, 0),
+    ("springbreak", "Spring Break", "fixed", (3, 15), 6, 6),
     ("stpatricks", "St Patricks Day", "fixed", (3, 17), 7, 0),
     ("aprilfools", "April Fools", "fixed", (4, 1), 3, 0),
     ("easter", "Easter", "easter", None, 10, 0),
@@ -35,19 +39,28 @@ HOLIDAYS = [
     ("arborday", "Arbor Day", "last_weekday", (4, 4), 2, 0),
     ("mayday", "Walpurgis and May Day", "fixed", (5, 1), 2, 0),
     ("cinco", "Cinco de Mayo", "fixed", (5, 5), 2, 0),
+    ("prom", "Prom Night", "fixed", (5, 9), 2, 1),
     ("mothersday", "Mothers Day", "nth", (5, 6, 2), 5, 0),
     ("memorialday", "Memorial Day", "last_weekday", (5, 0), 5, 0),
+    ("graduation", "Graduation", "fixed", (6, 1), 2, 3),
     ("fathersday", "Fathers Day", "nth", (6, 6, 3), 5, 0),
+    ("wedding", "Wedding Day", "fixed", (6, 13), 3, 2),
     ("juneteenth", "Juneteenth", "fixed", (6, 19), 2, 0),
     ("midsummer", "Midsummer", "fixed", (6, 21), 1, 2),
+    ("summercamp", "Summer Camp", "fixed", (6, 24), 1, 6),
     ("july4", "Fourth of July", "fixed", (7, 4), 10, 0),
+    ("backtoschool", "Back to School", "fixed", (8, 15), 7, 7),
     ("laborday", "Labor Day", "nth", (9, 0, 1), 5, 0),
     ("friday13", "Friday the 13th", "friday13", None, 6, 0),
-    ("halloween", "Halloween", "fixed", (10, 31), 31, 2),
+    ("halloween", "Halloween", "fixed", (10, 31), 31, 0),
+    ("muertos", "Dia de los Muertos", "fixed", (11, 2), 1, 0),
+    ("veteransday", "Veterans Day", "fixed", (11, 11), 2, 0),
     ("electionday", "Election Day", "election", None, 2, 0),
     ("thanksgiving", "Thanksgiving", "nth", (11, 3, 4), 14, 0),
-    ("hanukkah", "Hanukkah", "fixed", (12, 15), 0, 0),
+    ("blackfriday", "Black Friday", "thanksgiving_offset", 1, 0, 0),
+    ("hanukkah", "Hanukkah", "hebrew", None, 3, 7),
     ("christmas", "Christmas", "fixed", (12, 25), 40, 1),
+    ("birthday", "Birthdays", "browse", None, 0, 0),
 ]
 HOLIDAY = {row[0]: row for row in HOLIDAYS}
 
@@ -88,6 +101,57 @@ def easter_sunday(year):
     return date(year, month, day)
 
 
+def hebrew_leap(year):
+    return (7 * year + 1) % 19 < 7
+
+
+def hebrew_elapsed_days(year):
+    months = (235 * year - 234) // 19
+    parts = 12084 + 13753 * months
+    extra_days, part = divmod(parts, 25920)
+    day = 29 * months + extra_days
+    weekday = (1 + day) % 7
+    if part >= 19440 or (weekday == 2 and part >= 9924 and not hebrew_leap(year)) or (weekday == 1 and part >= 16789 and hebrew_leap(year - 1)):
+        day += 1
+    # Postponement rules (dehiyyot).
+    if (1 + day) % 7 in (0, 3, 5):
+        day += 1
+    return day
+
+
+def hebrew_year_start(year):
+    # Rata Die: Gregorian 0001-01-01 is day 1; Hebrew epoch offset is -1373427.
+    return hebrew_elapsed_days(year) - 1373427
+
+
+def hebrew_to_gregorian(year, month, day):
+    # Hebrew months are numbered from Nisan. Sum months from Tishri (7).
+    # Month 7 (Tishri) through 13, then Nisan through Kislev (months 1..9).
+    sequence = list(range(7, 14)) + list(range(1, 10))
+    total = hebrew_year_start(year) + day - 1
+    for m in sequence:
+        if m == month:
+            break
+        if m in (1, 3, 5, 7, 9, 11):
+            total += 30
+        elif m == 12 and hebrew_leap(year):
+            total += 30
+        elif m == 13 or m in (2, 4, 6, 8, 10):
+            total += 29
+        else:
+            total += 29 if hebrew_elapsed_days(year + 1) - hebrew_elapsed_days(year) in (353, 383) else 30
+    return date.fromordinal(total)
+
+
+def hanukkah_first_day(gregorian_year):
+    # Find 25 Kislev (month 9) whose Gregorian date falls in the requested year.
+    for hy in range(gregorian_year + 3760, gregorian_year + 3763):
+        result = hebrew_to_gregorian(hy, 9, 25)
+        if result.year == gregorian_year:
+            return result
+    raise ValueError(f"No Hanukkah date for {gregorian_year}")
+
+
 def nth_weekday(year, month, weekday, n):
     first = date(year, month, 1)
     return first + timedelta(days=(weekday - first.weekday()) % 7 + 7 * (n - 1))
@@ -97,6 +161,12 @@ def occurrence(key, year):
     _, _, rule, value, _, _ = HOLIDAY[key]
     if rule == "fixed":
         return date(year, *value)
+    if rule == "leapday":
+        return date(year, 2, 29) if year % 4 == 0 and (year % 100 != 0 or year % 400 == 0) else None
+    if rule == "browse":
+        return None
+    if rule == "hebrew":
+        return hanukkah_first_day(year)
     if rule == "nth":
         return nth_weekday(year, *value)
     if rule == "last_weekday":
@@ -110,6 +180,8 @@ def occurrence(key, year):
     if rule == "election":
         first_monday = nth_weekday(year, 11, 0, 1)
         return first_monday + timedelta(days=1)
+    if rule == "thanksgiving_offset":
+        return occurrence("thanksgiving", year) + timedelta(days=value)
     if rule == "friday13":
         return [date(year, month, 13) for month in range(1, 13) if date(year, month, 13).weekday() == 4]
     raise ValueError(rule)
@@ -119,7 +191,8 @@ def occurrences_for(key, year):
     values = []
     for y in (year - 1, year, year + 1):
         result = occurrence(key, y)
-        values.extend(result if isinstance(result, list) else [result])
+        if result is not None:
+            values.extend(result if isinstance(result, list) else [result])
     return sorted(set(values))
 
 
@@ -144,7 +217,14 @@ def local_today():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--date", help="build as of YYYY-MM-DD")
+    parser.add_argument("--selftest", action="store_true")
     args = parser.parse_args()
+    if args.selftest:
+        assert hebrew_to_gregorian(5786, 9, 25) == date(2025, 12, 15)
+        print("Hebrew calendar: 25 Kislev 5786 = 2025-12-15")
+        for year in range(2026, 2031):
+            print(f"Hanukkah {year}: {hanukkah_first_day(year)}")
+        return 0
     day = date.fromisoformat(args.date) if args.date else local_today()
     episodes_source = read_json(SOURCE / "episodes.json")
     movies_source = read_json(SOURCE / "movies.json")
@@ -152,24 +232,28 @@ def main():
     shows_imdb = episodes_source["shows_imdb"]
     movies_by_holiday = defaultdict(list)
     horror_by_holiday = defaultdict(list)
+    nonhorror_by_holiday = defaultdict(list)
     for movie in movies_source:
         for key in movie.get("holidays", []):
             movies_by_holiday[key].append(movie)
             if movie.get("group") == "horror" and movie.get("type") == "movie":
                 horror_by_holiday[key].append(movie)
+            if movie.get("group") in ("movie", "classic"):
+                if movie.get("group") != "classic" or key == "christmas":
+                    nonhorror_by_holiday[key].append(movie)
     episode_counts = {key: sum(len(v) for v in episodes.get(key, {}).values()) for key in HOLIDAY}
-    eligible = [key for key, *_ in HOLIDAYS if horror_by_holiday[key] or episode_counts[key]]
+    eligible = [key for key, *_ in HOLIDAYS if HOLIDAY[key][2] != "browse" and (horror_by_holiday[key] or nonhorror_by_holiday[key] or episode_counts[key])]
     active = []
     for key in eligible:
         occ = active_occurrence(key, day)
         if occ:
             _, name, _, _, _, grace = HOLIDAY[key]
-            active.append((max(day - timedelta(days=grace), occ), -len(horror_by_holiday[key]) - episode_counts[key], key, occ))
+            active.append((max(day - timedelta(days=grace), occ), -len(horror_by_holiday[key]) - len(nonhorror_by_holiday[key]) - episode_counts[key], key, occ))
     if active:
         _, _, now_key, _ = min(active)
         label = "Now"
     else:
-        now_key = min((key for key in eligible if min(occurrences_for(key, day.year)) >= day or any(o >= day for o in occurrences_for(key, day.year))),
+        now_key = min(eligible,
                       key=lambda key: min(o for o in occurrences_for(key, day.year) if o >= day))
         label = "Up next"
     now_occ = next(o for o in occurrences_for(now_key, day.year) if o >= day - timedelta(days=HOLIDAY[now_key][5]))
@@ -186,11 +270,14 @@ def main():
     catalogs = [
         {"type": "series", "id": "hol-now-episodes", "name": "Holiday Now: Episodes"},
         {"type": "movie", "id": "hol-now-horror", "name": "Holiday Now: Horror"},
+        {"type": "movie", "id": "hol-now-movies", "name": "Holiday Now: Movies"},
         {"type": "movie", "id": "hol-next-horror", "name": "Coming Up: Horror"},
-        {"type": "movie", "id": "hol-all-movies", "name": "Holiday Horror: All", "extra": [{"name": "genre", "options": [HOLIDAY[k][1] for k in HOLIDAY if movies_by_holiday[k]] + ["Christmas Classics", "Christmas True Crime"], "isRequired": False}, {"name": "skip"}]},
+        {"type": "movie", "id": "hol-all-movies", "name": "Holiday Horror: All", "extra": [{"name": "genre", "options": [HOLIDAY[k][1] for k in HOLIDAY if horror_by_holiday[k]], "isRequired": False}, {"name": "skip"}]},
+        {"type": "movie", "id": "hol-all-nonhorror", "name": "Holiday Movies: All", "extra": [{"name": "genre", "options": [HOLIDAY[k][1] for k in HOLIDAY if nonhorror_by_holiday[k]] + (["Christmas True Crime"] if any(m["group"] == "truecrime" and "christmas" in m.get("holidays", []) for m in movies_source) else []), "isRequired": False}, {"name": "skip"}]},
         {"type": "series", "id": "hol-all-episodes", "name": "Holiday Episodes: All", "extra": [{"name": "genre", "options": [HOLIDAY[k][1] for k in HOLIDAY if episode_counts[k]], "isRequired": False}]},
     ]
-    manifest = {"id": "community.preston.holiday-marathons", "version": "1.0.0", "name": "Holiday Marathons", "description": "Rotating holiday rows with horror for every holiday.", "resources": ["catalog", {"name": "meta", "types": ["series"], "idPrefixes": ["hol-"]}], "types": ["movie", "series"], "idPrefixes": ["hol-"], "behaviorHints": {"configurable": False}, "catalogs": catalogs}
+    catalogs = [catalogs[0], catalogs[1], catalogs[2], catalogs[3], catalogs[4], catalogs[5], catalogs[6]]
+    manifest = {"id": "community.preston.holiday-marathons", "version": "1.1.0", "name": "Holiday Marathons", "description": "Rotating holiday episodes, horror, and regular holiday movies across 39 holidays.", "resources": ["catalog", {"name": "meta", "types": ["series"], "idPrefixes": ["hol-"]}], "types": ["movie", "series"], "idPrefixes": ["hol-"], "behaviorHints": {"configurable": False}, "catalogs": catalogs}
     write_json(OUTPUT / "manifest.json", manifest)
     show_records = {}
     for key in HOLIDAY:
@@ -260,11 +347,14 @@ def main():
         )
     now_eps = series_previews(now_episode_key, now_episode_key != now_key) if now_episode_key else []
     now_horror = sorted(horror_by_holiday[now_key], key=lambda m: (-int(m["year"]), m["id"]))
+    now_movies = sorted(nonhorror_by_holiday[now_key], key=lambda m: (-int(m["year"]), m["id"]))
     next_horror = sorted(horror_by_holiday[next_key], key=lambda m: (-int(m["year"]), m["id"]))
+    if not next_horror:
+        next_horror = sorted(movies_by_holiday[next_key], key=lambda m: (-int(m["year"]), m["id"]))
     all_horror = []
     seen = set()
     for key in HOLIDAY:
-        for m in horror_by_holiday[key]:
+        for m in sorted(horror_by_holiday[key], key=lambda m: (-int(m["year"]), m["id"])):
             if m["id"] not in seen:
                 all_horror.append(m); seen.add(m["id"])
     def movie_preview(movie):
@@ -276,26 +366,51 @@ def main():
     output_catalogs = {
         "hol-now-episodes": now_eps,
         "hol-now-horror": [movie_preview(m) for m in now_horror],
+        "hol-now-movies": [movie_preview(m) for m in now_movies],
         "hol-next-horror": [movie_preview(m) for m in next_horror],
         "hol-all-movies": [movie_preview(m) for m in all_horror],
         "hol-all-episodes": all_episode_previews,
     }
+    # Enforce one entry per id in every catalog, preserving calendar/year order.
+    for catalog_id, entries in output_catalogs.items():
+        unique, seen_ids = [], set()
+        for entry in entries:
+            if entry["id"] not in seen_ids:
+                unique.append(entry); seen_ids.add(entry["id"])
+        output_catalogs[catalog_id] = unique
+    all_nonhorror = []
+    seen_ids = set()
+    for key in HOLIDAY:
+        for movie in sorted(nonhorror_by_holiday[key], key=lambda m: (-int(m["year"]), m["id"])):
+            if movie["id"] not in seen_ids:
+                all_nonhorror.append(movie_preview(movie)); seen_ids.add(movie["id"])
+    for movie in sorted((m for m in movies_source if m["group"] == "truecrime" and "christmas" in m.get("holidays", [])), key=lambda m: (-int(m["year"]), m["id"])):
+        if movie["id"] not in seen_ids:
+            all_nonhorror.append(movie_preview(movie)); seen_ids.add(movie["id"])
+    output_catalogs["hol-all-nonhorror"] = all_nonhorror
     for catalog in catalogs:
         entries = output_catalogs[catalog["id"]]
         for offset in range(0, len(entries), 100):
             target = OUTPUT / "catalog" / catalog["type"] / catalog["id"] / f"skip={offset}.json" if offset else OUTPUT / "catalog" / catalog["type"] / f"{catalog['id']}.json"
             write_json(target, {"metas": entries[offset:offset + 100]})
     for key in HOLIDAY:
-        if movies_by_holiday[key]:
+        if horror_by_holiday[key]:
             items = []
             seen_genre = set()
-            for m in movies_by_holiday[key]:
-                if m["group"] == "horror" and m["id"] not in seen_genre:
+            for m in sorted(horror_by_holiday[key], key=lambda m: (-int(m["year"]), m["id"])):
+                if m["id"] not in seen_genre:
                     items.append(movie_preview(m)); seen_genre.add(m["id"])
             write_json(OUTPUT / "catalog/movie/hol-all-movies" / f"genre={HOLIDAY[key][1]}.json", {"metas": items})
-    for group, name in (("classic", "Christmas Classics"), ("truecrime", "Christmas True Crime")):
-        items = [movie_preview(m) for m in movies_source if m["group"] == group and "christmas" in m.get("holidays", [])]
-        write_json(OUTPUT / "catalog/movie/hol-all-movies" / f"genre={name}.json", items and {"metas": items} or {"metas": []})
+    for key in HOLIDAY:
+        if nonhorror_by_holiday[key]:
+            items, seen_genre = [], set()
+            for m in sorted(nonhorror_by_holiday[key], key=lambda m: (-int(m["year"]), m["id"])):
+                if m["id"] not in seen_genre:
+                    items.append(movie_preview(m)); seen_genre.add(m["id"])
+            write_json(OUTPUT / "catalog/movie/hol-all-nonhorror" / f"genre={HOLIDAY[key][1]}.json", {"metas": items})
+    crime = [m for m in movies_source if m["group"] == "truecrime" and "christmas" in m.get("holidays", [])]
+    crime.sort(key=lambda m: (-int(m["year"]), m["id"]))
+    write_json(OUTPUT / "catalog/movie/hol-all-nonhorror" / "genre=Christmas True Crime.json", {"metas": [movie_preview(m) for m in crime]})
     for key in HOLIDAY:
         if episode_counts[key]:
             write_json(OUTPUT / "catalog/series/hol-all-episodes" / f"genre={HOLIDAY[key][1]}.json", {"metas": series_previews(key)})
@@ -303,9 +418,9 @@ def main():
     write_json(OUTPUT / "status.json", status)
     readme = """# Holiday Marathons
 
-A rotating Stremio addon with holiday episode marathons and holiday horror movie rows. Install: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.json
+A rotating Stremio addon with holiday episodes, horror, and regular holiday movies across 39 holidays. Install: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.json
 
-Rows include Holiday Now: Episodes, Holiday Now: Horror, Coming Up: Horror, Holiday Horror: All, and Holiday Episodes: All. The now holiday is selected from each holiday's lead and grace window; active dates prefer the nearest occurrence, with content count as a tie-breaker. When no holiday is active, the next upcoming holiday with content is shown. Hanukkah is approximate (December 15); actual dates vary.
+Rows include Holiday Now: Episodes, Holiday Now: Horror, Holiday Now: Movies, Coming Up: Horror, Holiday Horror: All, Holiday Movies: All, and Holiday Episodes: All. Holidays with content can have horror movies, regular holiday movies, or episodes. The now holiday is selected from each holiday's lead and grace window; active dates prefer the nearest occurrence, with content count as a tie-breaker. When no holiday is active, the next upcoming holiday with content is shown. Birthdays is browse-only. Spring Break, Prom Night, Graduation, Wedding Day, Summer Camp, and Back to School use an approximate season, not a fixed date. Hanukkah dates use the Hebrew calendar.
 
 ## Sources
 

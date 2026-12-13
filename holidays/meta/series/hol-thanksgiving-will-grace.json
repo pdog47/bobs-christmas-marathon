@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-will-grace",
+    "type": "series",
+    "name": "Will & Grace · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+    "background": "https://images.metahub.space/background/medium/tt0157246/img",
+    "description": "4 Thanksgiving episodes from Will & Grace.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0157246:2:7",
+        "title": "S2E7 · Homo for the Holidays",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/2/7/w780.jpg",
+        "released": "1999-11-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:3:9",
+        "title": "S3E9 · Lows in the Mid-Eighties (2)",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/3/9/w780.jpg",
+        "released": "2000-11-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:4:10",
+        "title": "S4E10 · Moveable Feast (2)",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/4/10/w780.jpg",
+        "released": "2001-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:7:11",
+        "title": "S7E11 · Queens for a Day (2)",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/7/11/w780.jpg",
+        "released": "2004-11-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

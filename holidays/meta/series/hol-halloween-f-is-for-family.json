@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-f-is-for-family",
+    "type": "series",
+    "name": "F Is for Family · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+    "background": "https://images.metahub.space/background/medium/tt4326894/img",
+    "description": "1 Halloween episodes from F Is for Family.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt4326894:1:4",
+        "title": "S1E4 · 'F' is for Halloween",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4326894/1/4/w780.jpg",
+        "released": "2015-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

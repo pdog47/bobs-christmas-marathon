@@ -6,7 +6,7 @@
       "name": "St Patricks Day Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "9 St Patricks Day episodes from 6 shows.",
+      "description": "11 St Patricks Day episodes from 8 shows.",
       "genres": [
         "St Patricks Day"
       ]
@@ -18,6 +18,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
       "posterShape": "poster",
       "description": "2 St Patricks Day episodes from 30 Rock.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-alf",
+      "type": "series",
+      "name": "ALF · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from ALF.",
       "genres": [
         "St Patricks Day"
       ]
@@ -73,6 +84,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
       "description": "2 St Patricks Day episodes from The Simpsons.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-veronica-s-closet",
+      "type": "series",
+      "name": "Veronica's Closet · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from Veronica's Closet.",
       "genres": [
         "St Patricks Day"
       ]

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-the-cosby-show",
+    "type": "series",
+    "name": "The Cosby Show · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0086687/img",
+    "background": "https://images.metahub.space/background/medium/tt0086687/img",
+    "description": "2 Thanksgiving episodes from The Cosby Show.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0086687:1:10",
+        "title": "S1E10 · Bon Jour Sondra",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086687/1/10/w780.jpg",
+        "released": "1984-11-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086687:6:9",
+        "title": "S6E9 · Cliff's Wet Adventure",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0086687/6/9/w780.jpg",
+        "released": "1989-11-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-great-news",
+    "type": "series",
+    "name": "Great News · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt4955480/img",
+    "background": "https://images.metahub.space/background/medium/tt4955480/img",
+    "description": "1 Halloween episodes from Great News.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt4955480:2:5",
+        "title": "S2E5 · Night of the Living Screen",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4955480/2/5/w780.jpg",
+        "released": "2017-10-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

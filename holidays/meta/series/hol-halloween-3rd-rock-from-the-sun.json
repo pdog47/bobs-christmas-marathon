@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-3rd-rock-from-the-sun",
+    "type": "series",
+    "name": "3rd Rock from the Sun · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+    "background": "https://images.metahub.space/background/medium/tt0115082/img",
+    "description": "1 Halloween episodes from 3rd Rock from the Sun.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0115082:3:5",
+        "title": "S3E5 · Scaredy Dick",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0115082/3/5/w780.jpg",
+        "released": "1997-10-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

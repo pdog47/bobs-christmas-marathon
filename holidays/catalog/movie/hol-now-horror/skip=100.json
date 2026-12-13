@@ -1,6 +1,174 @@
 {
   "metas": [
     {
+      "id": "tt0095125",
+      "type": "movie",
+      "name": "Faceless",
+      "poster": "https://images.metahub.space/poster/medium/tt0095125/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0095484",
+      "type": "movie",
+      "name": "Lady in White",
+      "poster": "https://images.metahub.space/poster/medium/tt0095484/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0143952",
+      "type": "movie",
+      "name": "Trapped Alive",
+      "poster": "https://images.metahub.space/poster/medium/tt0143952/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0093974",
+      "type": "movie",
+      "name": "Silent Night, Deadly Night Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0093974/img",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "tt0087363",
+      "type": "movie",
+      "name": "Gremlins",
+      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tt0087799",
+      "type": "movie",
+      "name": "Night of the Comet",
+      "poster": "https://images.metahub.space/poster/medium/tt0087799/img",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tt0088117",
+      "type": "movie",
+      "name": "Silent Night, Deadly Night",
+      "poster": "https://images.metahub.space/poster/medium/tt0088117/img",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tt0089038",
+      "type": "movie",
+      "name": "Don't Open Till Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0089038/img",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tt0090192",
+      "type": "movie",
+      "name": "Trancers",
+      "poster": "https://images.metahub.space/poster/medium/tt0090192/img",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tt0141880",
+      "type": "movie",
+      "name": "Tales of the Third Dimension",
+      "poster": "https://images.metahub.space/poster/medium/tt0141880/img",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tt0181012",
+      "type": "movie",
+      "name": "Sole Survivor",
+      "poster": "https://images.metahub.space/poster/medium/tt0181012/img",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tt0085385",
+      "type": "movie",
+      "name": "Curtains",
+      "poster": "https://images.metahub.space/poster/medium/tt0085385/img",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "tt0082279",
+      "type": "movie",
+      "name": "The Dorm That Dripped Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt0082279/img",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tt0082497",
+      "type": "movie",
+      "name": "The Hand",
+      "poster": "https://images.metahub.space/poster/medium/tt0082497/img",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "tt0081114",
+      "type": "movie",
+      "name": "Maniac",
+      "poster": "https://images.metahub.space/poster/medium/tt0081114/img",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "tt0081793",
+      "type": "movie",
+      "name": "Christmas Evil",
+      "poster": "https://images.metahub.space/poster/medium/tt0081793/img",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "tt0086449",
+      "type": "movie",
+      "name": "To All a Goodnight",
+      "poster": "https://images.metahub.space/poster/medium/tt0086449/img",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "tt0076590",
+      "type": "movie",
+      "name": "Rabid",
+      "poster": "https://images.metahub.space/poster/medium/tt0076590/img",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "tt0073582",
+      "type": "movie",
+      "name": "Deep Red",
+      "poster": "https://images.metahub.space/poster/medium/tt0073582/img",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "tt0071222",
+      "type": "movie",
+      "name": "Black Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0071222/img",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "tt0071479",
+      "type": "movie",
+      "name": "The Bloody Exorcism of Coffin Joe",
+      "poster": "https://images.metahub.space/poster/medium/tt0071479/img",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "tt0071988",
+      "type": "movie",
+      "name": "Persecution",
+      "poster": "https://images.metahub.space/poster/medium/tt0071988/img",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "tt0070294",
+      "type": "movie",
+      "name": "The Legend of Hell House",
+      "poster": "https://images.metahub.space/poster/medium/tt0070294/img",
+      "releaseInfo": "1973"
+    },
+    {
+      "id": "tt0067983",
+      "type": "movie",
+      "name": "Whoever Slew Auntie Roo?",
+      "poster": "https://images.metahub.space/poster/medium/tt0067983/img",
+      "releaseInfo": "1972"
+    },
+    {
       "id": "tt0068708",
       "type": "movie",
       "name": "Home for the Holidays",

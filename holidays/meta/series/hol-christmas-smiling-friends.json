@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-smiling-friends",
+    "type": "series",
+    "name": "Smiling Friends · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+    "background": "https://images.metahub.space/background/medium/tt12074628/img",
+    "description": "3 Christmas episodes from Smiling Friends.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt12074628:1:8",
+        "title": "S1E8 · Charlie Dies and Doesn't Come Back",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/1/8/w780.jpg",
+        "released": "2022-01-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt12074628:2:8",
+        "title": "S2E8 · Pim Finally Turns Green",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/2/8/w780.jpg",
+        "released": "2024-06-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt12074628:3:8",
+        "title": "S3E8 · The Glep Ep",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt12074628/3/8/w780.jpg",
+        "released": "2025-11-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

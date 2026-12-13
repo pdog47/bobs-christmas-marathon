@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-alf",
+    "type": "series",
+    "name": "ALF · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+    "background": "https://images.metahub.space/background/medium/tt0090390/img",
+    "description": "1 Thanksgiving episodes from ALF.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0090390:3:8",
+        "title": "S3E8 · Turkey in the Straw (2)",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0090390/3/8/w780.jpg",
+        "released": "1988-11-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

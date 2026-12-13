@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-squidbillies",
+    "type": "series",
+    "name": "Squidbillies · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
+    "background": "https://images.metahub.space/background/medium/tt0457146/img",
+    "description": "2 Christmas episodes from Squidbillies.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0457146:2:14",
+        "title": "S2E14 · Rebel With a Claus",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0457146/2/14/w780.jpg",
+        "released": "2006-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0457146:11:9",
+        "title": "S11E9 · The War on The War on Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0457146/11/9/w780.jpg",
+        "released": "2017-12-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 # Holiday Marathons
 
-A rotating Stremio addon with holiday episode marathons and holiday horror movie rows. Install: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.json
+A rotating Stremio addon with holiday episodes, horror, and regular holiday movies across 39 holidays. Install: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.json
 
-Rows include Holiday Now: Episodes, Holiday Now: Horror, Coming Up: Horror, Holiday Horror: All, and Holiday Episodes: All. The now holiday is selected from each holiday's lead and grace window; active dates prefer the nearest occurrence, with content count as a tie-breaker. When no holiday is active, the next upcoming holiday with content is shown. Hanukkah is approximate (December 15); actual dates vary.
+Rows include Holiday Now: Episodes, Holiday Now: Horror, Holiday Now: Movies, Coming Up: Horror, Holiday Horror: All, Holiday Movies: All, and Holiday Episodes: All. Holidays with content can have horror movies, regular holiday movies, or episodes. The now holiday is selected from each holiday's lead and grace window; active dates prefer the nearest occurrence, with content count as a tie-breaker. When no holiday is active, the next upcoming holiday with content is shown. Birthdays is browse-only. Spring Break, Prom Night, Graduation, Wedding Day, Summer Camp, and Back to School use an approximate season, not a fixed date. Hanukkah dates use the Hebrew calendar.
 
 ## Sources
 

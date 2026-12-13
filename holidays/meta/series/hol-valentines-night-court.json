@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-night-court",
+    "type": "series",
+    "name": "Night Court · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+    "background": "https://images.metahub.space/background/medium/tt0086770/img",
+    "description": "1 Valentines Day episodes from Night Court.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0086770:2:18",
+        "title": "S2E18 · Billie's Valentine",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/2/18/w780.jpg",
+        "released": "1985-02-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

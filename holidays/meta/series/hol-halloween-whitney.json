@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-whitney",
+    "type": "series",
+    "name": "Whitney · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1850458/img",
+    "background": "https://images.metahub.space/background/medium/tt1850458/img",
+    "description": "1 Halloween episodes from Whitney.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1850458:1:5",
+        "title": "S1E5 · The Wire",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1850458/1/5/w780.jpg",
+        "released": "2011-10-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

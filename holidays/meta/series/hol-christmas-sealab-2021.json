@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-sealab-2021",
+    "type": "series",
+    "name": "Sealab 2021 · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0278877/img",
+    "background": "https://images.metahub.space/background/medium/tt0278877/img",
+    "description": "1 Christmas episodes from Sealab 2021.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0278877:2:11",
+        "title": "S2E11 · Feast of Alvis",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0278877/2/11/w780.jpg",
+        "released": "2002-12-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

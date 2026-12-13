@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-up-all-night",
+    "type": "series",
+    "name": "Up All Night · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt1843323/img",
+    "background": "https://images.metahub.space/background/medium/tt1843323/img",
+    "description": "1 Valentines Day episodes from Up All Night.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt1843323:1:15",
+        "title": "S1E15 · Day After Valentine's Day",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1843323/1/15/w780.jpg",
+        "released": "2012-02-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

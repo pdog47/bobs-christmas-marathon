@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-cosby-show",
+    "type": "series",
+    "name": "The Cosby Show · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0086687/img",
+    "background": "https://images.metahub.space/background/medium/tt0086687/img",
+    "description": "3 Christmas episodes from The Cosby Show.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0086687:1:13",
+        "title": "S1E13 · Father's Day",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086687/1/13/w780.jpg",
+        "released": "1984-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086687:6:12",
+        "title": "S6E12 · Getting to Know You",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0086687/6/12/w780.jpg",
+        "released": "1989-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086687:8:12",
+        "title": "S8E12 · Clair's Place",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0086687/8/12/w780.jpg",
+        "released": "1991-12-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

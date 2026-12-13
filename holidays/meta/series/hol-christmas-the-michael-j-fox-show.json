@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-michael-j-fox-show",
+    "type": "series",
+    "name": "The Michael J. Fox Show · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt2338232/img",
+    "background": "https://images.metahub.space/background/medium/tt2338232/img",
+    "description": "1 Christmas episodes from The Michael J. Fox Show.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt2338232:1:11",
+        "title": "S1E11 · Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2338232/1/11/w780.jpg",
+        "released": "2013-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

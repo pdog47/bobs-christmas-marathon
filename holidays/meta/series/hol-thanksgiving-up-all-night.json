@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-up-all-night",
+    "type": "series",
+    "name": "Up All Night · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt1843323/img",
+    "background": "https://images.metahub.space/background/medium/tt1843323/img",
+    "description": "1 Thanksgiving episodes from Up All Night.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt1843323:2:7",
+        "title": "S2E7 · Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1843323/2/7/w780.jpg",
+        "released": "2012-11-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

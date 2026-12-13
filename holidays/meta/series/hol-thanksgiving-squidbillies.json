@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-squidbillies",
+    "type": "series",
+    "name": "Squidbillies · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
+    "background": "https://images.metahub.space/background/medium/tt0457146/img",
+    "description": "1 Thanksgiving episodes from Squidbillies.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0457146:10:9",
+        "title": "S10E9 · Thanks-Taking",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0457146/10/9/w780.jpg",
+        "released": "2016-11-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-alf",
+    "type": "series",
+    "name": "ALF · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+    "background": "https://images.metahub.space/background/medium/tt0090390/img",
+    "description": "1 Halloween episodes from ALF.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0090390:2:6",
+        "title": "S2E6 · Some Enchanted Evening",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0090390/2/6/w780.jpg",
+        "released": "1987-10-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

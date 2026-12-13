@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-beavis-and-butt-head",
+    "type": "series",
+    "name": "Beavis and Butt-Head · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0105950/img",
+    "background": "https://images.metahub.space/background/medium/tt0105950/img",
+    "description": "1 Halloween episodes from Beavis and Butt-Head.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0105950:6:1",
+        "title": "S6E1 · Bungholio: Lord of the Harvest",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0105950/6/1/w780.jpg",
+        "released": "1995-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

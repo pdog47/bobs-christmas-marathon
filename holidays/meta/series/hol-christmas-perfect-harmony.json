@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-perfect-harmony",
+    "type": "series",
+    "name": "Perfect Harmony · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt10329046/img",
+    "background": "https://images.metahub.space/background/medium/tt10329046/img",
+    "description": "1 Christmas episodes from Perfect Harmony.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt10329046:1:10",
+        "title": "S1E10 · Merry Jaxmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt10329046/1/10/w780.jpg",
+        "released": "2019-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

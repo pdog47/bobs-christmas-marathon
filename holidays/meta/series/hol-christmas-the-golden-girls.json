@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-golden-girls",
+    "type": "series",
+    "name": "The Golden Girls · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0088526/img",
+    "background": "https://images.metahub.space/background/medium/tt0088526/img",
+    "description": "2 Christmas episodes from The Golden Girls.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0088526:2:11",
+        "title": "S2E11 · 'Twas the Nightmare Before Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0088526/2/11/w780.jpg",
+        "released": "1986-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088526:5:12",
+        "title": "S5E12 · Have Yourself a Very Little Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0088526/5/12/w780.jpg",
+        "released": "1989-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

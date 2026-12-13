@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-tuca-bertie",
+    "type": "series",
+    "name": "Tuca & Bertie · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt8036272/img",
+    "background": "https://images.metahub.space/background/medium/tt8036272/img",
+    "description": "1 Halloween episodes from Tuca & Bertie.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt8036272:2:8",
+        "title": "S2E8 · Corpse Week",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt8036272/2/8/w780.jpg",
+        "released": "2021-08-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

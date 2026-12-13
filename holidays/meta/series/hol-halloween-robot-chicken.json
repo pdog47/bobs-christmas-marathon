@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-robot-chicken",
+    "type": "series",
+    "name": "Robot Chicken · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
+    "background": "https://images.metahub.space/background/medium/tt0437745/img",
+    "description": "1 Halloween episodes from Robot Chicken.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0437745:11:13",
+        "title": "S11E13 · Happy Russian Deathdog Dolloween 2 U",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0437745/11/13/w780.jpg",
+        "released": "2021-09-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

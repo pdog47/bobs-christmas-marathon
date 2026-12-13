@@ -6,7 +6,29 @@
       "name": "Thanksgiving Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
-      "description": "59 Thanksgiving episodes from 16 shows.",
+      "description": "91 Thanksgiving episodes from 35 shows.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-3rd-rock-from-the-sun",
+      "type": "series",
+      "name": "3rd Rock from the Sun · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from 3rd Rock from the Sun.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-alf",
+      "type": "series",
+      "name": "ALF · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0090390/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from ALF.",
       "genres": [
         "Thanksgiving"
       ]
@@ -23,12 +45,34 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-aqua-teen-hunger-force",
+      "type": "series",
+      "name": "Aqua Teen Hunger Force · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Aqua Teen Hunger Force.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-big-mouth",
       "type": "series",
       "name": "Big Mouth · Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
       "posterShape": "poster",
       "description": "1 Thanksgiving episodes from Big Mouth.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-bless-the-harts",
+      "type": "series",
+      "name": "Bless the Harts · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt9068332/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Bless the Harts.",
       "genres": [
         "Thanksgiving"
       ]
@@ -78,12 +122,45 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-dr-katz-professional-therapist",
+      "type": "series",
+      "name": "Dr. Katz, Professional Therapist · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0111942/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Dr. Katz, Professional Therapist.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-f-is-for-family",
+      "type": "series",
+      "name": "F Is for Family · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt4326894/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from F Is for Family.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-family-guy",
       "type": "series",
       "name": "Family Guy · Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
       "posterShape": "poster",
       "description": "5 Thanksgiving episodes from Family Guy.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-family-ties",
+      "type": "series",
+      "name": "Family Ties · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0083413/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Family Ties.",
       "genres": [
         "Thanksgiving"
       ]
@@ -111,12 +188,56 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-just-shoot-me",
+      "type": "series",
+      "name": "Just Shoot Me! · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0118364/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Just Shoot Me!.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-king-of-the-hill",
       "type": "series",
       "name": "King of the Hill · Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
       "posterShape": "poster",
       "description": "4 Thanksgiving episodes from King of the Hill.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-mad-about-you",
+      "type": "series",
+      "name": "Mad About You · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+      "posterShape": "poster",
+      "description": "4 Thanksgiving episodes from Mad About You.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-night-court",
+      "type": "series",
+      "name": "Night Court · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+      "posterShape": "poster",
+      "description": "2 Thanksgiving episodes from Night Court.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-perfect-harmony",
+      "type": "series",
+      "name": "Perfect Harmony · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt10329046/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Perfect Harmony.",
       "genres": [
         "Thanksgiving"
       ]
@@ -155,12 +276,56 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-squidbillies",
+      "type": "series",
+      "name": "Squidbillies · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Squidbillies.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-the-cleveland-show",
+      "type": "series",
+      "name": "The Cleveland Show · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
+      "posterShape": "poster",
+      "description": "4 Thanksgiving episodes from The Cleveland Show.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-the-cosby-show",
+      "type": "series",
+      "name": "The Cosby Show · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0086687/img",
+      "posterShape": "poster",
+      "description": "2 Thanksgiving episodes from The Cosby Show.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-the-fresh-prince-of-bel-air",
       "type": "series",
       "name": "The Fresh Prince of Bel-Air · Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
       "posterShape": "poster",
       "description": "2 Thanksgiving episodes from The Fresh Prince of Bel-Air.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-the-michael-j-fox-show",
+      "type": "series",
+      "name": "The Michael J. Fox Show · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt2338232/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from The Michael J. Fox Show.",
       "genres": [
         "Thanksgiving"
       ]
@@ -183,6 +348,50 @@
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
       "description": "6 Thanksgiving episodes from The Simpsons.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-unbreakable-kimmy-schmidt",
+      "type": "series",
+      "name": "Unbreakable Kimmy Schmidt · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt3339966/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Unbreakable Kimmy Schmidt.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-up-all-night",
+      "type": "series",
+      "name": "Up All Night · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1843323/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Up All Night.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-veronica-s-closet",
+      "type": "series",
+      "name": "Veronica's Closet · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
+      "posterShape": "poster",
+      "description": "3 Thanksgiving episodes from Veronica's Closet.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-will-grace",
+      "type": "series",
+      "name": "Will & Grace · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
+      "posterShape": "poster",
+      "description": "4 Thanksgiving episodes from Will & Grace.",
       "genres": [
         "Thanksgiving"
       ]

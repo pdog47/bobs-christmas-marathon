@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-night-court",
+    "type": "series",
+    "name": "Night Court · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+    "background": "https://images.metahub.space/background/medium/tt0086770/img",
+    "description": "4 Christmas episodes from Night Court.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0086770:1:2",
+        "title": "S1E2 · Santa Goes Downtown",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/1/2/w780.jpg",
+        "released": "1984-01-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:5:11",
+        "title": "S5E11 · Let It Snow",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/5/11/w780.jpg",
+        "released": "1987-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:6:9",
+        "title": "S6E9 · The Night Court Before Christmas",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/6/9/w780.jpg",
+        "released": "1988-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:9:11",
+        "title": "S9E11 · Santa on the Lamb",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/9/11/w780.jpg",
+        "released": "1991-12-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

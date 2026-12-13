@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-the-cleveland-show",
+    "type": "series",
+    "name": "The Cleveland Show · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
+    "background": "https://images.metahub.space/background/medium/tt1195935/img",
+    "description": "2 Valentines Day episodes from The Cleveland Show.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt1195935:2:13",
+        "title": "S2E13 · A Short Story and a Tall Tale",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/2/13/w780.jpg",
+        "released": "2011-02-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:4:9",
+        "title": "S4E9 · Here Comes the Bribe",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/4/9/w780.jpg",
+        "released": "2013-02-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

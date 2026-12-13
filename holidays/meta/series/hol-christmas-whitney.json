@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-whitney",
+    "type": "series",
+    "name": "Whitney · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1850458/img",
+    "background": "https://images.metahub.space/background/medium/tt1850458/img",
+    "description": "1 Christmas episodes from Whitney.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1850458:1:10",
+        "title": "S1E10 · Christmas is Cummings",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1850458/1/10/w780.jpg",
+        "released": "2011-12-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

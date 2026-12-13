@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt33079160",
+      "type": "series",
+      "name": "American Murder: Laci Peterson",
+      "poster": "https://images.metahub.space/poster/medium/tt33079160/img",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt6333052",
       "type": "movie",
       "name": "Casting JonBenet",
@@ -13,13 +20,6 @@
       "name": "Homicide for the Holidays",
       "poster": "https://images.metahub.space/poster/medium/tt6463374/img",
       "releaseInfo": "2016"
-    },
-    {
-      "id": "tt33079160",
-      "type": "series",
-      "name": "American Murder: Laci Peterson",
-      "poster": "https://images.metahub.space/poster/medium/tt33079160/img",
-      "releaseInfo": "2024"
     }
   ]
 }

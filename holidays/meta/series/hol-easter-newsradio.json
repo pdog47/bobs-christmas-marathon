@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-easter-newsradio",
+    "type": "series",
+    "name": "NewsRadio · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt0112095/img",
+    "background": "https://images.metahub.space/background/medium/tt0112095/img",
+    "description": "1 Easter episodes from NewsRadio.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt0112095:3:19",
+        "title": "S3E19 · Office Feud",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0112095/3/19/w780.jpg",
+        "released": "1997-03-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

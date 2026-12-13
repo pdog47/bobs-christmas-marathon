@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-moral-orel",
+    "type": "series",
+    "name": "Moral Orel · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0476922/img",
+    "background": "https://images.metahub.space/background/medium/tt0476922/img",
+    "description": "1 Christmas episodes from Moral Orel.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0476922:1:1",
+        "title": "S1E1 · The Best Christmas Ever",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0476922/1/1/w780.jpg",
+        "released": "2005-12-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

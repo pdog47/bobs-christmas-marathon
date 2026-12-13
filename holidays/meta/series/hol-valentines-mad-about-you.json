@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-mad-about-you",
+    "type": "series",
+    "name": "Mad About You · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+    "background": "https://images.metahub.space/background/medium/tt0103484/img",
+    "description": "2 Valentines Day episodes from Mad About You.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0103484:1:16",
+        "title": "S1E16 · Love Among the Tiles",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/1/16/w780.jpg",
+        "released": "1993-02-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0103484:7:12",
+        "title": "S7E12 · Valentine's Day",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/7/12/w780.jpg",
+        "released": "1999-02-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

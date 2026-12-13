@@ -1,11 +1,74 @@
 {
   "metas": [
     {
+      "id": "tt6843652",
+      "type": "movie",
+      "name": "Fat Tuesday",
+      "poster": "https://images.metahub.space/poster/medium/tt6843652/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt7657364",
+      "type": "movie",
+      "name": "Gothic Harvest",
+      "poster": "https://images.metahub.space/poster/medium/tt7657364/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt0443435",
+      "type": "movie",
+      "name": "Autopsy",
+      "poster": "https://images.metahub.space/poster/medium/tt0443435/img",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt0422401",
+      "type": "movie",
+      "name": "Hatchet",
+      "poster": "https://images.metahub.space/poster/medium/tt0422401/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0462341",
+      "type": "movie",
+      "name": "Hoodoo for Voodoo",
+      "poster": "https://images.metahub.space/poster/medium/tt0462341/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0219653",
+      "type": "movie",
+      "name": "Dracula 2000",
+      "poster": "https://images.metahub.space/poster/medium/tt0219653/img",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "tt0112625",
+      "type": "movie",
+      "name": "Candyman: Farewell to the Flesh",
+      "poster": "https://images.metahub.space/poster/medium/tt0112625/img",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "tt0107684",
+      "type": "movie",
+      "name": "Night Trap",
+      "poster": "https://images.metahub.space/poster/medium/tt0107684/img",
+      "releaseInfo": "1993"
+    },
+    {
       "id": "tt0077912",
       "type": "movie",
       "name": "Mardi Gras Massacre",
       "poster": "https://images.metahub.space/poster/medium/tt0077912/img",
       "releaseInfo": "1978"
+    },
+    {
+      "id": "tt0075166",
+      "type": "movie",
+      "name": "The Savage Bees",
+      "poster": "https://images.metahub.space/poster/medium/tt0075166/img",
+      "releaseInfo": "1976"
     }
   ]
 }

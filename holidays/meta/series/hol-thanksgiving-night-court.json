@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-night-court",
+    "type": "series",
+    "name": "Night Court · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+    "background": "https://images.metahub.space/background/medium/tt0086770/img",
+    "description": "2 Thanksgiving episodes from Night Court.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0086770:2:8",
+        "title": "S2E8 · Harry and the Madam",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/2/8/w780.jpg",
+        "released": "1984-11-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:6:6",
+        "title": "S6E6 · The Last Temptation of Mac",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0086770/6/6/w780.jpg",
+        "released": "1988-11-23T00:00:00.000Z"
+      }
+    ]
+  }
+}

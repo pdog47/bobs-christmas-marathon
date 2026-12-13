@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-squidbillies",
+    "type": "series",
+    "name": "Squidbillies · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
+    "background": "https://images.metahub.space/background/medium/tt0457146/img",
+    "description": "2 Halloween episodes from Squidbillies.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0457146:2:7",
+        "title": "S2E7 · The Tiniest Princess",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0457146/2/7/w780.jpg",
+        "released": "2006-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0457146:10:8",
+        "title": "S10E8 · Squash B'gosh",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0457146/10/8/w780.jpg",
+        "released": "2016-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-perfect-harmony",
+    "type": "series",
+    "name": "Perfect Harmony · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt10329046/img",
+    "background": "https://images.metahub.space/background/medium/tt10329046/img",
+    "description": "1 Halloween episodes from Perfect Harmony.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt10329046:1:6",
+        "title": "S1E6 · Halle-Boo-Yah",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt10329046/1/6/w780.jpg",
+        "released": "2019-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

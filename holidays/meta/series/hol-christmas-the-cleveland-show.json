@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-cleveland-show",
+    "type": "series",
+    "name": "The Cleveland Show · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1195935/img",
+    "background": "https://images.metahub.space/background/medium/tt1195935/img",
+    "description": "4 Christmas episodes from The Cleveland Show.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1195935:1:9",
+        "title": "S1E9 · A Cleveland Brown Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/1/9/w780.jpg",
+        "released": "2009-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:2:8",
+        "title": "S2E8 · Murray Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/2/8/w780.jpg",
+        "released": "2010-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:3:7",
+        "title": "S3E7 · Die Semi-Hard",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/3/7/w780.jpg",
+        "released": "2011-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt1195935:4:6",
+        "title": "S4E6 · 'Tis the Cleveland to Be Sorry",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1195935/4/6/w780.jpg",
+        "released": "2012-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

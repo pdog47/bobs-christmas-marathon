@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-bless-the-harts",
+    "type": "series",
+    "name": "Bless the Harts · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt9068332/img",
+    "background": "https://images.metahub.space/background/medium/tt9068332/img",
+    "description": "1 Christmas episodes from Bless the Harts.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt9068332:1:9",
+        "title": "S1E9 · Miracle on Culpepper Slims Boulevard",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt9068332/1/9/w780.jpg",
+        "released": "2019-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

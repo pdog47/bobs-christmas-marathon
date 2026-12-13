@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-tuca-bertie",
+    "type": "series",
+    "name": "Tuca & Bertie · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt8036272/img",
+    "background": "https://images.metahub.space/background/medium/tt8036272/img",
+    "description": "1 Christmas episodes from Tuca & Bertie.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt8036272:1:10",
+        "title": "S1E10 · SweetBeak",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt8036272/1/10/w780.jpg",
+        "released": "2019-05-03T00:00:00.000Z"
+      }
+    ]
+  }
+}

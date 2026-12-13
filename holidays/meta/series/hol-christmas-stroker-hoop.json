@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-stroker-hoop",
+    "type": "series",
+    "name": "Stroker & Hoop · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0420939/img",
+    "background": "https://images.metahub.space/background/medium/tt0420939/img",
+    "description": "1 Christmas episodes from Stroker & Hoop.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0420939:1:10",
+        "title": "S1E10 · I Saw Stroker Killing Santa (a.k.a. A Cold, Dead, White Christmas)",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0420939/1/10/w780.jpg",
+        "released": "2005-12-04T00:00:00.000Z"
+      }
+    ]
+  }
+}

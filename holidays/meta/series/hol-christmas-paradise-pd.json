@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-paradise-pd",
+    "type": "series",
+    "name": "Paradise PD · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt8235236/img",
+    "background": "https://images.metahub.space/background/medium/tt8235236/img",
+    "description": "1 Christmas episodes from Paradise PD.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt8235236:1:10",
+        "title": "S1E10 · Christmas in Paradise",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt8235236/1/10/w780.jpg",
+        "released": "2018-08-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

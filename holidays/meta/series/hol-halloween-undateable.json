@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-undateable",
+    "type": "series",
+    "name": "Undateable · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt2788780/img",
+    "background": "https://images.metahub.space/background/medium/tt2788780/img",
+    "description": "1 Halloween episodes from Undateable.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt2788780:3:5",
+        "title": "S3E5 · Halloween Walks Into a Bar",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2788780/3/5/w780.jpg",
+        "released": "2015-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

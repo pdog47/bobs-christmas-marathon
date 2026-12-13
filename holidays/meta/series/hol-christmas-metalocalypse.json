@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-metalocalypse",
+    "type": "series",
+    "name": "Metalocalypse · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0839188/img",
+    "background": "https://images.metahub.space/background/medium/tt0839188/img",
+    "description": "1 Christmas episodes from Metalocalypse.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0839188:3:4",
+        "title": "S3E4 · Dethmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0839188/3/4/w780.jpg",
+        "released": "2009-12-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

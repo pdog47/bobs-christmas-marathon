@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-great-north",
+    "type": "series",
+    "name": "The Great North · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt9140632/img",
+    "background": "https://images.metahub.space/background/medium/tt9140632/img",
+    "description": "2 Christmas episodes from The Great North.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt9140632:2:10",
+        "title": "S2E10 · Dip the Halls Adventure",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt9140632/2/10/w780.jpg",
+        "released": "2021-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt9140632:3:10",
+        "title": "S3E10 · Xmas With The Skanks Adventure",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt9140632/3/10/w780.jpg",
+        "released": "2022-12-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

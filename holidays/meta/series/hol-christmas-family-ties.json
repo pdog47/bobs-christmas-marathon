@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-family-ties",
+    "type": "series",
+    "name": "Family Ties · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0083413/img",
+    "background": "https://images.metahub.space/background/medium/tt0083413/img",
+    "description": "3 Christmas episodes from Family Ties.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0083413:1:11",
+        "title": "S1E11 · A Christmas Story",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083413/1/11/w780.jpg",
+        "released": "1982-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083413:2:9",
+        "title": "S2E9 · A Keaton Christmas Carol",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083413/2/9/w780.jpg",
+        "released": "1983-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083413:6:17",
+        "title": "S6E17 · Miracle in Columbus",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0083413/6/17/w780.jpg",
+        "released": "1987-12-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-mike-tyson-mysteries",
+    "type": "series",
+    "name": "Mike Tyson Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt3038546/img",
+    "background": "https://images.metahub.space/background/medium/tt3038546/img",
+    "description": "1 Christmas episodes from Mike Tyson Mysteries.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt3038546:4:11",
+        "title": "S4E11 · The Christmas Episode",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt3038546/4/11/w780.jpg",
+        "released": "2019-12-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

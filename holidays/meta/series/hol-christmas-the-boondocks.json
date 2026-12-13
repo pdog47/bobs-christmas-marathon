@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-boondocks",
+    "type": "series",
+    "name": "The Boondocks · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0373732/img",
+    "background": "https://images.metahub.space/background/medium/tt0373732/img",
+    "description": "1 Christmas episodes from The Boondocks.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0373732:1:7",
+        "title": "S1E7 · A Huey Freeman Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0373732/1/7/w780.jpg",
+        "released": "2005-12-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-housebroken",
+    "type": "series",
+    "name": "HouseBroken · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt9610166/img",
+    "background": "https://images.metahub.space/background/medium/tt9610166/img",
+    "description": "2 Christmas episodes from HouseBroken.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt9610166:2:1",
+        "title": "S2E1 · Who's Found Themselves in One of Those Magical Christmas Life Swap Switcheroos?",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt9610166/2/1/w780.jpg",
+        "released": "2022-12-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt9610166:2:2",
+        "title": "S2E2 · Who's Having a Merry Trashmas?",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt9610166/2/2/w780.jpg",
+        "released": "2022-12-05T00:00:00.000Z"
+      }
+    ]
+  }
+}
