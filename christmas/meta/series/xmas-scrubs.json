@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "id": "xmas-scrubs",
+    "type": "series",
+    "name": "Scrubs · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0285403/img",
+    "background": "https://images.metahub.space/background/medium/tt0285403/img",
+    "logo": "https://images.metahub.space/logo/medium/tt0285403/img",
+    "description": "3 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt0285403:1:11",
+        "title": "S1E11 · My Own Personal Jesus",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0285403/1/11/w780.jpg",
+        "released": "2001-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0285403:2:10",
+        "title": "S2E10 · My Monster",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0285403/2/10/w780.jpg",
+        "released": "2002-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0285403:4:12",
+        "title": "S4E12 · My Best Moment",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0285403/4/12/w780.jpg",
+        "released": "2004-12-07T00:00:00.000Z"
+      }
+    ]
+  }
+}

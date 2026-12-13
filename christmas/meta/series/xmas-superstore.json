@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "xmas-superstore",
+    "type": "series",
+    "name": "Superstore · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+    "background": "https://images.metahub.space/background/medium/tt4477976/img",
+    "logo": "https://images.metahub.space/logo/medium/tt4477976/img",
+    "description": "4 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt4477976:2:8",
+        "title": "S2E8 · Seasonal Help",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/2/8/w780.jpg",
+        "released": "2016-11-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt4477976:3:7",
+        "title": "S3E7 · Christmas Eve",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/3/7/w780.jpg",
+        "released": "2017-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt4477976:4:8",
+        "title": "S4E8 · Managers' Conference",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/4/8/w780.jpg",
+        "released": "2018-12-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt4477976:5:10",
+        "title": "S5E10 · Negotiations",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/5/10/w780.jpg",
+        "released": "2019-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

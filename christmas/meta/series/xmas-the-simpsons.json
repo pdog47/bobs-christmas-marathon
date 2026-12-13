@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "id": "xmas-the-simpsons",
+    "type": "series",
+    "name": "The Simpsons · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+    "description": "24 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt0096697:1:1",
+        "title": "S1E1 · Simpsons Roasting on an Open Fire",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/1/1/w780.jpg",
+        "released": "1989-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:7:11",
+        "title": "S7E11 · Marge Be Not Proud",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/7/11/w780.jpg",
+        "released": "1995-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:9:10",
+        "title": "S9E10 · Miracle on Evergreen Terrace",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/9/10/w780.jpg",
+        "released": "1997-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:11:9",
+        "title": "S11E9 · Grift of the Magi",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/11/9/w780.jpg",
+        "released": "1999-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:12:8",
+        "title": "S12E8 · Skinner's Sense of Snow",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/12/8/w780.jpg",
+        "released": "2000-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:13:6",
+        "title": "S13E6 · She of Little Faith",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/13/6/w780.jpg",
+        "released": "2001-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:14:18",
+        "title": "S14E18 · Dude, Where's My Ranch?",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/14/18/w780.jpg",
+        "released": "2003-04-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:15:7",
+        "title": "S15E7 · 'Tis the Fifteenth Season",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/15/7/w780.jpg",
+        "released": "2003-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:17:9",
+        "title": "S17E9 · Simpsons Christmas Stories",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/17/9/w780.jpg",
+        "released": "2005-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:18:9",
+        "title": "S18E9 · Kill Gil, Vol. 1 & 2",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/18/9/w780.jpg",
+        "released": "2006-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:20:4",
+        "title": "S20E4 · Treehouse of Horror XIX",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/20/4/w780.jpg",
+        "released": "2008-11-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:22:8",
+        "title": "S22E8 · The Fight Before Christmas",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/22/8/w780.jpg",
+        "released": "2010-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:23:9",
+        "title": "S23E9 · Holidays of Future Passed",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/23/9/w780.jpg",
+        "released": "2011-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:25:8",
+        "title": "S25E8 · White Christmas Blues",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/25/8/w780.jpg",
+        "released": "2013-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:26:9",
+        "title": "S26E9 · I Won't Be Home for Christmas",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/26/9/w780.jpg",
+        "released": "2014-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:28:10",
+        "title": "S28E10 · The Nightmare After Krustmas",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/28/10/w780.jpg",
+        "released": "2016-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:29:9",
+        "title": "S29E9 · Gone Boy",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/29/9/w780.jpg",
+        "released": "2017-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:30:10",
+        "title": "S30E10 · 'Tis the 30th Season",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/30/10/w780.jpg",
+        "released": "2018-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:31:10",
+        "title": "S31E10 · Bobby: It's Cold Outside",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/31/10/w780.jpg",
+        "released": "2019-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:31:22",
+        "title": "S31E22 · The Way of the Dog",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/31/22/w780.jpg",
+        "released": "2020-05-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:32:10",
+        "title": "S32E10 · A Springfield Summer Christmas for Christmas",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/32/10/w780.jpg",
+        "released": "2020-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:32:16",
+        "title": "S32E16 · Manger Things",
+        "season": 1,
+        "episode": 22,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/32/16/w780.jpg",
+        "released": "2021-03-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:0:70",
+        "title": "Special · The Simpsons Meet The Bocellis In Feliz Navidad",
+        "season": 1,
+        "episode": 23,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/0/70/w780.jpg",
+        "released": "2022-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:0:74",
+        "title": "Special · O C'mon All Ye Faithful",
+        "season": 1,
+        "episode": 24,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/0/74/w780.jpg",
+        "released": "2024-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

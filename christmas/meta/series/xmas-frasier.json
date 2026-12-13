@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "id": "xmas-frasier",
+    "type": "series",
+    "name": "Frasier · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+    "background": "https://images.metahub.space/background/medium/tt0106004/img",
+    "logo": "https://images.metahub.space/logo/medium/tt0106004/img",
+    "description": "8 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt0106004:1:12",
+        "title": "S1E12 · Miracle on Third or Fourth Street",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/1/12/w780.jpg",
+        "released": "1993-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:3:9",
+        "title": "S3E9 · Frasier Grinch",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/3/9/w780.jpg",
+        "released": "1995-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:5:9",
+        "title": "S5E9 · Perspectives on Christmas",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/5/9/w780.jpg",
+        "released": "1997-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:6:10",
+        "title": "S6E10 · Merry Christmas, Mrs. Moskowitz",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/6/10/w780.jpg",
+        "released": "1998-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:7:11",
+        "title": "S7E11 · The Fight Before Christmas (2)",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/7/11/w780.jpg",
+        "released": "1999-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:8:8",
+        "title": "S8E8 · Mary Christmas",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/8/8/w780.jpg",
+        "released": "2000-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:10:10",
+        "title": "S10E10 · We Two Kings",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/10/10/w780.jpg",
+        "released": "2002-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:11:11",
+        "title": "S11E11 · High Holidays",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/11/11/w780.jpg",
+        "released": "2003-12-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

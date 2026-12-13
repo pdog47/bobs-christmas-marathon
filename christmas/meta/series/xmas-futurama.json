@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "xmas-futurama",
+    "type": "series",
+    "name": "Futurama · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+    "background": "https://images.metahub.space/background/medium/tt0149460/img",
+    "logo": "https://images.metahub.space/logo/medium/tt0149460/img",
+    "description": "4 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt0149460:2:8",
+        "title": "S2E8 · Xmas Story",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0149460/2/8/w780.jpg",
+        "released": "1999-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0149460:4:2",
+        "title": "S4E2 · A Tale of Two Santas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0149460/4/2/w780.jpg",
+        "released": "2001-12-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0149460:7:13",
+        "title": "S7E13 · The Futurama Holiday Spectacular",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0149460/7/13/w780.jpg",
+        "released": "2010-11-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0149460:8:6",
+        "title": "S8E6 · I Know What You Did Next Xmas",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0149460/8/6/w780.jpg",
+        "released": "2011-07-21T00:00:00.000Z"
+      }
+    ]
+  }
+}

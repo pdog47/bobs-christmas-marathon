@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "xmas-my-name-is-earl",
+    "type": "series",
+    "name": "My Name Is Earl · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0460091/img",
+    "background": "https://images.metahub.space/background/medium/tt0460091/img",
+    "logo": "https://images.metahub.space/logo/medium/tt0460091/img",
+    "description": "4 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt0460091:1:10",
+        "title": "S1E10 · White Lie Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0460091/1/10/w780.jpg",
+        "released": "2005-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460091:2:9",
+        "title": "S2E9 · Born a Gamblin Man",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0460091/2/9/w780.jpg",
+        "released": "2006-11-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460091:3:13",
+        "title": "S3E13 · Bad Earl",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0460091/3/13/w780.jpg",
+        "released": "2008-01-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460091:4:13",
+        "title": "S4E13 · Orphan Earl",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0460091/4/13/w780.jpg",
+        "released": "2008-12-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

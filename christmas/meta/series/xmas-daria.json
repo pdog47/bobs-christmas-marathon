@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "xmas-daria",
+    "type": "series",
+    "name": "Daria · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118298/img",
+    "background": "https://images.metahub.space/background/medium/tt0118298/img",
+    "logo": "https://images.metahub.space/logo/medium/tt0118298/img",
+    "description": "2 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt0118298:3:4",
+        "title": "S3E4 · Depth Takes a Holiday",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118298/3/4/w780.jpg",
+        "released": "1999-03-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118298:4:2",
+        "title": "S4E2 · Antisocial Climbers",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118298/4/2/w780.jpg",
+        "released": "2000-03-03T00:00:00.000Z"
+      }
+    ]
+  }
+}

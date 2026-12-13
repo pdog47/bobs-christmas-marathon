@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "id": "xmas-bob-s-burgers",
+    "type": "series",
+    "name": "Bob's Burgers · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+    "background": "https://images.metahub.space/background/medium/tt1561755/img",
+    "logo": "https://images.metahub.space/logo/medium/tt1561755/img",
+    "description": "16 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt1561755:3:9",
+        "title": "S3E9 · Bob Rest Ye Merry Gentle-Mannequins",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/3/9/w780.jpg",
+        "released": "2012-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:4:8",
+        "title": "S4E8 · Christmas in the Car",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/4/8/w780.jpg",
+        "released": "2013-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:5:6",
+        "title": "S5E6 · Father of the Bob",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/5/6/w780.jpg",
+        "released": "2014-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:6:5",
+        "title": "S6E5 · Nice-Capades",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/6/5/w780.jpg",
+        "released": "2015-11-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:7:7",
+        "title": "S7E7 · The Last Gingerbread House on the Left",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/7/7/w780.jpg",
+        "released": "2016-11-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:8:6",
+        "title": "S8E6 · The Bleakening (1)",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/8/6/w780.jpg",
+        "released": "2017-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:8:7",
+        "title": "S8E7 · The Bleakening (2)",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/8/7/w780.jpg",
+        "released": "2017-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:9:10",
+        "title": "S9E10 · Better Off Sled",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/9/10/w780.jpg",
+        "released": "2018-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:10:10",
+        "title": "S10E10 · Have Yourself a Maily Linda Christmas",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/10/10/w780.jpg",
+        "released": "2019-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:11:10",
+        "title": "S11E10 · Yachty or Nice",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/11/10/w780.jpg",
+        "released": "2020-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:12:10",
+        "title": "S12E10 · Gene's Christmas Break",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/12/10/w780.jpg",
+        "released": "2021-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:13:10",
+        "title": "S13E10 · The Plight Before Christmas",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/13/10/w780.jpg",
+        "released": "2022-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:14:10",
+        "title": "S14E10 · The Nightmare 2 Days Before Christmas",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/14/10/w780.jpg",
+        "released": "2023-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:15:9",
+        "title": "S15E9 · Dog Christmas Day After Afternoon",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/15/9/w780.jpg",
+        "released": "2024-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:16:9",
+        "title": "S16E9 · It's a Stunterful Life",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/16/9/w780.jpg",
+        "released": "2025-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:0:11",
+        "title": "Special · On the Fort Day of Christmas",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/0/11/w780.jpg",
+        "released": "2026-12-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "metas": [
+    {
+      "id": "xmas-30-rock",
+      "type": "series",
+      "name": "30 Rock · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+      "background": "https://images.metahub.space/background/medium/tt0496424/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0496424/img",
+      "description": "5 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-american-dad",
+      "type": "series",
+      "name": "American Dad! · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
+      "background": "https://images.metahub.space/background/medium/tt0397306/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0397306/img",
+      "description": "14 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-big-mouth",
+      "type": "series",
+      "name": "Big Mouth · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
+      "background": "https://images.metahub.space/background/medium/tt6524350/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6524350/img",
+      "description": "1 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-bob-s-burgers",
+      "type": "series",
+      "name": "Bob's Burgers · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+      "background": "https://images.metahub.space/background/medium/tt1561755/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1561755/img",
+      "description": "16 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-bojack-horseman",
+      "type": "series",
+      "name": "BoJack Horseman · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+      "background": "https://images.metahub.space/background/medium/tt3398228/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3398228/img",
+      "description": "1 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-brooklyn-nine-nine",
+      "type": "series",
+      "name": "Brooklyn Nine-Nine · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+      "background": "https://images.metahub.space/background/medium/tt2467372/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2467372/img",
+      "description": "4 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-cheers",
+      "type": "series",
+      "name": "Cheers · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+      "background": "https://images.metahub.space/background/medium/tt0083399/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0083399/img",
+      "description": "4 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-community",
+      "type": "series",
+      "name": "Community · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
+      "background": "https://images.metahub.space/background/medium/tt1439629/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1439629/img",
+      "description": "4 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-daria",
+      "type": "series",
+      "name": "Daria · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0118298/img",
+      "background": "https://images.metahub.space/background/medium/tt0118298/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0118298/img",
+      "description": "2 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-family-guy",
+      "type": "series",
+      "name": "Family Guy · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+      "background": "https://images.metahub.space/background/medium/tt0182576/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0182576/img",
+      "description": "14 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-frasier",
+      "type": "series",
+      "name": "Frasier · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+      "background": "https://images.metahub.space/background/medium/tt0106004/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0106004/img",
+      "description": "8 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-the-fresh-prince-of-bel-air",
+      "type": "series",
+      "name": "The Fresh Prince of Bel-Air · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+      "background": "https://images.metahub.space/background/medium/tt0098800/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0098800/img",
+      "description": "4 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-friends",
+      "type": "series",
+      "name": "Friends · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
+      "background": "https://images.metahub.space/background/medium/tt0108778/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0108778/img",
+      "description": "11 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-futurama",
+      "type": "series",
+      "name": "Futurama · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+      "background": "https://images.metahub.space/background/medium/tt0149460/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0149460/img",
+      "description": "4 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-harley-quinn",
+      "type": "series",
+      "name": "Harley Quinn · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt7658402/img",
+      "background": "https://images.metahub.space/background/medium/tt7658402/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7658402/img",
+      "description": "1 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-king-of-the-hill",
+      "type": "series",
+      "name": "King of the Hill · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
+      "background": "https://images.metahub.space/background/medium/tt0118375/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0118375/img",
+      "description": "7 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-my-name-is-earl",
+      "type": "series",
+      "name": "My Name Is Earl · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0460091/img",
+      "background": "https://images.metahub.space/background/medium/tt0460091/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0460091/img",
+      "description": "4 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-the-office",
+      "type": "series",
+      "name": "The Office · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
+      "background": "https://images.metahub.space/background/medium/tt0386676/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0386676/img",
+      "description": "7 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-parks-and-recreation",
+      "type": "series",
+      "name": "Parks and Recreation · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
+      "background": "https://images.metahub.space/background/medium/tt1266020/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1266020/img",
+      "description": "3 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-rick-and-morty",
+      "type": "series",
+      "name": "Rick and Morty · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
+      "background": "https://images.metahub.space/background/medium/tt2861424/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2861424/img",
+      "description": "3 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-scrubs",
+      "type": "series",
+      "name": "Scrubs · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0285403/img",
+      "background": "https://images.metahub.space/background/medium/tt0285403/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0285403/img",
+      "description": "3 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-seinfeld",
+      "type": "series",
+      "name": "Seinfeld · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0098904/img",
+      "background": "https://images.metahub.space/background/medium/tt0098904/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0098904/img",
+      "description": "6 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-the-simpsons",
+      "type": "series",
+      "name": "The Simpsons · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "background": "https://images.metahub.space/background/medium/tt0096697/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+      "description": "24 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-solar-opposites",
+      "type": "series",
+      "name": "Solar Opposites · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt8910922/img",
+      "background": "https://images.metahub.space/background/medium/tt8910922/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8910922/img",
+      "description": "1 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-south-park",
+      "type": "series",
+      "name": "South Park · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+      "background": "https://images.metahub.space/background/medium/tt0121955/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
+      "description": "10 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-superstore",
+      "type": "series",
+      "name": "Superstore · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+      "background": "https://images.metahub.space/background/medium/tt4477976/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4477976/img",
+      "description": "4 christmas episodes, in air order."
+    },
+    {
+      "id": "xmas-the-x-files",
+      "type": "series",
+      "name": "The X-Files · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+      "background": "https://images.metahub.space/background/medium/tt0106179/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0106179/img",
+      "description": "3 christmas episodes, in air order."
+    }
+  ]
+}

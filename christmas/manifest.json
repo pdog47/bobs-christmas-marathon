@@ -1,0 +1,52 @@
+{
+  "id": "community.preston.christmas-marathons",
+  "version": "1.0.0",
+  "name": "Christmas Marathons",
+  "description": "christmas episode and movie marathons",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "series",
+    "movie"
+  ],
+  "idPrefixes": [
+    "xmas-"
+  ],
+  "behaviorHints": {
+    "configurable": false
+  },
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "xmas-shows",
+      "name": "Christmas Episodes"
+    },
+    {
+      "type": "series",
+      "id": "xmas-mix",
+      "name": "Holiday Mix"
+    },
+    {
+      "type": "movie",
+      "id": "xmas-classic",
+      "name": "Classic Christmas Movies"
+    },
+    {
+      "type": "movie",
+      "id": "xmas-horror",
+      "name": "Christmas Horror"
+    },
+    {
+      "type": "movie",
+      "id": "xmas-truecrime-movies",
+      "name": "Christmas True Crime"
+    },
+    {
+      "type": "series",
+      "id": "xmas-truecrime-series",
+      "name": "Christmas True Crime"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "xmas-cheers",
+    "type": "series",
+    "name": "Cheers · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+    "background": "https://images.metahub.space/background/medium/tt0083399/img",
+    "logo": "https://images.metahub.space/logo/medium/tt0083399/img",
+    "description": "4 christmas episodes, in air order.",
+    "videos": [
+      {
+        "id": "tt0083399:1:12",
+        "title": "S1E12 · The Spy Who Came in for a Cold One",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/1/12/w780.jpg",
+        "released": "1982-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:5:25",
+        "title": "S5E25 · A House is Not a Home",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/5/25/w780.jpg",
+        "released": "1987-04-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:6:12",
+        "title": "S6E12 · Christmas Cheers",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/6/12/w780.jpg",
+        "released": "1987-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:11:11",
+        "title": "S11E11 · Love Me, Love My Car",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/11/11/w780.jpg",
+        "released": "1992-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}
