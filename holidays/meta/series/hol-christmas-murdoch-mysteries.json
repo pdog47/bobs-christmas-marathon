@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "id": "hol-christmas-murdoch-mysteries",
+    "type": "series",
+    "name": "Murdoch Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1091909/img",
+    "background": "https://images.metahub.space/background/medium/tt1091909/img",
+    "description": "8 Christmas episodes from Murdoch Mysteries.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1091909:0:144",
+        "title": "S0E144 · A Merry Murdoch Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
+        "released": "2015-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:0:145",
+        "title": "S0E145 · Once Upon a Murdoch Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
+        "released": "2016-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:0:146",
+        "title": "S0E146 · Home for the Holidays",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
+        "released": "2017-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:15:11",
+        "title": "S15E11 · The Night Before Christmas",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/15/11/w780.jpg",
+        "released": "2021-11-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:17:9",
+        "title": "S17E9 · The Christmas List",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/17/9/w780.jpg",
+        "released": "2023-11-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:18:7",
+        "title": "S18E7 · Measure of My Dreams",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/18/7/w780.jpg",
+        "released": "2024-11-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:19:9",
+        "title": "S19E9 · Sugar Plum Murdoch",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/19/9/w780.jpg",
+        "released": "2025-12-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:20:8",
+        "title": "S20E8 · On a Cold Winter's Night",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/20/8/w780.jpg",
+        "released": "2026-11-23T00:00:00.000Z"
+      }
+    ]
+  }
+}

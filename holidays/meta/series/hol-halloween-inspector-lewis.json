@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-inspector-lewis",
+    "type": "series",
+    "name": "Inspector Lewis · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0874608/img",
+    "background": "https://images.metahub.space/background/medium/tt0874608/img",
+    "description": "1 Halloween episodes from Inspector Lewis.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0874608:4:4",
+        "title": "S4E4 · Falling Darkness",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0874608/4/4/w780.jpg",
+        "released": "2006-01-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

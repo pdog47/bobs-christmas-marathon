@@ -1,0 +1,26 @@
+{
+  "metas": [
+    {
+      "id": "hol-muertos-mix",
+      "type": "series",
+      "name": "Dia de los Muertos Episodes: All Shows",
+      "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
+      "posterShape": "poster",
+      "description": "1 Dia de los Muertos episodes from 1 shows.",
+      "genres": [
+        "Dia de los Muertos"
+      ]
+    },
+    {
+      "id": "hol-muertos-death-in-paradise",
+      "type": "series",
+      "name": "Death in Paradise · Dia de los Muertos",
+      "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
+      "posterShape": "poster",
+      "description": "1 Dia de los Muertos episodes from Death in Paradise.",
+      "genres": [
+        "Dia de los Muertos"
+      ]
+    }
+  ]
+}

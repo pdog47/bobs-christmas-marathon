@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-the-scooby-doo-show",
+    "type": "series",
+    "name": "The Scooby-Doo Show · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0074053/img",
+    "background": "https://images.metahub.space/background/medium/tt0074053/img",
+    "description": "2 Halloween episodes from The Scooby-Doo Show.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0074053:1:5",
+        "title": "S1E5 · The Headless Horseman of Halloween",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0074053/1/5/w780.jpg",
+        "released": "1976-10-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0074053:3:4",
+        "title": "S3E4 · To Switch a Witch",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0074053/3/4/w780.jpg",
+        "released": "1978-09-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

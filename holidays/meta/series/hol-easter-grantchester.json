@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-easter-grantchester",
+    "type": "series",
+    "name": "Grantchester · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt3747572/img",
+    "background": "https://images.metahub.space/background/medium/tt3747572/img",
+    "description": "1 Easter episodes from Grantchester.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt3747572:11:1",
+        "title": "S11E1 · Episode 1",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt3747572/11/1/w780.jpg",
+        "released": "2027-01-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

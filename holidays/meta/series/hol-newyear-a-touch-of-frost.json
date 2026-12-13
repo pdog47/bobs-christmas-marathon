@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-a-touch-of-frost",
+    "type": "series",
+    "name": "A Touch of Frost · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0108967/img",
+    "background": "https://images.metahub.space/background/medium/tt0108967/img",
+    "description": "1 New Years episodes from A Touch of Frost.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0108967:7:2",
+        "title": "S7E2 · Line of Fire (2)",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
+        "released": "1999-12-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-what-s-new-scooby-doo",
+    "type": "series",
+    "name": "What's New, Scooby-Doo? · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0306274/img",
+    "background": "https://images.metahub.space/background/medium/tt0306274/img",
+    "description": "1 Halloween episodes from What's New, Scooby-Doo?.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0306274:2:14",
+        "title": "S2E14 · A Scooby-Doo Halloween",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0306274/2/14/w780.jpg",
+        "released": "2003-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

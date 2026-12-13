@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-murdoch-mysteries",
+    "type": "series",
+    "name": "Murdoch Mysteries · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1091909/img",
+    "background": "https://images.metahub.space/background/medium/tt1091909/img",
+    "description": "2 Halloween episodes from Murdoch Mysteries.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1091909:15:6",
+        "title": "S15E6 · I Know What You Did Last Autumn",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/15/6/w780.jpg",
+        "released": "2021-10-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:16:8",
+        "title": "S16E8 · I Still Know What You Did Last Autumn",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/16/8/w780.jpg",
+        "released": "2022-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

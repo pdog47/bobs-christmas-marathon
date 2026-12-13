@@ -5,7 +5,7 @@
     "name": "Easter Episodes: All Shows",
     "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
     "background": "https://images.metahub.space/background/medium/tt0096697/img",
-    "description": "18 Easter episodes from 12 shows.",
+    "description": "19 Easter episodes from 13 shows.",
     "genres": [
       "Easter"
     ],
@@ -153,6 +153,14 @@
         "episode": 18,
         "thumbnail": "https://episodes.metahub.space/tt2861424/8/4/w780.jpg",
         "released": "2025-06-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt3747572:11:1",
+        "title": "Grantchester · S11E1 · Episode 1",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://episodes.metahub.space/tt3747572/11/1/w780.jpg",
+        "released": "2027-01-06T00:00:00.000Z"
       }
     ]
   }

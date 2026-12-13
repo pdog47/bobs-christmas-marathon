@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-perry-mason",
+    "type": "series",
+    "name": "Perry Mason · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0050051/img",
+    "background": "https://images.metahub.space/background/medium/tt0050051/img",
+    "description": "1 Halloween episodes from Perry Mason.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0050051:6:5",
+        "title": "S6E5 · The Case of the Dodging Domino",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0050051/6/5/w780.jpg",
+        "released": "1962-10-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

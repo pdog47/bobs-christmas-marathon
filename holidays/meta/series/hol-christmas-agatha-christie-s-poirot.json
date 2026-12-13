@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-agatha-christie-s-poirot",
+    "type": "series",
+    "name": "Agatha Christie's Poirot · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
+    "background": "https://images.metahub.space/background/medium/tt0094525/img",
+    "description": "2 Christmas episodes from Agatha Christie's Poirot.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0094525:3:8",
+        "title": "S3E8 · The Theft of the Royal Ruby",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0094525/3/8/w780.jpg",
+        "released": "1991-02-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0094525:6:1",
+        "title": "S6E1 · Hercule Poirot's Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0094525/6/1/w780.jpg",
+        "released": "1995-01-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

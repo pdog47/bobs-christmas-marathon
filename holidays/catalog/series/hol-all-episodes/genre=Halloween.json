@@ -6,7 +6,7 @@
       "name": "Halloween Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "265 Halloween episodes from 93 shows.",
+      "description": "284 Halloween episodes from 107 shows.",
       "genres": [
         "Halloween"
       ]
@@ -194,6 +194,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
       "posterShape": "poster",
       "description": "4 Halloween episodes from ER.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-midsomer-murders",
+      "type": "series",
+      "name": "Midsomer Murders · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0118401/img",
+      "posterShape": "poster",
+      "description": "4 Halloween episodes from Midsomer Murders.",
       "genres": [
         "Halloween"
       ]
@@ -430,6 +441,17 @@
       ]
     },
     {
+      "id": "hol-halloween-murdoch-mysteries",
+      "type": "series",
+      "name": "Murdoch Mysteries · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1091909/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Murdoch Mysteries.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-squidbillies",
       "type": "series",
       "name": "Squidbillies · Halloween",
@@ -496,6 +518,17 @@
       ]
     },
     {
+      "id": "hol-halloween-the-scooby-doo-show",
+      "type": "series",
+      "name": "The Scooby-Doo Show · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0074053/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from The Scooby-Doo Show.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-touched-by-an-angel",
       "type": "series",
       "name": "Touched by an Angel · Halloween",
@@ -551,6 +584,28 @@
       ]
     },
     {
+      "id": "hol-halloween-a-touch-of-frost",
+      "type": "series",
+      "name": "A Touch of Frost · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0108967/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from A Touch of Frost.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-agatha-christie-s-poirot",
+      "type": "series",
+      "name": "Agatha Christie's Poirot · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Agatha Christie's Poirot.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-alf",
       "type": "series",
       "name": "ALF · Halloween",
@@ -590,6 +645,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0297494/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from Aqua Teen Hunger Force.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-be-cool-scooby-doo",
+      "type": "series",
+      "name": "Be Cool, Scooby-Doo! · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt4215734/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Be Cool, Scooby-Doo!.",
       "genres": [
         "Halloween"
       ]
@@ -749,6 +815,28 @@
       ]
     },
     {
+      "id": "hol-halloween-inspector-lewis",
+      "type": "series",
+      "name": "Inspector Lewis · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0874608/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Inspector Lewis.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-jonathan-creek",
+      "type": "series",
+      "name": "Jonathan Creek · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0118363/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Jonathan Creek.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-just-shoot-me",
       "type": "series",
       "name": "Just Shoot Me! · Halloween",
@@ -826,6 +914,17 @@
       ]
     },
     {
+      "id": "hol-halloween-mcmillan-wife",
+      "type": "series",
+      "name": "McMillan & Wife · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0066685/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from McMillan & Wife.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-medium",
       "type": "series",
       "name": "Medium · Halloween",
@@ -865,6 +964,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0460091/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from My Name Is Earl.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-nancy-drew",
+      "type": "series",
+      "name": "Nancy Drew · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt10313176/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Nancy Drew.",
       "genres": [
         "Halloween"
       ]
@@ -914,6 +1024,17 @@
       ]
     },
     {
+      "id": "hol-halloween-perry-mason",
+      "type": "series",
+      "name": "Perry Mason · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0050051/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Perry Mason.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-psych",
       "type": "series",
       "name": "Psych · Halloween",
@@ -931,6 +1052,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0437745/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from Robot Chicken.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-starsky-hutch",
+      "type": "series",
+      "name": "Starsky & Hutch · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0072567/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Starsky & Hutch.",
       "genres": [
         "Halloween"
       ]
@@ -1008,6 +1140,28 @@
       "poster": "https://images.metahub.space/poster/medium/tt14153790/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from Velma.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-veronica-mars",
+      "type": "series",
+      "name": "Veronica Mars · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Veronica Mars.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-what-s-new-scooby-doo",
+      "type": "series",
+      "name": "What's New, Scooby-Doo? · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0306274/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from What's New, Scooby-Doo?.",
       "genres": [
         "Halloween"
       ]

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-forever",
+    "type": "series",
+    "name": "Forever · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt3487382/img",
+    "background": "https://images.metahub.space/background/medium/tt3487382/img",
+    "description": "1 Christmas episodes from Forever.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt3487382:1:11",
+        "title": "S1E11 · Skinny Dipper",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt3487382/1/11/w780.jpg",
+        "released": "2014-12-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

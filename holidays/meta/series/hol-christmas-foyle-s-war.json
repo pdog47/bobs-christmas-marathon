@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-foyle-s-war",
+    "type": "series",
+    "name": "Foyle's War · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0310455/img",
+    "background": "https://images.metahub.space/background/medium/tt0310455/img",
+    "description": "1 Christmas episodes from Foyle's War.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0310455:4:3",
+        "title": "S4E3 · Bleak Midwinter",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg",
+        "released": "2007-02-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

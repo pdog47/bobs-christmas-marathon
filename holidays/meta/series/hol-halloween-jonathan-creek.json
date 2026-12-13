@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-jonathan-creek",
+    "type": "series",
+    "name": "Jonathan Creek · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0118363/img",
+    "background": "https://images.metahub.space/background/medium/tt0118363/img",
+    "description": "1 Halloween episodes from Jonathan Creek.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0118363:2:1",
+        "title": "S2E1 · Danse Macabre",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/2/1/w780.jpg",
+        "released": "1998-01-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

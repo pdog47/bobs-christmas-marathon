@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-nancy-drew",
+    "type": "series",
+    "name": "Nancy Drew · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt10313176/img",
+    "background": "https://images.metahub.space/background/medium/tt10313176/img",
+    "description": "1 Halloween episodes from Nancy Drew.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt10313176:1:4",
+        "title": "S1E4 · The Haunted Ring",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt10313176/1/4/w780.jpg",
+        "released": "2019-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-agatha-christie-s-poirot",
+    "type": "series",
+    "name": "Agatha Christie's Poirot · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
+    "background": "https://images.metahub.space/background/medium/tt0094525/img",
+    "description": "1 Halloween episodes from Agatha Christie's Poirot.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0094525:12:2",
+        "title": "S12E2 · Hallowe'en Party",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0094525/12/2/w780.jpg",
+        "released": "2010-10-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

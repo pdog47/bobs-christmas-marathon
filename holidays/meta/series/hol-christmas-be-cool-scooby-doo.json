@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-be-cool-scooby-doo",
+    "type": "series",
+    "name": "Be Cool, Scooby-Doo! · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt4215734/img",
+    "background": "https://images.metahub.space/background/medium/tt4215734/img",
+    "description": "2 Christmas episodes from Be Cool, Scooby-Doo!.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt4215734:1:14",
+        "title": "S1E14 · Scary Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4215734/1/14/w780.jpg",
+        "released": "2015-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt4215734:2:2",
+        "title": "S2E2 · Scroogie-Doo",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt4215734/2/2/w780.jpg",
+        "released": "2017-11-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

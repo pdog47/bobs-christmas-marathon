@@ -1,0 +1,37 @@
+{
+  "metas": [
+    {
+      "id": "hol-bonfirenight-mix",
+      "type": "series",
+      "name": "Bonfire Night Episodes: All Shows",
+      "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
+      "posterShape": "poster",
+      "description": "2 Bonfire Night episodes from 2 shows.",
+      "genres": [
+        "Bonfire Night"
+      ]
+    },
+    {
+      "id": "hol-bonfirenight-agatha-christie-s-poirot",
+      "type": "series",
+      "name": "Agatha Christie's Poirot · Bonfire Night",
+      "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
+      "posterShape": "poster",
+      "description": "1 Bonfire Night episodes from Agatha Christie's Poirot.",
+      "genres": [
+        "Bonfire Night"
+      ]
+    },
+    {
+      "id": "hol-bonfirenight-sherlock",
+      "type": "series",
+      "name": "Sherlock · Bonfire Night",
+      "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
+      "posterShape": "poster",
+      "description": "1 Bonfire Night episodes from Sherlock.",
+      "genres": [
+        "Bonfire Night"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-lie-to-me",
+    "type": "series",
+    "name": "Lie to Me · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt1235099/img",
+    "background": "https://images.metahub.space/background/medium/tt1235099/img",
+    "description": "1 St Patricks Day episodes from Lie to Me.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt1235099:2:12",
+        "title": "S2E12 · Sweet Sixteen",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1235099/2/12/w780.jpg",
+        "released": "2010-06-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

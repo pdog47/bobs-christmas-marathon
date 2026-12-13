@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-moonlighting",
+    "type": "series",
+    "name": "Moonlighting · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0088571/img",
+    "background": "https://images.metahub.space/background/medium/tt0088571/img",
+    "description": "2 Christmas episodes from Moonlighting.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0088571:2:10",
+        "title": "S2E10 · Twas the Episode Before Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0088571/2/10/w780.jpg",
+        "released": "1985-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088571:3:8",
+        "title": "S3E8 · It's a Wonderful Job",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0088571/3/8/w780.jpg",
+        "released": "1986-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

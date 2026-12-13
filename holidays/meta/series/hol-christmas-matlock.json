@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-matlock",
+    "type": "series",
+    "name": "Matlock · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0090481/img",
+    "background": "https://images.metahub.space/background/medium/tt0090481/img",
+    "description": "3 Christmas episodes from Matlock.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0090481:1:13",
+        "title": "S1E13 · Santa Claus",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0090481/1/13/w780.jpg",
+        "released": "1986-12-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0090481:2:11",
+        "title": "S2E11 · The Gift",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/504/1261917.jpg",
+        "released": "1987-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0090481:4:13",
+        "title": "S4E13 · The Scrooge",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316515.jpg",
+        "released": "1989-12-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

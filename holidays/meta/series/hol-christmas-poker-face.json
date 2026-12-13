@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-poker-face",
+    "type": "series",
+    "name": "Poker Face · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt14269590/img",
+    "background": "https://images.metahub.space/background/medium/tt14269590/img",
+    "description": "1 Christmas episodes from Poker Face.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt14269590:2:7",
+        "title": "S2E7 · One Last Job",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt14269590/2/7/w780.jpg",
+        "released": "2025-06-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

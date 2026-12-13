@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-bonfirenight-agatha-christie-s-poirot",
+    "type": "series",
+    "name": "Agatha Christie's Poirot · Bonfire Night",
+    "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
+    "background": "https://images.metahub.space/background/medium/tt0094525/img",
+    "description": "1 Bonfire Night episodes from Agatha Christie's Poirot.",
+    "genres": [
+      "Bonfire Night"
+    ],
+    "videos": [
+      {
+        "id": "tt0094525:1:2",
+        "title": "S1E2 · Murder in the Mews",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0094525/1/2/w780.jpg",
+        "released": "1989-01-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

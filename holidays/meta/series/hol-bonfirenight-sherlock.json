@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-bonfirenight-sherlock",
+    "type": "series",
+    "name": "Sherlock · Bonfire Night",
+    "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
+    "background": "https://images.metahub.space/background/medium/tt1475582/img",
+    "description": "1 Bonfire Night episodes from Sherlock.",
+    "genres": [
+      "Bonfire Night"
+    ],
+    "videos": [
+      {
+        "id": "tt1475582:3:1",
+        "title": "S3E1 · The Empty Hearse",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1475582/3/1/w780.jpg",
+        "released": "2014-01-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

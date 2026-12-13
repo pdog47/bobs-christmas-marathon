@@ -138,7 +138,45 @@
   "The Outer Limits": "tt0112111",
   "Warehouse 13": "tt1132290",
   "Law & Order: Organized Crime": "tt12677870",
-  "Columbo": "tt1466074"
+  "Columbo": "tt1466074",
+  "Agatha Christie's Poirot": "tt0094525",
+  "McMillan & Wife": "tt0066685",
+  "Perry Mason": "tt0050051",
+  "Starsky & Hutch": "tt0072567",
+  "Nancy Drew": "tt10313176",
+  "Veronica Mars": "tt0412253",
+  "The Scooby-Doo Show": "tt0074053",
+  "What's New, Scooby-Doo?": "tt0306274",
+  "Be Cool, Scooby-Doo!": "tt4215734",
+  "Midsomer Murders": "tt0118401",
+  "Spenser: For Hire": "tt0088612",
+  "Lie to Me": "tt1235099",
+  "Moonlighting": "tt0088571",
+  "Poker Face": "tt14269590",
+  "Cagney & Lacey": "tt0083395",
+  "Diagnosis Murder": "tt0105986",
+  "The Equalizer": "tt0088513",
+  "Father Dowling Mysteries": "tt0096582",
+  "Forever": "tt3487382",
+  "Hart to Hart": "tt0078622",
+  "Jake and the Fatman": "tt0092381",
+  "Kojak": "tt0069599",
+  "A Nero Wolfe Mystery": "tt0283205",
+  "Remington Steele": "tt0083470",
+  "Simon & Simon": "tt0081930",
+  "Sherlock": "tt1475582",
+  "Death in Paradise": "tt1888075",
+  "Father Brown": "tt2215842",
+  "Grantchester": "tt3747572",
+  "Murdoch Mysteries": "tt1091909",
+  "Jonathan Creek": "tt0118363",
+  "A Touch of Frost": "tt0108967",
+  "Miss Fisher's Murder Mysteries": "tt1988386",
+  "Foyle's War": "tt0310455",
+  "Doc Martin": "tt0408381",
+  "Matlock": "tt0090481",
+  "Inspector Lewis": "tt0874608",
+  "Endeavour": "tt2701582"
  },
  "episodes": {
   "halloween": {
@@ -2711,6 +2749,204 @@
      "released": "1991-12-15",
      "how": "manual-researched"
     }
+   ],
+   "Agatha Christie's Poirot": [
+    {
+     "id": "tt0094525:12:2",
+     "s": 12,
+     "e": 2,
+     "title": "Hallowe'en Party",
+     "wiki": "Hallowe'en Party",
+     "how": "title",
+     "released": "2010-10-27"
+    }
+   ],
+   "McMillan & Wife": [
+    {
+     "id": "tt0066685:3:2",
+     "s": 3,
+     "e": 2,
+     "title": "The Devil, You Say",
+     "wiki": "The Devil You Say",
+     "how": "title",
+     "released": "1973-10-21"
+    }
+   ],
+   "Perry Mason": [
+    {
+     "id": "tt0050051:6:5",
+     "s": 6,
+     "e": 5,
+     "title": "The Case of the Dodging Domino",
+     "wiki": "The Case of the Dodging Domino",
+     "how": "title",
+     "released": "1962-10-25"
+    }
+   ],
+   "Starsky & Hutch": [
+    {
+     "id": "tt0072567:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "The Vampire",
+     "wiki": "The Vampire",
+     "how": "title",
+     "released": "1976-10-30"
+    }
+   ],
+   "Nancy Drew": [
+    {
+     "id": "tt10313176:1:4",
+     "s": 1,
+     "e": 4,
+     "title": "The Haunted Ring",
+     "wiki": "The Haunted Ring",
+     "how": "title",
+     "released": "2019-10-31"
+    }
+   ],
+   "Veronica Mars": [
+    {
+     "id": "tt0412253:3:5",
+     "s": 3,
+     "e": 5,
+     "title": "President Evil",
+     "wiki": "President Evil",
+     "how": "title",
+     "released": "2006-11-01"
+    }
+   ],
+   "The Scooby-Doo Show": [
+    {
+     "id": "tt0074053:1:5",
+     "s": 1,
+     "e": 5,
+     "title": "The Headless Horseman of Halloween",
+     "wiki": "The Headless Horseman of Halloween",
+     "how": "title",
+     "released": "1976-10-09"
+    },
+    {
+     "id": "tt0074053:3:4",
+     "s": 3,
+     "e": 4,
+     "title": "To Switch a Witch",
+     "wiki": "To Switch a Witch",
+     "how": "title",
+     "released": "1978-09-30"
+    }
+   ],
+   "What's New, Scooby-Doo?": [
+    {
+     "id": "tt0306274:2:14",
+     "s": 2,
+     "e": 14,
+     "title": "A Scooby-Doo Halloween",
+     "wiki": "A Scooby-Doo Halloween",
+     "how": "title",
+     "released": "2003-10-31"
+    }
+   ],
+   "Be Cool, Scooby-Doo!": [
+    {
+     "id": "tt4215734:2:1",
+     "s": 2,
+     "e": 1,
+     "title": "Halloween",
+     "wiki": "Halloween",
+     "how": "title",
+     "released": "2017-09-28"
+    }
+   ],
+   "Midsomer Murders": [
+    {
+     "id": "tt0118401:7:6",
+     "s": 7,
+     "e": 6,
+     "title": "The Straw Woman",
+     "wiki": "The Straw Woman",
+     "how": "title",
+     "released": "2004-02-29"
+    },
+    {
+     "id": "tt0118401:9:1",
+     "s": 9,
+     "e": 1,
+     "title": "The House in the Woods",
+     "wiki": "The House in the Woods",
+     "how": "title",
+     "released": "2005-09-10"
+    },
+    {
+     "id": "tt0118401:15:4",
+     "s": 15,
+     "e": 4,
+     "title": "Death and the Divas",
+     "wiki": "Death and the Divas",
+     "how": "title",
+     "released": "2013-01-02"
+    },
+    {
+     "id": "tt0118401:22:1",
+     "s": 22,
+     "e": 1,
+     "title": "The Wolf Hunter of Little Worthy",
+     "released": "2021-04-04",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Midsomer_Murders_episodes"
+    }
+   ],
+   "Murdoch Mysteries": [
+    {
+     "id": "tt1091909:15:6",
+     "s": 15,
+     "e": 6,
+     "title": "I Know What You Did Last Autumn",
+     "released": "2021-10-25",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    },
+    {
+     "id": "tt1091909:16:8",
+     "s": 16,
+     "e": 8,
+     "title": "I Still Know What You Did Last Autumn",
+     "released": "2022-10-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    }
+   ],
+   "Jonathan Creek": [
+    {
+     "id": "tt0118363:2:1",
+     "s": 2,
+     "e": 1,
+     "title": "Danse Macabre",
+     "released": "1998-01-24",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Jonathan_Creek_episodes"
+    }
+   ],
+   "A Touch of Frost": [
+    {
+     "id": "tt0108967:5:1",
+     "s": 5,
+     "e": 1,
+     "title": "Penny for the Guy",
+     "released": "1997-02-08",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_A_Touch_of_Frost_episodes"
+    }
+   ],
+   "Inspector Lewis": [
+    {
+     "id": "tt0874608:4:4",
+     "s": 4,
+     "e": 4,
+     "title": "Falling Darkness",
+     "released": "2006-01-29",
+     "how": "researched"
+    }
    ]
   },
   "thanksgiving": {
@@ -3934,6 +4170,17 @@
      "how": "title",
      "released": "1986-02-23"
     }
+   ],
+   "Spenser: For Hire": [
+    {
+     "id": "tt0088612:3:7",
+     "s": 3,
+     "e": 7,
+     "title": "Thanksgiving",
+     "wiki": "Thanksgiving",
+     "how": "title",
+     "released": "1987-11-29"
+    }
    ]
   },
   "valentines": {
@@ -4761,6 +5008,28 @@
      "how": "title",
      "released": "1998-02-10"
     }
+   ],
+   "What's New, Scooby-Doo?": [
+    {
+     "id": "tt0306274:3:14",
+     "s": 3,
+     "e": 14,
+     "title": "A Scooby-Doo Valentine",
+     "wiki": "A Scooby-Doo Valentine",
+     "how": "title",
+     "released": "2005-02-11"
+    }
+   ],
+   "Veronica Mars": [
+    {
+     "id": "tt0412253:3:14",
+     "s": 3,
+     "e": 14,
+     "title": "Mars, Bars",
+     "released": "2007-02-21",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Veronica_Mars_season_3"
+    }
    ]
   },
   "stpatricks": {
@@ -4932,6 +5201,17 @@
      "wiki": "Silencer",
      "how": "title",
      "released": "2007-04-04"
+    }
+   ],
+   "Lie to Me": [
+    {
+     "id": "tt1235099:2:12",
+     "s": 2,
+     "e": 12,
+     "title": "Sweet Sixteen",
+     "wiki": "Sweet Sixteen",
+     "how": "title",
+     "released": "2010-06-15"
     }
    ]
   },
@@ -5120,6 +5400,17 @@
      "wiki": "Private Charles Lamb",
      "how": "title",
      "released": "1974-12-31"
+    }
+   ],
+   "Grantchester": [
+    {
+     "id": "tt3747572:11:1",
+     "s": 11,
+     "e": 1,
+     "title": "Episode 1",
+     "released": "2027-01-06",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Grantchester_(TV_series)"
     }
    ]
   },
@@ -8678,6 +8969,672 @@
      "title": "And a Trauma in a Pear Tree",
      "released": "2022-12-09",
      "how": "manual"
+    }
+   ],
+   "Moonlighting": [
+    {
+     "id": "tt0088571:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "Twas the Episode Before Christmas",
+     "wiki": "Twas the Episode Before Christmas",
+     "how": "title",
+     "released": "1985-12-17"
+    },
+    {
+     "id": "tt0088571:3:8",
+     "s": 3,
+     "e": 8,
+     "title": "It's a Wonderful Job",
+     "wiki": "It's a Wonderful Job",
+     "how": "title",
+     "released": "1986-12-16"
+    }
+   ],
+   "Poker Face": [
+    {
+     "id": "tt14269590:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "One Last Job",
+     "wiki": "One Last Job",
+     "how": "title",
+     "released": "2025-06-05"
+    }
+   ],
+   "Cagney & Lacey": [
+    {
+     "id": "tt0083395:2:9",
+     "s": 2,
+     "e": 9,
+     "title": "I'll Be Home for Christmas",
+     "wiki": "I'll Be Home for Christmas",
+     "how": "title",
+     "released": "1982-12-20"
+    },
+    {
+     "id": "tt0083395:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "Play It Again, Santa",
+     "wiki": "Play It Again, Santa",
+     "how": "title",
+     "released": "1985-12-23"
+    }
+   ],
+   "Diagnosis Murder": [
+    {
+     "id": "tt0105986:4:12",
+     "s": 4,
+     "e": 12,
+     "title": "Murder in the Family",
+     "wiki": "Murder in the Family",
+     "how": "title",
+     "released": "1996-12-12"
+    },
+    {
+     "id": "tt0105986:7:11",
+     "s": 7,
+     "e": 11,
+     "title": "Santa Claude",
+     "released": "1999-12-16",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_United_States_Christmas_television_episodes"
+    }
+   ],
+   "The Equalizer": [
+    {
+     "id": "tt0088513:3:11",
+     "s": 3,
+     "e": 11,
+     "title": "Christmas Presence",
+     "wiki": "Christmas Presence",
+     "how": "title",
+     "released": "1987-12-16"
+    }
+   ],
+   "Father Dowling Mysteries": [
+    {
+     "id": "tt0096582:3:10",
+     "s": 3,
+     "e": 10,
+     "title": "The Christmas Mystery",
+     "wiki": "The Christmas Mystery",
+     "how": "title",
+     "released": "1990-12-13"
+    }
+   ],
+   "Forever": [
+    {
+     "id": "tt3487382:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "Skinny Dipper",
+     "wiki": "Skinny Dipper",
+     "how": "title",
+     "released": "2014-12-10"
+    }
+   ],
+   "Hart to Hart": [
+    {
+     "id": "tt0078622:2:5",
+     "s": 2,
+     "e": 5,
+     "title": "'Tis the Season To Be Murdered",
+     "wiki": "'Tis the Season to Be Murdered",
+     "how": "title",
+     "released": "1980-12-16"
+    },
+    {
+     "id": "tt0078622:3:9",
+     "s": 3,
+     "e": 9,
+     "title": "Hartbreak Kid",
+     "wiki": "Hartbreak Kid",
+     "how": "title",
+     "released": "1981-12-15"
+    },
+    {
+     "id": "tt0078622:4:10",
+     "s": 4,
+     "e": 10,
+     "title": "A Christmas Hart",
+     "wiki": "A Christmas Hart",
+     "how": "title",
+     "released": "1982-12-21"
+    },
+    {
+     "id": "tt0078622:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "Trust Your Hart",
+     "wiki": "Trust Your Hart",
+     "how": "title",
+     "released": "1983-12-20"
+    }
+   ],
+   "Jake and the Fatman": [
+    {
+     "id": "tt0092381:1:12",
+     "s": 1,
+     "e": 12,
+     "title": "Have Yourself a Merry Little Christmas",
+     "wiki": "Have Yourself a Merry Little Christmas",
+     "how": "title",
+     "released": "1987-12-08"
+    },
+    {
+     "id": "tt0092381:3:11",
+     "s": 3,
+     "e": 11,
+     "title": "What Child is This?",
+     "wiki": "What Child Is This?",
+     "how": "title",
+     "released": "1989-12-13"
+    }
+   ],
+   "Kojak": [
+    {
+     "id": "tt0069599:3:15",
+     "s": 3,
+     "e": 15,
+     "title": "How Cruel the Frost, How Bright the Stars",
+     "wiki": "How Cruel the Frost, How Bright the Stars",
+     "how": "title",
+     "released": "1975-12-21"
+    }
+   ],
+   "Lie to Me": [
+    {
+     "id": "tt1235099:2:8",
+     "s": 2,
+     "e": 8,
+     "title": "Secret Santa",
+     "wiki": "Secret Santa",
+     "how": "title",
+     "released": "2009-11-24"
+    }
+   ],
+   "A Nero Wolfe Mystery": [
+    {
+     "id": "tt0283205:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Christmas Party",
+     "wiki": "Christmas Party",
+     "how": "title",
+     "released": "2001-07-01"
+    }
+   ],
+   "Remington Steele": [
+    {
+     "id": "tt0083470:4:9",
+     "s": 4,
+     "e": 9,
+     "title": "Dancer, Prancer, Donner and Steele",
+     "wiki": "Dancer, Prancer, Donner and Steele",
+     "how": "title",
+     "released": "1985-12-17"
+    },
+    {
+     "id": "tt0083470:4:14",
+     "s": 4,
+     "e": 14,
+     "title": "Santa Claus is Coming to Steele",
+     "released": "1986-02-18",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Remington_Steele_episodes"
+    }
+   ],
+   "Simon & Simon": [
+    {
+     "id": "tt0081930:4:13",
+     "s": 4,
+     "e": 13,
+     "title": "Yes, Virginia, There Is a Liberace",
+     "wiki": "Yes, Virginia, There Is a Liberace",
+     "how": "title",
+     "released": "1984-12-20"
+    }
+   ],
+   "Spenser: For Hire": [
+    {
+     "id": "tt0088612:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "The Hopes and Fears",
+     "wiki": "The Hopes and Fears",
+     "how": "title",
+     "released": "1986-12-20"
+    }
+   ],
+   "Starsky & Hutch": [
+    {
+     "id": "tt0072567:2:13",
+     "s": 2,
+     "e": 13,
+     "title": "Little Girl Lost",
+     "wiki": "Little Girl Lost",
+     "how": "title",
+     "released": "1976-12-25"
+    }
+   ],
+   "Veronica Mars": [
+    {
+     "id": "tt0412253:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "An Echolls Family Christmas",
+     "wiki": "An Echolls Family Christmas",
+     "how": "title",
+     "released": "2004-12-15"
+    },
+    {
+     "id": "tt0412253:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "One Angry Veronica",
+     "wiki": "One Angry Veronica",
+     "how": "title",
+     "released": "2005-12-08"
+    }
+   ],
+   "Be Cool, Scooby-Doo!": [
+    {
+     "id": "tt4215734:1:14",
+     "s": 1,
+     "e": 14,
+     "title": "Scary Christmas",
+     "wiki": "Scary Christmas",
+     "how": "title",
+     "released": "2015-12-10"
+    },
+    {
+     "id": "tt4215734:2:2",
+     "s": 2,
+     "e": 2,
+     "title": "Scroogie-Doo",
+     "wiki": "Scroogey Doo",
+     "how": "fuzzy",
+     "released": "2017-11-30"
+    }
+   ],
+   "Agatha Christie's Poirot": [
+    {
+     "id": "tt0094525:3:8",
+     "s": 3,
+     "e": 8,
+     "title": "The Theft of the Royal Ruby",
+     "released": "1991-02-24",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Agatha_Christie%27s_Poirot_episodes"
+    },
+    {
+     "id": "tt0094525:6:1",
+     "s": 6,
+     "e": 1,
+     "title": "Hercule Poirot's Christmas",
+     "released": "1995-01-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Christmas_television_episodes_and_specials_in_the_United_Kingdom"
+    }
+   ],
+   "Midsomer Murders": [
+    {
+     "id": "tt0118401:7:7",
+     "s": 7,
+     "e": 7,
+     "title": "Ghosts of Christmas Past",
+     "released": "2004-12-25",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Midsomer_Murders_episodes"
+    },
+    {
+     "id": "tt0118401:16:1",
+     "s": 16,
+     "e": 1,
+     "title": "The Christmas Haunting",
+     "released": "2013-12-24",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Midsomer_Murders_episodes"
+    }
+   ],
+   "Death in Paradise": [
+    {
+     "id": "tt1888075:0:3",
+     "s": 0,
+     "e": 3,
+     "title": "Christmas in Paradise",
+     "released": "2021-12-26",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Death_in_Paradise_episodes"
+    },
+    {
+     "id": "tt1888075:0:4",
+     "s": 0,
+     "e": 4,
+     "title": "The Death Ghost",
+     "released": "2022-12-26",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Death_in_Paradise_episodes"
+    },
+    {
+     "id": "tt1888075:0:5",
+     "s": 0,
+     "e": 5,
+     "title": "It's Behind You",
+     "released": "2023-12-26",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Death_in_Paradise_episodes"
+    }
+   ],
+   "Father Brown": [
+    {
+     "id": "tt2215842:5:1",
+     "s": 5,
+     "e": 1,
+     "title": "The Star of Jacob",
+     "released": "2016-12-23",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Father_Brown_episodes"
+    },
+    {
+     "id": "tt2215842:6:1",
+     "s": 6,
+     "e": 1,
+     "title": "The Tree of Truth",
+     "released": "2017-12-18",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Father_Brown_episodes"
+    }
+   ],
+   "Grantchester": [
+    {
+     "id": "tt3747572:0:1",
+     "s": 0,
+     "e": 1,
+     "title": "Christmas Special",
+     "released": "2016-12-25",
+     "how": "researched",
+     "src": "https://www.thetvdb.com/series/grantchester/seasons/official/0"
+    }
+   ],
+   "Sherlock": [
+    {
+     "id": "tt1475582:3:3",
+     "s": 3,
+     "e": 3,
+     "title": "His Last Vow",
+     "released": "2014-01-12",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Sherlock_episodes"
+    }
+   ],
+   "Murdoch Mysteries": [
+    {
+     "id": "tt1091909:0:144",
+     "s": 0,
+     "e": 144,
+     "title": "A Merry Murdoch Christmas",
+     "released": "2015-12-21",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    },
+    {
+     "id": "tt1091909:0:145",
+     "s": 0,
+     "e": 145,
+     "title": "Once Upon a Murdoch Christmas",
+     "released": "2016-12-12",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    },
+    {
+     "id": "tt1091909:0:146",
+     "s": 0,
+     "e": 146,
+     "title": "Home for the Holidays",
+     "released": "2017-12-18",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    },
+    {
+     "id": "tt1091909:15:11",
+     "s": 15,
+     "e": 11,
+     "title": "The Night Before Christmas",
+     "released": "2021-11-29",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    },
+    {
+     "id": "tt1091909:17:9",
+     "s": 17,
+     "e": 9,
+     "title": "The Christmas List",
+     "released": "2023-11-27",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    },
+    {
+     "id": "tt1091909:18:7",
+     "s": 18,
+     "e": 7,
+     "title": "Measure of My Dreams",
+     "released": "2024-11-25",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    },
+    {
+     "id": "tt1091909:19:9",
+     "s": 19,
+     "e": 9,
+     "title": "Sugar Plum Murdoch",
+     "released": "2025-12-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    },
+    {
+     "id": "tt1091909:20:8",
+     "s": 20,
+     "e": 8,
+     "title": "On a Cold Winter's Night",
+     "released": "2026-11-23",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murdoch_Mysteries_episodes"
+    }
+   ],
+   "Jonathan Creek": [
+    {
+     "id": "tt0118363:0:1",
+     "s": 0,
+     "e": 1,
+     "title": "Black Canary",
+     "released": "1998-12-24",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Jonathan_Creek_episodes"
+    },
+    {
+     "id": "tt0118363:0:2",
+     "s": 0,
+     "e": 2,
+     "title": "Satan's Chimney",
+     "released": "2001-12-26",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Jonathan_Creek_episodes"
+    },
+    {
+     "id": "tt0118363:0:3",
+     "s": 0,
+     "e": 3,
+     "title": "The Grinning Man",
+     "released": "2009-01-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Jonathan_Creek_episodes"
+    },
+    {
+     "id": "tt0118363:0:6",
+     "s": 0,
+     "e": 6,
+     "title": "Daemons' Roost",
+     "released": "2016-12-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Jonathan_Creek_episodes"
+    }
+   ],
+   "A Touch of Frost": [
+    {
+     "id": "tt0108967:7:2",
+     "s": 7,
+     "e": 2,
+     "title": "Line of Fire (2)",
+     "released": "1999-12-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_A_Touch_of_Frost_episodes"
+    }
+   ],
+   "Miss Fisher's Murder Mysteries": [
+    {
+     "id": "tt1988386:2:13",
+     "s": 2,
+     "e": 13,
+     "title": "Murder Under the Mistletoe",
+     "released": "2013-12-22",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Miss_Fisher%27s_Murder_Mysteries_episodes"
+    }
+   ],
+   "Foyle's War": [
+    {
+     "id": "tt0310455:4:3",
+     "s": 4,
+     "e": 3,
+     "title": "Bleak Midwinter",
+     "released": "2007-02-11",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Foyle%27s_War"
+    }
+   ],
+   "Doc Martin": [
+    {
+     "id": "tt0408381:0:10",
+     "s": 0,
+     "e": 10,
+     "title": "Last Christmas in Portwenn",
+     "released": "2022-12-25",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Doc_Martin_episodes"
+    }
+   ],
+   "Matlock": [
+    {
+     "id": "tt0090481:1:13",
+     "s": 1,
+     "e": 13,
+     "title": "Santa Claus",
+     "released": "1986-12-09",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Matlock_(1986_TV_series)_season_1"
+    },
+    {
+     "id": "tt0090481:2:11",
+     "s": 2,
+     "e": 11,
+     "title": "The Gift",
+     "released": "1987-12-22",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Matlock_(1986_TV_series)_season_2"
+    },
+    {
+     "id": "tt0090481:4:13",
+     "s": 4,
+     "e": 13,
+     "title": "The Scrooge",
+     "released": "1989-12-19",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Matlock_(1986_TV_series)_season_4"
+    }
+   ]
+  },
+  "bonfirenight": {
+   "Agatha Christie's Poirot": [
+    {
+     "id": "tt0094525:1:2",
+     "s": 1,
+     "e": 2,
+     "title": "Murder in the Mews",
+     "released": "1989-01-15",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Murder_in_the_Mews"
+    }
+   ],
+   "Sherlock": [
+    {
+     "id": "tt1475582:3:1",
+     "s": 3,
+     "e": 1,
+     "title": "The Empty Hearse",
+     "released": "2014-01-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Empty_Hearse"
+    }
+   ]
+  },
+  "newyear": {
+   "Death in Paradise": [
+    {
+     "id": "tt1888075:9:1",
+     "s": 9,
+     "e": 1,
+     "title": "La Murder Le Diable",
+     "released": "2020-01-09",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Death_in_Paradise_episodes"
+    }
+   ],
+   "Father Brown": [
+    {
+     "id": "tt2215842:9:10",
+     "s": 9,
+     "e": 10,
+     "title": "The Red Death",
+     "released": "2022-01-14",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Father_Brown_episodes"
+    }
+   ],
+   "Endeavour": [
+    {
+     "id": "tt2701582:7:1",
+     "s": 7,
+     "e": 1,
+     "title": "Oracle",
+     "released": "2020-02-09",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Endeavour_episodes"
+    }
+   ],
+   "A Touch of Frost": [
+    {
+     "id": "tt0108967:7:2",
+     "s": 7,
+     "e": 2,
+     "title": "Line of Fire (2)",
+     "released": "1999-12-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_A_Touch_of_Frost_episodes"
+    }
+   ]
+  },
+  "muertos": {
+   "Death in Paradise": [
+    {
+     "id": "tt1888075:7:5",
+     "s": 7,
+     "e": 5,
+     "title": "Murder on the Day of the Dead",
+     "released": "2018-02-01",
+     "how": "researched"
     }
    ]
   }

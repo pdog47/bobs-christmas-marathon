@@ -3,12 +3,21 @@
     "id": "hol-muertos-mix",
     "type": "series",
     "name": "Dia de los Muertos Episodes: All Shows",
-    "poster": "https://images.metahub.space/poster/medium//img",
-    "background": "https://images.metahub.space/background/medium//img",
-    "description": "0 Dia de los Muertos episodes from 0 shows.",
+    "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
+    "background": "https://images.metahub.space/background/medium/tt1888075/img",
+    "description": "1 Dia de los Muertos episodes from 1 shows.",
     "genres": [
       "Dia de los Muertos"
     ],
-    "videos": []
+    "videos": [
+      {
+        "id": "tt1888075:7:5",
+        "title": "Death in Paradise · S7E5 · Murder on the Day of the Dead",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/7/5/w780.jpg",
+        "released": "2018-02-01T00:00:00.000Z"
+      }
+    ]
   }
 }

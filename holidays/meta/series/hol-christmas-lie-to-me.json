@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-lie-to-me",
+    "type": "series",
+    "name": "Lie to Me · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1235099/img",
+    "background": "https://images.metahub.space/background/medium/tt1235099/img",
+    "description": "1 Christmas episodes from Lie to Me.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1235099:2:8",
+        "title": "S2E8 · Secret Santa",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1235099/2/8/w780.jpg",
+        "released": "2009-11-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-a-nero-wolfe-mystery",
+    "type": "series",
+    "name": "A Nero Wolfe Mystery · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0283205/img",
+    "background": "https://images.metahub.space/background/medium/tt0283205/img",
+    "description": "1 Christmas episodes from A Nero Wolfe Mystery.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0283205:1:10",
+        "title": "S1E10 · Christmas Party",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/154/387359.jpg",
+        "released": "2001-07-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

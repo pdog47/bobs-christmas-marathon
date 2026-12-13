@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-equalizer",
+    "type": "series",
+    "name": "The Equalizer · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0088513/img",
+    "background": "https://images.metahub.space/background/medium/tt0088513/img",
+    "description": "1 Christmas episodes from The Equalizer.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0088513:3:11",
+        "title": "S3E11 · Christmas Presence",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0088513/3/11/w780.jpg",
+        "released": "1987-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

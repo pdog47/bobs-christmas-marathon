@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-be-cool-scooby-doo",
+    "type": "series",
+    "name": "Be Cool, Scooby-Doo! · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt4215734/img",
+    "background": "https://images.metahub.space/background/medium/tt4215734/img",
+    "description": "1 Halloween episodes from Be Cool, Scooby-Doo!.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt4215734:2:1",
+        "title": "S2E1 · Halloween",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4215734/2/1/w780.jpg",
+        "released": "2017-09-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

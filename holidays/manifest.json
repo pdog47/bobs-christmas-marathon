@@ -156,11 +156,14 @@
         {
           "name": "genre",
           "options": [
+            "New Years",
             "Valentines Day",
             "St Patricks Day",
             "Easter",
             "Fourth of July",
             "Halloween",
+            "Dia de los Muertos",
+            "Bonfire Night",
             "Thanksgiving",
             "Christmas"
           ],

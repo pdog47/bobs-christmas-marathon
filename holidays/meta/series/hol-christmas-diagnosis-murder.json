@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-diagnosis-murder",
+    "type": "series",
+    "name": "Diagnosis Murder · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0105986/img",
+    "background": "https://images.metahub.space/background/medium/tt0105986/img",
+    "description": "2 Christmas episodes from Diagnosis Murder.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0105986:4:12",
+        "title": "S4E12 · Murder in the Family",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0105986/4/12/w780.jpg",
+        "released": "1996-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0105986:7:11",
+        "title": "S7E11 · Santa Claude",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0105986/7/11/w780.jpg",
+        "released": "1999-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

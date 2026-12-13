@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-cagney-lacey",
+    "type": "series",
+    "name": "Cagney & Lacey · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0083395/img",
+    "background": "https://images.metahub.space/background/medium/tt0083395/img",
+    "description": "2 Christmas episodes from Cagney & Lacey.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0083395:2:9",
+        "title": "S2E9 · I'll Be Home for Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/42/105430.jpg",
+        "released": "1982-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083395:5:11",
+        "title": "S5E11 · Play It Again, Santa",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083395/5/11/w780.jpg",
+        "released": "1985-12-23T00:00:00.000Z"
+      }
+    ]
+  }
+}

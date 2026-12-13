@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-jake-and-the-fatman",
+    "type": "series",
+    "name": "Jake and the Fatman · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0092381/img",
+    "background": "https://images.metahub.space/background/medium/tt0092381/img",
+    "description": "2 Christmas episodes from Jake and the Fatman.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0092381:1:12",
+        "title": "S1E12 · Have Yourself a Merry Little Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0092381/1/12/w780.jpg",
+        "released": "1987-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0092381:3:11",
+        "title": "S3E11 · What Child is This?",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0092381/3/11/w780.jpg",
+        "released": "1989-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

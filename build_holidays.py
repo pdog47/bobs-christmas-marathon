@@ -58,6 +58,7 @@ HOLIDAYS = [
     ("friday13", "Friday the 13th", "friday13", None, 6, 0),
     ("halloween", "Halloween", "fixed", (10, 31), 31, 0),
     ("muertos", "Dia de los Muertos", "fixed", (11, 2), 1, 0),
+    ("bonfirenight", "Bonfire Night", "fixed", (11, 5), 1, 0),
     ("veteransday", "Veterans Day", "fixed", (11, 11), 2, 0),
     ("electionday", "Election Day", "election", None, 2, 0),
     ("thanksgiving", "Thanksgiving", "nth", (11, 3, 4), 14, 0),

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-veronica-mars",
+    "type": "series",
+    "name": "Veronica Mars · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+    "background": "https://images.metahub.space/background/medium/tt0412253/img",
+    "description": "2 Christmas episodes from Veronica Mars.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0412253:1:10",
+        "title": "S1E10 · An Echolls Family Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0412253/1/10/w780.jpg",
+        "released": "2004-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412253:2:10",
+        "title": "S2E10 · One Angry Veronica",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0412253/2/10/w780.jpg",
+        "released": "2005-12-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-jonathan-creek",
+    "type": "series",
+    "name": "Jonathan Creek · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118363/img",
+    "background": "https://images.metahub.space/background/medium/tt0118363/img",
+    "description": "4 Christmas episodes from Jonathan Creek.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0118363:0:1",
+        "title": "S0E1 · Black Canary",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/0/1/w780.jpg",
+        "released": "1998-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118363:0:2",
+        "title": "S0E2 · Satan's Chimney",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/0/2/w780.jpg",
+        "released": "2001-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118363:0:3",
+        "title": "S0E3 · The Grinning Man",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/0/3/w780.jpg",
+        "released": "2009-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118363:0:6",
+        "title": "S0E6 · Daemons' Roost",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/0/6/w780.jpg",
+        "released": "2016-12-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

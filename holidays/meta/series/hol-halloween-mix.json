@@ -5,7 +5,7 @@
     "name": "Halloween Episodes: All Shows",
     "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
     "background": "https://images.metahub.space/background/medium/tt0096697/img",
-    "description": "265 Halloween episodes from 93 shows.",
+    "description": "284 Halloween episodes from 107 shows.",
     "genres": [
       "Halloween"
     ],
@@ -19,18 +19,58 @@
         "released": "1960-11-04T00:00:00.000Z"
       },
       {
+        "id": "tt0050051:6:5",
+        "title": "Perry Mason · S6E5 · The Case of the Dodging Domino",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0050051/6/5/w780.jpg",
+        "released": "1962-10-25T00:00:00.000Z"
+      },
+      {
         "id": "tt0065327:3:8",
         "title": "Night Gallery · S3E8 · Fright Night",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt0065327/3/8/w780.jpg",
         "released": "1972-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0066685:3:2",
+        "title": "McMillan & Wife · S3E2 · The Devil, You Say",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/27/69157.jpg",
+        "released": "1973-10-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0074053:1:5",
+        "title": "The Scooby-Doo Show · S1E5 · The Headless Horseman of Halloween",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0074053/1/5/w780.jpg",
+        "released": "1976-10-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0072567:2:7",
+        "title": "Starsky & Hutch · S2E7 · The Vampire",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0072567/2/7/w780.jpg",
+        "released": "1976-10-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0074053:3:4",
+        "title": "The Scooby-Doo Show · S3E4 · To Switch a Witch",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0074053/3/4/w780.jpg",
+        "released": "1978-09-30T00:00:00.000Z"
       },
       {
         "id": "tt0080240:2:3",
         "title": "Magnum, P.I. · S2E3 · The Woman on the Beach",
         "season": 1,
-        "episode": 3,
+        "episode": 8,
         "thumbnail": "https://episodes.metahub.space/tt0080240/2/3/w780.jpg",
         "released": "1981-10-22T00:00:00.000Z"
       },
@@ -38,7 +78,7 @@
         "id": "tt0068098:11:2",
         "title": "M*A*S*H · S11E2 · Trick or Treatment",
         "season": 1,
-        "episode": 4,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt0068098/11/2/w780.jpg",
         "released": "1982-11-01T00:00:00.000Z"
       },
@@ -46,7 +86,7 @@
         "id": "tt0083399:3:4",
         "title": "Cheers · S3E4 · Fairy Tales Can Come True",
         "season": 1,
-        "episode": 5,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt0083399/3/4/w780.jpg",
         "released": "1984-10-25T00:00:00.000Z"
       },
@@ -54,7 +94,7 @@
         "id": "tt0083437:3:5",
         "title": "Knight Rider · S3E5 · Halloween Knight",
         "season": 1,
-        "episode": 6,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt0083437/3/5/w780.jpg",
         "released": "1984-10-28T00:00:00.000Z"
       },
@@ -62,7 +102,7 @@
         "id": "tt0088478:1:1",
         "title": "Amazing Stories · S1E1 · Ghost Train",
         "season": 1,
-        "episode": 7,
+        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt0088478/1/1/w780.jpg",
         "released": "1985-09-29T00:00:00.000Z"
       },
@@ -70,7 +110,7 @@
         "id": "tt0088478:1:4",
         "title": "Amazing Stories · S1E4 · Mummy, Daddy",
         "season": 1,
-        "episode": 8,
+        "episode": 13,
         "thumbnail": "https://episodes.metahub.space/tt0088478/1/4/w780.jpg",
         "released": "1985-10-27T00:00:00.000Z"
       },
@@ -78,7 +118,7 @@
         "id": "tt0086814:2:5",
         "title": "Tales from the Darkside · S2E5 · Halloween Candy",
         "season": 1,
-        "episode": 9,
+        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt0086814/2/5/w780.jpg",
         "released": "1985-10-27T00:00:00.000Z"
       },
@@ -86,7 +126,7 @@
         "id": "tt0086770:3:5",
         "title": "Night Court · S3E5 · Halloween, Too",
         "season": 1,
-        "episode": 10,
+        "episode": 15,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/499/1248290.jpg",
         "released": "1985-10-31T00:00:00.000Z"
       },
@@ -94,7 +134,7 @@
         "id": "tt0086687:2:6",
         "title": "The Cosby Show · S2E6 · Halloween",
         "season": 1,
-        "episode": 11,
+        "episode": 16,
         "thumbnail": "https://episodes.metahub.space/tt0086687/2/6/w780.jpg",
         "released": "1985-10-31T00:00:00.000Z"
       },
@@ -102,7 +142,7 @@
         "id": "tt0086765:2:6",
         "title": "Murder, She Wrote · S2E6 · Reflections of the Mind",
         "season": 1,
-        "episode": 12,
+        "episode": 17,
         "thumbnail": "https://episodes.metahub.space/tt0086765/2/6/w780.jpg",
         "released": "1985-11-03T00:00:00.000Z"
       },
@@ -110,7 +150,7 @@
         "id": "tt0088478:1:17",
         "title": "Amazing Stories · S1E17 · Boo!",
         "season": 1,
-        "episode": 13,
+        "episode": 18,
         "thumbnail": "https://episodes.metahub.space/tt0088478/1/17/w780.jpg",
         "released": "1986-02-16T00:00:00.000Z"
       },
@@ -118,7 +158,7 @@
         "id": "tt0083437:4:22",
         "title": "Knight Rider · S4E22 · Voo Doo Knight",
         "season": 1,
-        "episode": 14,
+        "episode": 19,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/6/15722.jpg",
         "released": "1986-04-04T00:00:00.000Z"
       },
@@ -126,7 +166,7 @@
         "id": "tt0088478:2:4",
         "title": "Amazing Stories · S2E4 · Welcome to My Nightmare",
         "season": 1,
-        "episode": 15,
+        "episode": 20,
         "thumbnail": "https://episodes.metahub.space/tt0088478/2/4/w780.jpg",
         "released": "1986-10-13T00:00:00.000Z"
       },
@@ -134,7 +174,7 @@
         "id": "tt0086770:4:4",
         "title": "Night Court · S4E4 · Halloween II: The Return of Leon",
         "season": 1,
-        "episode": 16,
+        "episode": 21,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/499/1249293.jpg",
         "released": "1986-10-30T00:00:00.000Z"
       },
@@ -142,7 +182,7 @@
         "id": "tt0088478:2:8",
         "title": "Amazing Stories · S2E8 · Go to the Head of the Class",
         "season": 1,
-        "episode": 17,
+        "episode": 22,
         "thumbnail": "https://episodes.metahub.space/tt0088478/2/8/w780.jpg",
         "released": "1986-11-21T00:00:00.000Z"
       },
@@ -150,7 +190,7 @@
         "id": "tt0086765:3:11",
         "title": "Murder, She Wrote · S3E11 · Night of the Headless Horseman",
         "season": 1,
-        "episode": 18,
+        "episode": 23,
         "thumbnail": "https://episodes.metahub.space/tt0086765/3/11/w780.jpg",
         "released": "1987-01-04T00:00:00.000Z"
       },
@@ -158,7 +198,7 @@
         "id": "tt0086687:4:4",
         "title": "The Cosby Show · S4E4 · Cliff's Mistake",
         "season": 1,
-        "episode": 19,
+        "episode": 24,
         "thumbnail": "https://episodes.metahub.space/tt0086687/4/4/w780.jpg",
         "released": "1987-10-15T00:00:00.000Z"
       },
@@ -166,7 +206,7 @@
         "id": "tt0090390:2:6",
         "title": "ALF · S2E6 · Some Enchanted Evening",
         "season": 1,
-        "episode": 20,
+        "episode": 25,
         "thumbnail": "https://episodes.metahub.space/tt0090390/2/6/w780.jpg",
         "released": "1987-10-26T00:00:00.000Z"
       },
@@ -174,7 +214,7 @@
         "id": "tt0086770:5:5",
         "title": "Night Court · S5E5 · Safe",
         "season": 1,
-        "episode": 21,
+        "episode": 26,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/499/1249623.jpg",
         "released": "1987-10-29T00:00:00.000Z"
       },
@@ -182,7 +222,7 @@
         "id": "tt0086814:4:14",
         "title": "Tales from the Darkside · S4E14 · The Cutty Black Sow",
         "season": 1,
-        "episode": 22,
+        "episode": 27,
         "thumbnail": "https://episodes.metahub.space/tt0086814/4/14/w780.jpg",
         "released": "1988-05-08T00:00:00.000Z"
       },
@@ -190,7 +230,7 @@
         "id": "tt0086765:5:13",
         "title": "Murder, She Wrote · S5E13 · Fire Burn, Cauldron Bubble",
         "season": 1,
-        "episode": 23,
+        "episode": 28,
         "thumbnail": "https://episodes.metahub.space/tt0086765/5/13/w780.jpg",
         "released": "1989-02-19T00:00:00.000Z"
       },
@@ -198,7 +238,7 @@
         "id": "tt0086770:7:4",
         "title": "Night Court · S7E4 · Come Back to the Five and Dime, Stephen King, Stephen King",
         "season": 1,
-        "episode": 24,
+        "episode": 29,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/500/1250495.jpg",
         "released": "1989-10-25T00:00:00.000Z"
       },
@@ -206,7 +246,7 @@
         "id": "tt0086770:8:5",
         "title": "Night Court · S8E5 · Death Takes a Halloween",
         "season": 1,
-        "episode": 25,
+        "episode": 30,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/500/1251258.jpg",
         "released": "1990-10-26T00:00:00.000Z"
       },
@@ -214,7 +254,7 @@
         "id": "tt0096684:3:5",
         "title": "Quantum Leap · S3E5 · The Boogieman",
         "season": 1,
-        "episode": 26,
+        "episode": 31,
         "thumbnail": "https://episodes.metahub.space/tt0096684/3/5/w780.jpg",
         "released": "1990-10-26T00:00:00.000Z"
       },
@@ -222,7 +262,7 @@
         "id": "tt0098800:1:9",
         "title": "The Fresh Prince of Bel-Air · S1E9 · Someday Your Prince Will Be in Effect (2)",
         "season": 1,
-        "episode": 27,
+        "episode": 32,
         "thumbnail": "https://episodes.metahub.space/tt0098800/1/9/w780.jpg",
         "released": "1990-10-29T00:00:00.000Z"
       },
@@ -230,7 +270,7 @@
         "id": "tt0083399:10:7",
         "title": "Cheers · S10E7 · Bar Wars V: The Final Judgement",
         "season": 1,
-        "episode": 28,
+        "episode": 33,
         "thumbnail": "https://episodes.metahub.space/tt0083399/10/7/w780.jpg",
         "released": "1991-10-31T00:00:00.000Z"
       },
@@ -238,7 +278,7 @@
         "id": "tt0096697:3:7",
         "title": "The Simpsons · S3E7 · Treehouse of Horror II",
         "season": 1,
-        "episode": 29,
+        "episode": 34,
         "thumbnail": "https://episodes.metahub.space/tt0096697/3/7/w780.jpg",
         "released": "1991-11-01T00:00:00.000Z"
       },
@@ -246,7 +286,7 @@
         "id": "tt0098844:2:8",
         "title": "Law & Order · S2E8 · Out of Control",
         "season": 1,
-        "episode": 30,
+        "episode": 35,
         "thumbnail": "https://episodes.metahub.space/tt0098844/2/8/w780.jpg",
         "released": "1991-11-13T00:00:00.000Z"
       },
@@ -254,7 +294,7 @@
         "id": "tt1466074:0:1",
         "title": "Columbo · S0E1 · Death Hits the Jackpot",
         "season": 1,
-        "episode": 31,
+        "episode": 36,
         "thumbnail": "https://episodes.metahub.space/tt1466074/0/1/w780.jpg",
         "released": "1991-12-15T00:00:00.000Z"
       },
@@ -262,7 +302,7 @@
         "id": "tt0086765:8:12",
         "title": "Murder, She Wrote · S8E12 · The Witch's Curse",
         "season": 1,
-        "episode": 32,
+        "episode": 37,
         "thumbnail": "https://episodes.metahub.space/tt0086765/8/12/w780.jpg",
         "released": "1992-01-12T00:00:00.000Z"
       },
@@ -270,7 +310,7 @@
         "id": "tt0096684:4:20",
         "title": "Quantum Leap · S4E20 · The Curse of Ptah-Hotep",
         "season": 1,
-        "episode": 33,
+        "episode": 38,
         "thumbnail": "https://episodes.metahub.space/tt0096684/4/20/w780.jpg",
         "released": "1992-04-22T00:00:00.000Z"
       },
@@ -278,7 +318,7 @@
         "id": "tt0103352:1:2",
         "title": "Are You Afraid of the Dark? · S1E2 · The Tale of the Laughing in the Dark",
         "season": 1,
-        "episode": 34,
+        "episode": 39,
         "thumbnail": "https://episodes.metahub.space/tt0103352/1/2/w780.jpg",
         "released": "1992-08-22T00:00:00.000Z"
       },
@@ -286,7 +326,7 @@
         "id": "tt0103352:1:4",
         "title": "Are You Afraid of the Dark? · S1E4 · The Tale of the Twisted Claw",
         "season": 1,
-        "episode": 35,
+        "episode": 40,
         "thumbnail": "https://episodes.metahub.space/tt0103352/1/4/w780.jpg",
         "released": "1992-09-05T00:00:00.000Z"
       },
@@ -294,7 +334,7 @@
         "id": "tt0096697:4:5",
         "title": "The Simpsons · S4E5 · Treehouse of Horror III",
         "season": 1,
-        "episode": 36,
+        "episode": 41,
         "thumbnail": "https://episodes.metahub.space/tt0096697/4/5/w780.jpg",
         "released": "1992-10-30T00:00:00.000Z"
       },
@@ -302,7 +342,7 @@
         "id": "tt0096684:5:15",
         "title": "Quantum Leap · S5E15 · Blood Moon",
         "season": 1,
-        "episode": 37,
+        "episode": 42,
         "thumbnail": "https://episodes.metahub.space/tt0096684/5/15/w780.jpg",
         "released": "1993-02-09T00:00:00.000Z"
       },
@@ -310,7 +350,7 @@
         "id": "tt0086765:10:3",
         "title": "Murder, She Wrote · S10E3 · The Legacy of Borbey House",
         "season": 1,
-        "episode": 38,
+        "episode": 43,
         "thumbnail": "https://episodes.metahub.space/tt0086765/10/3/w780.jpg",
         "released": "1993-10-03T00:00:00.000Z"
       },
@@ -318,7 +358,7 @@
         "id": "tt0098800:4:7",
         "title": "The Fresh Prince of Bel-Air · S4E7 · Hex and the Single Guy",
         "season": 1,
-        "episode": 39,
+        "episode": 44,
         "thumbnail": "https://episodes.metahub.space/tt0098800/4/7/w780.jpg",
         "released": "1993-10-25T00:00:00.000Z"
       },
@@ -326,7 +366,7 @@
         "id": "tt0103484:2:6",
         "title": "Mad About You · S2E6 · The Unplanned Child",
         "season": 1,
-        "episode": 40,
+        "episode": 45,
         "thumbnail": "https://episodes.metahub.space/tt0103484/2/6/w780.jpg",
         "released": "1993-10-29T00:00:00.000Z"
       },
@@ -334,7 +374,7 @@
         "id": "tt0096697:5:5",
         "title": "The Simpsons · S5E5 · Treehouse of Horror IV",
         "season": 1,
-        "episode": 41,
+        "episode": 46,
         "thumbnail": "https://episodes.metahub.space/tt0096697/5/5/w780.jpg",
         "released": "1993-10-29T00:00:00.000Z"
       },
@@ -342,7 +382,7 @@
         "id": "tt0103352:3:1",
         "title": "Are You Afraid of the Dark? · S3E1 · The Tale of the Midnight Ride",
         "season": 1,
-        "episode": 42,
+        "episode": 47,
         "thumbnail": "https://episodes.metahub.space/tt0103352/3/1/w780.jpg",
         "released": "1994-01-08T00:00:00.000Z"
       },
@@ -350,7 +390,7 @@
         "id": "tt0096708:6:2",
         "title": "Tales from the Crypt · S6E2 · Only Skin Deep",
         "season": 1,
-        "episode": 43,
+        "episode": 48,
         "thumbnail": "https://episodes.metahub.space/tt0096708/6/2/w780.jpg",
         "released": "1994-10-31T00:00:00.000Z"
       },
@@ -358,7 +398,7 @@
         "id": "tt0096697:6:6",
         "title": "The Simpsons · S6E6 · Treehouse of Horror V",
         "season": 1,
-        "episode": 44,
+        "episode": 49,
         "thumbnail": "https://episodes.metahub.space/tt0096697/6/6/w780.jpg",
         "released": "1994-10-31T00:00:00.000Z"
       },
@@ -366,7 +406,7 @@
         "id": "tt0108724:2:6",
         "title": "Chicago Hope · S2E6 · Who Turned Out the Lights?",
         "season": 1,
-        "episode": 45,
+        "episode": 50,
         "thumbnail": "https://episodes.metahub.space/tt0108724/2/6/w780.jpg",
         "released": "1995-10-30T00:00:00.000Z"
       },
@@ -374,7 +414,7 @@
         "id": "tt0096697:7:6",
         "title": "The Simpsons · S7E6 · Treehouse of Horror VI",
         "season": 1,
-        "episode": 46,
+        "episode": 51,
         "thumbnail": "https://episodes.metahub.space/tt0096697/7/6/w780.jpg",
         "released": "1995-10-30T00:00:00.000Z"
       },
@@ -382,7 +422,7 @@
         "id": "tt0105950:6:1",
         "title": "Beavis and Butt-Head · S6E1 · Bungholio: Lord of the Harvest",
         "season": 1,
-        "episode": 47,
+        "episode": 52,
         "thumbnail": "https://episodes.metahub.space/tt0105950/6/1/w780.jpg",
         "released": "1995-11-01T00:00:00.000Z"
       },
@@ -390,7 +430,7 @@
         "id": "tt0106168:4:6",
         "title": "Walker, Texas Ranger · S4E6 · Evil in the Night",
         "season": 1,
-        "episode": 48,
+        "episode": 53,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/70/176011.jpg",
         "released": "1995-11-04T00:00:00.000Z"
       },
@@ -398,7 +438,7 @@
         "id": "tt0086765:12:7",
         "title": "Murder, She Wrote · S12E7 · Nan's Ghost (2)",
         "season": 1,
-        "episode": 49,
+        "episode": 54,
         "thumbnail": "https://episodes.metahub.space/tt0086765/12/7/w780.jpg",
         "released": "1995-11-09T00:00:00.000Z"
       },
@@ -406,7 +446,7 @@
         "id": "tt0096697:8:1",
         "title": "The Simpsons · S8E1 · Treehouse of Horror VII",
         "season": 1,
-        "episode": 50,
+        "episode": 55,
         "thumbnail": "https://episodes.metahub.space/tt0096697/8/1/w780.jpg",
         "released": "1996-10-28T00:00:00.000Z"
       },
@@ -414,7 +454,7 @@
         "id": "tt0112095:3:5",
         "title": "NewsRadio · S3E5 · Halloween",
         "season": 1,
-        "episode": 51,
+        "episode": 56,
         "thumbnail": "https://episodes.metahub.space/tt0112095/3/5/w780.jpg",
         "released": "1996-10-30T00:00:00.000Z"
       },
@@ -422,7 +462,7 @@
         "id": "tt0098948:8:6",
         "title": "Wings · S8E6 · The Gift of Life",
         "season": 1,
-        "episode": 52,
+        "episode": 57,
         "thumbnail": "https://episodes.metahub.space/tt0098948/8/6/w780.jpg",
         "released": "1996-10-30T00:00:00.000Z"
       },
@@ -430,15 +470,23 @@
         "id": "tt0108757:3:5",
         "title": "ER · S3E5 · Ghosts",
         "season": 1,
-        "episode": 53,
+        "episode": 58,
         "thumbnail": "https://episodes.metahub.space/tt0108757/3/5/w780.jpg",
         "released": "1996-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108967:5:1",
+        "title": "A Touch of Frost · S5E1 · Penny for the Guy",
+        "season": 1,
+        "episode": 59,
+        "thumbnail": "https://episodes.metahub.space/tt0108967/5/1/w780.jpg",
+        "released": "1997-02-08T00:00:00.000Z"
       },
       {
         "id": "tt0118375:2:4",
         "title": "King of the Hill · S2E4 · Hilloween",
         "season": 1,
-        "episode": 54,
+        "episode": 60,
         "thumbnail": "https://episodes.metahub.space/tt0118375/2/4/w780.jpg",
         "released": "1997-10-26T00:00:00.000Z"
       },
@@ -446,7 +494,7 @@
         "id": "tt0118276:2:6",
         "title": "Buffy the Vampire Slayer · S2E6 · Halloween",
         "season": 1,
-        "episode": 55,
+        "episode": 61,
         "thumbnail": "https://episodes.metahub.space/tt0118276/2/6/w780.jpg",
         "released": "1997-10-27T00:00:00.000Z"
       },
@@ -454,7 +502,7 @@
         "id": "tt0096697:9:4",
         "title": "The Simpsons · S9E4 · Treehouse of Horror VIII",
         "season": 1,
-        "episode": 56,
+        "episode": 62,
         "thumbnail": "https://episodes.metahub.space/tt0096697/9/4/w780.jpg",
         "released": "1997-10-27T00:00:00.000Z"
       },
@@ -462,7 +510,7 @@
         "id": "tt0115082:3:5",
         "title": "3rd Rock from the Sun · S3E5 · Scaredy Dick",
         "season": 1,
-        "episode": 57,
+        "episode": 63,
         "thumbnail": "https://episodes.metahub.space/tt0115082/3/5/w780.jpg",
         "released": "1997-10-29T00:00:00.000Z"
       },
@@ -470,7 +518,7 @@
         "id": "tt0121955:1:7",
         "title": "South Park · S1E7 · Pinkeye",
         "season": 1,
-        "episode": 58,
+        "episode": 64,
         "thumbnail": "https://episodes.metahub.space/tt0121955/1/7/w780.jpg",
         "released": "1997-10-30T00:00:00.000Z"
       },
@@ -478,15 +526,23 @@
         "id": "tt0106004:5:3",
         "title": "Frasier · S5E3 · Halloween",
         "season": 1,
-        "episode": 59,
+        "episode": 65,
         "thumbnail": "https://episodes.metahub.space/tt0106004/5/3/w780.jpg",
         "released": "1997-11-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118363:2:1",
+        "title": "Jonathan Creek · S2E1 · Danse Macabre",
+        "season": 1,
+        "episode": 66,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/2/1/w780.jpg",
+        "released": "1998-01-24T00:00:00.000Z"
       },
       {
         "id": "tt0096697:10:4",
         "title": "The Simpsons · S10E4 · Treehouse of Horror IX",
         "season": 1,
-        "episode": 60,
+        "episode": 67,
         "thumbnail": "https://episodes.metahub.space/tt0096697/10/4/w780.jpg",
         "released": "1998-10-26T00:00:00.000Z"
       },
@@ -494,7 +550,7 @@
         "id": "tt0157246:1:5",
         "title": "Will & Grace · S1E5 · Boo! Humbug",
         "season": 1,
-        "episode": 61,
+        "episode": 68,
         "thumbnail": "https://episodes.metahub.space/tt0157246/1/5/w780.jpg",
         "released": "1998-10-27T00:00:00.000Z"
       },
@@ -502,7 +558,7 @@
         "id": "tt0108757:5:5",
         "title": "ER · S5E5 · Masquerade",
         "season": 1,
-        "episode": 62,
+        "episode": 69,
         "thumbnail": "https://episodes.metahub.space/tt0108757/5/5/w780.jpg",
         "released": "1998-10-29T00:00:00.000Z"
       },
@@ -510,7 +566,7 @@
         "id": "tt0121955:2:15",
         "title": "South Park · S2E15 · Spookyfish",
         "season": 1,
-        "episode": 63,
+        "episode": 70,
         "thumbnail": "https://episodes.metahub.space/tt0121955/2/15/w780.jpg",
         "released": "1998-10-29T00:00:00.000Z"
       },
@@ -518,7 +574,7 @@
         "id": "tt0106168:7:6",
         "title": "Walker, Texas Ranger · S7E6 · The Children of Halloween",
         "season": 1,
-        "episode": 64,
+        "episode": 71,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/70/176011.jpg",
         "released": "1998-10-31T00:00:00.000Z"
       },
@@ -526,7 +582,7 @@
         "id": "tt0118276:4:4",
         "title": "Buffy the Vampire Slayer · S4E4 · Fear, Itself",
         "season": 1,
-        "episode": 65,
+        "episode": 72,
         "thumbnail": "https://episodes.metahub.space/tt0118276/4/4/w780.jpg",
         "released": "1999-10-26T00:00:00.000Z"
       },
@@ -534,7 +590,7 @@
         "id": "tt0121955:3:10",
         "title": "South Park · S3E10 · Korn's Groovy Pirate Ghost Mystery",
         "season": 1,
-        "episode": 66,
+        "episode": 73,
         "thumbnail": "https://episodes.metahub.space/tt0121955/3/10/w780.jpg",
         "released": "1999-10-28T00:00:00.000Z"
       },
@@ -542,7 +598,7 @@
         "id": "tt0108968:6:6",
         "title": "Touched by an Angel · S6E6 · The Occupant",
         "season": 1,
-        "episode": 67,
+        "episode": 74,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
         "released": "1999-10-31T00:00:00.000Z"
       },
@@ -550,7 +606,7 @@
         "id": "tt0096697:11:4",
         "title": "The Simpsons · S11E4 · Treehouse of Horror X",
         "season": 1,
-        "episode": 68,
+        "episode": 75,
         "thumbnail": "https://episodes.metahub.space/tt0096697/11/4/w780.jpg",
         "released": "1999-11-01T00:00:00.000Z"
       },
@@ -558,7 +614,7 @@
         "id": "tt0118298:4:10",
         "title": "Daria · S4E10 · Legends of the Mall",
         "season": 1,
-        "episode": 69,
+        "episode": 76,
         "thumbnail": "https://episodes.metahub.space/tt0118298/4/10/w780.jpg",
         "released": "2000-07-12T00:00:00.000Z"
       },
@@ -566,7 +622,7 @@
         "id": "tt0158552:3:4",
         "title": "Charmed · S3E4 · All Halliwell's Eve",
         "season": 1,
-        "episode": 70,
+        "episode": 77,
         "thumbnail": "https://episodes.metahub.space/tt0158552/3/4/w780.jpg",
         "released": "2000-10-26T00:00:00.000Z"
       },
@@ -574,7 +630,7 @@
         "id": "tt0108968:7:3",
         "title": "Touched by an Angel · S7E3 · The Invitation",
         "season": 1,
-        "episode": 71,
+        "episode": 78,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
         "released": "2000-10-29T00:00:00.000Z"
       },
@@ -582,7 +638,7 @@
         "id": "tt0118254:4:2",
         "title": "Ally McBeal · S4E2 · Girls' Night Out",
         "season": 1,
-        "episode": 72,
+        "episode": 79,
         "thumbnail": "https://episodes.metahub.space/tt0118254/4/2/w780.jpg",
         "released": "2000-10-30T00:00:00.000Z"
       },
@@ -590,7 +646,7 @@
         "id": "tt0096697:2:3",
         "title": "The Simpsons · S2E3 · Treehouse of Horror",
         "season": 1,
-        "episode": 73,
+        "episode": 80,
         "thumbnail": "https://episodes.metahub.space/tt0096697/2/3/w780.jpg",
         "released": "2000-11-02T00:00:00.000Z"
       },
@@ -598,7 +654,7 @@
         "id": "tt0203259:2:3",
         "title": "Law & Order: Special Victims Unit · S2E3 · Closure (2)",
         "season": 1,
-        "episode": 74,
+        "episode": 81,
         "thumbnail": "https://episodes.metahub.space/tt0203259/2/3/w780.jpg",
         "released": "2000-11-04T00:00:00.000Z"
       },
@@ -606,7 +662,7 @@
         "id": "tt0386676:2:5",
         "title": "The Office · S2E5 · Halloween",
         "season": 1,
-        "episode": 75,
+        "episode": 82,
         "thumbnail": "https://episodes.metahub.space/tt0386676/2/5/w780.jpg",
         "released": "2001-01-31T00:00:00.000Z"
       },
@@ -614,7 +670,7 @@
         "id": "tt0386676:5:5",
         "title": "The Office · S5E5 · Employee Transfer",
         "season": 1,
-        "episode": 76,
+        "episode": 83,
         "thumbnail": "https://episodes.metahub.space/tt0386676/5/5/w780.jpg",
         "released": "2001-01-31T00:00:00.000Z"
       },
@@ -622,7 +678,7 @@
         "id": "tt0386676:6:8",
         "title": "The Office · S6E8 · Koi Pond",
         "season": 1,
-        "episode": 77,
+        "episode": 84,
         "thumbnail": "https://episodes.metahub.space/tt0386676/6/8/w780.jpg",
         "released": "2001-01-31T00:00:00.000Z"
       },
@@ -630,7 +686,7 @@
         "id": "tt0386676:7:6",
         "title": "The Office · S7E6 · Costume Contest",
         "season": 1,
-        "episode": 78,
+        "episode": 85,
         "thumbnail": "https://episodes.metahub.space/tt0386676/7/6/w780.jpg",
         "released": "2001-01-31T00:00:00.000Z"
       },
@@ -638,7 +694,7 @@
         "id": "tt0386676:8:5",
         "title": "The Office · S8E5 · Spooked",
         "season": 1,
-        "episode": 79,
+        "episode": 86,
         "thumbnail": "https://episodes.metahub.space/tt0386676/8/5/w780.jpg",
         "released": "2001-01-31T00:00:00.000Z"
       },
@@ -646,7 +702,7 @@
         "id": "tt0386676:9:5",
         "title": "The Office · S9E5 · Here Comes Treble",
         "season": 1,
-        "episode": 80,
+        "episode": 87,
         "thumbnail": "https://episodes.metahub.space/tt0386676/9/5/w780.jpg",
         "released": "2001-01-31T00:00:00.000Z"
       },
@@ -654,7 +710,7 @@
         "id": "tt0118276:6:6",
         "title": "Buffy the Vampire Slayer · S6E6 · All the Way",
         "season": 1,
-        "episode": 81,
+        "episode": 88,
         "thumbnail": "https://episodes.metahub.space/tt0118276/6/6/w780.jpg",
         "released": "2001-10-30T00:00:00.000Z"
       },
@@ -662,7 +718,7 @@
         "id": "tt0106004:9:6",
         "title": "Frasier · S9E6 · Room Full of Heroes",
         "season": 1,
-        "episode": 82,
+        "episode": 89,
         "thumbnail": "https://episodes.metahub.space/tt0106004/9/6/w780.jpg",
         "released": "2001-10-30T00:00:00.000Z"
       },
@@ -670,7 +726,7 @@
         "id": "tt0108778:8:6",
         "title": "Friends · S8E6 · The One With The Halloween Party",
         "season": 1,
-        "episode": 83,
+        "episode": 90,
         "thumbnail": "https://episodes.metahub.space/tt0108778/8/6/w780.jpg",
         "released": "2001-11-01T00:00:00.000Z"
       },
@@ -678,7 +734,7 @@
         "id": "tt0096697:13:1",
         "title": "The Simpsons · S13E1 · Treehouse of Horror XII",
         "season": 1,
-        "episode": 84,
+        "episode": 91,
         "thumbnail": "https://episodes.metahub.space/tt0096697/13/1/w780.jpg",
         "released": "2001-11-07T00:00:00.000Z"
       },
@@ -686,7 +742,7 @@
         "id": "tt0106004:10:5",
         "title": "Frasier · S10E5 · Tales From the Crypt",
         "season": 1,
-        "episode": 85,
+        "episode": 92,
         "thumbnail": "https://episodes.metahub.space/tt0106004/10/5/w780.jpg",
         "released": "2002-10-29T00:00:00.000Z"
       },
@@ -694,7 +750,7 @@
         "id": "tt0118364:7:4",
         "title": "Just Shoot Me! · S7E4 · Halloween? Halloween!",
         "season": 1,
-        "episode": 86,
+        "episode": 93,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/312/782266.jpg",
         "released": "2002-10-29T00:00:00.000Z"
       },
@@ -702,7 +758,7 @@
         "id": "tt0108757:9:5",
         "title": "ER · S9E5 · A Hopeless Wound",
         "season": 1,
-        "episode": 87,
+        "episode": 94,
         "thumbnail": "https://episodes.metahub.space/tt0108757/9/5/w780.jpg",
         "released": "2002-10-31T00:00:00.000Z"
       },
@@ -710,7 +766,7 @@
         "id": "tt0157246:5:5",
         "title": "Will & Grace · S5E5 · It's the Gay Pumpkin, Charlie Brown",
         "season": 1,
-        "episode": 88,
+        "episode": 95,
         "thumbnail": "https://episodes.metahub.space/tt0157246/5/5/w780.jpg",
         "released": "2002-11-01T00:00:00.000Z"
       },
@@ -718,7 +774,7 @@
         "id": "tt0096697:14:1",
         "title": "The Simpsons · S14E1 · Treehouse of Horror XIII",
         "season": 1,
-        "episode": 89,
+        "episode": 96,
         "thumbnail": "https://episodes.metahub.space/tt0096697/14/1/w780.jpg",
         "released": "2002-11-04T00:00:00.000Z"
       },
@@ -726,7 +782,7 @@
         "id": "tt0118375:7:9",
         "title": "King of the Hill · S7E9 · Pigmalion",
         "season": 1,
-        "episode": 90,
+        "episode": 97,
         "thumbnail": "https://episodes.metahub.space/tt0118375/7/9/w780.jpg",
         "released": "2003-01-12T00:00:00.000Z"
       },
@@ -734,7 +790,7 @@
         "id": "tt0197159:3:13",
         "title": "Home Movies · S3E13 · Coffins & Cradles",
         "season": 1,
-        "episode": 91,
+        "episode": 98,
         "thumbnail": "https://episodes.metahub.space/tt0197159/3/13/w780.jpg",
         "released": "2003-05-25T00:00:00.000Z"
       },
@@ -742,7 +798,7 @@
         "id": "tt0297494:2:15",
         "title": "Aqua Teen Hunger Force · S2E15 · The Shaving",
         "season": 1,
-        "episode": 92,
+        "episode": 99,
         "thumbnail": "https://episodes.metahub.space/tt0297494/2/15/w780.jpg",
         "released": "2003-10-27T00:00:00.000Z"
       },
@@ -750,23 +806,39 @@
         "id": "tt0162065:5:5",
         "title": "Angel · S5E5 · Life of the Party",
         "season": 1,
-        "episode": 93,
+        "episode": 100,
         "thumbnail": "https://episodes.metahub.space/tt0162065/5/5/w780.jpg",
         "released": "2003-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0306274:2:14",
+        "title": "What's New, Scooby-Doo? · S2E14 · A Scooby-Doo Halloween",
+        "season": 1,
+        "episode": 101,
+        "thumbnail": "https://episodes.metahub.space/tt0306274/2/14/w780.jpg",
+        "released": "2003-10-31T00:00:00.000Z"
       },
       {
         "id": "tt0096697:15:1",
         "title": "The Simpsons · S15E1 · Treehouse of Horror XIV",
         "season": 1,
-        "episode": 94,
+        "episode": 102,
         "thumbnail": "https://episodes.metahub.space/tt0096697/15/1/w780.jpg",
         "released": "2003-11-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118401:7:6",
+        "title": "Midsomer Murders · S7E6 · The Straw Woman",
+        "season": 1,
+        "episode": 103,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/7/6/w780.jpg",
+        "released": "2004-02-29T00:00:00.000Z"
       },
       {
         "id": "tt0313043:3:6",
         "title": "CSI: Miami · S3E6 · Hell Night",
         "season": 1,
-        "episode": 95,
+        "episode": 104,
         "thumbnail": "https://episodes.metahub.space/tt0313043/3/6/w780.jpg",
         "released": "2004-10-25T00:00:00.000Z"
       },
@@ -774,7 +846,7 @@
         "id": "tt0096697:16:1",
         "title": "The Simpsons · S16E1 · Treehouse of Horror XV",
         "season": 1,
-        "episode": 96,
+        "episode": 105,
         "thumbnail": "https://episodes.metahub.space/tt0096697/16/1/w780.jpg",
         "released": "2004-11-08T00:00:00.000Z"
       },
@@ -782,15 +854,23 @@
         "id": "tt0312172:4:2",
         "title": "Monk · S4E2 · Mr. Monk Goes Home Again",
         "season": 1,
-        "episode": 97,
+        "episode": 106,
         "thumbnail": "https://episodes.metahub.space/tt0312172/4/2/w780.jpg",
         "released": "2005-07-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118401:9:1",
+        "title": "Midsomer Murders · S9E1 · The House in the Woods",
+        "season": 1,
+        "episode": 107,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/9/1/w780.jpg",
+        "released": "2005-09-10T00:00:00.000Z"
       },
       {
         "id": "tt0158552:8:6",
         "title": "Charmed · S8E6 · Kill Billie: Vol. 1",
         "season": 1,
-        "episode": 98,
+        "episode": 108,
         "thumbnail": "https://episodes.metahub.space/tt0158552/8/6/w780.jpg",
         "released": "2005-10-30T00:00:00.000Z"
       },
@@ -798,7 +878,7 @@
         "id": "tt0402711:2:6",
         "title": "Boston Legal · S2E6 · Witches of Mass Destruction",
         "season": 1,
-        "episode": 99,
+        "episode": 109,
         "thumbnail": "https://episodes.metahub.space/tt0402711/2/6/w780.jpg",
         "released": "2005-11-01T00:00:00.000Z"
       },
@@ -806,15 +886,23 @@
         "id": "tt0096697:17:4",
         "title": "The Simpsons · S17E4 · Treehouse of Horror XVI",
         "season": 1,
-        "episode": 100,
+        "episode": 110,
         "thumbnail": "https://episodes.metahub.space/tt0096697/17/4/w780.jpg",
         "released": "2005-11-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt0874608:4:4",
+        "title": "Inspector Lewis · S4E4 · Falling Darkness",
+        "season": 1,
+        "episode": 111,
+        "thumbnail": "https://episodes.metahub.space/tt0874608/4/4/w780.jpg",
+        "released": "2006-01-29T00:00:00.000Z"
       },
       {
         "id": "tt0476922:1:7",
         "title": "Moral Orel · S1E7 · God-Fearing",
         "season": 1,
-        "episode": 101,
+        "episode": 112,
         "thumbnail": "https://episodes.metahub.space/tt0476922/1/7/w780.jpg",
         "released": "2006-02-28T00:00:00.000Z"
       },
@@ -822,7 +910,7 @@
         "id": "tt0460644:2:5",
         "title": "Ghost Whisperer · S2E5 · A Grave Matter",
         "season": 1,
-        "episode": 102,
+        "episode": 113,
         "thumbnail": "https://episodes.metahub.space/tt0460644/2/5/w780.jpg",
         "released": "2006-10-21T00:00:00.000Z"
       },
@@ -830,7 +918,7 @@
         "id": "tt0313043:5:6",
         "title": "CSI: Miami · S5E6 · Curse Of The Coffin",
         "season": 1,
-        "episode": 103,
+        "episode": 114,
         "thumbnail": "https://episodes.metahub.space/tt0313043/5/6/w780.jpg",
         "released": "2006-10-23T00:00:00.000Z"
       },
@@ -838,7 +926,7 @@
         "id": "tt0773262:1:4",
         "title": "Dexter · S1E4 · Let's Give the Boy a Hand",
         "season": 1,
-        "episode": 104,
+        "episode": 115,
         "thumbnail": "https://episodes.metahub.space/tt0773262/1/4/w780.jpg",
         "released": "2006-10-23T00:00:00.000Z"
       },
@@ -846,7 +934,7 @@
         "id": "tt0121955:10:11",
         "title": "South Park · S10E11 · Hell on Earth 2006",
         "season": 1,
-        "episode": 105,
+        "episode": 116,
         "thumbnail": "https://episodes.metahub.space/tt0121955/10/11/w780.jpg",
         "released": "2006-10-26T00:00:00.000Z"
       },
@@ -854,7 +942,7 @@
         "id": "tt0457146:2:7",
         "title": "Squidbillies · S2E7 · The Tiniest Princess",
         "season": 1,
-        "episode": 106,
+        "episode": 117,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/373/934800.jpg",
         "released": "2006-10-29T00:00:00.000Z"
       },
@@ -862,7 +950,7 @@
         "id": "tt0402711:3:7",
         "title": "Boston Legal · S3E7 · Trick or Treat",
         "season": 1,
-        "episode": 107,
+        "episode": 118,
         "thumbnail": "https://episodes.metahub.space/tt0402711/3/7/w780.jpg",
         "released": "2006-10-31T00:00:00.000Z"
       },
@@ -870,7 +958,7 @@
         "id": "tt0275140:6:6",
         "title": "Law & Order: Criminal Intent · S6E6 · Masquerade",
         "season": 1,
-        "episode": 108,
+        "episode": 119,
         "thumbnail": "https://episodes.metahub.space/tt0275140/6/6/w780.jpg",
         "released": "2006-11-01T00:00:00.000Z"
       },
@@ -878,15 +966,23 @@
         "id": "tt0364845:4:6",
         "title": "NCIS · S4E6 · Witch Hunt",
         "season": 1,
-        "episode": 109,
+        "episode": 120,
         "thumbnail": "https://episodes.metahub.space/tt0364845/4/6/w780.jpg",
+        "released": "2006-11-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412253:3:5",
+        "title": "Veronica Mars · S3E5 · President Evil",
+        "season": 1,
+        "episode": 121,
+        "thumbnail": "https://episodes.metahub.space/tt0412253/3/5/w780.jpg",
         "released": "2006-11-01T00:00:00.000Z"
       },
       {
         "id": "tt0096697:18:4",
         "title": "The Simpsons · S18E4 · Treehouse of Horror XVII",
         "season": 1,
-        "episode": 110,
+        "episode": 122,
         "thumbnail": "https://episodes.metahub.space/tt0096697/18/4/w780.jpg",
         "released": "2006-11-06T00:00:00.000Z"
       },
@@ -894,7 +990,7 @@
         "id": "tt0413573:4:5",
         "title": "Grey's Anatomy · S4E5 · Haunt You Every Day",
         "season": 1,
-        "episode": 111,
+        "episode": 123,
         "thumbnail": "https://episodes.metahub.space/tt0413573/4/5/w780.jpg",
         "released": "2007-10-26T00:00:00.000Z"
       },
@@ -902,7 +998,7 @@
         "id": "tt0460644:3:5",
         "title": "Ghost Whisperer · S3E5 · Weight of What Was",
         "season": 1,
-        "episode": 112,
+        "episode": 124,
         "thumbnail": "https://episodes.metahub.space/tt0460644/3/5/w780.jpg",
         "released": "2007-10-27T00:00:00.000Z"
       },
@@ -910,7 +1006,7 @@
         "id": "tt0373732:2:4",
         "title": "The Boondocks · S2E4 · Stinkmeaner Strikes Back",
         "season": 1,
-        "episode": 113,
+        "episode": 125,
         "thumbnail": "https://episodes.metahub.space/tt0373732/2/4/w780.jpg",
         "released": "2007-10-30T00:00:00.000Z"
       },
@@ -918,7 +1014,7 @@
         "id": "tt0452046:3:6",
         "title": "Criminal Minds · S3E6 · About Face",
         "season": 1,
-        "episode": 114,
+        "episode": 126,
         "thumbnail": "https://episodes.metahub.space/tt0452046/3/6/w780.jpg",
         "released": "2007-10-31T00:00:00.000Z"
       },
@@ -926,7 +1022,7 @@
         "id": "tt0395843:4:6",
         "title": "CSI: NY · S4E6 · Boo",
         "season": 1,
-        "episode": 115,
+        "episode": 127,
         "thumbnail": "https://episodes.metahub.space/tt0395843/4/6/w780.jpg",
         "released": "2007-10-31T00:00:00.000Z"
       },
@@ -934,7 +1030,7 @@
         "id": "tt0247082:8:5",
         "title": "CSI: Crime Scene Investigation · S8E5 · The Chick Chop Flick Shop",
         "season": 1,
-        "episode": 116,
+        "episode": 128,
         "thumbnail": "https://episodes.metahub.space/tt0247082/8/5/w780.jpg",
         "released": "2007-11-02T00:00:00.000Z"
       },
@@ -942,7 +1038,7 @@
         "id": "tt0096697:19:5",
         "title": "The Simpsons · S19E5 · Treehouse of Horror XVIII",
         "season": 1,
-        "episode": 117,
+        "episode": 129,
         "thumbnail": "https://episodes.metahub.space/tt0096697/19/5/w780.jpg",
         "released": "2007-11-05T00:00:00.000Z"
       },
@@ -950,7 +1046,7 @@
         "id": "tt0364845:6:6",
         "title": "NCIS · S6E6 · Murder 2.0",
         "season": 1,
-        "episode": 118,
+        "episode": 130,
         "thumbnail": "https://episodes.metahub.space/tt0364845/6/6/w780.jpg",
         "released": "2008-10-29T00:00:00.000Z"
       },
@@ -958,7 +1054,7 @@
         "id": "tt0108757:15:5",
         "title": "ER · S15E5 · Haunted",
         "season": 1,
-        "episode": 119,
+        "episode": 131,
         "thumbnail": "https://episodes.metahub.space/tt0108757/15/5/w780.jpg",
         "released": "2008-10-30T00:00:00.000Z"
       },
@@ -966,7 +1062,7 @@
         "id": "tt0460091:4:8",
         "title": "My Name Is Earl · S4E8 · Little Bad Voodoo Brother",
         "season": 1,
-        "episode": 120,
+        "episode": 132,
         "thumbnail": "https://episodes.metahub.space/tt0460091/4/8/w780.jpg",
         "released": "2008-10-30T00:00:00.000Z"
       },
@@ -974,7 +1070,7 @@
         "id": "tt0247082:9:4",
         "title": "CSI: Crime Scene Investigation · S9E4 · Let It Bleed",
         "season": 1,
-        "episode": 121,
+        "episode": 133,
         "thumbnail": "https://episodes.metahub.space/tt0247082/9/4/w780.jpg",
         "released": "2008-10-31T00:00:00.000Z"
       },
@@ -982,7 +1078,7 @@
         "id": "tt0460681:4:7",
         "title": "Supernatural · S4E7 · It's the Great Pumpkin, Sam Winchester",
         "season": 1,
-        "episode": 122,
+        "episode": 134,
         "thumbnail": "https://episodes.metahub.space/tt0460681/4/7/w780.jpg",
         "released": "2008-10-31T00:00:00.000Z"
       },
@@ -990,7 +1086,7 @@
         "id": "tt0096697:20:4",
         "title": "The Simpsons · S20E4 · Treehouse of Horror XIX",
         "season": 1,
-        "episode": 123,
+        "episode": 135,
         "thumbnail": "https://episodes.metahub.space/tt0096697/20/4/w780.jpg",
         "released": "2008-11-03T00:00:00.000Z"
       },
@@ -998,7 +1094,7 @@
         "id": "tt0096697:21:4",
         "title": "The Simpsons · S21E4 · Treehouse of Horror XX",
         "season": 1,
-        "episode": 124,
+        "episode": 136,
         "thumbnail": "https://episodes.metahub.space/tt0096697/21/4/w780.jpg",
         "released": "2009-10-19T00:00:00.000Z"
       },
@@ -1006,7 +1102,7 @@
         "id": "tt0364845:7:5",
         "title": "NCIS · S7E5 · Code of Conduct",
         "season": 1,
-        "episode": 125,
+        "episode": 137,
         "thumbnail": "https://episodes.metahub.space/tt0364845/7/5/w780.jpg",
         "released": "2009-10-21T00:00:00.000Z"
       },
@@ -1014,7 +1110,7 @@
         "id": "tt1219024:2:6",
         "title": "Castle · S2E6 · Vampire Weekend",
         "season": 1,
-        "episode": 126,
+        "episode": 138,
         "thumbnail": "https://episodes.metahub.space/tt1219024/2/6/w780.jpg",
         "released": "2009-10-27T00:00:00.000Z"
       },
@@ -1022,7 +1118,7 @@
         "id": "tt1439629:1:7",
         "title": "Community · S1E7 · Introduction to Statistics",
         "season": 1,
-        "episode": 127,
+        "episode": 139,
         "thumbnail": "https://episodes.metahub.space/tt1439629/1/7/w780.jpg",
         "released": "2009-10-29T00:00:00.000Z"
       },
@@ -1030,7 +1126,7 @@
         "id": "tt0496424:4:3",
         "title": "30 Rock · S4E3 · Stone Mountain",
         "season": 1,
-        "episode": 128,
+        "episode": 140,
         "thumbnail": "https://episodes.metahub.space/tt0496424/4/3/w780.jpg",
         "released": "2009-10-30T00:00:00.000Z"
       },
@@ -1038,7 +1134,7 @@
         "id": "tt1266020:2:7",
         "title": "Parks and Recreation · S2E7 · Greg Pikitis",
         "season": 1,
-        "episode": 129,
+        "episode": 141,
         "thumbnail": "https://episodes.metahub.space/tt1266020/2/7/w780.jpg",
         "released": "2009-10-30T00:00:00.000Z"
       },
@@ -1046,7 +1142,7 @@
         "id": "tt0460644:5:6",
         "title": "Ghost Whisperer · S5E6 · Head over Heels",
         "season": 1,
-        "episode": 130,
+        "episode": 142,
         "thumbnail": "https://episodes.metahub.space/tt0460644/5/6/w780.jpg",
         "released": "2009-10-31T00:00:00.000Z"
       },
@@ -1054,15 +1150,23 @@
         "id": "tt0412175:6:6",
         "title": "Medium · S6E6 · Bite Me",
         "season": 1,
-        "episode": 131,
+        "episode": 143,
         "thumbnail": "https://episodes.metahub.space/tt0412175/6/6/w780.jpg",
         "released": "2009-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0094525:12:2",
+        "title": "Agatha Christie's Poirot · S12E2 · Hallowe'en Party",
+        "season": 1,
+        "episode": 144,
+        "thumbnail": "https://episodes.metahub.space/tt0094525/12/2/w780.jpg",
+        "released": "2010-10-27T00:00:00.000Z"
       },
       {
         "id": "tt0452046:6:6",
         "title": "Criminal Minds · S6E6 · Devil's Night",
         "season": 1,
-        "episode": 132,
+        "episode": 145,
         "thumbnail": "https://episodes.metahub.space/tt0452046/6/6/w780.jpg",
         "released": "2010-10-27T00:00:00.000Z"
       },
@@ -1070,7 +1174,7 @@
         "id": "tt0364845:8:6",
         "title": "NCIS · S8E6 · Cracked",
         "season": 1,
-        "episode": 133,
+        "episode": 146,
         "thumbnail": "https://episodes.metahub.space/tt0364845/8/6/w780.jpg",
         "released": "2010-10-27T00:00:00.000Z"
       },
@@ -1078,7 +1182,7 @@
         "id": "tt1439629:2:6",
         "title": "Community · S2E6 · Epidemiology",
         "season": 1,
-        "episode": 134,
+        "episode": 147,
         "thumbnail": "https://episodes.metahub.space/tt1439629/2/6/w780.jpg",
         "released": "2010-10-28T00:00:00.000Z"
       },
@@ -1086,7 +1190,7 @@
         "id": "tt0397306:7:3",
         "title": "American Dad! · S7E3 · Best Little Horror House in Langley Falls",
         "season": 1,
-        "episode": 135,
+        "episode": 148,
         "thumbnail": "https://episodes.metahub.space/tt0397306/7/3/w780.jpg",
         "released": "2010-11-08T00:00:00.000Z"
       },
@@ -1094,7 +1198,7 @@
         "id": "tt0182576:9:4",
         "title": "Family Guy · S9E4 · Halloween on Spooner Street",
         "season": 1,
-        "episode": 136,
+        "episode": 149,
         "thumbnail": "https://episodes.metahub.space/tt0182576/9/4/w780.jpg",
         "released": "2010-11-08T00:00:00.000Z"
       },
@@ -1102,7 +1206,7 @@
         "id": "tt1195935:2:4",
         "title": "The Cleveland Show · S2E4 · It's the Great Pancake, Cleveland Brown",
         "season": 1,
-        "episode": 137,
+        "episode": 150,
         "thumbnail": "https://episodes.metahub.space/tt1195935/2/4/w780.jpg",
         "released": "2010-11-08T00:00:00.000Z"
       },
@@ -1110,7 +1214,7 @@
         "id": "tt0096697:22:4",
         "title": "The Simpsons · S22E4 · Treehouse of Horror XXI",
         "season": 1,
-        "episode": 138,
+        "episode": 151,
         "thumbnail": "https://episodes.metahub.space/tt0096697/22/4/w780.jpg",
         "released": "2010-11-08T00:00:00.000Z"
       },
@@ -1118,7 +1222,7 @@
         "id": "tt0203259:13:5",
         "title": "Law & Order: Special Victims Unit · S13E5 · Missing Pieces",
         "season": 1,
-        "episode": 139,
+        "episode": 152,
         "thumbnail": "https://episodes.metahub.space/tt0203259/13/5/w780.jpg",
         "released": "2011-10-20T00:00:00.000Z"
       },
@@ -1126,7 +1230,7 @@
         "id": "tt1219024:4:6",
         "title": "Castle · S4E6 · Demons",
         "season": 1,
-        "episode": 140,
+        "episode": 153,
         "thumbnail": "https://episodes.metahub.space/tt1219024/4/6/w780.jpg",
         "released": "2011-10-25T00:00:00.000Z"
       },
@@ -1134,7 +1238,7 @@
         "id": "tt1439629:3:5",
         "title": "Community · S3E5 · Horror Fiction in Seven Spooky Steps",
         "season": 1,
-        "episode": 141,
+        "episode": 154,
         "thumbnail": "https://episodes.metahub.space/tt1439629/3/5/w780.jpg",
         "released": "2011-10-27T00:00:00.000Z"
       },
@@ -1142,7 +1246,7 @@
         "id": "tt0491738:6:3",
         "title": "Psych · S6E3 · This Episode Sucks",
         "season": 1,
-        "episode": 142,
+        "episode": 155,
         "thumbnail": "https://episodes.metahub.space/tt0491738/6/3/w780.jpg",
         "released": "2011-10-27T00:00:00.000Z"
       },
@@ -1150,7 +1254,7 @@
         "id": "tt1266020:4:5",
         "title": "Parks and Recreation · S4E5 · Meet 'n' Greet",
         "season": 1,
-        "episode": 143,
+        "episode": 156,
         "thumbnail": "https://episodes.metahub.space/tt1266020/4/5/w780.jpg",
         "released": "2011-10-28T00:00:00.000Z"
       },
@@ -1158,7 +1262,7 @@
         "id": "tt1850458:1:5",
         "title": "Whitney · S1E5 · The Wire",
         "season": 1,
-        "episode": 144,
+        "episode": 157,
         "thumbnail": "https://episodes.metahub.space/tt1850458/1/5/w780.jpg",
         "released": "2011-10-28T00:00:00.000Z"
       },
@@ -1166,7 +1270,7 @@
         "id": "tt0313043:10:6",
         "title": "CSI: Miami · S10E6 · By the Book",
         "season": 1,
-        "episode": 145,
+        "episode": 158,
         "thumbnail": "https://episodes.metahub.space/tt0313043/10/6/w780.jpg",
         "released": "2011-10-30T00:00:00.000Z"
       },
@@ -1174,7 +1278,7 @@
         "id": "tt1600194:2:7",
         "title": "Hawaii Five-0 · S2E7 · Ka Iwi Kapu",
         "season": 1,
-        "episode": 146,
+        "episode": 159,
         "thumbnail": "https://episodes.metahub.space/tt1600194/2/7/w780.jpg",
         "released": "2011-10-31T00:00:00.000Z"
       },
@@ -1182,7 +1286,7 @@
         "id": "tt1195935:3:3",
         "title": "The Cleveland Show · S3E3 · Nightmare on Grace Street",
         "season": 1,
-        "episode": 147,
+        "episode": 160,
         "thumbnail": "https://episodes.metahub.space/tt1195935/3/3/w780.jpg",
         "released": "2011-10-31T00:00:00.000Z"
       },
@@ -1190,7 +1294,7 @@
         "id": "tt0096697:23:3",
         "title": "The Simpsons · S23E3 · Treehouse of Horror XXII",
         "season": 1,
-        "episode": 148,
+        "episode": 161,
         "thumbnail": "https://episodes.metahub.space/tt0096697/23/3/w780.jpg",
         "released": "2011-10-31T00:00:00.000Z"
       },
@@ -1198,7 +1302,7 @@
         "id": "tt1844624:1:5",
         "title": "American Horror Story · S1E5 · Halloween (2)",
         "season": 1,
-        "episode": 149,
+        "episode": 162,
         "thumbnail": "https://episodes.metahub.space/tt1844624/1/5/w780.jpg",
         "released": "2011-11-03T00:00:00.000Z"
       },
@@ -1206,7 +1310,7 @@
         "id": "tt0395843:8:6",
         "title": "CSI: NY · S8E6 · Get Me Out Of Here!",
         "season": 1,
-        "episode": 150,
+        "episode": 163,
         "thumbnail": "https://episodes.metahub.space/tt0395843/8/6/w780.jpg",
         "released": "2011-11-04T00:00:00.000Z"
       },
@@ -1214,7 +1318,7 @@
         "id": "tt1561755:3:2",
         "title": "Bob's Burgers · S3E2 · Full Bars",
         "season": 1,
-        "episode": 151,
+        "episode": 164,
         "thumbnail": "https://episodes.metahub.space/tt1561755/3/2/w780.jpg",
         "released": "2012-10-08T00:00:00.000Z"
       },
@@ -1222,7 +1326,7 @@
         "id": "tt1195935:4:1",
         "title": "The Cleveland Show · S4E1 · Escape From Goochland",
         "season": 1,
-        "episode": 152,
+        "episode": 165,
         "thumbnail": "https://episodes.metahub.space/tt1195935/4/1/w780.jpg",
         "released": "2012-10-08T00:00:00.000Z"
       },
@@ -1230,7 +1334,7 @@
         "id": "tt0096697:24:2",
         "title": "The Simpsons · S24E2 · Treehouse of Horror XXIII",
         "season": 1,
-        "episode": 153,
+        "episode": 166,
         "thumbnail": "https://episodes.metahub.space/tt0096697/24/2/w780.jpg",
         "released": "2012-10-08T00:00:00.000Z"
       },
@@ -1238,7 +1342,7 @@
         "id": "tt1844624:2:2",
         "title": "American Horror Story · S2E2 · Tricks and Treats",
         "season": 1,
-        "episode": 154,
+        "episode": 167,
         "thumbnail": "https://episodes.metahub.space/tt1844624/2/2/w780.jpg",
         "released": "2012-10-25T00:00:00.000Z"
       },
@@ -1246,7 +1350,7 @@
         "id": "tt0121955:16:12",
         "title": "South Park · S16E12 · A Nightmare on FaceTime",
         "season": 1,
-        "episode": 155,
+        "episode": 168,
         "thumbnail": "https://episodes.metahub.space/tt0121955/16/12/w780.jpg",
         "released": "2012-10-25T00:00:00.000Z"
       },
@@ -1254,7 +1358,7 @@
         "id": "tt1266020:5:5",
         "title": "Parks and Recreation · S5E5 · Halloween Surprise",
         "season": 1,
-        "episode": 156,
+        "episode": 169,
         "thumbnail": "https://episodes.metahub.space/tt1266020/5/5/w780.jpg",
         "released": "2012-10-26T00:00:00.000Z"
       },
@@ -1262,7 +1366,7 @@
         "id": "tt1830617:2:9",
         "title": "Grimm · S2E9 · La Llorona",
         "season": 1,
-        "episode": 157,
+        "episode": 170,
         "thumbnail": "https://episodes.metahub.space/tt1830617/2/9/w780.jpg",
         "released": "2012-10-27T00:00:00.000Z"
       },
@@ -1270,7 +1374,7 @@
         "id": "tt0452046:8:5",
         "title": "Criminal Minds · S8E5 · The Good Earth",
         "season": 1,
-        "episode": 158,
+        "episode": 171,
         "thumbnail": "https://episodes.metahub.space/tt0452046/8/5/w780.jpg",
         "released": "2012-10-31T00:00:00.000Z"
       },
@@ -1278,7 +1382,7 @@
         "id": "tt0247082:13:5",
         "title": "CSI: Crime Scene Investigation · S13E5 · Play Dead",
         "season": 1,
-        "episode": 159,
+        "episode": 172,
         "thumbnail": "https://episodes.metahub.space/tt0247082/13/5/w780.jpg",
         "released": "2012-11-01T00:00:00.000Z"
       },
@@ -1286,7 +1390,7 @@
         "id": "tt1600194:3:5",
         "title": "Hawaii Five-0 · S3E5 · Mohai",
         "season": 1,
-        "episode": 160,
+        "episode": 173,
         "thumbnail": "https://episodes.metahub.space/tt1600194/3/5/w780.jpg",
         "released": "2012-11-05T00:00:00.000Z"
       },
@@ -1294,15 +1398,23 @@
         "id": "tt1595859:3:7",
         "title": "Blue Bloods · S3E7 · Nightmares",
         "season": 1,
-        "episode": 161,
+        "episode": 174,
         "thumbnail": "https://episodes.metahub.space/tt1595859/3/7/w780.jpg",
         "released": "2012-11-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118401:15:4",
+        "title": "Midsomer Murders · S15E4 · Death and the Divas",
+        "season": 1,
+        "episode": 175,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/15/4/w780.jpg",
+        "released": "2013-01-02T00:00:00.000Z"
       },
       {
         "id": "tt1439629:4:2",
         "title": "Community · S4E2 · Paranormal Parentage",
         "season": 1,
-        "episode": 162,
+        "episode": 176,
         "thumbnail": "https://episodes.metahub.space/tt1439629/4/2/w780.jpg",
         "released": "2013-02-14T00:00:00.000Z"
       },
@@ -1310,7 +1422,7 @@
         "id": "tt0397306:10:2",
         "title": "American Dad! · S10E2 · Poltergasm",
         "season": 1,
-        "episode": 163,
+        "episode": 177,
         "thumbnail": "https://episodes.metahub.space/tt0397306/10/2/w780.jpg",
         "released": "2013-10-07T00:00:00.000Z"
       },
@@ -1318,7 +1430,7 @@
         "id": "tt1561755:4:2",
         "title": "Bob's Burgers · S4E2 · Fort Night",
         "season": 1,
-        "episode": 164,
+        "episode": 178,
         "thumbnail": "https://episodes.metahub.space/tt1561755/4/2/w780.jpg",
         "released": "2013-10-07T00:00:00.000Z"
       },
@@ -1326,7 +1438,7 @@
         "id": "tt0096697:25:2",
         "title": "The Simpsons · S25E2 · Treehouse of Horror XXIV",
         "season": 1,
-        "episode": 165,
+        "episode": 179,
         "thumbnail": "https://episodes.metahub.space/tt0096697/25/2/w780.jpg",
         "released": "2013-10-07T00:00:00.000Z"
       },
@@ -1334,7 +1446,7 @@
         "id": "tt2467372:1:6",
         "title": "Brooklyn Nine-Nine · S1E6 · Halloween",
         "season": 1,
-        "episode": 166,
+        "episode": 180,
         "thumbnail": "https://episodes.metahub.space/tt2467372/1/6/w780.jpg",
         "released": "2013-10-23T00:00:00.000Z"
       },
@@ -1342,7 +1454,7 @@
         "id": "tt0121955:17:4",
         "title": "South Park · S17E4 · Goth Kids 3: Dawn of the Posers",
         "season": 1,
-        "episode": 167,
+        "episode": 181,
         "thumbnail": "https://episodes.metahub.space/tt0121955/17/4/w780.jpg",
         "released": "2013-10-24T00:00:00.000Z"
       },
@@ -1350,7 +1462,7 @@
         "id": "tt0452046:9:6",
         "title": "Criminal Minds · S9E6 · In the Blood",
         "season": 1,
-        "episode": 168,
+        "episode": 182,
         "thumbnail": "https://episodes.metahub.space/tt0452046/9/6/w780.jpg",
         "released": "2013-10-30T00:00:00.000Z"
       },
@@ -1358,7 +1470,7 @@
         "id": "tt1844624:3:4",
         "title": "American Horror Story · S3E4 · Fearful Pranks Ensue",
         "season": 1,
-        "episode": 169,
+        "episode": 183,
         "thumbnail": "https://episodes.metahub.space/tt1844624/3/4/w780.jpg",
         "released": "2013-10-31T00:00:00.000Z"
       },
@@ -1366,7 +1478,7 @@
         "id": "tt0413573:10:7",
         "title": "Grey's Anatomy · S10E7 · Thriller",
         "season": 1,
-        "episode": 170,
+        "episode": 184,
         "thumbnail": "https://episodes.metahub.space/tt0413573/10/7/w780.jpg",
         "released": "2013-11-01T00:00:00.000Z"
       },
@@ -1374,7 +1486,7 @@
         "id": "tt1600194:4:6",
         "title": "Hawaii Five-0 · S4E6 · Kupouli 'La",
         "season": 1,
-        "episode": 171,
+        "episode": 185,
         "thumbnail": "https://episodes.metahub.space/tt1600194/4/6/w780.jpg",
         "released": "2013-11-01T00:00:00.000Z"
       },
@@ -1382,7 +1494,7 @@
         "id": "tt0182576:12:3",
         "title": "Family Guy · S12E3 · Quagmire's Quagmire",
         "season": 1,
-        "episode": 172,
+        "episode": 186,
         "thumbnail": "https://episodes.metahub.space/tt0182576/12/3/w780.jpg",
         "released": "2013-11-04T00:00:00.000Z"
       },
@@ -1390,7 +1502,7 @@
         "id": "tt1266020:6:7",
         "title": "Parks and Recreation · S6E7 · Recall Vote",
         "season": 1,
-        "episode": 173,
+        "episode": 187,
         "thumbnail": "https://episodes.metahub.space/tt1266020/6/7/w780.jpg",
         "released": "2013-11-15T00:00:00.000Z"
       },
@@ -1398,7 +1510,7 @@
         "id": "tt2467372:2:4",
         "title": "Brooklyn Nine-Nine · S2E4 · Halloween II",
         "season": 1,
-        "episode": 174,
+        "episode": 188,
         "thumbnail": "https://episodes.metahub.space/tt2467372/2/4/w780.jpg",
         "released": "2014-10-20T00:00:00.000Z"
       },
@@ -1406,7 +1518,7 @@
         "id": "tt0096697:26:4",
         "title": "The Simpsons · S26E4 · Treehouse of Horror XXV",
         "season": 1,
-        "episode": 175,
+        "episode": 189,
         "thumbnail": "https://episodes.metahub.space/tt0096697/26/4/w780.jpg",
         "released": "2014-10-20T00:00:00.000Z"
       },
@@ -1414,7 +1526,7 @@
         "id": "tt3560084:1:6",
         "title": "NCIS: New Orleans · S1E6 · Master of Horror",
         "season": 1,
-        "episode": 176,
+        "episode": 190,
         "thumbnail": "https://episodes.metahub.space/tt3560084/1/6/w780.jpg",
         "released": "2014-10-28T00:00:00.000Z"
       },
@@ -1422,7 +1534,7 @@
         "id": "tt0452046:10:5",
         "title": "Criminal Minds · S10E5 · Boxed In",
         "season": 1,
-        "episode": 177,
+        "episode": 191,
         "thumbnail": "https://episodes.metahub.space/tt0452046/10/5/w780.jpg",
         "released": "2014-10-29T00:00:00.000Z"
       },
@@ -1430,7 +1542,7 @@
         "id": "tt0364845:12:6",
         "title": "NCIS · S12E6 · Parental Guidance Suggested",
         "season": 1,
-        "episode": 178,
+        "episode": 192,
         "thumbnail": "https://episodes.metahub.space/tt0364845/12/6/w780.jpg",
         "released": "2014-10-29T00:00:00.000Z"
       },
@@ -1438,7 +1550,7 @@
         "id": "tt1844624:4:4",
         "title": "American Horror Story · S4E4 · Edward Mordrake (2)",
         "season": 1,
-        "episode": 179,
+        "episode": 193,
         "thumbnail": "https://episodes.metahub.space/tt1844624/4/4/w780.jpg",
         "released": "2014-10-30T00:00:00.000Z"
       },
@@ -1446,7 +1558,7 @@
         "id": "tt1600194:5:6",
         "title": "Hawaii Five-0 · S5E6 · Ho'oma'ike",
         "season": 1,
-        "episode": 180,
+        "episode": 194,
         "thumbnail": "https://episodes.metahub.space/tt1600194/5/6/w780.jpg",
         "released": "2014-10-31T00:00:00.000Z"
       },
@@ -1454,7 +1566,7 @@
         "id": "tt1561755:5:2",
         "title": "Bob's Burgers · S5E2 · Tina and the Real Ghost",
         "season": 1,
-        "episode": 181,
+        "episode": 195,
         "thumbnail": "https://episodes.metahub.space/tt1561755/5/2/w780.jpg",
         "released": "2014-11-03T00:00:00.000Z"
       },
@@ -1462,7 +1574,7 @@
         "id": "tt0203259:16:6",
         "title": "Law & Order: Special Victims Unit · S16E6 · Glasgowman's Wrath",
         "season": 1,
-        "episode": 182,
+        "episode": 196,
         "thumbnail": "https://episodes.metahub.space/tt0203259/16/6/w780.jpg",
         "released": "2014-11-06T00:00:00.000Z"
       },
@@ -1470,7 +1582,7 @@
         "id": "tt1219024:8:3",
         "title": "Castle · S8E3 · PhDead",
         "season": 1,
-        "episode": 183,
+        "episode": 197,
         "thumbnail": "https://episodes.metahub.space/tt1219024/8/3/w780.jpg",
         "released": "2015-10-06T00:00:00.000Z"
       },
@@ -1478,7 +1590,7 @@
         "id": "tt1561755:6:3",
         "title": "Bob's Burgers · S6E3 · The Hauntening",
         "season": 1,
-        "episode": 184,
+        "episode": 198,
         "thumbnail": "https://episodes.metahub.space/tt1561755/6/3/w780.jpg",
         "released": "2015-10-19T00:00:00.000Z"
       },
@@ -1486,7 +1598,7 @@
         "id": "tt0096697:27:4",
         "title": "The Simpsons · S27E4 · Halloween of Horror",
         "season": 1,
-        "episode": 185,
+        "episode": 199,
         "thumbnail": "https://episodes.metahub.space/tt0096697/27/4/w780.jpg",
         "released": "2015-10-19T00:00:00.000Z"
       },
@@ -1494,7 +1606,7 @@
         "id": "tt2467372:3:5",
         "title": "Brooklyn Nine-Nine · S3E5 · Halloween III",
         "season": 1,
-        "episode": 186,
+        "episode": 200,
         "thumbnail": "https://episodes.metahub.space/tt2467372/3/5/w780.jpg",
         "released": "2015-10-26T00:00:00.000Z"
       },
@@ -1502,7 +1614,7 @@
         "id": "tt0182576:14:4",
         "title": "Family Guy · S14E4 · Peternormal Activity",
         "season": 1,
-        "episode": 187,
+        "episode": 201,
         "thumbnail": "https://episodes.metahub.space/tt0182576/14/4/w780.jpg",
         "released": "2015-10-26T00:00:00.000Z"
       },
@@ -1510,7 +1622,7 @@
         "id": "tt0096697:27:5",
         "title": "The Simpsons · S27E5 · Treehouse of Horror XXVI",
         "season": 1,
-        "episode": 188,
+        "episode": 202,
         "thumbnail": "https://episodes.metahub.space/tt0096697/27/5/w780.jpg",
         "released": "2015-10-26T00:00:00.000Z"
       },
@@ -1518,7 +1630,7 @@
         "id": "tt0364845:13:6",
         "title": "NCIS · S13E6 · Viral",
         "season": 1,
-        "episode": 189,
+        "episode": 203,
         "thumbnail": "https://episodes.metahub.space/tt0364845/13/6/w780.jpg",
         "released": "2015-10-28T00:00:00.000Z"
       },
@@ -1526,7 +1638,7 @@
         "id": "tt1844624:5:4",
         "title": "American Horror Story · S5E4 · Devil's Night",
         "season": 1,
-        "episode": 190,
+        "episode": 204,
         "thumbnail": "https://episodes.metahub.space/tt1844624/5/4/w780.jpg",
         "released": "2015-10-29T00:00:00.000Z"
       },
@@ -1534,7 +1646,7 @@
         "id": "tt1600194:6:6",
         "title": "Hawaii Five-0 · S6E6 · Na pilikua nui",
         "season": 1,
-        "episode": 191,
+        "episode": 205,
         "thumbnail": "https://episodes.metahub.space/tt1600194/6/6/w780.jpg",
         "released": "2015-10-30T00:00:00.000Z"
       },
@@ -1542,7 +1654,7 @@
         "id": "tt2788780:3:5",
         "title": "Undateable · S3E5 · Halloween Walks Into a Bar",
         "season": 1,
-        "episode": 192,
+        "episode": 206,
         "thumbnail": "https://episodes.metahub.space/tt2788780/3/5/w780.jpg",
         "released": "2015-10-31T00:00:00.000Z"
       },
@@ -1550,7 +1662,7 @@
         "id": "tt4326894:1:4",
         "title": "F Is for Family · S1E4 · 'F' is for Halloween",
         "season": 1,
-        "episode": 193,
+        "episode": 207,
         "thumbnail": "https://episodes.metahub.space/tt4326894/1/4/w780.jpg",
         "released": "2015-12-18T00:00:00.000Z"
       },
@@ -1558,7 +1670,7 @@
         "id": "tt0096697:28:4",
         "title": "The Simpsons · S28E4 · Treehouse of Horror XXVII",
         "season": 1,
-        "episode": 194,
+        "episode": 208,
         "thumbnail": "https://episodes.metahub.space/tt0096697/28/4/w780.jpg",
         "released": "2016-10-17T00:00:00.000Z"
       },
@@ -1566,7 +1678,7 @@
         "id": "tt2467372:4:5",
         "title": "Brooklyn Nine-Nine · S4E5 · Halloween IV",
         "season": 1,
-        "episode": 195,
+        "episode": 209,
         "thumbnail": "https://episodes.metahub.space/tt2467372/4/5/w780.jpg",
         "released": "2016-10-19T00:00:00.000Z"
       },
@@ -1574,7 +1686,7 @@
         "id": "tt1561755:7:3",
         "title": "Bob's Burgers · S7E3 · Teen-a Witch",
         "season": 1,
-        "episode": 196,
+        "episode": 210,
         "thumbnail": "https://episodes.metahub.space/tt1561755/7/3/w780.jpg",
         "released": "2016-10-24T00:00:00.000Z"
       },
@@ -1582,7 +1694,7 @@
         "id": "tt0452046:12:4",
         "title": "Criminal Minds · S12E4 · Keeper",
         "season": 1,
-        "episode": 197,
+        "episode": 211,
         "thumbnail": "https://episodes.metahub.space/tt0452046/12/4/w780.jpg",
         "released": "2016-10-26T00:00:00.000Z"
       },
@@ -1590,7 +1702,7 @@
         "id": "tt0364845:14:6",
         "title": "NCIS · S14E6 · Shell Game",
         "season": 1,
-        "episode": 198,
+        "episode": 212,
         "thumbnail": "https://episodes.metahub.space/tt0364845/14/6/w780.jpg",
         "released": "2016-10-26T00:00:00.000Z"
       },
@@ -1598,7 +1710,7 @@
         "id": "tt1844624:6:7",
         "title": "American Horror Story · S6E7 · Chapter 7",
         "season": 1,
-        "episode": 199,
+        "episode": 213,
         "thumbnail": "https://episodes.metahub.space/tt1844624/6/7/w780.jpg",
         "released": "2016-10-27T00:00:00.000Z"
       },
@@ -1606,7 +1718,7 @@
         "id": "tt1600194:7:6",
         "title": "Hawaii Five-0 · S7E6 · Ka hale ho'okauweli",
         "season": 1,
-        "episode": 200,
+        "episode": 214,
         "thumbnail": "https://episodes.metahub.space/tt1600194/7/6/w780.jpg",
         "released": "2016-10-28T00:00:00.000Z"
       },
@@ -1614,7 +1726,7 @@
         "id": "tt4477976:2:6",
         "title": "Superstore · S2E6 · Halloween Theft",
         "season": 1,
-        "episode": 201,
+        "episode": 215,
         "thumbnail": "https://episodes.metahub.space/tt4477976/2/6/w780.jpg",
         "released": "2016-10-28T00:00:00.000Z"
       },
@@ -1622,15 +1734,23 @@
         "id": "tt0457146:10:8",
         "title": "Squidbillies · S10E8 · Squash B'gosh",
         "season": 1,
-        "episode": 202,
+        "episode": 216,
         "thumbnail": "https://episodes.metahub.space/tt0457146/10/8/w780.jpg",
         "released": "2016-10-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt4215734:2:1",
+        "title": "Be Cool, Scooby-Doo! · S2E1 · Halloween",
+        "season": 1,
+        "episode": 217,
+        "thumbnail": "https://episodes.metahub.space/tt4215734/2/1/w780.jpg",
+        "released": "2017-09-28T00:00:00.000Z"
       },
       {
         "id": "tt2467372:5:4",
         "title": "Brooklyn Nine-Nine · S5E4 · HalloVeen",
         "season": 1,
-        "episode": 203,
+        "episode": 218,
         "thumbnail": "https://episodes.metahub.space/tt2467372/5/4/w780.jpg",
         "released": "2017-10-18T00:00:00.000Z"
       },
@@ -1638,7 +1758,7 @@
         "id": "tt1561755:8:3",
         "title": "Bob's Burgers · S8E3 · The Wolf of Wharf Street",
         "season": 1,
-        "episode": 204,
+        "episode": 219,
         "thumbnail": "https://episodes.metahub.space/tt1561755/8/3/w780.jpg",
         "released": "2017-10-23T00:00:00.000Z"
       },
@@ -1646,7 +1766,7 @@
         "id": "tt0096697:29:4",
         "title": "The Simpsons · S29E4 · Treehouse of Horror XXVIII",
         "season": 1,
-        "episode": 205,
+        "episode": 220,
         "thumbnail": "https://episodes.metahub.space/tt0096697/29/4/w780.jpg",
         "released": "2017-10-23T00:00:00.000Z"
       },
@@ -1654,7 +1774,7 @@
         "id": "tt0121955:21:6",
         "title": "South Park · S21E6 · Sons A Witches",
         "season": 1,
-        "episode": 206,
+        "episode": 221,
         "thumbnail": "https://episodes.metahub.space/tt0121955/21/6/w780.jpg",
         "released": "2017-10-26T00:00:00.000Z"
       },
@@ -1662,7 +1782,7 @@
         "id": "tt4955480:2:5",
         "title": "Great News · S2E5 · Night of the Living Screen",
         "season": 1,
-        "episode": 207,
+        "episode": 222,
         "thumbnail": "https://episodes.metahub.space/tt4955480/2/5/w780.jpg",
         "released": "2017-10-27T00:00:00.000Z"
       },
@@ -1670,7 +1790,7 @@
         "id": "tt4477976:3:5",
         "title": "Superstore · S3E5 · Sal's Dead",
         "season": 1,
-        "episode": 208,
+        "episode": 223,
         "thumbnail": "https://episodes.metahub.space/tt4477976/3/5/w780.jpg",
         "released": "2017-10-27T00:00:00.000Z"
       },
@@ -1678,7 +1798,7 @@
         "id": "tt4574334:2:2",
         "title": "Stranger Things · S2E2 · Chapter Two: Trick or Treat, Freak",
         "season": 1,
-        "episode": 209,
+        "episode": 224,
         "thumbnail": "https://episodes.metahub.space/tt4574334/2/2/w780.jpg",
         "released": "2017-10-28T00:00:00.000Z"
       },
@@ -1686,7 +1806,7 @@
         "id": "tt1844624:7:9",
         "title": "American Horror Story · S7E9 · Drink the Kool-Aid",
         "season": 1,
-        "episode": 210,
+        "episode": 225,
         "thumbnail": "https://episodes.metahub.space/tt1844624/7/9/w780.jpg",
         "released": "2017-11-01T00:00:00.000Z"
       },
@@ -1694,7 +1814,7 @@
         "id": "tt1600194:8:5",
         "title": "Hawaii Five-0 · S8E5 · Kama'oma'o, ka 'aina huli hana",
         "season": 1,
-        "episode": 211,
+        "episode": 226,
         "thumbnail": "https://episodes.metahub.space/tt1600194/8/5/w780.jpg",
         "released": "2017-11-03T00:00:00.000Z"
       },
@@ -1702,7 +1822,7 @@
         "id": "tt1561755:9:4",
         "title": "Bob's Burgers · S9E4 · Nightmare on Ocean Avenue Street",
         "season": 1,
-        "episode": 212,
+        "episode": 227,
         "thumbnail": "https://episodes.metahub.space/tt1561755/9/4/w780.jpg",
         "released": "2018-10-22T00:00:00.000Z"
       },
@@ -1710,7 +1830,7 @@
         "id": "tt0096697:30:4",
         "title": "The Simpsons · S30E4 · Treehouse of Horror XXIX",
         "season": 1,
-        "episode": 213,
+        "episode": 228,
         "thumbnail": "https://episodes.metahub.space/tt0096697/30/4/w780.jpg",
         "released": "2018-10-22T00:00:00.000Z"
       },
@@ -1718,7 +1838,7 @@
         "id": "tt4477976:4:4",
         "title": "Superstore · S4E4 · Costume Competition",
         "season": 1,
-        "episode": 214,
+        "episode": 229,
         "thumbnail": "https://episodes.metahub.space/tt4477976/4/4/w780.jpg",
         "released": "2018-10-26T00:00:00.000Z"
       },
@@ -1726,7 +1846,7 @@
         "id": "tt0364845:16:6",
         "title": "NCIS · S16E6 · Beneath the Surface",
         "season": 1,
-        "episode": 215,
+        "episode": 230,
         "thumbnail": "https://episodes.metahub.space/tt0364845/16/6/w780.jpg",
         "released": "2018-10-31T00:00:00.000Z"
       },
@@ -1734,7 +1854,7 @@
         "id": "tt1844624:8:8",
         "title": "American Horror Story · S8E8 · Sojourn",
         "season": 1,
-        "episode": 216,
+        "episode": 231,
         "thumbnail": "https://episodes.metahub.space/tt1844624/8/8/w780.jpg",
         "released": "2018-11-01T00:00:00.000Z"
       },
@@ -1742,7 +1862,7 @@
         "id": "tt2261391:7:6",
         "title": "Chicago Fire · S7E6 · All the Proof",
         "season": 1,
-        "episode": 217,
+        "episode": 232,
         "thumbnail": "https://episodes.metahub.space/tt2261391/7/6/w780.jpg",
         "released": "2018-11-01T00:00:00.000Z"
       },
@@ -1750,7 +1870,7 @@
         "id": "tt0121955:22:5",
         "title": "South Park · S22E5 · The Scoots",
         "season": 1,
-        "episode": 218,
+        "episode": 233,
         "thumbnail": "https://episodes.metahub.space/tt0121955/22/5/w780.jpg",
         "released": "2018-11-01T00:00:00.000Z"
       },
@@ -1758,7 +1878,7 @@
         "id": "tt0413573:15:6",
         "title": "Grey's Anatomy · S15E6 · Flowers Grow Out of My Grave",
         "season": 1,
-        "episode": 219,
+        "episode": 234,
         "thumbnail": "https://episodes.metahub.space/tt0413573/15/6/w780.jpg",
         "released": "2018-11-02T00:00:00.000Z"
       },
@@ -1766,7 +1886,7 @@
         "id": "tt0460681:14:4",
         "title": "Supernatural · S14E4 · Mint Condition",
         "season": 1,
-        "episode": 220,
+        "episode": 235,
         "thumbnail": "https://episodes.metahub.space/tt0460681/14/4/w780.jpg",
         "released": "2018-11-02T00:00:00.000Z"
       },
@@ -1774,7 +1894,7 @@
         "id": "tt9068332:1:4",
         "title": "Bless the Harts · S1E4 · Cremains of the Day",
         "season": 1,
-        "episode": 221,
+        "episode": 236,
         "thumbnail": "https://episodes.metahub.space/tt9068332/1/4/w780.jpg",
         "released": "2019-10-21T00:00:00.000Z"
       },
@@ -1782,7 +1902,7 @@
         "id": "tt1561755:10:4",
         "title": "Bob's Burgers · S10E4 · Pig Trouble in Little Tina",
         "season": 1,
-        "episode": 222,
+        "episode": 237,
         "thumbnail": "https://episodes.metahub.space/tt1561755/10/4/w780.jpg",
         "released": "2019-10-21T00:00:00.000Z"
       },
@@ -1790,7 +1910,7 @@
         "id": "tt0096697:31:4",
         "title": "The Simpsons · S31E4 · Treehouse of Horror XXX",
         "season": 1,
-        "episode": 223,
+        "episode": 238,
         "thumbnail": "https://episodes.metahub.space/tt0096697/31/4/w780.jpg",
         "released": "2019-10-21T00:00:00.000Z"
       },
@@ -1798,7 +1918,7 @@
         "id": "tt1844624:9:6",
         "title": "American Horror Story · S9E6 · Episode 100",
         "season": 1,
-        "episode": 224,
+        "episode": 239,
         "thumbnail": "https://episodes.metahub.space/tt1844624/9/6/w780.jpg",
         "released": "2019-10-24T00:00:00.000Z"
       },
@@ -1806,7 +1926,7 @@
         "id": "tt1600194:10:5",
         "title": "Hawaii Five-0 · S10E5 · He 'oi'o kuhihewa; he kaka ola i 'ike 'ia e ka makaula",
         "season": 1,
-        "episode": 225,
+        "episode": 240,
         "thumbnail": "https://episodes.metahub.space/tt1600194/10/5/w780.jpg",
         "released": "2019-10-25T00:00:00.000Z"
       },
@@ -1814,15 +1934,23 @@
         "id": "tt7942796:2:5",
         "title": "Magnum P.I. (2018) · S2E5 · Make It 'Til Dawn",
         "season": 1,
-        "episode": 226,
+        "episode": 241,
         "thumbnail": "https://episodes.metahub.space/tt7942796/2/5/w780.jpg",
         "released": "2019-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt10313176:1:4",
+        "title": "Nancy Drew · S1E4 · The Haunted Ring",
+        "season": 1,
+        "episode": 242,
+        "thumbnail": "https://episodes.metahub.space/tt10313176/1/4/w780.jpg",
+        "released": "2019-10-31T00:00:00.000Z"
       },
       {
         "id": "tt0121955:23:5",
         "title": "South Park · S23E5 · Tegridy Farms Halloween Special",
         "season": 1,
-        "episode": 227,
+        "episode": 243,
         "thumbnail": "https://episodes.metahub.space/tt0121955/23/5/w780.jpg",
         "released": "2019-10-31T00:00:00.000Z"
       },
@@ -1830,7 +1958,7 @@
         "id": "tt0413573:16:6",
         "title": "Grey's Anatomy · S16E6 · Whistlin' Past the Graveyard",
         "season": 1,
-        "episode": 228,
+        "episode": 244,
         "thumbnail": "https://episodes.metahub.space/tt0413573/16/6/w780.jpg",
         "released": "2019-11-01T00:00:00.000Z"
       },
@@ -1838,7 +1966,7 @@
         "id": "tt10329046:1:6",
         "title": "Perfect Harmony · S1E6 · Halle-Boo-Yah",
         "season": 1,
-        "episode": 229,
+        "episode": 245,
         "thumbnail": "https://episodes.metahub.space/tt10329046/1/6/w780.jpg",
         "released": "2019-11-01T00:00:00.000Z"
       },
@@ -1846,7 +1974,7 @@
         "id": "tt4477976:5:6",
         "title": "Superstore · S5E6 · Trick-or-Treat",
         "season": 1,
-        "episode": 230,
+        "episode": 246,
         "thumbnail": "https://episodes.metahub.space/tt4477976/5/6/w780.jpg",
         "released": "2019-11-01T00:00:00.000Z"
       },
@@ -1854,7 +1982,7 @@
         "id": "tt9073898:1:4",
         "title": "Duncanville · S1E4 · Witch Day",
         "season": 1,
-        "episode": 231,
+        "episode": 247,
         "thumbnail": "https://episodes.metahub.space/tt9073898/1/4/w780.jpg",
         "released": "2020-03-09T00:00:00.000Z"
       },
@@ -1862,7 +1990,7 @@
         "id": "tt9068332:2:4",
         "title": "Bless the Harts · S2E4 · Dead Mall",
         "season": 1,
-        "episode": 232,
+        "episode": 248,
         "thumbnail": "https://episodes.metahub.space/tt9068332/2/4/w780.jpg",
         "released": "2020-11-02T00:00:00.000Z"
       },
@@ -1870,7 +1998,7 @@
         "id": "tt1561755:11:4",
         "title": "Bob's Burgers · S11E4 · Heartbreak Hotel-oween",
         "season": 1,
-        "episode": 233,
+        "episode": 249,
         "thumbnail": "https://episodes.metahub.space/tt1561755/11/4/w780.jpg",
         "released": "2020-11-02T00:00:00.000Z"
       },
@@ -1878,7 +2006,7 @@
         "id": "tt0096697:32:4",
         "title": "The Simpsons · S32E4 · Treehouse of Horror XXXI",
         "season": 1,
-        "episode": 234,
+        "episode": 250,
         "thumbnail": "https://episodes.metahub.space/tt0096697/32/4/w780.jpg",
         "released": "2020-11-02T00:00:00.000Z"
       },
@@ -1886,15 +2014,23 @@
         "id": "tt6524350:4:9",
         "title": "Big Mouth · S4E9 · Horrority House",
         "season": 1,
-        "episode": 235,
+        "episode": 251,
         "thumbnail": "https://episodes.metahub.space/tt6524350/4/9/w780.jpg",
         "released": "2020-12-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118401:22:1",
+        "title": "Midsomer Murders · S22E1 · The Wolf Hunter of Little Worthy",
+        "season": 1,
+        "episode": 252,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/22/1/w780.jpg",
+        "released": "2021-04-04T00:00:00.000Z"
       },
       {
         "id": "tt8036272:2:8",
         "title": "Tuca & Bertie · S2E8 · Corpse Week",
         "season": 1,
-        "episode": 236,
+        "episode": 253,
         "thumbnail": "https://episodes.metahub.space/tt8036272/2/8/w780.jpg",
         "released": "2021-08-01T00:00:00.000Z"
       },
@@ -1902,7 +2038,7 @@
         "id": "tt9073898:2:12",
         "title": "Duncanville · S2E12 · Witch Day 2",
         "season": 1,
-        "episode": 237,
+        "episode": 254,
         "thumbnail": "https://episodes.metahub.space/tt9073898/2/12/w780.jpg",
         "released": "2021-08-31T00:00:00.000Z"
       },
@@ -1910,7 +2046,7 @@
         "id": "tt1844624:10:4",
         "title": "American Horror Story · S10E4 · Blood Buffet",
         "season": 1,
-        "episode": 238,
+        "episode": 255,
         "thumbnail": "https://episodes.metahub.space/tt1844624/10/4/w780.jpg",
         "released": "2021-09-09T00:00:00.000Z"
       },
@@ -1918,7 +2054,7 @@
         "id": "tt0437745:11:13",
         "title": "Robot Chicken · S11E13 · Happy Russian Deathdog Dolloween 2 U",
         "season": 1,
-        "episode": 239,
+        "episode": 256,
         "thumbnail": "https://episodes.metahub.space/tt0437745/11/13/w780.jpg",
         "released": "2021-09-25T00:00:00.000Z"
       },
@@ -1926,7 +2062,7 @@
         "id": "tt1561755:12:3",
         "title": "Bob's Burgers · S12E3 · The Pumpkinening",
         "season": 1,
-        "episode": 240,
+        "episode": 257,
         "thumbnail": "https://episodes.metahub.space/tt1561755/12/3/w780.jpg",
         "released": "2021-10-11T00:00:00.000Z"
       },
@@ -1934,7 +2070,7 @@
         "id": "tt0182576:20:3",
         "title": "Family Guy · S20E3 · Must Love Dogs",
         "season": 1,
-        "episode": 241,
+        "episode": 258,
         "thumbnail": "https://episodes.metahub.space/tt0182576/20/3/w780.jpg",
         "released": "2021-10-11T00:00:00.000Z"
       },
@@ -1942,7 +2078,7 @@
         "id": "tt9140632:2:3",
         "title": "The Great North · S2E3 · The Yawn of the Dead Adventure",
         "season": 1,
-        "episode": 242,
+        "episode": 259,
         "thumbnail": "https://episodes.metahub.space/tt9140632/2/3/w780.jpg",
         "released": "2021-10-11T00:00:00.000Z"
       },
@@ -1950,15 +2086,23 @@
         "id": "tt0096697:33:3",
         "title": "The Simpsons · S33E3 · Treehouse of Horror XXXII",
         "season": 1,
-        "episode": 243,
+        "episode": 260,
         "thumbnail": "https://episodes.metahub.space/tt0096697/33/3/w780.jpg",
         "released": "2021-10-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:15:6",
+        "title": "Murdoch Mysteries · S15E6 · I Know What You Did Last Autumn",
+        "season": 1,
+        "episode": 261,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/15/6/w780.jpg",
+        "released": "2021-10-25T00:00:00.000Z"
       },
       {
         "id": "tt0397306:18:22",
         "title": "American Dad! · S18E22 · Steve's Franken Out",
         "season": 1,
-        "episode": 244,
+        "episode": 262,
         "thumbnail": "https://episodes.metahub.space/tt0397306/18/22/w780.jpg",
         "released": "2021-10-26T00:00:00.000Z"
       },
@@ -1966,7 +2110,7 @@
         "id": "tt12074628:1:4",
         "title": "Smiling Friends · S1E4 · A Silly Halloween Special",
         "season": 1,
-        "episode": 245,
+        "episode": 263,
         "thumbnail": "https://episodes.metahub.space/tt12074628/1/4/w780.jpg",
         "released": "2022-01-10T00:00:00.000Z"
       },
@@ -1974,7 +2118,7 @@
         "id": "tt9073898:3:12",
         "title": "Duncanville · S3E12 · Witch Day 3",
         "season": 1,
-        "episode": 246,
+        "episode": 264,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/427/1067760.jpg",
         "released": "2022-10-19T00:00:00.000Z"
       },
@@ -1982,7 +2126,7 @@
         "id": "tt0096697:34:5",
         "title": "The Simpsons · S34E5 · Not It",
         "season": 1,
-        "episode": 247,
+        "episode": 265,
         "thumbnail": "https://episodes.metahub.space/tt0096697/34/5/w780.jpg",
         "released": "2022-10-24T00:00:00.000Z"
       },
@@ -1990,7 +2134,7 @@
         "id": "tt0413573:19:4",
         "title": "Grey's Anatomy · S19E4 · Haunted",
         "season": 1,
-        "episode": 248,
+        "episode": 266,
         "thumbnail": "https://episodes.metahub.space/tt0413573/19/4/w780.jpg",
         "released": "2022-10-28T00:00:00.000Z"
       },
@@ -1998,7 +2142,7 @@
         "id": "tt1561755:13:6",
         "title": "Bob's Burgers · S13E6 · Apple Gore-chard! (But Not Gory)",
         "season": 1,
-        "episode": 249,
+        "episode": 267,
         "thumbnail": "https://episodes.metahub.space/tt1561755/13/6/w780.jpg",
         "released": "2022-10-31T00:00:00.000Z"
       },
@@ -2006,15 +2150,23 @@
         "id": "tt0182576:21:6",
         "title": "Family Guy · S21E6 · Happy Holo-ween",
         "season": 1,
-        "episode": 250,
+        "episode": 268,
         "thumbnail": "https://episodes.metahub.space/tt0182576/21/6/w780.jpg",
+        "released": "2022-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:16:8",
+        "title": "Murdoch Mysteries · S16E8 · I Still Know What You Did Last Autumn",
+        "season": 1,
+        "episode": 269,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/16/8/w780.jpg",
         "released": "2022-10-31T00:00:00.000Z"
       },
       {
         "id": "tt9140632:3:6",
         "title": "The Great North · S3E6 · Blood Actually Adventure",
         "season": 1,
-        "episode": 251,
+        "episode": 270,
         "thumbnail": "https://episodes.metahub.space/tt9140632/3/6/w780.jpg",
         "released": "2022-10-31T00:00:00.000Z"
       },
@@ -2022,7 +2174,7 @@
         "id": "tt0096697:34:6",
         "title": "The Simpsons · S34E6 · Treehouse of Horror XXXIII",
         "season": 1,
-        "episode": 252,
+        "episode": 271,
         "thumbnail": "https://episodes.metahub.space/tt0096697/34/6/w780.jpg",
         "released": "2022-10-31T00:00:00.000Z"
       },
@@ -2030,7 +2182,7 @@
         "id": "tt10231312:2:6",
         "title": "Inside Job · S2E6 · None",
         "season": 1,
-        "episode": 253,
+        "episode": 272,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/434/1085747.jpg",
         "released": "2022-11-18T00:00:00.000Z"
       },
@@ -2038,7 +2190,7 @@
         "id": "tt0397306:20:15",
         "title": "American Dad! · S20E15 · Z.O.I.N.C.S.",
         "season": 1,
-        "episode": 254,
+        "episode": 273,
         "thumbnail": "https://episodes.metahub.space/tt0397306/20/15/w780.jpg",
         "released": "2023-10-31T00:00:00.000Z"
       },
@@ -2046,7 +2198,7 @@
         "id": "tt0096697:35:5",
         "title": "The Simpsons · S35E5 · Treehouse of Horror XXXIV",
         "season": 1,
-        "episode": 255,
+        "episode": 274,
         "thumbnail": "https://episodes.metahub.space/tt0096697/35/5/w780.jpg",
         "released": "2023-11-06T00:00:00.000Z"
       },
@@ -2054,7 +2206,7 @@
         "id": "tt12074628:2:4",
         "title": "Smiling Friends · S2E4 · Erm, the Boss Finds Love?",
         "season": 1,
-        "episode": 256,
+        "episode": 275,
         "thumbnail": "https://episodes.metahub.space/tt12074628/2/4/w780.jpg",
         "released": "2024-05-27T00:00:00.000Z"
       },
@@ -2062,7 +2214,7 @@
         "id": "tt14153790:2:11",
         "title": "Velma · S2E11 · This Halloween Needs To Be More Special!",
         "season": 1,
-        "episode": 257,
+        "episode": 276,
         "thumbnail": "https://episodes.metahub.space/tt14153790/2/11/w780.jpg",
         "released": "2024-10-03T00:00:00.000Z"
       },
@@ -2070,7 +2222,7 @@
         "id": "tt0096697:36:5",
         "title": "The Simpsons · S36E5 · Treehouse of Horror XXXV",
         "season": 1,
-        "episode": 258,
+        "episode": 277,
         "thumbnail": "https://episodes.metahub.space/tt0096697/36/5/w780.jpg",
         "released": "2024-11-04T00:00:00.000Z"
       },
@@ -2078,7 +2230,7 @@
         "id": "tt0096697:36:7",
         "title": "The Simpsons · S36E7 · Treehouse of Horror Presents: Simpsons Wicked This Way Comes",
         "season": 1,
-        "episode": 259,
+        "episode": 278,
         "thumbnail": "https://episodes.metahub.space/tt0096697/36/7/w780.jpg",
         "released": "2024-11-25T00:00:00.000Z"
       },
@@ -2086,7 +2238,7 @@
         "id": "tt1561755:16:3",
         "title": "Bob's Burgers · S16E3 · The Twinnening",
         "season": 1,
-        "episode": 260,
+        "episode": 279,
         "thumbnail": "https://episodes.metahub.space/tt1561755/16/3/w780.jpg",
         "released": "2025-10-20T00:00:00.000Z"
       },
@@ -2094,7 +2246,7 @@
         "id": "tt0096697:37:3",
         "title": "The Simpsons · S37E3 · Treehouse of Horror XXXVI",
         "season": 1,
-        "episode": 261,
+        "episode": 280,
         "thumbnail": "https://episodes.metahub.space/tt0096697/37/3/w780.jpg",
         "released": "2025-10-20T00:00:00.000Z"
       },
@@ -2102,7 +2254,7 @@
         "id": "tt0121955:28:2",
         "title": "South Park · S28E2 · The Woman In The Hat",
         "season": 1,
-        "episode": 262,
+        "episode": 281,
         "thumbnail": "https://episodes.metahub.space/tt0121955/28/2/w780.jpg",
         "released": "2025-11-01T00:00:00.000Z"
       },
@@ -2110,7 +2262,7 @@
         "id": "tt12074628:3:4",
         "title": "Smiling Friends · S3E4 · Curse of the Green Halloween Witch",
         "season": 1,
-        "episode": 263,
+        "episode": 282,
         "thumbnail": "https://episodes.metahub.space/tt12074628/3/4/w780.jpg",
         "released": "2025-11-02T00:00:00.000Z"
       },
@@ -2118,7 +2270,7 @@
         "id": "tt0096697:38:3",
         "title": "The Simpsons · S38E3 · Treehouse of Horror Presents: The Revengening",
         "season": 1,
-        "episode": 264,
+        "episode": 283,
         "thumbnail": "https://episodes.metahub.space/tt0096697/38/3/w780.jpg",
         "released": "2026-10-19T00:00:00.000Z"
       },
@@ -2126,7 +2278,7 @@
         "id": "tt0096697:38:4",
         "title": "The Simpsons · S38E4 · Treehouse of Horror XXXVII",
         "season": 1,
-        "episode": 265,
+        "episode": 284,
         "thumbnail": "https://episodes.metahub.space/tt0096697/38/4/w780.jpg",
         "released": "2026-10-26T00:00:00.000Z"
       }

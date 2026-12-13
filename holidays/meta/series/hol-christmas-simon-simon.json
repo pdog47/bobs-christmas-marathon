@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-simon-simon",
+    "type": "series",
+    "name": "Simon & Simon · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0081930/img",
+    "background": "https://images.metahub.space/background/medium/tt0081930/img",
+    "description": "1 Christmas episodes from Simon & Simon.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0081930:4:13",
+        "title": "S4E13 · Yes, Virginia, There Is a Liberace",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0081930/4/13/w780.jpg",
+        "released": "1984-12-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

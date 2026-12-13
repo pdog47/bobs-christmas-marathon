@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-sherlock",
+    "type": "series",
+    "name": "Sherlock · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
+    "background": "https://images.metahub.space/background/medium/tt1475582/img",
+    "description": "1 Christmas episodes from Sherlock.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1475582:3:3",
+        "title": "S3E3 · His Last Vow",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1475582/3/3/w780.jpg",
+        "released": "2014-01-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

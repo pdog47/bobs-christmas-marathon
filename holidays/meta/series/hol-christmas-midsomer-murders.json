@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-midsomer-murders",
+    "type": "series",
+    "name": "Midsomer Murders · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118401/img",
+    "background": "https://images.metahub.space/background/medium/tt0118401/img",
+    "description": "2 Christmas episodes from Midsomer Murders.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0118401:7:7",
+        "title": "S7E7 · Ghosts of Christmas Past",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/603/1508988.jpg",
+        "released": "2004-12-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118401:16:1",
+        "title": "S16E1 · The Christmas Haunting",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/16/1/w780.jpg",
+        "released": "2013-12-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

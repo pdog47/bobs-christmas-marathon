@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-doc-martin",
+    "type": "series",
+    "name": "Doc Martin · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0408381/img",
+    "background": "https://images.metahub.space/background/medium/tt0408381/img",
+    "description": "1 Christmas episodes from Doc Martin.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0408381:0:10",
+        "title": "S0E10 · Last Christmas in Portwenn",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/423/1058629.jpg",
+        "released": "2022-12-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-remington-steele",
+    "type": "series",
+    "name": "Remington Steele · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0083470/img",
+    "background": "https://images.metahub.space/background/medium/tt0083470/img",
+    "description": "2 Christmas episodes from Remington Steele.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0083470:4:9",
+        "title": "S4E9 · Dancer, Prancer, Donner and Steele",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083470/4/9/w780.jpg",
+        "released": "1985-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083470:4:14",
+        "title": "S4E14 · Santa Claus is Coming to Steele",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083470/4/14/w780.jpg",
+        "released": "1986-02-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

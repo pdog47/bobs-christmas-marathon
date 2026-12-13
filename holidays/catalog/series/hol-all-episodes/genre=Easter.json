@@ -6,7 +6,7 @@
       "name": "Easter Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "18 Easter episodes from 12 shows.",
+      "description": "19 Easter episodes from 13 shows.",
       "genres": [
         "Easter"
       ]
@@ -95,6 +95,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
       "posterShape": "poster",
       "description": "1 Easter episodes from Family Guy.",
+      "genres": [
+        "Easter"
+      ]
+    },
+    {
+      "id": "hol-easter-grantchester",
+      "type": "series",
+      "name": "Grantchester · Easter",
+      "poster": "https://images.metahub.space/poster/medium/tt3747572/img",
+      "posterShape": "poster",
+      "description": "1 Easter episodes from Grantchester.",
       "genres": [
         "Easter"
       ]

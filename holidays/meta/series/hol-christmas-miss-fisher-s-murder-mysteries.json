@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-miss-fisher-s-murder-mysteries",
+    "type": "series",
+    "name": "Miss Fisher's Murder Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1988386/img",
+    "background": "https://images.metahub.space/background/medium/tt1988386/img",
+    "description": "1 Christmas episodes from Miss Fisher's Murder Mysteries.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1988386:2:13",
+        "title": "S2E13 · Murder Under the Mistletoe",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1988386/2/13/w780.jpg",
+        "released": "2013-12-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

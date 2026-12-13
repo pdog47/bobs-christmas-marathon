@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-halloween-midsomer-murders",
+    "type": "series",
+    "name": "Midsomer Murders · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0118401/img",
+    "background": "https://images.metahub.space/background/medium/tt0118401/img",
+    "description": "4 Halloween episodes from Midsomer Murders.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0118401:7:6",
+        "title": "S7E6 · The Straw Woman",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/7/6/w780.jpg",
+        "released": "2004-02-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118401:9:1",
+        "title": "S9E1 · The House in the Woods",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/9/1/w780.jpg",
+        "released": "2005-09-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118401:15:4",
+        "title": "S15E4 · Death and the Divas",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/15/4/w780.jpg",
+        "released": "2013-01-02T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118401:22:1",
+        "title": "S22E1 · The Wolf Hunter of Little Worthy",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0118401/22/1/w780.jpg",
+        "released": "2021-04-04T00:00:00.000Z"
+      }
+    ]
+  }
+}

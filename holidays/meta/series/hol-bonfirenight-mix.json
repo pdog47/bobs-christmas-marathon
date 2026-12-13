@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-bonfirenight-mix",
+    "type": "series",
+    "name": "Bonfire Night Episodes: All Shows",
+    "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
+    "background": "https://images.metahub.space/background/medium/tt1475582/img",
+    "description": "2 Bonfire Night episodes from 2 shows.",
+    "genres": [
+      "Bonfire Night"
+    ],
+    "videos": [
+      {
+        "id": "tt0094525:1:2",
+        "title": "Agatha Christie's Poirot · S1E2 · Murder in the Mews",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0094525/1/2/w780.jpg",
+        "released": "1989-01-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt1475582:3:1",
+        "title": "Sherlock · S3E1 · The Empty Hearse",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1475582/3/1/w780.jpg",
+        "released": "2014-01-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-death-in-paradise",
+    "type": "series",
+    "name": "Death in Paradise · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
+    "background": "https://images.metahub.space/background/medium/tt1888075/img",
+    "description": "1 New Years episodes from Death in Paradise.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1888075:9:1",
+        "title": "S9E1 · La Murder Le Diable",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

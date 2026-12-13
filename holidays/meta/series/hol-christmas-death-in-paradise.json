@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-death-in-paradise",
+    "type": "series",
+    "name": "Death in Paradise · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
+    "background": "https://images.metahub.space/background/medium/tt1888075/img",
+    "description": "3 Christmas episodes from Death in Paradise.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1888075:0:3",
+        "title": "S0E3 · Christmas in Paradise",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/0/3/w780.jpg",
+        "released": "2021-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt1888075:0:4",
+        "title": "S0E4 · The Death Ghost",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/0/4/w780.jpg",
+        "released": "2022-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt1888075:0:5",
+        "title": "S0E5 · It's Behind You",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/0/5/w780.jpg",
+        "released": "2023-12-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

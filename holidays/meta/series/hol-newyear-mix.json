@@ -3,12 +3,45 @@
     "id": "hol-newyear-mix",
     "type": "series",
     "name": "New Years Episodes: All Shows",
-    "poster": "https://images.metahub.space/poster/medium//img",
-    "background": "https://images.metahub.space/background/medium//img",
-    "description": "0 New Years episodes from 0 shows.",
+    "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
+    "background": "https://images.metahub.space/background/medium/tt2215842/img",
+    "description": "4 New Years episodes from 4 shows.",
     "genres": [
       "New Years"
     ],
-    "videos": []
+    "videos": [
+      {
+        "id": "tt0108967:7:2",
+        "title": "A Touch of Frost · S7E2 · Line of Fire (2)",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
+        "released": "1999-12-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt1888075:9:1",
+        "title": "Death in Paradise · S9E1 · La Murder Le Diable",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt2701582:7:1",
+        "title": "Endeavour · S7E1 · Oracle",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
+        "released": "2020-02-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt2215842:9:10",
+        "title": "Father Brown · S9E10 · The Red Death",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
+        "released": "2022-01-14T00:00:00.000Z"
+      }
+    ]
   }
 }

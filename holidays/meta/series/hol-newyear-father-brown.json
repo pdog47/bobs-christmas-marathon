@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-father-brown",
+    "type": "series",
+    "name": "Father Brown · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
+    "background": "https://images.metahub.space/background/medium/tt2215842/img",
+    "description": "1 New Years episodes from Father Brown.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt2215842:9:10",
+        "title": "S9E10 · The Red Death",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
+        "released": "2022-01-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

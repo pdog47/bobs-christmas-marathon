@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-veronica-mars",
+    "type": "series",
+    "name": "Veronica Mars · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+    "background": "https://images.metahub.space/background/medium/tt0412253/img",
+    "description": "1 Halloween episodes from Veronica Mars.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0412253:3:5",
+        "title": "S3E5 · President Evil",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0412253/3/5/w780.jpg",
+        "released": "2006-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

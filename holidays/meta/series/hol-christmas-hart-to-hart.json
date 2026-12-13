@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-hart-to-hart",
+    "type": "series",
+    "name": "Hart to Hart · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0078622/img",
+    "background": "https://images.metahub.space/background/medium/tt0078622/img",
+    "description": "4 Christmas episodes from Hart to Hart.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0078622:2:5",
+        "title": "S2E5 · 'Tis the Season To Be Murdered",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0078622/2/5/w780.jpg",
+        "released": "1980-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0078622:3:9",
+        "title": "S3E9 · Hartbreak Kid",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0078622/3/9/w780.jpg",
+        "released": "1981-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0078622:4:10",
+        "title": "S4E10 · A Christmas Hart",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0078622/4/10/w780.jpg",
+        "released": "1982-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0078622:5:11",
+        "title": "S5E11 · Trust Your Hart",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0078622/5/11/w780.jpg",
+        "released": "1983-12-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

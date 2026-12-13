@@ -1,12 +1,23 @@
 {
   "metas": [
     {
+      "id": "hol-newyear-mix",
+      "type": "series",
+      "name": "New Years Episodes: All Shows",
+      "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
+      "posterShape": "poster",
+      "description": "4 New Years episodes from 4 shows.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
       "id": "hol-valentines-mix",
       "type": "series",
       "name": "Valentines Day Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
-      "description": "83 Valentines Day episodes from 39 shows.",
+      "description": "85 Valentines Day episodes from 41 shows.",
       "genres": [
         "Valentines Day"
       ]
@@ -17,7 +28,7 @@
       "name": "St Patricks Day Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "16 St Patricks Day episodes from 13 shows.",
+      "description": "17 St Patricks Day episodes from 14 shows.",
       "genres": [
         "St Patricks Day"
       ]
@@ -28,7 +39,7 @@
       "name": "Easter Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "18 Easter episodes from 12 shows.",
+      "description": "19 Easter episodes from 13 shows.",
       "genres": [
         "Easter"
       ]
@@ -50,9 +61,31 @@
       "name": "Halloween Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "265 Halloween episodes from 93 shows.",
+      "description": "284 Halloween episodes from 107 shows.",
       "genres": [
         "Halloween"
+      ]
+    },
+    {
+      "id": "hol-muertos-mix",
+      "type": "series",
+      "name": "Dia de los Muertos Episodes: All Shows",
+      "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
+      "posterShape": "poster",
+      "description": "1 Dia de los Muertos episodes from 1 shows.",
+      "genres": [
+        "Dia de los Muertos"
+      ]
+    },
+    {
+      "id": "hol-bonfirenight-mix",
+      "type": "series",
+      "name": "Bonfire Night Episodes: All Shows",
+      "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
+      "posterShape": "poster",
+      "description": "2 Bonfire Night episodes from 2 shows.",
+      "genres": [
+        "Bonfire Night"
       ]
     },
     {
@@ -61,7 +94,7 @@
       "name": "Thanksgiving Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
-      "description": "123 Thanksgiving episodes from 57 shows.",
+      "description": "124 Thanksgiving episodes from 58 shows.",
       "genres": [
         "Thanksgiving"
       ]
@@ -72,7 +105,7 @@
       "name": "Christmas Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "381 Christmas episodes from 112 shows.",
+      "description": "439 Christmas episodes from 143 shows.",
       "genres": [
         "Christmas"
       ]

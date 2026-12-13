@@ -6,7 +6,7 @@
       "name": "Valentines Day Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
-      "description": "83 Valentines Day episodes from 39 shows.",
+      "description": "85 Valentines Day episodes from 41 shows.",
       "genres": [
         "Valentines Day"
       ]
@@ -419,12 +419,34 @@
       ]
     },
     {
+      "id": "hol-valentines-veronica-mars",
+      "type": "series",
+      "name": "Veronica Mars · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0412253/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Veronica Mars.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
       "id": "hol-valentines-veronica-s-closet",
       "type": "series",
       "name": "Veronica's Closet · Valentines Day",
       "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
       "posterShape": "poster",
       "description": "1 Valentines Day episodes from Veronica's Closet.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-what-s-new-scooby-doo",
+      "type": "series",
+      "name": "What's New, Scooby-Doo? · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0306274/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from What's New, Scooby-Doo?.",
       "genres": [
         "Valentines Day"
       ]

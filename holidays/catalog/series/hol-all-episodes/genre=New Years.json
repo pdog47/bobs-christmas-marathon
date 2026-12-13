@@ -1,0 +1,59 @@
+{
+  "metas": [
+    {
+      "id": "hol-newyear-mix",
+      "type": "series",
+      "name": "New Years Episodes: All Shows",
+      "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
+      "posterShape": "poster",
+      "description": "4 New Years episodes from 4 shows.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-a-touch-of-frost",
+      "type": "series",
+      "name": "A Touch of Frost · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0108967/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from A Touch of Frost.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-death-in-paradise",
+      "type": "series",
+      "name": "Death in Paradise · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Death in Paradise.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-endeavour",
+      "type": "series",
+      "name": "Endeavour · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt2701582/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Endeavour.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-father-brown",
+      "type": "series",
+      "name": "Father Brown · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Father Brown.",
+      "genres": [
+        "New Years"
+      ]
+    }
+  ]
+}
