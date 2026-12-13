@@ -1,0 +1,27 @@
+{
+ "id": "community.bobsburgers.christmas-marathon",
+ "version": "1.0.0",
+ "name": "Bob's Burgers Christmas Marathon",
+ "description": "the bob's burgers christmas episodes, in order, as one series.",
+ "resources": [
+  "catalog",
+  "meta"
+ ],
+ "types": [
+  "series"
+ ],
+ "idPrefixes": [
+  "bobs-christmas-"
+ ],
+ "catalogs": [
+  {
+   "type": "series",
+   "id": "bobs-christmas-marathon",
+   "name": "Bob's Burgers Christmas Marathon"
+  }
+ ],
+ "logo": "https://images.metahub.space/poster/medium/tt1561755/img",
+ "behaviorHints": {
+  "configurable": false
+ }
+}
