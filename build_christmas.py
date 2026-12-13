@@ -24,6 +24,12 @@ CATALOGS = [
 ]
 
 
+try:
+    MOVIE_META = json.loads((Path(__file__).resolve().parent / "holidays-src" / "movie-meta.json").read_text(encoding="utf-8"))
+except FileNotFoundError:
+    MOVIE_META = {}
+
+
 def read_json(path):
     with path.open(encoding="utf-8") as stream:
         return json.load(stream)
@@ -148,6 +154,7 @@ def main():
             "name": item["name"],
             "poster": image_url("poster", item["id"]),
             "releaseInfo": str(item["year"]),
+            **{k: v for k, v in MOVIE_META.get(item["id"], {}).items() if k != "releaseInfo"},
         })
 
     catalog_items["xmas-shows"] = show_metas

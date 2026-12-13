@@ -5,7 +5,25 @@
       "type": "movie",
       "name": "Casting JonBenet",
       "poster": "https://images.metahub.space/poster/medium/tt6333052/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt6333052/img",
+      "cast": [
+        "Hannah Cagwin",
+        "Aeona Cruz",
+        "Liv Bagley"
+      ],
+      "description": "In the months following the unsolved murder of 6-year-old beauty queen JonBenet Ramsey, responses were elicited from her Colorado hometown community, creating a work of art from the collective memories and mythologies the crime in...",
+      "director": [
+        "Kitty Green"
+      ],
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt6333052/img",
+      "runtime": "81 min"
     }
   ]
 }
