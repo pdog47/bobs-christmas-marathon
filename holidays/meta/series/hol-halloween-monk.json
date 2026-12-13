@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-monk",
+    "type": "series",
+    "name": "Monk · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
+    "background": "https://images.metahub.space/background/medium/tt0312172/img",
+    "description": "1 Halloween episodes from Monk.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0312172:4:2",
+        "title": "S4E2 · Mr. Monk Goes Home Again",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0312172/4/2/w780.jpg",
+        "released": "2005-07-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

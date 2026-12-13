@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-walker-texas-ranger",
+    "type": "series",
+    "name": "Walker, Texas Ranger · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0106168/img",
+    "background": "https://images.metahub.space/background/medium/tt0106168/img",
+    "description": "2 Halloween episodes from Walker, Texas Ranger.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0106168:4:6",
+        "title": "S4E6 · Evil in the Night",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0106168/4/6/w780.jpg",
+        "released": "1995-11-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106168:7:6",
+        "title": "S7E6 · The Children of Halloween",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0106168/7/6/w780.jpg",
+        "released": "1998-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

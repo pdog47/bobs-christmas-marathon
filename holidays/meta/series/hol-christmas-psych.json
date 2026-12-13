@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-psych",
+    "type": "series",
+    "name": "Psych · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0491738/img",
+    "background": "https://images.metahub.space/background/medium/tt0491738/img",
+    "description": "3 Christmas episodes from Psych.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0491738:2:10",
+        "title": "S2E10 · Gus' Dad May Have Killed An Old Guy!",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0491738/2/10/w780.jpg",
+        "released": "2007-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0491738:3:9",
+        "title": "S3E9 · Christmas Joy",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0491738/3/9/w780.jpg",
+        "released": "2008-11-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0491738:5:14",
+        "title": "S5E14 · The Polarizing Express",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0491738/5/14/w780.jpg",
+        "released": "2010-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

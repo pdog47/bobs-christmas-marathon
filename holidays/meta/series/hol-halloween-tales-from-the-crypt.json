@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-tales-from-the-crypt",
+    "type": "series",
+    "name": "Tales from the Crypt · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+    "background": "https://images.metahub.space/background/medium/tt0096708/img",
+    "description": "1 Halloween episodes from Tales from the Crypt.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0096708:6:2",
+        "title": "S6E2 · Only Skin Deep",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096708/6/2/w780.jpg",
+        "released": "1994-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-medium",
+    "type": "series",
+    "name": "Medium · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0412175/img",
+    "background": "https://images.metahub.space/background/medium/tt0412175/img",
+    "description": "1 Halloween episodes from Medium.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0412175:6:6",
+        "title": "S6E6 · Bite Me",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0412175/6/6/w780.jpg",
+        "released": "2009-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-mentalist",
+    "type": "series",
+    "name": "The Mentalist · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+    "background": "https://images.metahub.space/background/medium/tt1196946/img",
+    "description": "1 Christmas episodes from The Mentalist.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1196946:3:10",
+        "title": "S3E10 · Jolly Red Elf",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1196946/3/10/w780.jpg",
+        "released": "2010-12-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

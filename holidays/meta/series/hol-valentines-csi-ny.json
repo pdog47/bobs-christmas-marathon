@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-csi-ny",
+    "type": "series",
+    "name": "CSI: NY · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0395843/img",
+    "background": "https://images.metahub.space/background/medium/tt0395843/img",
+    "description": "1 Valentines Day episodes from CSI: NY.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0395843:9:16",
+        "title": "S9E16 · Blood Actually",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0395843/9/16/w780.jpg",
+        "released": "2013-02-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

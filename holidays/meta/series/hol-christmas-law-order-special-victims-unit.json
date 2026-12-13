@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-law-order-special-victims-unit",
+    "type": "series",
+    "name": "Law & Order: Special Victims Unit · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
+    "background": "https://images.metahub.space/background/medium/tt0203259/img",
+    "description": "3 Christmas episodes from Law & Order: Special Victims Unit.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0203259:14:10",
+        "title": "S14E10 · Presumed Guilty",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0203259/14/10/w780.jpg",
+        "released": "2013-01-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt0203259:23:10",
+        "title": "S23E10 · Silent Night, Hateful Night",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0203259/23/10/w780.jpg",
+        "released": "2022-01-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt0203259:24:9",
+        "title": "S24E9 · And a Trauma in a Pear Tree",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0203259/24/9/w780.jpg",
+        "released": "2022-12-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

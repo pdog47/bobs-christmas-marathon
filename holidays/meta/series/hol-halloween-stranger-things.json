@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-stranger-things",
+    "type": "series",
+    "name": "Stranger Things · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+    "background": "https://images.metahub.space/background/medium/tt4574334/img",
+    "description": "1 Halloween episodes from Stranger Things.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt4574334:2:2",
+        "title": "S2E2 · Chapter Two: Trick or Treat, Freak",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4574334/2/2/w780.jpg",
+        "released": "2017-10-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

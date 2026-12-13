@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-ally-mcbeal",
+    "type": "series",
+    "name": "Ally McBeal · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0118254/img",
+    "background": "https://images.metahub.space/background/medium/tt0118254/img",
+    "description": "2 Thanksgiving episodes from Ally McBeal.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0118254:2:9",
+        "title": "S2E9 · You Never Can Tell",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/2/9/w780.jpg",
+        "released": "1998-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118254:3:5",
+        "title": "S3E5 · Troubled Water",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/3/5/w780.jpg",
+        "released": "1999-11-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-law-order-criminal-intent",
+    "type": "series",
+    "name": "Law & Order: Criminal Intent · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
+    "background": "https://images.metahub.space/background/medium/tt0275140/img",
+    "description": "1 Halloween episodes from Law & Order: Criminal Intent.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0275140:6:6",
+        "title": "S6E6 · Masquerade",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0275140/6/6/w780.jpg",
+        "released": "2006-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

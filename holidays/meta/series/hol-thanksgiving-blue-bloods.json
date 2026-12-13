@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-blue-bloods",
+    "type": "series",
+    "name": "Blue Bloods · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt1595859/img",
+    "background": "https://images.metahub.space/background/medium/tt1595859/img",
+    "description": "1 Thanksgiving episodes from Blue Bloods.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt1595859:2:8",
+        "title": "S2E8 · Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1595859/2/8/w780.jpg",
+        "released": "2011-11-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

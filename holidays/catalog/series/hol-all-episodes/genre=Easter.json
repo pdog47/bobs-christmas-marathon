@@ -6,7 +6,7 @@
       "name": "Easter Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "17 Easter episodes from 11 shows.",
+      "description": "18 Easter episodes from 12 shows.",
       "genres": [
         "Easter"
       ]
@@ -95,6 +95,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
       "posterShape": "poster",
       "description": "1 Easter episodes from Family Guy.",
+      "genres": [
+        "Easter"
+      ]
+    },
+    {
+      "id": "hol-easter-m-a-s-h",
+      "type": "series",
+      "name": "M*A*S*H · Easter",
+      "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+      "posterShape": "poster",
+      "description": "1 Easter episodes from M*A*S*H.",
       "genres": [
         "Easter"
       ]

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-bones",
+    "type": "series",
+    "name": "Bones · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
+    "background": "https://images.metahub.space/background/medium/tt0460627/img",
+    "description": "1 Thanksgiving episodes from Bones.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0460627:11:8",
+        "title": "S11E8 · High Treason in the Holiday Season",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0460627/11/8/w780.jpg",
+        "released": "2015-11-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

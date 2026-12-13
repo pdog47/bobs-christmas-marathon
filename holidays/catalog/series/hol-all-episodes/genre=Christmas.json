@@ -6,7 +6,7 @@
       "name": "Christmas Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "248 Christmas episodes from 67 shows.",
+      "description": "381 Christmas episodes from 112 shows.",
       "genres": [
         "Christmas"
       ]
@@ -29,6 +29,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
       "description": "16 Christmas episodes from Bob's Burgers.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-er",
+      "type": "series",
+      "name": "ER · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+      "posterShape": "poster",
+      "description": "15 Christmas episodes from ER.",
       "genres": [
         "Christmas"
       ]
@@ -78,12 +89,45 @@
       ]
     },
     {
+      "id": "hol-christmas-touched-by-an-angel",
+      "type": "series",
+      "name": "Touched by an Angel · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0108968/img",
+      "posterShape": "poster",
+      "description": "9 Christmas episodes from Touched by an Angel.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-ally-mcbeal",
+      "type": "series",
+      "name": "Ally McBeal · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0118254/img",
+      "posterShape": "poster",
+      "description": "8 Christmas episodes from Ally McBeal.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-frasier",
       "type": "series",
       "name": "Frasier · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
       "posterShape": "poster",
       "description": "8 Christmas episodes from Frasier.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-grey-s-anatomy",
+      "type": "series",
+      "name": "Grey's Anatomy · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+      "posterShape": "poster",
+      "description": "7 Christmas episodes from Grey's Anatomy.",
       "genres": [
         "Christmas"
       ]
@@ -106,6 +150,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
       "posterShape": "poster",
       "description": "7 Christmas episodes from The Office.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-jag",
+      "type": "series",
+      "name": "JAG · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0112022/img",
+      "posterShape": "poster",
+      "description": "6 Christmas episodes from JAG.",
       "genres": [
         "Christmas"
       ]
@@ -150,6 +205,39 @@
       "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
       "posterShape": "poster",
       "description": "5 Christmas episodes from 30 Rock.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-hawaii-five-0",
+      "type": "series",
+      "name": "Hawaii Five-0 · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+      "posterShape": "poster",
+      "description": "5 Christmas episodes from Hawaii Five-0.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-house",
+      "type": "series",
+      "name": "House · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+      "posterShape": "poster",
+      "description": "5 Christmas episodes from House.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-monk",
+      "type": "series",
+      "name": "Monk · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
+      "posterShape": "poster",
+      "description": "5 Christmas episodes from Monk.",
       "genres": [
         "Christmas"
       ]
@@ -210,6 +298,28 @@
       ]
     },
     {
+      "id": "hol-christmas-m-a-s-h",
+      "type": "series",
+      "name": "M*A*S*H · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+      "posterShape": "poster",
+      "description": "4 Christmas episodes from M*A*S*H.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-major-crimes",
+      "type": "series",
+      "name": "Major Crimes · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1936532/img",
+      "posterShape": "poster",
+      "description": "4 Christmas episodes from Major Crimes.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-my-name-is-earl",
       "type": "series",
       "name": "My Name Is Earl · Christmas",
@@ -265,6 +375,61 @@
       ]
     },
     {
+      "id": "hol-christmas-9-1-1",
+      "type": "series",
+      "name": "9-1-1 · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt7235466/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from 9-1-1.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-bones",
+      "type": "series",
+      "name": "Bones · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Bones.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-boston-legal",
+      "type": "series",
+      "name": "Boston Legal · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0402711/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Boston Legal.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-bull",
+      "type": "series",
+      "name": "Bull · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt5827228/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Bull.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-cold-case",
+      "type": "series",
+      "name": "Cold Case · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0368479/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Cold Case.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-f-is-for-family",
       "type": "series",
       "name": "F Is for Family · Christmas",
@@ -287,12 +452,34 @@
       ]
     },
     {
+      "id": "hol-christmas-grimm",
+      "type": "series",
+      "name": "Grimm · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1830617/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Grimm.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-just-shoot-me",
       "type": "series",
       "name": "Just Shoot Me! · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt0118364/img",
       "posterShape": "poster",
       "description": "3 Christmas episodes from Just Shoot Me!.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-law-order-special-victims-unit",
+      "type": "series",
+      "name": "Law & Order: Special Victims Unit · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Law & Order: Special Victims Unit.",
       "genres": [
         "Christmas"
       ]
@@ -315,6 +502,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
       "posterShape": "poster",
       "description": "3 Christmas episodes from Parks and Recreation.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-psych",
+      "type": "series",
+      "name": "Psych · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0491738/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Psych.",
       "genres": [
         "Christmas"
       ]
@@ -364,12 +562,34 @@
       ]
     },
     {
+      "id": "hol-christmas-the-twilight-zone",
+      "type": "series",
+      "name": "The Twilight Zone · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from The Twilight Zone.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-the-x-files",
       "type": "series",
       "name": "The X-Files · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
       "posterShape": "poster",
       "description": "3 Christmas episodes from The X-Files.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-walker-texas-ranger",
+      "type": "series",
+      "name": "Walker, Texas Ranger · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0106168/img",
+      "posterShape": "poster",
+      "description": "3 Christmas episodes from Walker, Texas Ranger.",
       "genres": [
         "Christmas"
       ]
@@ -386,6 +606,28 @@
       ]
     },
     {
+      "id": "hol-christmas-castle",
+      "type": "series",
+      "name": "Castle · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Castle.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-chicago-hope",
+      "type": "series",
+      "name": "Chicago Hope · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0108724/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Chicago Hope.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-daria",
       "type": "series",
       "name": "Daria · Christmas",
@@ -397,12 +639,45 @@
       ]
     },
     {
+      "id": "hol-christmas-dexter",
+      "type": "series",
+      "name": "Dexter · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Dexter.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-homicide-life-on-the-street",
+      "type": "series",
+      "name": "Homicide: Life on the Street · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Homicide: Life on the Street.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-housebroken",
       "type": "series",
       "name": "HouseBroken · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt9610166/img",
       "posterShape": "poster",
       "description": "2 Christmas episodes from HouseBroken.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-quantum-leap",
+      "type": "series",
+      "name": "Quantum Leap · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Quantum Leap.",
       "genres": [
         "Christmas"
       ]
@@ -425,6 +700,39 @@
       "poster": "https://images.metahub.space/poster/medium/tt21433690/img",
       "posterShape": "poster",
       "description": "2 Christmas episodes from St. Denis Medical.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-supernatural",
+      "type": "series",
+      "name": "Supernatural · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Supernatural.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-tales-from-the-darkside",
+      "type": "series",
+      "name": "Tales from the Darkside · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0086814/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Tales from the Darkside.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-closer",
+      "type": "series",
+      "name": "The Closer · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0458253/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from The Closer.",
       "genres": [
         "Christmas"
       ]
@@ -485,12 +793,45 @@
       ]
     },
     {
+      "id": "hol-christmas-warehouse-13",
+      "type": "series",
+      "name": "Warehouse 13 · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1132290/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Warehouse 13.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-without-a-trace",
+      "type": "series",
+      "name": "Without a Trace · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0321021/img",
+      "posterShape": "poster",
+      "description": "2 Christmas episodes from Without a Trace.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-3rd-rock-from-the-sun",
       "type": "series",
       "name": "3rd Rock from the Sun · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from 3rd Rock from the Sun.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-amazing-stories",
+      "type": "series",
+      "name": "Amazing Stories · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0088478/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Amazing Stories.",
       "genres": [
         "Christmas"
       ]
@@ -529,6 +870,17 @@
       ]
     },
     {
+      "id": "hol-christmas-buffy-the-vampire-slayer",
+      "type": "series",
+      "name": "Buffy the Vampire Slayer · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Buffy the Vampire Slayer.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-clone-high",
       "type": "series",
       "name": "Clone High · Christmas",
@@ -546,6 +898,28 @@
       "poster": "https://images.metahub.space/poster/medium/tt0111942/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from Dr. Katz, Professional Therapist.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-fbi-most-wanted",
+      "type": "series",
+      "name": "FBI: Most Wanted · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt9742936/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from FBI: Most Wanted.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-ghost-whisperer",
+      "type": "series",
+      "name": "Ghost Whisperer · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0460644/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Ghost Whisperer.",
       "genres": [
         "Christmas"
       ]
@@ -573,12 +947,56 @@
       ]
     },
     {
+      "id": "hol-christmas-hill-street-blues",
+      "type": "series",
+      "name": "Hill Street Blues · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0081873/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Hill Street Blues.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-knight-rider",
+      "type": "series",
+      "name": "Knight Rider · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0083437/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Knight Rider.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-law-order-organized-crime",
+      "type": "series",
+      "name": "Law & Order: Organized Crime · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt12677870/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Law & Order: Organized Crime.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-mad-about-you",
       "type": "series",
       "name": "Mad About You · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from Mad About You.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-magnum-p-i",
+      "type": "series",
+      "name": "Magnum, P.I. · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0080240/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Magnum, P.I..",
       "genres": [
         "Christmas"
       ]
@@ -612,6 +1030,39 @@
       "poster": "https://images.metahub.space/poster/medium/tt0476922/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from Moral Orel.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-murder-she-wrote",
+      "type": "series",
+      "name": "Murder, She Wrote · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0086765/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Murder, She Wrote.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-night-gallery",
+      "type": "series",
+      "name": "Night Gallery · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0065327/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Night Gallery.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-nypd-blue",
+      "type": "series",
+      "name": "NYPD Blue · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0106079/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from NYPD Blue.",
       "genres": [
         "Christmas"
       ]
@@ -694,6 +1145,17 @@
       ]
     },
     {
+      "id": "hol-christmas-tales-from-the-crypt",
+      "type": "series",
+      "name": "Tales from the Crypt · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from Tales from the Crypt.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-the-boondocks",
       "type": "series",
       "name": "The Boondocks · Christmas",
@@ -705,12 +1167,45 @@
       ]
     },
     {
+      "id": "hol-christmas-the-good-wife",
+      "type": "series",
+      "name": "The Good Wife · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1442462/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from The Good Wife.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-mentalist",
+      "type": "series",
+      "name": "The Mentalist · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from The Mentalist.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
       "id": "hol-christmas-the-michael-j-fox-show",
       "type": "series",
       "name": "The Michael J. Fox Show · Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt2338232/img",
       "posterShape": "poster",
       "description": "1 Christmas episodes from The Michael J. Fox Show.",
+      "genres": [
+        "Christmas"
+      ]
+    },
+    {
+      "id": "hol-christmas-the-outer-limits",
+      "type": "series",
+      "name": "The Outer Limits · Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0112111/img",
+      "posterShape": "poster",
+      "description": "1 Christmas episodes from The Outer Limits.",
       "genres": [
         "Christmas"
       ]

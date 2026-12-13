@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-fbi-most-wanted",
+    "type": "series",
+    "name": "FBI: Most Wanted · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt9742936/img",
+    "background": "https://images.metahub.space/background/medium/tt9742936/img",
+    "description": "1 Christmas episodes from FBI: Most Wanted.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt9742936:3:9",
+        "title": "S3E9 · Run-Hide-Fight",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt9742936/3/9/w780.jpg",
+        "released": "2021-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

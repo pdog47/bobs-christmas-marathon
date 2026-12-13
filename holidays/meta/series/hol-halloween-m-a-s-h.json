@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-m-a-s-h",
+    "type": "series",
+    "name": "M*A*S*H · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+    "background": "https://images.metahub.space/background/medium/tt0068098/img",
+    "description": "1 Halloween episodes from M*A*S*H.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0068098:11:2",
+        "title": "S11E2 · Trick or Treatment",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0068098/11/2/w780.jpg",
+        "released": "1982-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

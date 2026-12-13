@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-knight-rider",
+    "type": "series",
+    "name": "Knight Rider · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0083437/img",
+    "background": "https://images.metahub.space/background/medium/tt0083437/img",
+    "description": "2 Halloween episodes from Knight Rider.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0083437:3:5",
+        "title": "S3E5 · Halloween Knight",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083437/3/5/w780.jpg",
+        "released": "1984-10-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083437:4:22",
+        "title": "S4E22 · Voo Doo Knight",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083437/4/22/w780.jpg",
+        "released": "1986-04-04T00:00:00.000Z"
+      }
+    ]
+  }
+}

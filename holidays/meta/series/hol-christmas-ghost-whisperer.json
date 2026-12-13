@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-ghost-whisperer",
+    "type": "series",
+    "name": "Ghost Whisperer · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0460644/img",
+    "background": "https://images.metahub.space/background/medium/tt0460644/img",
+    "description": "1 Christmas episodes from Ghost Whisperer.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0460644:3:10",
+        "title": "S3E10 · Holiday Spirit",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0460644/3/10/w780.jpg",
+        "released": "2007-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

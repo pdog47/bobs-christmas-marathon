@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-walker-texas-ranger",
+    "type": "series",
+    "name": "Walker, Texas Ranger · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0106168/img",
+    "background": "https://images.metahub.space/background/medium/tt0106168/img",
+    "description": "3 Christmas episodes from Walker, Texas Ranger.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0106168:4:11",
+        "title": "S4E11 · The Covenant",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0106168/4/11/w780.jpg",
+        "released": "1995-12-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106168:5:13",
+        "title": "S5E13 · A Ranger's Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0106168/5/13/w780.jpg",
+        "released": "1996-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106168:8:12",
+        "title": "S8E12 · A Matter of Faith",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0106168/8/12/w780.jpg",
+        "released": "1999-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

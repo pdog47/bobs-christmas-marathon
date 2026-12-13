@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-halloween-criminal-minds",
+    "type": "series",
+    "name": "Criminal Minds · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+    "background": "https://images.metahub.space/background/medium/tt0452046/img",
+    "description": "6 Halloween episodes from Criminal Minds.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0452046:3:6",
+        "title": "S3E6 · About Face",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0452046/3/6/w780.jpg",
+        "released": "2007-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0452046:6:6",
+        "title": "S6E6 · Devil's Night",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0452046/6/6/w780.jpg",
+        "released": "2010-10-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0452046:8:5",
+        "title": "S8E5 · The Good Earth",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0452046/8/5/w780.jpg",
+        "released": "2012-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0452046:9:6",
+        "title": "S9E6 · In the Blood",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0452046/9/6/w780.jpg",
+        "released": "2013-10-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0452046:10:5",
+        "title": "S10E5 · Boxed In",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0452046/10/5/w780.jpg",
+        "released": "2014-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0452046:12:4",
+        "title": "S12E4 · Keeper",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0452046/12/4/w780.jpg",
+        "released": "2016-10-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

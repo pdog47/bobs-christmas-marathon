@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "id": "hol-halloween-hawaii-five-0",
+    "type": "series",
+    "name": "Hawaii Five-0 · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+    "background": "https://images.metahub.space/background/medium/tt1600194/img",
+    "description": "8 Halloween episodes from Hawaii Five-0.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1600194:2:7",
+        "title": "S2E7 · Ka Iwi Kapu",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/2/7/w780.jpg",
+        "released": "2011-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:3:5",
+        "title": "S3E5 · Mohai",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/3/5/w780.jpg",
+        "released": "2012-11-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:4:6",
+        "title": "S4E6 · Kupouli 'La",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/4/6/w780.jpg",
+        "released": "2013-11-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:5:6",
+        "title": "S5E6 · Ho'oma'ike",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/5/6/w780.jpg",
+        "released": "2014-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:6:6",
+        "title": "S6E6 · Na pilikua nui",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/6/6/w780.jpg",
+        "released": "2015-10-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:7:6",
+        "title": "S7E6 · Ka hale ho'okauweli",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/7/6/w780.jpg",
+        "released": "2016-10-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:8:5",
+        "title": "S8E5 · Kama'oma'o, ka 'aina huli hana",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/8/5/w780.jpg",
+        "released": "2017-11-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:10:5",
+        "title": "S10E5 · He 'oi'o kuhihewa; he kaka ola i 'ike 'ia e ka makaula",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/10/5/w780.jpg",
+        "released": "2019-10-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

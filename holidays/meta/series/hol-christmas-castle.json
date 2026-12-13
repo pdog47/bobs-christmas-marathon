@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-castle",
+    "type": "series",
+    "name": "Castle · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+    "background": "https://images.metahub.space/background/medium/tt1219024/img",
+    "description": "2 Christmas episodes from Castle.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1219024:5:9",
+        "title": "S5E9 · Secret Santa",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1219024/5/9/w780.jpg",
+        "released": "2012-12-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt1219024:7:10",
+        "title": "S7E10 · Bad Santa",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1219024/7/10/w780.jpg",
+        "released": "2014-12-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-bones",
+    "type": "series",
+    "name": "Bones · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
+    "background": "https://images.metahub.space/background/medium/tt0460627/img",
+    "description": "1 Valentines Day episodes from Bones.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0460627:6:14",
+        "title": "S6E14 · The Bikini in the Soup",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0460627/6/14/w780.jpg",
+        "released": "2011-02-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

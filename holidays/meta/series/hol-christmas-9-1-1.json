@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-9-1-1",
+    "type": "series",
+    "name": "9-1-1 · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt7235466/img",
+    "background": "https://images.metahub.space/background/medium/tt7235466/img",
+    "description": "3 Christmas episodes from 9-1-1.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt7235466:2:10",
+        "title": "S2E10 · Merry Ex-Mas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt7235466/2/10/w780.jpg",
+        "released": "2018-11-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt7235466:3:10",
+        "title": "S3E10 · Christmas Spirit",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt7235466/3/10/w780.jpg",
+        "released": "2019-12-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt7235466:5:10",
+        "title": "S5E10 · Wrapped in Red",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt7235466/5/10/w780.jpg",
+        "released": "2021-12-07T00:00:00.000Z"
+      }
+    ]
+  }
+}

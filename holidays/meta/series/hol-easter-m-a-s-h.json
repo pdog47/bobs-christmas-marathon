@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-easter-m-a-s-h",
+    "type": "series",
+    "name": "M*A*S*H · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+    "background": "https://images.metahub.space/background/medium/tt0068098/img",
+    "description": "1 Easter episodes from M*A*S*H.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt0068098:3:14",
+        "title": "S3E14 · Private Charles Lamb",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0068098/3/14/w780.jpg",
+        "released": "1974-12-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

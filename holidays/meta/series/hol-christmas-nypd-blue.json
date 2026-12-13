@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-nypd-blue",
+    "type": "series",
+    "name": "NYPD Blue · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0106079/img",
+    "background": "https://images.metahub.space/background/medium/tt0106079/img",
+    "description": "1 Christmas episodes from NYPD Blue.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0106079:1:11",
+        "title": "S1E11 · From Hare to Eternity",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0106079/1/11/w780.jpg",
+        "released": "1993-12-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

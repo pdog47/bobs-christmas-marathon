@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-good-wife",
+    "type": "series",
+    "name": "The Good Wife · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1442462/img",
+    "background": "https://images.metahub.space/background/medium/tt1442462/img",
+    "description": "1 Christmas episodes from The Good Wife.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1442462:5:10",
+        "title": "S5E10 · The Decision Tree",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1442462/5/10/w780.jpg",
+        "released": "2013-12-02T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-are-you-afraid-of-the-dark",
+    "type": "series",
+    "name": "Are You Afraid of the Dark? · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0103352/img",
+    "background": "https://images.metahub.space/background/medium/tt0103352/img",
+    "description": "1 St Patricks Day episodes from Are You Afraid of the Dark?.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0103352:1:10",
+        "title": "S1E10 · The Tale of Jake and the Leprechaun",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0103352/1/10/w780.jpg",
+        "released": "1992-10-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

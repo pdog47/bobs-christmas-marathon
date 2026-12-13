@@ -6,7 +6,7 @@
       "name": "St Patricks Day Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "11 St Patricks Day episodes from 8 shows.",
+      "description": "16 St Patricks Day episodes from 13 shows.",
       "genres": [
         "St Patricks Day"
       ]
@@ -56,6 +56,17 @@
       ]
     },
     {
+      "id": "hol-stpatricks-are-you-afraid-of-the-dark",
+      "type": "series",
+      "name": "Are You Afraid of the Dark? · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0103352/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from Are You Afraid of the Dark?.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
       "id": "hol-stpatricks-bob-s-burgers",
       "type": "series",
       "name": "Bob's Burgers · St Patricks Day",
@@ -67,12 +78,56 @@
       ]
     },
     {
+      "id": "hol-stpatricks-charmed",
+      "type": "series",
+      "name": "Charmed · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0158552/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from Charmed.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-chicago-med",
+      "type": "series",
+      "name": "Chicago Med · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt4655480/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from Chicago Med.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-csi-ny",
+      "type": "series",
+      "name": "CSI: NY · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0395843/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from CSI: NY.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
       "id": "hol-stpatricks-futurama",
       "type": "series",
       "name": "Futurama · St Patricks Day",
       "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
       "posterShape": "poster",
       "description": "1 St Patricks Day episodes from Futurama.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-law-order-criminal-intent",
+      "type": "series",
+      "name": "Law & Order: Criminal Intent · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from Law & Order: Criminal Intent.",
       "genres": [
         "St Patricks Day"
       ]

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-halloween-grey-s-anatomy",
+    "type": "series",
+    "name": "Grey's Anatomy · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+    "background": "https://images.metahub.space/background/medium/tt0413573/img",
+    "description": "5 Halloween episodes from Grey's Anatomy.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0413573:4:5",
+        "title": "S4E5 · Haunt You Every Day",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0413573/4/5/w780.jpg",
+        "released": "2007-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0413573:10:7",
+        "title": "S10E7 · Thriller",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0413573/10/7/w780.jpg",
+        "released": "2013-11-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0413573:15:6",
+        "title": "S15E6 · Flowers Grow Out of My Grave",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0413573/15/6/w780.jpg",
+        "released": "2018-11-02T00:00:00.000Z"
+      },
+      {
+        "id": "tt0413573:16:6",
+        "title": "S16E6 · Whistlin' Past the Graveyard",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0413573/16/6/w780.jpg",
+        "released": "2019-11-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0413573:19:4",
+        "title": "S19E4 · Haunted",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0413573/19/4/w780.jpg",
+        "released": "2022-10-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

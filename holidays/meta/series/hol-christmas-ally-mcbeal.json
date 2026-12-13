@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "id": "hol-christmas-ally-mcbeal",
+    "type": "series",
+    "name": "Ally McBeal · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118254/img",
+    "background": "https://images.metahub.space/background/medium/tt0118254/img",
+    "description": "8 Christmas episodes from Ally McBeal.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0118254:1:10",
+        "title": "S1E10 · Boy to the World",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/1/10/w780.jpg",
+        "released": "1997-12-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118254:1:11",
+        "title": "S1E11 · Silver Bells",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/1/11/w780.jpg",
+        "released": "1997-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118254:2:10",
+        "title": "S2E10 · Making Spirits Bright",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/2/10/w780.jpg",
+        "released": "1998-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118254:3:7",
+        "title": "S3E7 · Saving Santa",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/3/7/w780.jpg",
+        "released": "1999-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118254:3:8",
+        "title": "S3E8 · Blue Christmas",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/3/8/w780.jpg",
+        "released": "1999-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118254:4:6",
+        "title": "S4E6 · 'Tis the Season",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/4/6/w780.jpg",
+        "released": "2000-11-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118254:4:8",
+        "title": "S4E8 · The Man with the Bag",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/4/8/w780.jpg",
+        "released": "2000-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118254:5:7",
+        "title": "S5E7 · Nine One One",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/5/7/w780.jpg",
+        "released": "2001-12-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

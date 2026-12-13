@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-blue-bloods",
+    "type": "series",
+    "name": "Blue Bloods · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1595859/img",
+    "background": "https://images.metahub.space/background/medium/tt1595859/img",
+    "description": "1 Halloween episodes from Blue Bloods.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1595859:3:7",
+        "title": "S3E7 · Nightmares",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1595859/3/7/w780.jpg",
+        "released": "2012-11-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

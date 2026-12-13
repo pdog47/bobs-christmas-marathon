@@ -6,7 +6,7 @@
       "name": "Valentines Day Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
-      "description": "57 Valentines Day episodes from 25 shows.",
+      "description": "83 Valentines Day episodes from 39 shows.",
       "genres": [
         "Valentines Day"
       ]
@@ -67,6 +67,61 @@
       ]
     },
     {
+      "id": "hol-valentines-hawaii-five-0",
+      "type": "series",
+      "name": "Hawaii Five-0 · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+      "posterShape": "poster",
+      "description": "4 Valentines Day episodes from Hawaii Five-0.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-charmed",
+      "type": "series",
+      "name": "Charmed · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0158552/img",
+      "posterShape": "poster",
+      "description": "3 Valentines Day episodes from Charmed.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-er",
+      "type": "series",
+      "name": "ER · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+      "posterShape": "poster",
+      "description": "3 Valentines Day episodes from ER.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-the-rookie",
+      "type": "series",
+      "name": "The Rookie · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt7587890/img",
+      "posterShape": "poster",
+      "description": "3 Valentines Day episodes from The Rookie.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-castle",
+      "type": "series",
+      "name": "Castle · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+      "posterShape": "poster",
+      "description": "2 Valentines Day episodes from Castle.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
       "id": "hol-valentines-community",
       "type": "series",
       "name": "Community · Valentines Day",
@@ -106,6 +161,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
       "posterShape": "poster",
       "description": "2 Valentines Day episodes from Futurama.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-grey-s-anatomy",
+      "type": "series",
+      "name": "Grey's Anatomy · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+      "posterShape": "poster",
+      "description": "2 Valentines Day episodes from Grey's Anatomy.",
       "genres": [
         "Valentines Day"
       ]
@@ -155,6 +221,17 @@
       ]
     },
     {
+      "id": "hol-valentines-supernatural",
+      "type": "series",
+      "name": "Supernatural · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+      "posterShape": "poster",
+      "description": "2 Valentines Day episodes from Supernatural.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
       "id": "hol-valentines-superstore",
       "type": "series",
       "name": "Superstore · Valentines Day",
@@ -188,6 +265,17 @@
       ]
     },
     {
+      "id": "hol-valentines-9-1-1",
+      "type": "series",
+      "name": "9-1-1 · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt7235466/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from 9-1-1.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
       "id": "hol-valentines-american-dad",
       "type": "series",
       "name": "American Dad! · Valentines Day",
@@ -210,6 +298,39 @@
       ]
     },
     {
+      "id": "hol-valentines-blue-bloods",
+      "type": "series",
+      "name": "Blue Bloods · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1595859/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Blue Bloods.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-bones",
+      "type": "series",
+      "name": "Bones · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Bones.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-buffy-the-vampire-slayer",
+      "type": "series",
+      "name": "Buffy the Vampire Slayer · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Buffy the Vampire Slayer.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
       "id": "hol-valentines-cheers",
       "type": "series",
       "name": "Cheers · Valentines Day",
@@ -221,12 +342,45 @@
       ]
     },
     {
+      "id": "hol-valentines-csi-ny",
+      "type": "series",
+      "name": "CSI: NY · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0395843/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from CSI: NY.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
       "id": "hol-valentines-harley-quinn",
       "type": "series",
       "name": "Harley Quinn · Valentines Day",
       "poster": "https://images.metahub.space/poster/medium/tt7658402/img",
       "posterShape": "poster",
       "description": "1 Valentines Day episodes from Harley Quinn.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-house",
+      "type": "series",
+      "name": "House · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from House.",
+      "genres": [
+        "Valentines Day"
+      ]
+    },
+    {
+      "id": "hol-valentines-medium",
+      "type": "series",
+      "name": "Medium · Valentines Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0412175/img",
+      "posterShape": "poster",
+      "description": "1 Valentines Day episodes from Medium.",
       "genres": [
         "Valentines Day"
       ]

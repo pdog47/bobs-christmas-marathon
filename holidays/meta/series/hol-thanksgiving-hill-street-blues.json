@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-hill-street-blues",
+    "type": "series",
+    "name": "Hill Street Blues · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0081873/img",
+    "background": "https://images.metahub.space/background/medium/tt0081873/img",
+    "description": "1 Thanksgiving episodes from Hill Street Blues.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0081873:5:9",
+        "title": "S5E9 · Low Blow",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0081873/5/9/w780.jpg",
+        "released": "1984-11-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

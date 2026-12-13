@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-law-order-special-victims-unit",
+    "type": "series",
+    "name": "Law & Order: Special Victims Unit · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
+    "background": "https://images.metahub.space/background/medium/tt0203259/img",
+    "description": "3 Halloween episodes from Law & Order: Special Victims Unit.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0203259:2:3",
+        "title": "S2E3 · Closure (2)",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0203259/2/3/w780.jpg",
+        "released": "2000-11-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt0203259:13:5",
+        "title": "S13E5 · Missing Pieces",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0203259/13/5/w780.jpg",
+        "released": "2011-10-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0203259:16:6",
+        "title": "S16E6 · Glasgowman's Wrath",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0203259/16/6/w780.jpg",
+        "released": "2014-11-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-chicago-hope",
+    "type": "series",
+    "name": "Chicago Hope · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0108724/img",
+    "background": "https://images.metahub.space/background/medium/tt0108724/img",
+    "description": "1 Halloween episodes from Chicago Hope.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0108724:2:6",
+        "title": "S2E6 · Who Turned Out the Lights?",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108724/2/6/w780.jpg",
+        "released": "1995-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

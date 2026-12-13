@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-m-a-s-h",
+    "type": "series",
+    "name": "M*A*S*H · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+    "background": "https://images.metahub.space/background/medium/tt0068098/img",
+    "description": "1 Thanksgiving episodes from M*A*S*H.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0068098:8:10",
+        "title": "S8E10 · The Yalu Brick Road",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0068098/8/10/w780.jpg",
+        "released": "1979-11-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-csi-ny",
+    "type": "series",
+    "name": "CSI: NY · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0395843/img",
+    "background": "https://images.metahub.space/background/medium/tt0395843/img",
+    "description": "1 St Patricks Day episodes from CSI: NY.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0395843:6:17",
+        "title": "S6E17 · Pot of Gold",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0395843/6/17/w780.jpg",
+        "released": "2010-03-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

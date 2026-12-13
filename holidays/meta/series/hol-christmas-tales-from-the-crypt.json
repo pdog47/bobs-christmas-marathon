@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-tales-from-the-crypt",
+    "type": "series",
+    "name": "Tales from the Crypt · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+    "background": "https://images.metahub.space/background/medium/tt0096708/img",
+    "description": "1 Christmas episodes from Tales from the Crypt.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0096708:1:2",
+        "title": "S1E2 · And All Through the House",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096708/1/2/w780.jpg",
+        "released": "1989-06-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

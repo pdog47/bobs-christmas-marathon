@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-the-a-team",
+    "type": "series",
+    "name": "The A-Team · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0084967/img",
+    "background": "https://images.metahub.space/background/medium/tt0084967/img",
+    "description": "1 Thanksgiving episodes from The A-Team.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0084967:5:8",
+        "title": "S5E8 · Family Reunion",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0084967/5/8/w780.jpg",
+        "released": "1986-11-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

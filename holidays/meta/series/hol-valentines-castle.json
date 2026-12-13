@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-castle",
+    "type": "series",
+    "name": "Castle · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+    "background": "https://images.metahub.space/background/medium/tt1219024/img",
+    "description": "2 Valentines Day episodes from Castle.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt1219024:3:15",
+        "title": "S3E15 · The Final Nail",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1219024/3/15/w780.jpg",
+        "released": "2011-02-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt1219024:5:14",
+        "title": "S5E14 · Reality Star Struck",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1219024/5/14/w780.jpg",
+        "released": "2013-02-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

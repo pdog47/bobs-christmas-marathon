@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-buffy-the-vampire-slayer",
+    "type": "series",
+    "name": "Buffy the Vampire Slayer · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+    "background": "https://images.metahub.space/background/medium/tt0118276/img",
+    "description": "1 Valentines Day episodes from Buffy the Vampire Slayer.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0118276:2:16",
+        "title": "S2E16 · Bewitched, Bothered and Bewildered",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118276/2/16/w780.jpg",
+        "released": "1998-02-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-tales-from-the-darkside",
+    "type": "series",
+    "name": "Tales from the Darkside · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0086814/img",
+    "background": "https://images.metahub.space/background/medium/tt0086814/img",
+    "description": "1 Thanksgiving episodes from Tales from the Darkside.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0086814:2:19",
+        "title": "S2E19 · The Last Car",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086814/2/19/w780.jpg",
+        "released": "1986-02-23T00:00:00.000Z"
+      }
+    ]
+  }
+}

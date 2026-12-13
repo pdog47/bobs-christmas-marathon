@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-angel",
+    "type": "series",
+    "name": "Angel · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0162065/img",
+    "background": "https://images.metahub.space/background/medium/tt0162065/img",
+    "description": "1 Halloween episodes from Angel.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0162065:5:5",
+        "title": "S5E5 · Life of the Party",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0162065/5/5/w780.jpg",
+        "released": "2003-10-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

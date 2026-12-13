@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-ncis",
+    "type": "series",
+    "name": "NCIS · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
+    "background": "https://images.metahub.space/background/medium/tt0364845/img",
+    "description": "7 Thanksgiving episodes from NCIS.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0364845:7:9",
+        "title": "S7E9 · Child's Play",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/7/9/w780.jpg",
+        "released": "2009-11-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:9:10",
+        "title": "S9E10 · Sins of The Father",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/9/10/w780.jpg",
+        "released": "2011-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:10:7",
+        "title": "S10E7 · Shell Shock (2)",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/10/7/w780.jpg",
+        "released": "2012-11-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:12:9",
+        "title": "S12E9 · Grounded",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/12/9/w780.jpg",
+        "released": "2014-11-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:13:10",
+        "title": "S13E10 · Blood Brothers",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/13/10/w780.jpg",
+        "released": "2015-11-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:14:8",
+        "title": "S14E8 · Enemy Combatant",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/14/8/w780.jpg",
+        "released": "2016-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:15:9",
+        "title": "S15E9 · Ready or Not",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/15/9/w780.jpg",
+        "released": "2017-11-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

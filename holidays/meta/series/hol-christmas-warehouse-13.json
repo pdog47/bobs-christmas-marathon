@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-warehouse-13",
+    "type": "series",
+    "name": "Warehouse 13 · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1132290/img",
+    "background": "https://images.metahub.space/background/medium/tt1132290/img",
+    "description": "2 Christmas episodes from Warehouse 13.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1132290:2:13",
+        "title": "S2E13 · Secret Santa",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1132290/2/13/w780.jpg",
+        "released": "2010-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt1132290:3:13",
+        "title": "S3E13 · The Greatest Gift",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1132290/3/13/w780.jpg",
+        "released": "2011-12-07T00:00:00.000Z"
+      }
+    ]
+  }
+}

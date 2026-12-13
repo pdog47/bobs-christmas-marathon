@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-hill-street-blues",
+    "type": "series",
+    "name": "Hill Street Blues · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0081873/img",
+    "background": "https://images.metahub.space/background/medium/tt0081873/img",
+    "description": "1 Christmas episodes from Hill Street Blues.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0081873:3:12",
+        "title": "S3E12 · Santaclaustraphobia",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0081873/3/12/w780.jpg",
+        "released": "1982-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

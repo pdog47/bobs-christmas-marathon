@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-grey-s-anatomy",
+    "type": "series",
+    "name": "Grey's Anatomy · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+    "background": "https://images.metahub.space/background/medium/tt0413573/img",
+    "description": "2 Valentines Day episodes from Grey's Anatomy.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0413573:6:14",
+        "title": "S6E14 · Valentine's Day Massacre",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0413573/6/14/w780.jpg",
+        "released": "2010-02-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0413573:8:14",
+        "title": "S8E14 · All You Need Is Love",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0413573/8/14/w780.jpg",
+        "released": "2012-02-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

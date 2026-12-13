@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-house",
+    "type": "series",
+    "name": "House · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+    "background": "https://images.metahub.space/background/medium/tt0412142/img",
+    "description": "1 Valentines Day episodes from House.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0412142:3:14",
+        "title": "S3E14 · Insensitive",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0412142/3/14/w780.jpg",
+        "released": "2007-02-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

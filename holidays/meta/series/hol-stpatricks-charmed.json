@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-charmed",
+    "type": "series",
+    "name": "Charmed · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0158552/img",
+    "background": "https://images.metahub.space/background/medium/tt0158552/img",
+    "description": "1 St Patricks Day episodes from Charmed.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0158552:5:17",
+        "title": "S5E17 · Lucky Charmed",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0158552/5/17/w780.jpg",
+        "released": "2003-04-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

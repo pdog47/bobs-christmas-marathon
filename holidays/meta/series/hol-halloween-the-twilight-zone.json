@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-the-twilight-zone",
+    "type": "series",
+    "name": "The Twilight Zone · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+    "background": "https://images.metahub.space/background/medium/tt0052520/img",
+    "description": "1 Halloween episodes from The Twilight Zone.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0052520:2:5",
+        "title": "S2E5 · The Howling Man",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0052520/2/5/w780.jpg",
+        "released": "1960-11-04T00:00:00.000Z"
+      }
+    ]
+  }
+}

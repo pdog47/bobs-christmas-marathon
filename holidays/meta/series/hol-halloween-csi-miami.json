@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-csi-miami",
+    "type": "series",
+    "name": "CSI: Miami · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0313043/img",
+    "background": "https://images.metahub.space/background/medium/tt0313043/img",
+    "description": "3 Halloween episodes from CSI: Miami.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0313043:3:6",
+        "title": "S3E6 · Hell Night",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0313043/3/6/w780.jpg",
+        "released": "2004-10-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0313043:5:6",
+        "title": "S5E6 · Curse Of The Coffin",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0313043/5/6/w780.jpg",
+        "released": "2006-10-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0313043:10:6",
+        "title": "S10E6 · By the Book",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0313043/10/6/w780.jpg",
+        "released": "2011-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

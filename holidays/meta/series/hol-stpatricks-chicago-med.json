@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-chicago-med",
+    "type": "series",
+    "name": "Chicago Med · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt4655480/img",
+    "background": "https://images.metahub.space/background/medium/tt4655480/img",
+    "description": "1 St Patricks Day episodes from Chicago Med.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt4655480:11:14",
+        "title": "S11E14 · Twist & Shout",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4655480/11/14/w780.jpg",
+        "released": "2026-03-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

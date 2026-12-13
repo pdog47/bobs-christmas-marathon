@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-law-order-organized-crime",
+    "type": "series",
+    "name": "Law & Order: Organized Crime · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt12677870/img",
+    "background": "https://images.metahub.space/background/medium/tt12677870/img",
+    "description": "1 Christmas episodes from Law & Order: Organized Crime.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt12677870:3:9",
+        "title": "S3E9 · Last Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt12677870/3/9/w780.jpg",
+        "released": "2022-12-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

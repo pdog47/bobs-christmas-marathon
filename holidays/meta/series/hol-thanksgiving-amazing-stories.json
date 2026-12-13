@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-amazing-stories",
+    "type": "series",
+    "name": "Amazing Stories · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0088478/img",
+    "background": "https://images.metahub.space/background/medium/tt0088478/img",
+    "description": "1 Thanksgiving episodes from Amazing Stories.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0088478:2:9",
+        "title": "S2E9 · Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0088478/2/9/w780.jpg",
+        "released": "1986-11-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

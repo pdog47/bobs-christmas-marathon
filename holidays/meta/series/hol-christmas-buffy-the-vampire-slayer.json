@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-buffy-the-vampire-slayer",
+    "type": "series",
+    "name": "Buffy the Vampire Slayer · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+    "background": "https://images.metahub.space/background/medium/tt0118276/img",
+    "description": "1 Christmas episodes from Buffy the Vampire Slayer.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0118276:3:10",
+        "title": "S3E10 · Amends",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118276/3/10/w780.jpg",
+        "released": "1998-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

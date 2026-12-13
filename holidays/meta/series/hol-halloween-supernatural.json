@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-supernatural",
+    "type": "series",
+    "name": "Supernatural · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+    "background": "https://images.metahub.space/background/medium/tt0460681/img",
+    "description": "2 Halloween episodes from Supernatural.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0460681:4:7",
+        "title": "S4E7 · It's the Great Pumpkin, Sam Winchester",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0460681/4/7/w780.jpg",
+        "released": "2008-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460681:14:4",
+        "title": "S14E4 · Mint Condition",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0460681/14/4/w780.jpg",
+        "released": "2018-11-02T00:00:00.000Z"
+      }
+    ]
+  }
+}

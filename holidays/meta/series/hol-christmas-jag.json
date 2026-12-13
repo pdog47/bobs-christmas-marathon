@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-christmas-jag",
+    "type": "series",
+    "name": "JAG · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0112022/img",
+    "background": "https://images.metahub.space/background/medium/tt0112022/img",
+    "description": "6 Christmas episodes from JAG.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0112022:4:11",
+        "title": "S4E11 · Jaggle Bells",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0112022/4/11/w780.jpg",
+        "released": "1998-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0112022:5:11",
+        "title": "S5E11 · Ghosts of Christmas Past",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0112022/5/11/w780.jpg",
+        "released": "1999-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0112022:7:11",
+        "title": "S7E11 · Answered Prayers",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0112022/7/11/w780.jpg",
+        "released": "2001-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0112022:8:11",
+        "title": "S8E11 · All Ye Faithful",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0112022/8/11/w780.jpg",
+        "released": "2002-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0112022:9:11",
+        "title": "S9E11 · A Merry Little Christmas",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0112022/9/11/w780.jpg",
+        "released": "2003-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0112022:10:10",
+        "title": "S10E10 · The Four Percent Solution",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0112022/10/10/w780.jpg",
+        "released": "2004-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

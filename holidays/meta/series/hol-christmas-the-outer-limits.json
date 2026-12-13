@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-outer-limits",
+    "type": "series",
+    "name": "The Outer Limits · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0112111/img",
+    "background": "https://images.metahub.space/background/medium/tt0112111/img",
+    "description": "1 Christmas episodes from The Outer Limits.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0112111:1:13",
+        "title": "S1E13 · The Conversion",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0112111/1/13/w780.jpg",
+        "released": "1995-06-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

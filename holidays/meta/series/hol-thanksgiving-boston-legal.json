@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-boston-legal",
+    "type": "series",
+    "name": "Boston Legal · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0402711/img",
+    "background": "https://images.metahub.space/background/medium/tt0402711/img",
+    "description": "1 Thanksgiving episodes from Boston Legal.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0402711:5:10",
+        "title": "S5E10 · Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0402711/5/10/w780.jpg",
+        "released": "2008-11-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

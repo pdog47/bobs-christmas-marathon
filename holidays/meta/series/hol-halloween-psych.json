@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-psych",
+    "type": "series",
+    "name": "Psych · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0491738/img",
+    "background": "https://images.metahub.space/background/medium/tt0491738/img",
+    "description": "1 Halloween episodes from Psych.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0491738:6:3",
+        "title": "S6E3 · This Episode Sucks",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0491738/6/3/w780.jpg",
+        "released": "2011-10-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

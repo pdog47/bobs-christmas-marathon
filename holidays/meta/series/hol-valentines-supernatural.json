@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-supernatural",
+    "type": "series",
+    "name": "Supernatural · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+    "background": "https://images.metahub.space/background/medium/tt0460681/img",
+    "description": "2 Valentines Day episodes from Supernatural.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0460681:5:14",
+        "title": "S5E14 · My Bloody Valentine",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0460681/5/14/w780.jpg",
+        "released": "2010-02-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460681:11:13",
+        "title": "S11E13 · Love Hurts",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0460681/11/13/w780.jpg",
+        "released": "2016-02-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

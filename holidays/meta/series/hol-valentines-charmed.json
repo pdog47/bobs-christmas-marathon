@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-valentines-charmed",
+    "type": "series",
+    "name": "Charmed · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0158552/img",
+    "background": "https://images.metahub.space/background/medium/tt0158552/img",
+    "description": "3 Valentines Day episodes from Charmed.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0158552:2:13",
+        "title": "S2E13 · Animal Pragmatism",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0158552/2/13/w780.jpg",
+        "released": "2000-02-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0158552:7:14",
+        "title": "S7E14 · Carpe Demon",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0158552/7/14/w780.jpg",
+        "released": "2005-02-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0158552:8:16",
+        "title": "S8E16 · Engaged and Confused",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0158552/8/16/w780.jpg",
+        "released": "2006-02-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

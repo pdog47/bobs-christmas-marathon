@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-chicago-fire",
+    "type": "series",
+    "name": "Chicago Fire · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt2261391/img",
+    "background": "https://images.metahub.space/background/medium/tt2261391/img",
+    "description": "1 Thanksgiving episodes from Chicago Fire.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt2261391:1:7",
+        "title": "S1E7 · Two Families",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2261391/1/7/w780.jpg",
+        "released": "2012-11-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

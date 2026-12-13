@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-medium",
+    "type": "series",
+    "name": "Medium · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0412175/img",
+    "background": "https://images.metahub.space/background/medium/tt0412175/img",
+    "description": "1 Valentines Day episodes from Medium.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0412175:3:12",
+        "title": "S3E12 · The One Behind the Wheel",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0412175/3/12/w780.jpg",
+        "released": "2007-02-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

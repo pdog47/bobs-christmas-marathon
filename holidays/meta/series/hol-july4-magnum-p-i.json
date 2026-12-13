@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-july4-magnum-p-i",
+    "type": "series",
+    "name": "Magnum, P.I. · Fourth of July",
+    "poster": "https://images.metahub.space/poster/medium/tt0080240/img",
+    "background": "https://images.metahub.space/background/medium/tt0080240/img",
+    "description": "1 Fourth of July episodes from Magnum, P.I..",
+    "genres": [
+      "Fourth of July"
+    ],
+    "videos": [
+      {
+        "id": "tt0080240:4:1",
+        "title": "S4E1 · Home From the Sea",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0080240/4/1/w780.jpg",
+        "released": "1983-09-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-csi-crime-scene-investigation",
+    "type": "series",
+    "name": "CSI: Crime Scene Investigation · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0247082/img",
+    "background": "https://images.metahub.space/background/medium/tt0247082/img",
+    "description": "3 Halloween episodes from CSI: Crime Scene Investigation.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0247082:8:5",
+        "title": "S8E5 · The Chick Chop Flick Shop",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0247082/8/5/w780.jpg",
+        "released": "2007-11-02T00:00:00.000Z"
+      },
+      {
+        "id": "tt0247082:9:4",
+        "title": "S9E4 · Let It Bleed",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0247082/9/4/w780.jpg",
+        "released": "2008-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0247082:13:5",
+        "title": "S13E5 · Play Dead",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0247082/13/5/w780.jpg",
+        "released": "2012-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-castle",
+    "type": "series",
+    "name": "Castle · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+    "background": "https://images.metahub.space/background/medium/tt1219024/img",
+    "description": "1 Thanksgiving episodes from Castle.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt1219024:6:10",
+        "title": "S6E10 · The Good, The Bad & The Baby",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1219024/6/10/w780.jpg",
+        "released": "2013-11-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

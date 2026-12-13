@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-chicago-hope",
+    "type": "series",
+    "name": "Chicago Hope · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0108724/img",
+    "background": "https://images.metahub.space/background/medium/tt0108724/img",
+    "description": "1 Thanksgiving episodes from Chicago Hope.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0108724:5:9",
+        "title": "S5E9 · Tantric Turkey",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108724/5/9/w780.jpg",
+        "released": "1998-11-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

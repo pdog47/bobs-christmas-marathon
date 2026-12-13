@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-ghost-whisperer",
+    "type": "series",
+    "name": "Ghost Whisperer · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0460644/img",
+    "background": "https://images.metahub.space/background/medium/tt0460644/img",
+    "description": "3 Halloween episodes from Ghost Whisperer.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0460644:2:5",
+        "title": "S2E5 · A Grave Matter",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0460644/2/5/w780.jpg",
+        "released": "2006-10-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460644:3:5",
+        "title": "S3E5 · Weight of What Was",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0460644/3/5/w780.jpg",
+        "released": "2007-10-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460644:5:6",
+        "title": "S5E6 · Head over Heels",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0460644/5/6/w780.jpg",
+        "released": "2009-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

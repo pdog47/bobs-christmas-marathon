@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-law-order-criminal-intent",
+    "type": "series",
+    "name": "Law & Order: Criminal Intent · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
+    "background": "https://images.metahub.space/background/medium/tt0275140/img",
+    "description": "1 St Patricks Day episodes from Law & Order: Criminal Intent.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0275140:6:18",
+        "title": "S6E18 · Silencer",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0275140/6/18/w780.jpg",
+        "released": "2007-04-04T00:00:00.000Z"
+      }
+    ]
+  }
+}

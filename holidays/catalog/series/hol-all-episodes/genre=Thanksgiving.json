@@ -6,7 +6,7 @@
       "name": "Thanksgiving Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
-      "description": "91 Thanksgiving episodes from 35 shows.",
+      "description": "123 Thanksgiving episodes from 57 shows.",
       "genres": [
         "Thanksgiving"
       ]
@@ -29,6 +29,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
       "posterShape": "poster",
       "description": "9 Thanksgiving episodes from Friends.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-ncis",
+      "type": "series",
+      "name": "NCIS · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
+      "posterShape": "poster",
+      "description": "7 Thanksgiving episodes from NCIS.",
       "genres": [
         "Thanksgiving"
       ]
@@ -122,12 +133,34 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-hawaii-five-0",
+      "type": "series",
+      "name": "Hawaii Five-0 · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+      "posterShape": "poster",
+      "description": "3 Thanksgiving episodes from Hawaii Five-0.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-veronica-s-closet",
       "type": "series",
       "name": "Veronica's Closet · Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
       "posterShape": "poster",
       "description": "3 Thanksgiving episodes from Veronica's Closet.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-ally-mcbeal",
+      "type": "series",
+      "name": "Ally McBeal · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0118254/img",
+      "posterShape": "poster",
+      "description": "2 Thanksgiving episodes from Ally McBeal.",
       "genres": [
         "Thanksgiving"
       ]
@@ -161,6 +194,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
       "posterShape": "poster",
       "description": "2 Thanksgiving episodes from Frasier.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-ncis-new-orleans",
+      "type": "series",
+      "name": "NCIS: New Orleans · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt3560084/img",
+      "posterShape": "poster",
+      "description": "2 Thanksgiving episodes from NCIS: New Orleans.",
       "genres": [
         "Thanksgiving"
       ]
@@ -232,6 +276,17 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-amazing-stories",
+      "type": "series",
+      "name": "Amazing Stories · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0088478/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Amazing Stories.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-aqua-teen-hunger-force",
       "type": "series",
       "name": "Aqua Teen Hunger Force · Thanksgiving",
@@ -265,12 +320,100 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-blue-bloods",
+      "type": "series",
+      "name": "Blue Bloods · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1595859/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Blue Bloods.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-bones",
+      "type": "series",
+      "name": "Bones · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Bones.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-boston-legal",
+      "type": "series",
+      "name": "Boston Legal · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0402711/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Boston Legal.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-buffy-the-vampire-slayer",
+      "type": "series",
+      "name": "Buffy the Vampire Slayer · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Buffy the Vampire Slayer.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-castle",
+      "type": "series",
+      "name": "Castle · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Castle.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-chicago-fire",
+      "type": "series",
+      "name": "Chicago Fire · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt2261391/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Chicago Fire.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-chicago-hope",
+      "type": "series",
+      "name": "Chicago Hope · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0108724/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Chicago Hope.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-community",
       "type": "series",
       "name": "Community · Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
       "posterShape": "poster",
       "description": "1 Thanksgiving episodes from Community.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-dexter",
+      "type": "series",
+      "name": "Dexter · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Dexter.",
       "genres": [
         "Thanksgiving"
       ]
@@ -309,6 +452,39 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-hill-street-blues",
+      "type": "series",
+      "name": "Hill Street Blues · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0081873/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Hill Street Blues.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-homicide-life-on-the-street",
+      "type": "series",
+      "name": "Homicide: Life on the Street · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Homicide: Life on the Street.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-house",
+      "type": "series",
+      "name": "House · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from House.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-just-shoot-me",
       "type": "series",
       "name": "Just Shoot Me! · Thanksgiving",
@@ -320,12 +496,45 @@
       ]
     },
     {
+      "id": "hol-thanksgiving-law-order-criminal-intent",
+      "type": "series",
+      "name": "Law & Order: Criminal Intent · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Law & Order: Criminal Intent.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-m-a-s-h",
+      "type": "series",
+      "name": "M*A*S*H · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from M*A*S*H.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
       "id": "hol-thanksgiving-perfect-harmony",
       "type": "series",
       "name": "Perfect Harmony · Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt10329046/img",
       "posterShape": "poster",
       "description": "1 Thanksgiving episodes from Perfect Harmony.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-quantum-leap",
+      "type": "series",
+      "name": "Quantum Leap · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Quantum Leap.",
       "genres": [
         "Thanksgiving"
       ]
@@ -348,6 +557,39 @@
       "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
       "posterShape": "poster",
       "description": "1 Thanksgiving episodes from Squidbillies.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-tales-from-the-darkside",
+      "type": "series",
+      "name": "Tales from the Darkside · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0086814/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from Tales from the Darkside.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-the-a-team",
+      "type": "series",
+      "name": "The A-Team · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0084967/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from The A-Team.",
+      "genres": [
+        "Thanksgiving"
+      ]
+    },
+    {
+      "id": "hol-thanksgiving-the-good-wife",
+      "type": "series",
+      "name": "The Good Wife · Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1442462/img",
+      "posterShape": "poster",
+      "description": "1 Thanksgiving episodes from The Good Wife.",
       "genres": [
         "Thanksgiving"
       ]

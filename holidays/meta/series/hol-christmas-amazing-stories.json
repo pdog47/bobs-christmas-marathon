@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-amazing-stories",
+    "type": "series",
+    "name": "Amazing Stories · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0088478/img",
+    "background": "https://images.metahub.space/background/medium/tt0088478/img",
+    "description": "1 Christmas episodes from Amazing Stories.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0088478:1:11",
+        "title": "S1E11 · Santa '85",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0088478/1/11/w780.jpg",
+        "released": "1985-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-m-a-s-h",
+    "type": "series",
+    "name": "M*A*S*H · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+    "background": "https://images.metahub.space/background/medium/tt0068098/img",
+    "description": "4 Christmas episodes from M*A*S*H.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0068098:1:12",
+        "title": "S1E12 · Dear Dad",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0068098/1/12/w780.jpg",
+        "released": "1972-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0068098:7:14",
+        "title": "S7E14 · Dear Sis",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0068098/7/14/w780.jpg",
+        "released": "1978-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0068098:9:5",
+        "title": "S9E5 · Death Takes a Holiday",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0068098/9/5/w780.jpg",
+        "released": "1980-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0068098:10:9",
+        "title": "S10E9 · 'Twas the Day after Christmas",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0068098/10/9/w780.jpg",
+        "released": "1981-12-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

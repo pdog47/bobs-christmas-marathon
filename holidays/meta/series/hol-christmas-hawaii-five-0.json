@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-christmas-hawaii-five-0",
+    "type": "series",
+    "name": "Hawaii Five-0 · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+    "background": "https://images.metahub.space/background/medium/tt1600194/img",
+    "description": "5 Christmas episodes from Hawaii Five-0.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1600194:1:12",
+        "title": "S1E12 · Hana 'a'a Makehewa",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/1/12/w780.jpg",
+        "released": "2010-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:3:11",
+        "title": "S3E11 · Kahu (1)",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/3/11/w780.jpg",
+        "released": "2012-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:4:11",
+        "title": "S4E11 · Pukana",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/4/11/w780.jpg",
+        "released": "2013-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:5:9",
+        "title": "S5E9 · Ke Koho Mamao Aku",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/5/9/w780.jpg",
+        "released": "2014-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:8:11",
+        "title": "S8E11 · Oni kalalea ke ku a ka la'au loa",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/8/11/w780.jpg",
+        "released": "2017-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

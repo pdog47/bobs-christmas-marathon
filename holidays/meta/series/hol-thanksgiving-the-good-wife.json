@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-the-good-wife",
+    "type": "series",
+    "name": "The Good Wife · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt1442462/img",
+    "background": "https://images.metahub.space/background/medium/tt1442462/img",
+    "description": "1 Thanksgiving episodes from The Good Wife.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt1442462:4:9",
+        "title": "S4E9 · A Defense of Marriage",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1442462/4/9/w780.jpg",
+        "released": "2012-11-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

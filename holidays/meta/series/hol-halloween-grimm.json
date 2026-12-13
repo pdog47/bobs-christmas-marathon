@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-grimm",
+    "type": "series",
+    "name": "Grimm · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1830617/img",
+    "background": "https://images.metahub.space/background/medium/tt1830617/img",
+    "description": "1 Halloween episodes from Grimm.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1830617:2:9",
+        "title": "S2E9 · La Llorona",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1830617/2/9/w780.jpg",
+        "released": "2012-10-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-blue-bloods",
+    "type": "series",
+    "name": "Blue Bloods · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt1595859/img",
+    "background": "https://images.metahub.space/background/medium/tt1595859/img",
+    "description": "1 Valentines Day episodes from Blue Bloods.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt1595859:1:14",
+        "title": "S1E14 · My Funny Valentine",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1595859/1/14/w780.jpg",
+        "released": "2011-02-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

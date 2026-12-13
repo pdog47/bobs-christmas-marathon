@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-9-1-1",
+    "type": "series",
+    "name": "9-1-1 · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt7235466/img",
+    "background": "https://images.metahub.space/background/medium/tt7235466/img",
+    "description": "1 Valentines Day episodes from 9-1-1.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt7235466:1:6",
+        "title": "S1E6 · Heartbreaker",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt7235466/1/6/w780.jpg",
+        "released": "2018-02-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-charmed",
+    "type": "series",
+    "name": "Charmed · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0158552/img",
+    "background": "https://images.metahub.space/background/medium/tt0158552/img",
+    "description": "2 Halloween episodes from Charmed.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0158552:3:4",
+        "title": "S3E4 · All Halliwell's Eve",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0158552/3/4/w780.jpg",
+        "released": "2000-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0158552:8:6",
+        "title": "S8E6 · Kill Billie: Vol. 1",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0158552/8/6/w780.jpg",
+        "released": "2005-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

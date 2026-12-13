@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-grimm",
+    "type": "series",
+    "name": "Grimm · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1830617/img",
+    "background": "https://images.metahub.space/background/medium/tt1830617/img",
+    "description": "3 Christmas episodes from Grimm.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1830617:1:7",
+        "title": "S1E7 · Let Your Hair Down",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1830617/1/7/w780.jpg",
+        "released": "2011-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt1830617:3:8",
+        "title": "S3E8 · Twelve Days of Krampus",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1830617/3/8/w780.jpg",
+        "released": "2013-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt1830617:4:7",
+        "title": "S4E7 · The Grimm Who Stole Christmas",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1830617/4/7/w780.jpg",
+        "released": "2014-12-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

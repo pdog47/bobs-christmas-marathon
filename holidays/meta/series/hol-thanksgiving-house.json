@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-house",
+    "type": "series",
+    "name": "House · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+    "background": "https://images.metahub.space/background/medium/tt0412142/img",
+    "description": "1 Thanksgiving episodes from House.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0412142:6:8",
+        "title": "S6E8 · Ignorance is Bliss",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0412142/6/8/w780.jpg",
+        "released": "2009-11-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

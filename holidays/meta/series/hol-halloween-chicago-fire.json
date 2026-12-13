@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-chicago-fire",
+    "type": "series",
+    "name": "Chicago Fire · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt2261391/img",
+    "background": "https://images.metahub.space/background/medium/tt2261391/img",
+    "description": "1 Halloween episodes from Chicago Fire.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt2261391:7:6",
+        "title": "S7E6 · All the Proof",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2261391/7/6/w780.jpg",
+        "released": "2018-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

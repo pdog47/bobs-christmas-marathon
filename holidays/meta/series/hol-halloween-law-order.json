@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-law-order",
+    "type": "series",
+    "name": "Law & Order · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0098844/img",
+    "background": "https://images.metahub.space/background/medium/tt0098844/img",
+    "description": "1 Halloween episodes from Law & Order.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0098844:2:8",
+        "title": "S2E8 · Out of Control",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0098844/2/8/w780.jpg",
+        "released": "1991-11-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

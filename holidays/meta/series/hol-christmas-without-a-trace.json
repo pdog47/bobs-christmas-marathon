@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-without-a-trace",
+    "type": "series",
+    "name": "Without a Trace · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0321021/img",
+    "background": "https://images.metahub.space/background/medium/tt0321021/img",
+    "description": "2 Christmas episodes from Without a Trace.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0321021:3:10",
+        "title": "S3E10 · Malone v. Malone",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0321021/3/10/w780.jpg",
+        "released": "2004-12-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0321021:6:10",
+        "title": "S6E10 · Claus and Effect",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0321021/6/10/w780.jpg",
+        "released": "2007-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

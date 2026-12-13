@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-homicide-life-on-the-street",
+    "type": "series",
+    "name": "Homicide: Life on the Street · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
+    "background": "https://images.metahub.space/background/medium/tt0106028/img",
+    "description": "1 Thanksgiving episodes from Homicide: Life on the Street.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0106028:4:5",
+        "title": "S4E5 · Hate Crimes",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0106028/4/5/w780.jpg",
+        "released": "1995-11-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

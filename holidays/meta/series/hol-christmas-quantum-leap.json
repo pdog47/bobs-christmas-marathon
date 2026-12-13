@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-quantum-leap",
+    "type": "series",
+    "name": "Quantum Leap · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
+    "background": "https://images.metahub.space/background/medium/tt0096684/img",
+    "description": "2 Christmas episodes from Quantum Leap.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0096684:3:10",
+        "title": "S3E10 · A Little Miracle",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096684/3/10/w780.jpg",
+        "released": "1990-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096684:5:11",
+        "title": "S5E11 · Promised Land",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0096684/5/11/w780.jpg",
+        "released": "1992-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

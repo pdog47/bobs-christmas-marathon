@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-buffy-the-vampire-slayer",
+    "type": "series",
+    "name": "Buffy the Vampire Slayer · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+    "background": "https://images.metahub.space/background/medium/tt0118276/img",
+    "description": "1 Thanksgiving episodes from Buffy the Vampire Slayer.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0118276:4:8",
+        "title": "S4E8 · Pangs",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118276/4/8/w780.jpg",
+        "released": "1999-11-23T00:00:00.000Z"
+      }
+    ]
+  }
+}

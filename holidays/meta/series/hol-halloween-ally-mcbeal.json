@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-ally-mcbeal",
+    "type": "series",
+    "name": "Ally McBeal · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0118254/img",
+    "background": "https://images.metahub.space/background/medium/tt0118254/img",
+    "description": "1 Halloween episodes from Ally McBeal.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0118254:4:2",
+        "title": "S4E2 · Girls' Night Out",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118254/4/2/w780.jpg",
+        "released": "2000-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

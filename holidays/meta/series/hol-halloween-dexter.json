@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-dexter",
+    "type": "series",
+    "name": "Dexter · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+    "background": "https://images.metahub.space/background/medium/tt0773262/img",
+    "description": "1 Halloween episodes from Dexter.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0773262:1:4",
+        "title": "S1E4 · Let's Give the Boy a Hand",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0773262/1/4/w780.jpg",
+        "released": "2006-10-23T00:00:00.000Z"
+      }
+    ]
+  }
+}

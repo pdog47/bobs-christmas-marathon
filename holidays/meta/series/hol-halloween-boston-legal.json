@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-boston-legal",
+    "type": "series",
+    "name": "Boston Legal · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0402711/img",
+    "background": "https://images.metahub.space/background/medium/tt0402711/img",
+    "description": "2 Halloween episodes from Boston Legal.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0402711:2:6",
+        "title": "S2E6 · Witches of Mass Destruction",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0402711/2/6/w780.jpg",
+        "released": "2005-11-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0402711:3:7",
+        "title": "S3E7 · Trick or Treat",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0402711/3/7/w780.jpg",
+        "released": "2006-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

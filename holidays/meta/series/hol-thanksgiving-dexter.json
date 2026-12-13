@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-dexter",
+    "type": "series",
+    "name": "Dexter · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+    "background": "https://images.metahub.space/background/medium/tt0773262/img",
+    "description": "1 Thanksgiving episodes from Dexter.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0773262:4:9",
+        "title": "S4E9 · Hungry Man",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0773262/4/9/w780.jpg",
+        "released": "2009-11-23T00:00:00.000Z"
+      }
+    ]
+  }
+}

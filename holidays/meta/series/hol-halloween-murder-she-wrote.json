@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-halloween-murder-she-wrote",
+    "type": "series",
+    "name": "Murder, She Wrote · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0086765/img",
+    "background": "https://images.metahub.space/background/medium/tt0086765/img",
+    "description": "6 Halloween episodes from Murder, She Wrote.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0086765:2:6",
+        "title": "S2E6 · Reflections of the Mind",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086765/2/6/w780.jpg",
+        "released": "1985-11-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086765:3:11",
+        "title": "S3E11 · Night of the Headless Horseman",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0086765/3/11/w780.jpg",
+        "released": "1987-01-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086765:5:13",
+        "title": "S5E13 · Fire Burn, Cauldron Bubble",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0086765/5/13/w780.jpg",
+        "released": "1989-02-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086765:8:12",
+        "title": "S8E12 · The Witch's Curse",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0086765/8/12/w780.jpg",
+        "released": "1992-01-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086765:10:3",
+        "title": "S10E3 · The Legacy of Borbey House",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0086765/10/3/w780.jpg",
+        "released": "1993-10-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086765:12:7",
+        "title": "S12E7 · Nan's Ghost (2)",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0086765/12/7/w780.jpg",
+        "released": "1995-11-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

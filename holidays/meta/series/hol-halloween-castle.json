@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-castle",
+    "type": "series",
+    "name": "Castle · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+    "background": "https://images.metahub.space/background/medium/tt1219024/img",
+    "description": "3 Halloween episodes from Castle.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1219024:2:6",
+        "title": "S2E6 · Vampire Weekend",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1219024/2/6/w780.jpg",
+        "released": "2009-10-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt1219024:4:6",
+        "title": "S4E6 · Demons",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1219024/4/6/w780.jpg",
+        "released": "2011-10-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt1219024:8:3",
+        "title": "S8E3 · PhDead",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1219024/8/3/w780.jpg",
+        "released": "2015-10-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

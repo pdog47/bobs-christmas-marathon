@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-night-gallery",
+    "type": "series",
+    "name": "Night Gallery · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0065327/img",
+    "background": "https://images.metahub.space/background/medium/tt0065327/img",
+    "description": "1 Christmas episodes from Night Gallery.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0065327:2:38",
+        "title": "S2E38 · The Messiah on Mott Street",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0065327/2/38/w780.jpg",
+        "released": "1971-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-christmas-house",
+    "type": "series",
+    "name": "House · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+    "background": "https://images.metahub.space/background/medium/tt0412142/img",
+    "description": "5 Christmas episodes from House.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0412142:1:5",
+        "title": "S1E5 · Damned If You Do",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0412142/1/5/w780.jpg",
+        "released": "2004-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412142:2:9",
+        "title": "S2E9 · Deception",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0412142/2/9/w780.jpg",
+        "released": "2005-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412142:3:10",
+        "title": "S3E10 · Merry Little Christmas",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0412142/3/10/w780.jpg",
+        "released": "2006-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412142:4:10",
+        "title": "S4E10 · It's A Wonderful Lie",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0412142/4/10/w780.jpg",
+        "released": "2008-01-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412142:5:11",
+        "title": "S5E11 · Joy to the World",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0412142/5/11/w780.jpg",
+        "released": "2008-12-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

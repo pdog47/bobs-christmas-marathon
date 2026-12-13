@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "id": "hol-halloween-ncis",
+    "type": "series",
+    "name": "NCIS · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
+    "background": "https://images.metahub.space/background/medium/tt0364845/img",
+    "description": "8 Halloween episodes from NCIS.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0364845:4:6",
+        "title": "S4E6 · Witch Hunt",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/4/6/w780.jpg",
+        "released": "2006-11-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:6:6",
+        "title": "S6E6 · Murder 2.0",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/6/6/w780.jpg",
+        "released": "2008-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:7:5",
+        "title": "S7E5 · Code of Conduct",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/7/5/w780.jpg",
+        "released": "2009-10-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:8:6",
+        "title": "S8E6 · Cracked",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/8/6/w780.jpg",
+        "released": "2010-10-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:12:6",
+        "title": "S12E6 · Parental Guidance Suggested",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/12/6/w780.jpg",
+        "released": "2014-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:13:6",
+        "title": "S13E6 · Viral",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/13/6/w780.jpg",
+        "released": "2015-10-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:14:6",
+        "title": "S14E6 · Shell Game",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/14/6/w780.jpg",
+        "released": "2016-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0364845:16:6",
+        "title": "S16E6 · Beneath the Surface",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0364845/16/6/w780.jpg",
+        "released": "2018-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-christmas-monk",
+    "type": "series",
+    "name": "Monk · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
+    "background": "https://images.metahub.space/background/medium/tt0312172/img",
+    "description": "5 Christmas episodes from Monk.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0312172:4:9",
+        "title": "S4E9 · Mr. Monk and the Secret Santa",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0312172/4/9/w780.jpg",
+        "released": "2005-12-02T00:00:00.000Z"
+      },
+      {
+        "id": "tt0312172:5:9",
+        "title": "S5E9 · Mr. Monk Meets His Dad",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0312172/5/9/w780.jpg",
+        "released": "2006-11-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0312172:6:10",
+        "title": "S6E10 · Mr. Monk and the Man Who Shot Santa",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0312172/6/10/w780.jpg",
+        "released": "2007-12-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt0312172:7:9",
+        "title": "S7E9 · Mr. Monk and the Miracle",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0312172/7/9/w780.jpg",
+        "released": "2008-11-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0312172:8:16",
+        "title": "S8E16 · Mr. Monk and the End (2)",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0312172/8/16/w780.jpg",
+        "released": "2009-12-04T00:00:00.000Z"
+      }
+    ]
+  }
+}

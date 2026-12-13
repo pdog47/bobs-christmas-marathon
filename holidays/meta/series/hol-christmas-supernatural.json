@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-supernatural",
+    "type": "series",
+    "name": "Supernatural · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+    "background": "https://images.metahub.space/background/medium/tt0460681/img",
+    "description": "2 Christmas episodes from Supernatural.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0460681:3:8",
+        "title": "S3E8 · A Very Supernatural Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0460681/3/8/w780.jpg",
+        "released": "2007-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460681:14:9",
+        "title": "S14E9 · The Spear",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0460681/14/9/w780.jpg",
+        "released": "2018-12-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

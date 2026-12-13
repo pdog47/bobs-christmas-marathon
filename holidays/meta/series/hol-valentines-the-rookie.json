@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-valentines-the-rookie",
+    "type": "series",
+    "name": "The Rookie · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt7587890/img",
+    "background": "https://images.metahub.space/background/medium/tt7587890/img",
+    "description": "3 Valentines Day episodes from The Rookie.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt7587890:1:12",
+        "title": "S1E12 · Heartbreak",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt7587890/1/12/w780.jpg",
+        "released": "2019-02-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt7587890:7:6",
+        "title": "S7E6 · The Gala",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt7587890/7/6/w780.jpg",
+        "released": "2025-02-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt7587890:8:6",
+        "title": "S8E6 · Burn 4 Love",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt7587890/8/6/w780.jpg",
+        "released": "2026-02-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

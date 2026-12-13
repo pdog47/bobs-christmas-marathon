@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-halloween-er",
+    "type": "series",
+    "name": "ER · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+    "background": "https://images.metahub.space/background/medium/tt0108757/img",
+    "description": "4 Halloween episodes from ER.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0108757:3:5",
+        "title": "S3E5 · Ghosts",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108757/3/5/w780.jpg",
+        "released": "1996-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108757:5:5",
+        "title": "S5E5 · Masquerade",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0108757/5/5/w780.jpg",
+        "released": "1998-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108757:9:5",
+        "title": "S9E5 · A Hopeless Wound",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0108757/9/5/w780.jpg",
+        "released": "2002-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108757:15:5",
+        "title": "S15E5 · Haunted",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0108757/15/5/w780.jpg",
+        "released": "2008-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

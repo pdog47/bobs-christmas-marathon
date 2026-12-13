@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-ncis-new-orleans",
+    "type": "series",
+    "name": "NCIS: New Orleans · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt3560084/img",
+    "background": "https://images.metahub.space/background/medium/tt3560084/img",
+    "description": "1 Halloween episodes from NCIS: New Orleans.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt3560084:1:6",
+        "title": "S1E6 · Master of Horror",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt3560084/1/6/w780.jpg",
+        "released": "2014-10-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

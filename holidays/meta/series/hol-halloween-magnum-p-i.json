@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-magnum-p-i",
+    "type": "series",
+    "name": "Magnum, P.I. · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0080240/img",
+    "background": "https://images.metahub.space/background/medium/tt0080240/img",
+    "description": "1 Halloween episodes from Magnum, P.I..",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0080240:2:3",
+        "title": "S2E3 · The Woman on the Beach",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0080240/2/3/w780.jpg",
+        "released": "1981-10-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

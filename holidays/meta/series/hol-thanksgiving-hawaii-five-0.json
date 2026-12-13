@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-hawaii-five-0",
+    "type": "series",
+    "name": "Hawaii Five-0 · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+    "background": "https://images.metahub.space/background/medium/tt1600194/img",
+    "description": "3 Thanksgiving episodes from Hawaii Five-0.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt1600194:4:9",
+        "title": "S4E9 · Hau'oli La Ho'omaika'i",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/4/9/w780.jpg",
+        "released": "2013-11-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:9:8",
+        "title": "S9E8 · Lele pū nā manu like",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/9/8/w780.jpg",
+        "released": "2018-11-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1600194:10:9",
+        "title": "S10E9 · Ka la'au kumu 'ole o Kahilikolo",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1600194/10/9/w780.jpg",
+        "released": "2019-11-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

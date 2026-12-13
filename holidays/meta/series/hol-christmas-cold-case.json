@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-cold-case",
+    "type": "series",
+    "name": "Cold Case · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0368479/img",
+    "background": "https://images.metahub.space/background/medium/tt0368479/img",
+    "description": "3 Christmas episodes from Cold Case.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0368479:3:10",
+        "title": "S3E10 · Frank's Best",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0368479/3/10/w780.jpg",
+        "released": "2005-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0368479:4:11",
+        "title": "S4E11 · The Red and the Blue",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0368479/4/11/w780.jpg",
+        "released": "2006-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0368479:6:11",
+        "title": "S6E11 · Wings",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0368479/6/11/w780.jpg",
+        "released": "2008-12-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

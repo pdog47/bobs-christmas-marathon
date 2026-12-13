@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-boston-legal",
+    "type": "series",
+    "name": "Boston Legal · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0402711/img",
+    "background": "https://images.metahub.space/background/medium/tt0402711/img",
+    "description": "3 Christmas episodes from Boston Legal.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0402711:1:8",
+        "title": "S1E8 · Loose Lips",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0402711/1/8/w780.jpg",
+        "released": "2004-11-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0402711:3:10",
+        "title": "S3E10 · The Nutcrackers",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0402711/3/10/w780.jpg",
+        "released": "2006-12-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt0402711:4:10",
+        "title": "S4E10 · Green Christmas",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0402711/4/10/w780.jpg",
+        "released": "2007-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

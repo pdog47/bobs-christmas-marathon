@@ -5,7 +5,7 @@
     "name": "St Patricks Day Episodes: All Shows",
     "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
     "background": "https://images.metahub.space/background/medium/tt0096697/img",
-    "description": "11 St Patricks Day episodes from 8 shows.",
+    "description": "16 St Patricks Day episodes from 13 shows.",
     "genres": [
       "St Patricks Day"
     ],
@@ -27,10 +27,18 @@
         "released": "1990-03-15T00:00:00.000Z"
       },
       {
+        "id": "tt0103352:1:10",
+        "title": "Are You Afraid of the Dark? · S1E10 · The Tale of Jake and the Leprechaun",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0103352/1/10/w780.jpg",
+        "released": "1992-10-17T00:00:00.000Z"
+      },
+      {
         "id": "tt0083399:11:19",
         "title": "Cheers · S11E19 · Bar Wars VII: The Naked Prey",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0083399/11/19/w780.jpg",
         "released": "1993-03-18T00:00:00.000Z"
       },
@@ -38,7 +46,7 @@
         "id": "tt0096697:4:20",
         "title": "The Simpsons · S4E20 · Whacking Day",
         "season": 1,
-        "episode": 4,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt0096697/4/20/w780.jpg",
         "released": "1993-04-30T00:00:00.000Z"
       },
@@ -46,7 +54,7 @@
         "id": "tt0118506:2:17",
         "title": "Veronica's Closet · S2E17 · Veronica Falls Hard",
         "season": 1,
-        "episode": 5,
+        "episode": 6,
         "thumbnail": "https://episodes.metahub.space/tt0118506/2/17/w780.jpg",
         "released": "1999-03-11T00:00:00.000Z"
       },
@@ -54,15 +62,31 @@
         "id": "tt0149460:3:10",
         "title": "Futurama · S3E10 · None",
         "season": 1,
-        "episode": 6,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt0149460/3/10/w780.jpg",
         "released": "2001-03-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0158552:5:17",
+        "title": "Charmed · S5E17 · Lucky Charmed",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0158552/5/17/w780.jpg",
+        "released": "2003-04-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt0275140:6:18",
+        "title": "Law & Order: Criminal Intent · S6E18 · Silencer",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt0275140/6/18/w780.jpg",
+        "released": "2007-04-04T00:00:00.000Z"
       },
       {
         "id": "tt0096697:20:1",
         "title": "The Simpsons · S20E1 · Sex, Pies and Idiot Scrapes",
         "season": 1,
-        "episode": 7,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt0096697/20/1/w780.jpg",
         "released": "2008-09-29T00:00:00.000Z"
       },
@@ -70,15 +94,23 @@
         "id": "tt0496424:3:14",
         "title": "30 Rock · S3E14 · The Funcooker",
         "season": 1,
-        "episode": 8,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt0496424/3/14/w780.jpg",
         "released": "2009-03-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0395843:6:17",
+        "title": "CSI: NY · S6E17 · Pot of Gold",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://episodes.metahub.space/tt0395843/6/17/w780.jpg",
+        "released": "2010-03-10T00:00:00.000Z"
       },
       {
         "id": "tt0496424:6:12",
         "title": "30 Rock · S6E12 · St. Patrick's Day",
         "season": 1,
-        "episode": 9,
+        "episode": 13,
         "thumbnail": "https://episodes.metahub.space/tt0496424/6/12/w780.jpg",
         "released": "2012-03-16T00:00:00.000Z"
       },
@@ -86,7 +118,7 @@
         "id": "tt1561755:10:16",
         "title": "Bob's Burgers · S10E16 · Flat-Top o' the Morning to Ya",
         "season": 1,
-        "episode": 10,
+        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt1561755/10/16/w780.jpg",
         "released": "2020-03-16T00:00:00.000Z"
       },
@@ -94,9 +126,17 @@
         "id": "tt4477976:5:18",
         "title": "Superstore · S5E18 · Playdate",
         "season": 1,
-        "episode": 11,
+        "episode": 15,
         "thumbnail": "https://episodes.metahub.space/tt4477976/5/18/w780.jpg",
         "released": "2020-03-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt4655480:11:14",
+        "title": "Chicago Med · S11E14 · Twist & Shout",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt4655480/11/14/w780.jpg",
+        "released": "2026-03-12T00:00:00.000Z"
       }
     ]
   }

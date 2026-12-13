@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-csi-ny",
+    "type": "series",
+    "name": "CSI: NY · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0395843/img",
+    "background": "https://images.metahub.space/background/medium/tt0395843/img",
+    "description": "2 Halloween episodes from CSI: NY.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0395843:4:6",
+        "title": "S4E6 · Boo",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0395843/4/6/w780.jpg",
+        "released": "2007-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0395843:8:6",
+        "title": "S8E6 · Get Me Out Of Here!",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0395843/8/6/w780.jpg",
+        "released": "2011-11-04T00:00:00.000Z"
+      }
+    ]
+  }
+}

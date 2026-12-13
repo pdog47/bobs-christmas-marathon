@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-murder-she-wrote",
+    "type": "series",
+    "name": "Murder, She Wrote · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0086765/img",
+    "background": "https://images.metahub.space/background/medium/tt0086765/img",
+    "description": "1 Christmas episodes from Murder, She Wrote.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0086765:9:9",
+        "title": "S9E9 · A Christmas Secret",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086765/9/9/w780.jpg",
+        "released": "1992-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

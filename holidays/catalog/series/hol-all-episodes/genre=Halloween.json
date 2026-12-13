@@ -6,7 +6,7 @@
       "name": "Halloween Episodes: All Shows",
       "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
       "posterShape": "poster",
-      "description": "152 Halloween episodes from 48 shows.",
+      "description": "264 Halloween episodes from 92 shows.",
       "genres": [
         "Halloween"
       ]
@@ -34,6 +34,17 @@
       ]
     },
     {
+      "id": "hol-halloween-american-horror-story",
+      "type": "series",
+      "name": "American Horror Story · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1844624/img",
+      "posterShape": "poster",
+      "description": "10 Halloween episodes from American Horror Story.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-south-park",
       "type": "series",
       "name": "South Park · Halloween",
@@ -45,12 +56,67 @@
       ]
     },
     {
+      "id": "hol-halloween-hawaii-five-0",
+      "type": "series",
+      "name": "Hawaii Five-0 · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
+      "posterShape": "poster",
+      "description": "8 Halloween episodes from Hawaii Five-0.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-ncis",
+      "type": "series",
+      "name": "NCIS · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
+      "posterShape": "poster",
+      "description": "8 Halloween episodes from NCIS.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-criminal-minds",
+      "type": "series",
+      "name": "Criminal Minds · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+      "posterShape": "poster",
+      "description": "6 Halloween episodes from Criminal Minds.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-murder-she-wrote",
+      "type": "series",
+      "name": "Murder, She Wrote · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0086765/img",
+      "posterShape": "poster",
+      "description": "6 Halloween episodes from Murder, She Wrote.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-the-office",
       "type": "series",
       "name": "The Office · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
       "posterShape": "poster",
       "description": "6 Halloween episodes from The Office.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-amazing-stories",
+      "type": "series",
+      "name": "Amazing Stories · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0088478/img",
+      "posterShape": "poster",
+      "description": "5 Halloween episodes from Amazing Stories.",
       "genres": [
         "Halloween"
       ]
@@ -73,6 +139,17 @@
       "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
       "posterShape": "poster",
       "description": "5 Halloween episodes from Family Guy.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-grey-s-anatomy",
+      "type": "series",
+      "name": "Grey's Anatomy · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+      "posterShape": "poster",
+      "description": "5 Halloween episodes from Grey's Anatomy.",
       "genres": [
         "Halloween"
       ]
@@ -111,6 +188,17 @@
       ]
     },
     {
+      "id": "hol-halloween-er",
+      "type": "series",
+      "name": "ER · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+      "posterShape": "poster",
+      "description": "4 Halloween episodes from ER.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-parks-and-recreation",
       "type": "series",
       "name": "Parks and Recreation · Halloween",
@@ -133,6 +221,61 @@
       ]
     },
     {
+      "id": "hol-halloween-are-you-afraid-of-the-dark",
+      "type": "series",
+      "name": "Are You Afraid of the Dark? · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0103352/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from Are You Afraid of the Dark?.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-buffy-the-vampire-slayer",
+      "type": "series",
+      "name": "Buffy the Vampire Slayer · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from Buffy the Vampire Slayer.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-castle",
+      "type": "series",
+      "name": "Castle · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from Castle.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-csi-crime-scene-investigation",
+      "type": "series",
+      "name": "CSI: Crime Scene Investigation · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0247082/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from CSI: Crime Scene Investigation.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-csi-miami",
+      "type": "series",
+      "name": "CSI: Miami · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0313043/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from CSI: Miami.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-duncanville",
       "type": "series",
       "name": "Duncanville · Halloween",
@@ -150,6 +293,39 @@
       "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
       "posterShape": "poster",
       "description": "3 Halloween episodes from Frasier.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-ghost-whisperer",
+      "type": "series",
+      "name": "Ghost Whisperer · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0460644/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from Ghost Whisperer.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-law-order-special-victims-unit",
+      "type": "series",
+      "name": "Law & Order: Special Victims Unit · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0203259/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from Law & Order: Special Victims Unit.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-quantum-leap",
+      "type": "series",
+      "name": "Quantum Leap · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
+      "posterShape": "poster",
+      "description": "3 Halloween episodes from Quantum Leap.",
       "genres": [
         "Halloween"
       ]
@@ -188,12 +364,45 @@
       ]
     },
     {
+      "id": "hol-halloween-boston-legal",
+      "type": "series",
+      "name": "Boston Legal · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0402711/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Boston Legal.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-charmed",
+      "type": "series",
+      "name": "Charmed · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0158552/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Charmed.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-cheers",
       "type": "series",
       "name": "Cheers · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
       "posterShape": "poster",
       "description": "2 Halloween episodes from Cheers.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-csi-ny",
+      "type": "series",
+      "name": "CSI: NY · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0395843/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from CSI: NY.",
       "genres": [
         "Halloween"
       ]
@@ -210,12 +419,45 @@
       ]
     },
     {
+      "id": "hol-halloween-knight-rider",
+      "type": "series",
+      "name": "Knight Rider · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0083437/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Knight Rider.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-squidbillies",
       "type": "series",
       "name": "Squidbillies · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0457146/img",
       "posterShape": "poster",
       "description": "2 Halloween episodes from Squidbillies.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-supernatural",
+      "type": "series",
+      "name": "Supernatural · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Supernatural.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-tales-from-the-darkside",
+      "type": "series",
+      "name": "Tales from the Darkside · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0086814/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Tales from the Darkside.",
       "genres": [
         "Halloween"
       ]
@@ -249,6 +491,28 @@
       "poster": "https://images.metahub.space/poster/medium/tt9140632/img",
       "posterShape": "poster",
       "description": "2 Halloween episodes from The Great North.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-touched-by-an-angel",
+      "type": "series",
+      "name": "Touched by an Angel · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0108968/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Touched by an Angel.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-walker-texas-ranger",
+      "type": "series",
+      "name": "Walker, Texas Ranger · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0106168/img",
+      "posterShape": "poster",
+      "description": "2 Halloween episodes from Walker, Texas Ranger.",
       "genres": [
         "Halloween"
       ]
@@ -298,6 +562,28 @@
       ]
     },
     {
+      "id": "hol-halloween-ally-mcbeal",
+      "type": "series",
+      "name": "Ally McBeal · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0118254/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Ally McBeal.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-angel",
+      "type": "series",
+      "name": "Angel · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0162065/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Angel.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-aqua-teen-hunger-force",
       "type": "series",
       "name": "Aqua Teen Hunger Force · Halloween",
@@ -331,12 +617,56 @@
       ]
     },
     {
+      "id": "hol-halloween-blue-bloods",
+      "type": "series",
+      "name": "Blue Bloods · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1595859/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Blue Bloods.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-chicago-fire",
+      "type": "series",
+      "name": "Chicago Fire · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt2261391/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Chicago Fire.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-chicago-hope",
+      "type": "series",
+      "name": "Chicago Hope · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0108724/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Chicago Hope.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-daria",
       "type": "series",
       "name": "Daria · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0118298/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from Daria.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-dexter",
+      "type": "series",
+      "name": "Dexter · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Dexter.",
       "genres": [
         "Halloween"
       ]
@@ -375,6 +705,17 @@
       ]
     },
     {
+      "id": "hol-halloween-grimm",
+      "type": "series",
+      "name": "Grimm · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1830617/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Grimm.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-home-movies",
       "type": "series",
       "name": "Home Movies · Halloween",
@@ -408,12 +749,89 @@
       ]
     },
     {
+      "id": "hol-halloween-law-order",
+      "type": "series",
+      "name": "Law & Order · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0098844/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Law & Order.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-law-order-criminal-intent",
+      "type": "series",
+      "name": "Law & Order: Criminal Intent · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0275140/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Law & Order: Criminal Intent.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-m-a-s-h",
+      "type": "series",
+      "name": "M*A*S*H · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from M*A*S*H.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-mad-about-you",
       "type": "series",
       "name": "Mad About You · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from Mad About You.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-magnum-p-i-2018",
+      "type": "series",
+      "name": "Magnum P.I. (2018) · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt7942796/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Magnum P.I. (2018).",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-magnum-p-i",
+      "type": "series",
+      "name": "Magnum, P.I. · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0080240/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Magnum, P.I..",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-medium",
+      "type": "series",
+      "name": "Medium · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0412175/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Medium.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-monk",
+      "type": "series",
+      "name": "Monk · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Monk.",
       "genres": [
         "Halloween"
       ]
@@ -441,12 +859,34 @@
       ]
     },
     {
+      "id": "hol-halloween-ncis-new-orleans",
+      "type": "series",
+      "name": "NCIS: New Orleans · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt3560084/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from NCIS: New Orleans.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-newsradio",
       "type": "series",
       "name": "NewsRadio · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0112095/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from NewsRadio.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-night-gallery",
+      "type": "series",
+      "name": "Night Gallery · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0065327/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Night Gallery.",
       "genres": [
         "Halloween"
       ]
@@ -463,6 +903,17 @@
       ]
     },
     {
+      "id": "hol-halloween-psych",
+      "type": "series",
+      "name": "Psych · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0491738/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Psych.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-robot-chicken",
       "type": "series",
       "name": "Robot Chicken · Halloween",
@@ -474,12 +925,45 @@
       ]
     },
     {
+      "id": "hol-halloween-stranger-things",
+      "type": "series",
+      "name": "Stranger Things · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Stranger Things.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-tales-from-the-crypt",
+      "type": "series",
+      "name": "Tales from the Crypt · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from Tales from the Crypt.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
       "id": "hol-halloween-the-boondocks",
       "type": "series",
       "name": "The Boondocks · Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0373732/img",
       "posterShape": "poster",
       "description": "1 Halloween episodes from The Boondocks.",
+      "genres": [
+        "Halloween"
+      ]
+    },
+    {
+      "id": "hol-halloween-the-twilight-zone",
+      "type": "series",
+      "name": "The Twilight Zone · Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+      "posterShape": "poster",
+      "description": "1 Halloween episodes from The Twilight Zone.",
       "genres": [
         "Halloween"
       ]

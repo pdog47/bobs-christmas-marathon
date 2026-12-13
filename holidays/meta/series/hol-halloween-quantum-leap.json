@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-quantum-leap",
+    "type": "series",
+    "name": "Quantum Leap · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
+    "background": "https://images.metahub.space/background/medium/tt0096684/img",
+    "description": "3 Halloween episodes from Quantum Leap.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0096684:3:5",
+        "title": "S3E5 · The Boogieman",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096684/3/5/w780.jpg",
+        "released": "1990-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096684:4:20",
+        "title": "S4E20 · The Curse of Ptah-Hotep",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0096684/4/20/w780.jpg",
+        "released": "1992-04-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096684:5:15",
+        "title": "S5E15 · Blood Moon",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0096684/5/15/w780.jpg",
+        "released": "1993-02-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-bull",
+    "type": "series",
+    "name": "Bull · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt5827228/img",
+    "background": "https://images.metahub.space/background/medium/tt5827228/img",
+    "description": "3 Christmas episodes from Bull.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt5827228:2:10",
+        "title": "S2E10 · Home for the Holidays",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt5827228/2/10/w780.jpg",
+        "released": "2017-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt5827228:4:10",
+        "title": "S4E10 · Imminent Danger",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt5827228/4/10/w780.jpg",
+        "released": "2019-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt5827228:5:4",
+        "title": "S5E4 · The Ex Factor",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt5827228/5/4/w780.jpg",
+        "released": "2020-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

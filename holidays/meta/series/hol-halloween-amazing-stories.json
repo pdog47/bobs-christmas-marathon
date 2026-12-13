@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-halloween-amazing-stories",
+    "type": "series",
+    "name": "Amazing Stories · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0088478/img",
+    "background": "https://images.metahub.space/background/medium/tt0088478/img",
+    "description": "5 Halloween episodes from Amazing Stories.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0088478:1:1",
+        "title": "S1E1 · Ghost Train",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0088478/1/1/w780.jpg",
+        "released": "1985-09-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088478:1:4",
+        "title": "S1E4 · Mummy, Daddy",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0088478/1/4/w780.jpg",
+        "released": "1985-10-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088478:1:17",
+        "title": "S1E17 · Boo!",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0088478/1/17/w780.jpg",
+        "released": "1986-02-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088478:2:4",
+        "title": "S2E4 · Welcome to My Nightmare",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0088478/2/4/w780.jpg",
+        "released": "1986-10-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088478:2:8",
+        "title": "S2E8 · Go to the Head of the Class",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0088478/2/8/w780.jpg",
+        "released": "1986-11-21T00:00:00.000Z"
+      }
+    ]
+  }
+}

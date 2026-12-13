@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-night-gallery",
+    "type": "series",
+    "name": "Night Gallery · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0065327/img",
+    "background": "https://images.metahub.space/background/medium/tt0065327/img",
+    "description": "1 Halloween episodes from Night Gallery.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0065327:3:8",
+        "title": "S3E8 · Fright Night",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0065327/3/8/w780.jpg",
+        "released": "1972-12-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

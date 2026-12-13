@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-tales-from-the-darkside",
+    "type": "series",
+    "name": "Tales from the Darkside · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0086814/img",
+    "background": "https://images.metahub.space/background/medium/tt0086814/img",
+    "description": "2 Halloween episodes from Tales from the Darkside.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0086814:2:5",
+        "title": "S2E5 · Halloween Candy",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0086814/2/5/w780.jpg",
+        "released": "1985-10-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086814:4:14",
+        "title": "S4E14 · The Cutty Black Sow",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0086814/4/14/w780.jpg",
+        "released": "1988-05-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

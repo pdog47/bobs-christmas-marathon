@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-quantum-leap",
+    "type": "series",
+    "name": "Quantum Leap · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0096684/img",
+    "background": "https://images.metahub.space/background/medium/tt0096684/img",
+    "description": "1 Thanksgiving episodes from Quantum Leap.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0096684:3:2",
+        "title": "S3E2 · The Leap Home (2)",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096684/3/2/w780.jpg",
+        "released": "1990-10-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

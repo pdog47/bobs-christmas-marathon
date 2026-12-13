@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-chicago-hope",
+    "type": "series",
+    "name": "Chicago Hope · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0108724/img",
+    "background": "https://images.metahub.space/background/medium/tt0108724/img",
+    "description": "2 Christmas episodes from Chicago Hope.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0108724:2:11",
+        "title": "S2E11 · Christmas Truce",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108724/2/11/w780.jpg",
+        "released": "1995-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108724:4:11",
+        "title": "S4E11 · On Golden Pons",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0108724/4/11/w780.jpg",
+        "released": "1997-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

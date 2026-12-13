@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-twilight-zone",
+    "type": "series",
+    "name": "The Twilight Zone · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+    "background": "https://images.metahub.space/background/medium/tt0052520/img",
+    "description": "3 Christmas episodes from The Twilight Zone.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0052520:2:11",
+        "title": "S2E11 · Night of the Meek",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0052520/2/11/w780.jpg",
+        "released": "1960-12-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0052520:3:14",
+        "title": "S3E14 · Five Characters in Search of an Exit",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0052520/3/14/w780.jpg",
+        "released": "1961-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0052520:3:37",
+        "title": "S3E37 · The Changing of the Guard",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0052520/3/37/w780.jpg",
+        "released": "1962-06-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

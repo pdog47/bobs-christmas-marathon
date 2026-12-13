@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-closer",
+    "type": "series",
+    "name": "The Closer · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0458253/img",
+    "background": "https://images.metahub.space/background/medium/tt0458253/img",
+    "description": "2 Christmas episodes from The Closer.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0458253:7:12",
+        "title": "S7E12 · You Have the Right to Remain Jolly",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0458253/7/12/w780.jpg",
+        "released": "2011-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt0458253:7:13",
+        "title": "S7E13 · Relative Matters",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0458253/7/13/w780.jpg",
+        "released": "2011-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

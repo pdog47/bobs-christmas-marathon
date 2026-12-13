@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-knight-rider",
+    "type": "series",
+    "name": "Knight Rider · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0083437/img",
+    "background": "https://images.metahub.space/background/medium/tt0083437/img",
+    "description": "1 Christmas episodes from Knight Rider.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0083437:2:12",
+        "title": "S2E12 · Silent Knight",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083437/2/12/w780.jpg",
+        "released": "1983-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-major-crimes",
+    "type": "series",
+    "name": "Major Crimes · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1936532/img",
+    "background": "https://images.metahub.space/background/medium/tt1936532/img",
+    "description": "4 Christmas episodes from Major Crimes.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1936532:2:15",
+        "title": "S2E15 · Curve Ball",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1936532/2/15/w780.jpg",
+        "released": "2013-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt1936532:2:16",
+        "title": "S2E16 · Risk Assessment",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1936532/2/16/w780.jpg",
+        "released": "2013-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt1936532:3:15",
+        "title": "S3E15 · Chain Reaction",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1936532/3/15/w780.jpg",
+        "released": "2014-12-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt1936532:4:18",
+        "title": "S4E18 · Penalty Phase",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1936532/4/18/w780.jpg",
+        "released": "2015-12-22T00:00:00.000Z"
+      }
+    ]
+  }
+}
