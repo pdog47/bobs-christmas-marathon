@@ -399,6 +399,10 @@ def main():
     output_catalogs["hol-all-nonhorror"] = all_nonhorror
     for catalog in catalogs:
         entries = output_catalogs[catalog["id"]]
+        if not any(e.get("name") == "skip" for e in catalog.get("extra", [])):
+            # no paging declared: Stremio only asks once, so send the whole list
+            write_json(OUTPUT / "catalog" / catalog["type"] / f"{catalog['id']}.json", {"metas": entries})
+            continue
         for offset in range(0, len(entries), 100):
             target = OUTPUT / "catalog" / catalog["type"] / catalog["id"] / f"skip={offset}.json" if offset else OUTPUT / "catalog" / catalog["type"] / f"{catalog['id']}.json"
             write_json(target, {"metas": entries[offset:offset + 100]})
