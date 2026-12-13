@@ -137,7 +137,8 @@
   "JAG": "tt0112022",
   "The Outer Limits": "tt0112111",
   "Warehouse 13": "tt1132290",
-  "Law & Order: Organized Crime": "tt12677870"
+  "Law & Order: Organized Crime": "tt12677870",
+  "Columbo": "tt1466074"
  },
  "episodes": {
   "halloween": {
@@ -2699,6 +2700,16 @@
      "wiki": "The Tale of the Midnight Ride",
      "how": "title",
      "released": "1994-01-08"
+    }
+   ],
+   "Columbo": [
+    {
+     "id": "tt1466074:0:1",
+     "s": 0,
+     "e": 1,
+     "title": "Death Hits the Jackpot",
+     "released": "1991-12-15",
+     "how": "manual-researched"
     }
    ]
   },

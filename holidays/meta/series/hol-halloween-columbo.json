@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-columbo",
+    "type": "series",
+    "name": "Columbo · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1466074/img",
+    "background": "https://images.metahub.space/background/medium/tt1466074/img",
+    "description": "1 Halloween episodes from Columbo.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1466074:0:1",
+        "title": "S0E1 · Death Hits the Jackpot",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1466074/0/1/w780.jpg",
+        "released": "1991-12-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -15,6 +15,10 @@ except ImportError:  # pragma: no cover - Python 3.9+ is used in CI
     ZoneInfo = None
 
 ROOT = Path(__file__).resolve().parent
+try:
+    THUMBS = json.loads((ROOT / "holidays-src" / "thumbs.json").read_text(encoding="utf-8"))
+except FileNotFoundError:
+    THUMBS = {}
 SOURCE = ROOT / "holidays-src"
 OUTPUT = ROOT / "holidays"
 BASE = "https://images.metahub.space"
@@ -292,7 +296,7 @@ def main():
                 if not match:
                     raise ValueError(f"Invalid episode id: {ep['id']}")
                 _, season, episode_no = ep["id"].split(":")
-                video = {"id": ep["id"], "title": f"S{ep['s']}E{ep['e']} · {ep['title']}", "season": 1, "episode": n, "thumbnail": f"https://episodes.metahub.space/{show_id}/{season}/{episode_no}/w780.jpg"}
+                video = {"id": ep["id"], "title": f"S{ep['s']}E{ep['e']} · {ep['title']}", "season": 1, "episode": n, "thumbnail": THUMBS.get(ep["id"]) or f"https://episodes.metahub.space/{show_id}/{season}/{episode_no}/w780.jpg"}
                 if ep.get("released"):
                     video["released"] = ep["released"] + "T00:00:00.000Z"
                 meta["videos"].append(video)
@@ -316,7 +320,7 @@ def main():
         mix = {"id": mix_id, "type": "series", "name": f"{HOLIDAY[key][1]} Episodes: All Shows", "poster": image_url("poster", poster_tt), "background": image_url("background", poster_tt), "description": f"{len(all_eps)} {HOLIDAY[key][1]} episodes from {len(byshow)} shows.", "genres": [HOLIDAY[key][1]], "videos": []}
         for n, (ep, nm) in enumerate(all_eps, 1):
             _, season, episode_no = ep["id"].split(":")
-            video = {"id": ep["id"], "title": f"{nm} · S{ep['s']}E{ep['e']} · {ep['title']}", "season": 1, "episode": n, "thumbnail": f"https://episodes.metahub.space/{shows_imdb[nm]}/{season}/{episode_no}/w780.jpg"}
+            video = {"id": ep["id"], "title": f"{nm} · S{ep['s']}E{ep['e']} · {ep['title']}", "season": 1, "episode": n, "thumbnail": THUMBS.get(ep["id"]) or f"https://episodes.metahub.space/{shows_imdb[nm]}/{season}/{episode_no}/w780.jpg"}
             if ep.get("released"):
                 video["released"] = ep["released"] + "T00:00:00.000Z"
             mix["videos"].append(video)
