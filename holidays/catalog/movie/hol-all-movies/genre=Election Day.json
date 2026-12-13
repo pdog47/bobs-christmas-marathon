@@ -5,7 +5,25 @@
       "type": "movie",
       "name": "The Purge: Election Year",
       "poster": "https://images.metahub.space/poster/medium/tt4094724/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4094724/img",
+      "cast": [
+        "Frank Grillo",
+        "Elizabeth Mitchell",
+        "Mykelti Williamson"
+      ],
+      "description": "Senator Charlie Roan and her head of security must survive an annual night of terror where all crime is legal.",
+      "director": [
+        "James DeMonaco"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt4094724/img",
+      "runtime": "109 min"
     }
   ]
 }

@@ -357,8 +357,17 @@ def main():
         for m in sorted(horror_by_holiday[key], key=lambda m: (-int(m["year"]), m["id"])):
             if m["id"] not in seen:
                 all_horror.append(m); seen.add(m["id"])
+    try:
+        movie_meta = json.loads((ROOT / "holidays-src" / "movie-meta.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        movie_meta = {}
+
     def movie_preview(movie):
-        return {"id": movie["id"], "type": movie["type"], "name": movie["name"], "poster": image_url("poster", movie["id"]), "releaseInfo": str(movie["year"])}
+        preview = {"id": movie["id"], "type": movie["type"], "name": movie["name"], "poster": image_url("poster", movie["id"]), "releaseInfo": str(movie["year"])}
+        for key, value in movie_meta.get(movie["id"], {}).items():
+            if key != "releaseInfo":
+                preview[key] = value
+        return preview
     all_episode_previews = []
     for key in HOLIDAY:
         if episode_counts[key]:

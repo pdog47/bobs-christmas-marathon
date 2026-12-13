@@ -5,245 +5,842 @@
       "type": "movie",
       "name": "Gobblefoot",
       "poster": "https://images.metahub.space/poster/medium/tt34609685/img",
-      "releaseInfo": "2025"
+      "releaseInfo": "2025",
+      "background": "https://live.metahub.space/background/medium/tt34609685/img",
+      "cast": [
+        "Rudy Ledbetter",
+        "Christopher Korek",
+        "Daniel Schoenau"
+      ],
+      "description": "Something terrifying has returned to the tiny village of Salem’s Bluff. It’s a week before Thanksgiving, but this time, it’s the humans who are being carved up. Vicki Stanton, a professor of New England folklore, believes the culprit is none other than the dreaded \"Gobblefoot\"—a mythical creature, half turkey, half Bigfoot, that stalked these very forests 200 years ago. Will the residents of Salem’s Bluff survive to enjoy their pumpkin pie, or will they all fall prey to the monstrous Gobblefoot?",
+      "director": [
+        "Matt Jaissle"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "2.1",
+      "logo": "https://live.metahub.space/logo/medium/tt34609685/img",
+      "runtime": "71 min"
     },
     {
       "id": "tt37594278",
       "type": "movie",
       "name": "The Priest: Thanksgiving Massacre",
       "poster": "https://images.metahub.space/poster/medium/tt37594278/img",
-      "releaseInfo": "2025"
+      "releaseInfo": "2025",
+      "background": "https://live.metahub.space/background/medium/tt37594278/img",
+      "cast": [
+        "Jo Krayer",
+        "Liz Soutar",
+        "Holly Higbee"
+      ],
+      "description": "A family gather to spend Thanksgiving at an isolated cabin, unaware that the site has a horrific history of murder and cannibalism and that the Priest responsible did not rest in peace. Now they are on the menu for Thanksgiving dinner.",
+      "director": [
+        "Steve Lawson"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.0",
+      "logo": "https://live.metahub.space/logo/medium/tt37594278/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt26421126",
       "type": "movie",
       "name": "Amityville Turkey Day",
       "poster": "https://images.metahub.space/poster/medium/tt26421126/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://live.metahub.space/background/medium/tt26421126/img",
+      "cast": [
+        "Mark C. Fullhardt",
+        "Steven Kiseleski",
+        "Jen Elyse Feldy"
+      ],
+      "description": "A turkey from hell comes home for dinner on Thanksgiving, terrorizing the film set of an indie horror film. It's Turkey Time Mother Clucker.",
+      "director": [
+        "Will Collazo Jr.",
+        "Julie Anne Prescott"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "2.5",
+      "logo": "https://live.metahub.space/logo/medium/tt26421126/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt1448754",
       "type": "movie",
       "name": "Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt1448754/img",
+      "cast": [
+        "Patrick Dempsey",
+        "Ty Olsson",
+        "Gina Gershon"
+      ],
+      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts, the birthplace of the infamous holiday.",
+      "director": [
+        "Eli Roth"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1448754/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt6205888",
       "type": "movie",
       "name": "My Apocalyptic Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt6205888/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://live.metahub.space/background/medium/tt6205888/img",
+      "cast": [
+        "Joshua Warren Bush",
+        "Ray Chang",
+        "Chris Wu"
+      ],
+      "description": "A zombie-obsessed, special needs adult who searches for his absent mom while a Korean family and gang compete to be his family. But he teaches everyone forgiveness with the help of his favorite zombie television show.",
+      "director": [
+        "Charles B. Unger"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://live.metahub.space/logo/medium/tt6205888/img"
     },
     {
       "id": "tt11649338",
       "type": "movie",
       "name": "Black Friday",
       "poster": "https://images.metahub.space/poster/medium/tt11649338/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11649338/img",
+      "cast": [
+        "Devon Sawa",
+        "Ivana Baquero",
+        "Ryan Lee"
+      ],
+      "description": "A group of toy store employees must protect each other from a horde of parasite-infected shoppers.",
+      "director": [
+        "Casey Tebo"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt11649338/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt10809006",
       "type": "movie",
       "name": "The Last Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt10809006/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt10809006/img",
+      "cast": [
+        "Linnea Quigley",
+        "Samantha Ferrand",
+        "Michael Vitovich"
+      ],
+      "description": "A family of cannibalistic pilgrims attacks a restaurant that stays open for Thanksgiving.",
+      "director": [
+        "Erick Lorinc"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.0",
+      "logo": "https://live.metahub.space/logo/medium/tt10809006/img",
+      "runtime": "73 min"
     },
     {
       "id": "tt8456656",
       "type": "movie",
       "name": "Happy Horror Days",
       "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt4332232",
       "type": "movie",
       "name": "Fractured",
       "poster": "https://images.metahub.space/poster/medium/tt4332232/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt4332232/img",
+      "cast": [
+        "Sam Worthington",
+        "Lily Rabe",
+        "Lucy Capri"
+      ],
+      "description": "A couple stops at a gas station, where their 6 y.o. daughter's arm is fractured. They hurry to a hospital. Something strange is going on there. The wife and daughter go missing.",
+      "director": [
+        "Brad Anderson"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt4332232/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt5886046",
       "type": "movie",
       "name": "Escape Room",
       "poster": "https://images.metahub.space/poster/medium/tt5886046/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt5886046/img",
+      "cast": [
+        "Taylor Russell",
+        "Logan Miller",
+        "Jay Ellis"
+      ],
+      "description": "Six strangers find themselves in a maze of deadly mystery rooms and must use their wits to survive.",
+      "director": [
+        "Adam Robitel"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt5886046/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt7461200",
       "type": "movie",
       "name": "The Oath",
       "poster": "https://images.metahub.space/poster/medium/tt7461200/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt7461200/img",
+      "cast": [
+        "Ike Barinholtz",
+        "Tiffany Haddish",
+        "Nora Dunn"
+      ],
+      "description": "In a politically divided America, a man struggles to make it through the Thanksgiving holiday without destroying his family.",
+      "director": [
+        "Ike Barinholtz"
+      ],
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt7461200/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt7642602",
       "type": "movie",
       "name": "Pilgrim",
       "poster": "https://images.metahub.space/poster/medium/tt7642602/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "cast": [
+        "Nasrullah Bahrami",
+        "Martin Bretschneider"
+      ],
+      "description": "Pilgrim is a former British Soldier. On returning from international tours of duty, his everyday life was characterized by violence and depression. Now, as a civilian, the problems follow him to his new home, Paderborn.",
+      "director": [
+        "Julian Jakobsmeyer"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "runtime": "124 min"
     },
     {
       "id": "tt4922524",
       "type": "movie",
       "name": "Flesh and Blood",
       "poster": "https://images.metahub.space/poster/medium/tt4922524/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4922524/img",
+      "cast": [
+        "Madeline Brewer",
+        "Mark Webber",
+        "Rocco Rosanio"
+      ],
+      "description": "Mark Webber explores family dynamics, in a bold way using his real life family members.",
+      "director": [
+        "Mark Webber"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt4922524/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt5109302",
       "type": "movie",
       "name": "Ghost Note",
       "poster": "https://images.metahub.space/poster/medium/tt5109302/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5109302/img",
+      "cast": [
+        "Alicia Underwood",
+        "Justin A Duncan",
+        "Kenny Gardner"
+      ],
+      "description": "An immortal blues musician terrorizes childhood sweethearts reunited over the Thanksgiving holiday.",
+      "director": [
+        "Troy Hart"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt5109302/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt6689414",
       "type": "movie",
       "name": "Grandma Werewolf",
       "poster": "https://images.metahub.space/poster/medium/tt6689414/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt6689414/img",
+      "cast": [
+        "Trevor Brooks",
+        "James Wosochlo",
+        "America Ramos"
+      ],
+      "description": "When a dysfunctional family goes to their recently widowed grandmother's cabin for Thanksgiving, they find out that their grandmother is actually a werewolf.",
+      "director": [
+        "Zachary Willis"
+      ],
+      "genres": [
+        "Horror",
+        "Fantasy",
+        "Comedy"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://live.metahub.space/logo/medium/tt6689414/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt7566944",
       "type": "movie",
       "name": "Derelicts",
       "poster": "https://images.metahub.space/poster/medium/tt7566944/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt7566944/img",
+      "cast": [
+        "Dalton Allen",
+        "Emily Ammon",
+        "Les Best"
+      ],
+      "description": "A strained suburban family’s Thanksgiving is disrupted by a gang of vicious vagrants. Barbarity abounds and secrets are brought to the table in this pitch black burlesque.",
+      "director": [
+        "Brett Glassberg"
+      ],
+      "genres": [
+        "Horror",
+        "Drama"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://live.metahub.space/logo/medium/tt7566944/img",
+      "runtime": "74 min"
     },
     {
       "id": "tt2027136",
       "type": "movie",
       "name": "Kristy",
       "poster": "https://images.metahub.space/poster/medium/tt2027136/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2027136/img",
+      "cast": [
+        "Haley Bennett",
+        "Ashley Greene",
+        "Lucas Till"
+      ],
+      "description": "When a college girl who is alone on campus over the Thanksgiving break is targeted by a group of outcasts, she must conquer her deepest fears to outwit them and fight back.",
+      "director": [
+        "Olly Blackburn"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt2027136/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt2106675",
       "type": "movie",
       "name": "ThanksKilling 3",
       "poster": "https://images.metahub.space/poster/medium/tt2106675/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2106675/img",
+      "cast": [
+        "Daniel Usaj",
+        "Joe Hartzler",
+        "Preston Altree"
+      ],
+      "description": "Fowl-mouthed villain Turkie carves through the likes of a rapping grandma, a mindless puppet, a wig-wearing inventor, a bisexual space worm, and their equally ridiculous friends on his quest to recover the last copy of \"ThanksKill...",
+      "director": [
+        "Jordan Downey"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2106675/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt1129441",
       "type": "movie",
       "name": "ThanksKilling",
       "poster": "https://images.metahub.space/poster/medium/tt1129441/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt1129441/img",
+      "cast": [
+        "Wanda Lust",
+        "Natasha Cordova",
+        "Lindsey Anderson"
+      ],
+      "description": "A homicidal turkey axes off college kids during Thanksgiving break.",
+      "director": [
+        "Jordan Downey"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1129441/img",
+      "runtime": "67 min"
     },
     {
       "id": "tt1267319",
       "type": "movie",
       "name": "Home Movie",
       "poster": "https://images.metahub.space/poster/medium/tt1267319/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt1267319/img",
+      "cast": [
+        "Lucian Maisel",
+        "Cady McClain",
+        "Adrian Pasdar"
+      ],
+      "description": "In the remote woods of Upstate New York, David and Clare Poe are attempting to live an idyllic life. However, their twin children's bizarre behavior might just tear the family apart.",
+      "director": [
+        "Christopher Denham"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1267319/img",
+      "runtime": "77 min"
     },
     {
       "id": "tt0462322",
       "type": "movie",
       "name": "Grindhouse",
       "poster": "https://images.metahub.space/poster/medium/tt0462322/img",
-      "releaseInfo": "2007"
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0462322/img",
+      "cast": [
+        "Kurt Russell",
+        "Rose McGowan",
+        "Danny Trejo"
+      ],
+      "description": "Quentin Tarantino and Robert Rodriguez's homage to exploitation double features in the '60s and '70s with two back-to-back cult films that include previews of coming attractions between them.",
+      "director": [
+        "Robert Rodriguez",
+        "Eli Roth",
+        "Quentin Tarantino"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0462322/img",
+      "runtime": "191 min"
     },
     {
       "id": "tt0814343",
       "type": "movie",
       "name": "Séance",
       "poster": "https://images.metahub.space/poster/medium/tt0814343/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0814343/img",
+      "cast": [
+        "Bridget Shergalis",
+        "Tori White",
+        "Chauntal Lewis"
+      ],
+      "description": "In an attempt to rid their dorm of a troublesome little girl ghost a group of college students inadvertently bring back the little girl's killer.",
+      "director": [
+        "Mark L. Smith"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0814343/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0878717",
       "type": "movie",
       "name": "ThanXgiving",
       "poster": "https://images.metahub.space/poster/medium/tt0878717/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://live.metahub.space/background/medium/tt0878717/img",
+      "cast": [
+        "Ari Lehman",
+        "Cody Matthew Blymire",
+        "Suki Peters"
+      ],
+      "description": "A group of film students travel deep into the woods to make a movie, thinking that they've found the perfect location in the form of an abandoned campground.",
+      "director": [
+        "Bobby Ray Akers Jr."
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://live.metahub.space/logo/medium/tt0878717/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0357507",
       "type": "movie",
       "name": "Boogeyman",
       "poster": "https://images.metahub.space/poster/medium/tt0357507/img",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0357507/img",
+      "cast": [
+        "Barry Watson",
+        "Emily Deschanel",
+        "Lucy Lawless"
+      ],
+      "description": "A young man tries to deal with the childhood terror that has never stopped haunting him.",
+      "director": [
+        "Stephen Kay"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0357507/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0260866",
       "type": "movie",
       "name": "Don't Say a Word",
       "poster": "https://images.metahub.space/poster/medium/tt0260866/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0260866/img",
+      "cast": [
+        "Michael Douglas",
+        "Sean Bean",
+        "Brittany Murphy"
+      ],
+      "description": "A prominent New York psychiatrist must coax a traumatized teen into divulging a mysterious code number.",
+      "director": [
+        "Gary Fleder"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0260866/img",
+      "runtime": "113 min"
     },
     {
       "id": "tt0221111",
       "type": "movie",
       "name": "Dead or Alive",
       "poster": "https://images.metahub.space/poster/medium/tt0221111/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0221111/img",
+      "cast": [
+        "Shô Aikawa",
+        "Riki Takeuchi",
+        "Renji Ishibashi"
+      ],
+      "description": "A yakuza of Chinese descent and a Japanese cop each wage their own war against the Japanese mafia. But they are destined to meet. Their encounter will change the world.",
+      "director": [
+        "Takashi Miike"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0221111/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0142074",
       "type": "movie",
       "name": "Alien Abduction: Incident in Lake County",
       "poster": "https://images.metahub.space/poster/medium/tt0142074/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0142074/img",
+      "cast": [
+        "Benz Antoine",
+        "Kristian Ayre",
+        "Gillian Barber"
+      ],
+      "description": "After a mysterious blackout, a son goes out to investigate and captures footage of actual aliens. When the aliens follow him and his brothers back to their home, all hell breaks loose.",
+      "director": [
+        "Dean Alioto"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0142074/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0118350",
       "type": "movie",
       "name": "Intensity",
       "poster": "https://images.metahub.space/poster/medium/tt0118350/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0118350/img",
+      "cast": [
+        "John C. McGinley",
+        "Molly Parker",
+        "Blu Mankuma"
+      ],
+      "description": "A woman spending Thanksgiving at the home of her friend's family in the rural Pacific Northwest finds herself in the clutches of a disturbed serial killer.",
+      "director": [
+        "Yves Simoneau"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0118350/img",
+      "runtime": "186 min"
     },
     {
       "id": "tt0101497",
       "type": "movie",
       "name": "The Boneyard",
       "poster": "https://images.metahub.space/poster/medium/tt0101497/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101497/img",
+      "cast": [
+        "Ed Nelson",
+        "Deborah Rose",
+        "Norman Fell"
+      ],
+      "description": "Children turned into zombies wreak havoc in a coroner's building with just a burned-out psychic, an experienced cop and two coroners to stop the madness.",
+      "director": [
+        "James Cummins"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0101497/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0095322",
       "type": "movie",
       "name": "Hostile Takeover",
       "poster": "https://images.metahub.space/poster/medium/tt0095322/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095322/img",
+      "cast": [
+        "David Warner",
+        "Michael Ironside",
+        "Kate Vernon"
+      ],
+      "description": "A man takes three co-workers hostage while working overtime on Thanksgiving weekend. He has no demands.",
+      "director": [
+        "George Mihalka"
+      ],
+      "genres": [
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0095322/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0085253",
       "type": "movie",
       "name": "Blood Rage",
       "poster": "https://images.metahub.space/poster/medium/tt0085253/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0085253/img",
+      "cast": [
+        "Louise Lasser",
+        "Mark Soper",
+        "Julie Gordon"
+      ],
+      "description": "A boy kills a man and accuses his twin brother of the murder, and the innocent brother ends up institutionalized, while his psychotic twin goes free. 10 years later, the innocent twin escapes, which triggers his brother into killi...",
+      "director": [
+        "John Grissmer"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0085253/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt0090917",
       "type": "movie",
       "name": "Deadly Friend",
       "poster": "https://images.metahub.space/poster/medium/tt0090917/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0090917/img",
+      "cast": [
+        "Matthew Labyorteaux",
+        "Kristy Swanson",
+        "Michael Sharrett"
+      ],
+      "description": "After his friend is killed by her abusive father, the new kid in town attempts to save her by implanting a robotic microchip into her brain.",
+      "director": [
+        "Wes Craven"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0090917/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0082522",
       "type": "movie",
       "name": "Home Sweet Home",
       "poster": "https://images.metahub.space/poster/medium/tt0082522/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082522/img",
+      "cast": [
+        "Jake Steinfeld",
+        "Vinessa Shaw",
+        "Peter De Paula"
+      ],
+      "description": "An escaped mental patient steals a station wagon and makes his way to the Bradleys' Thanksgiving celebration, where he plans to make them a little less thankful...",
+      "director": [
+        "Nettie Peña"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0082522/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt0077681",
       "type": "movie",
       "name": "The Hills Have Eyes",
       "poster": "https://images.metahub.space/poster/medium/tt0077681/img",
-      "releaseInfo": "1977"
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0077681/img",
+      "cast": [
+        "Susan Lanier",
+        "Robert Houston",
+        "John Steadman"
+      ],
+      "description": "On the way to California, a family has the misfortune to have their car break down in an area closed to the public, and inhabited by violent savages ready to attack.",
+      "director": [
+        "Wes Craven"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0077681/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0132888",
       "type": "movie",
       "name": "Blood Freak",
       "poster": "https://images.metahub.space/poster/medium/tt0132888/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://live.metahub.space/background/medium/tt0132888/img",
+      "cast": [
+        "Steve Hawkes",
+        "Dana Cullivan",
+        "Heather Hughes"
+      ],
+      "description": "A biker comes upon a girl with a flat tire and offers her a ride home. He winds up at a drug party with the girl's sister, then follows her to a turkey farm owned by her father, a mad scientist. The father turns the biker into a giant turkey monster who goes after drug dealers.",
+      "director": [
+        "Brad F. Grinter",
+        "Steve Hawkes"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Horror"
+      ],
+      "imdbRating": "3.6",
+      "logo": "https://live.metahub.space/logo/medium/tt0132888/img",
+      "runtime": "86 min"
     }
   ]
 }

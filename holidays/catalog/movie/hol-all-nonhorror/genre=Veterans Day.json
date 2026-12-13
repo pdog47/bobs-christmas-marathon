@@ -5,56 +5,196 @@
       "type": "movie",
       "name": "Tropic Thunder",
       "poster": "https://images.metahub.space/poster/medium/tt0942385/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0942385/img",
+      "cast": [
+        "Ben Stiller",
+        "Jack Black",
+        "Robert Downey Jr."
+      ],
+      "description": "Through a series of freak occurrences, a group of actors shooting a big-budget war movie are forced to become the soldiers they are portraying.",
+      "director": [
+        "Ben Stiller"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "War"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0942385/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0277434",
       "type": "movie",
       "name": "We Were Soldiers",
       "poster": "https://images.metahub.space/poster/medium/tt0277434/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0277434/img",
+      "cast": [
+        "Mel Gibson",
+        "Madeleine Stowe",
+        "Greg Kinnear"
+      ],
+      "description": "The story of the first major battle of the American phase of the Vietnam War, and the soldiers on both sides that fought it, while their wives wait nervously and anxiously at home for the good news or the bad news.",
+      "director": [
+        "Randall Wallace"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0277434/img",
+      "runtime": "138 min"
     },
     {
       "id": "tt0265086",
       "type": "movie",
       "name": "Black Hawk Down",
       "poster": "https://images.metahub.space/poster/medium/tt0265086/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0265086/img",
+      "cast": [
+        "Josh Hartnett",
+        "Ewan McGregor",
+        "Tom Sizemore"
+      ],
+      "description": "The story of one hundred and sixty elite U.S. soldiers who dropped into Mogadishu in October 1993 to capture two top lieutenants of a renegade warlord, but found themselves in a desperate battle with a large force of heavily armed...",
+      "director": [
+        "Ridley Scott"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0265086/img",
+      "runtime": "145 min"
     },
     {
       "id": "tt0203019",
       "type": "movie",
       "name": "Men of Honor",
       "poster": "https://images.metahub.space/poster/medium/tt0203019/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0203019/img",
+      "cast": [
+        "Cuba Gooding Jr.",
+        "Robert De Niro",
+        "Charlize Theron"
+      ],
+      "description": "Carl Brashear is an ambitious sharecropper who joins the U.S. Navy to become the world's first black master diver. But as he works through diving training, the racist Master Chief sets out to make Carl's journey as difficult as po...",
+      "director": [
+        "George Tillman Jr."
+      ],
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0203019/img",
+      "runtime": "129 min"
     },
     {
       "id": "tt0120815",
       "type": "movie",
       "name": "Saving Private Ryan",
       "poster": "https://images.metahub.space/poster/medium/tt0120815/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120815/img",
+      "cast": [
+        "Tom Hanks",
+        "Matt Damon",
+        "Tom Sizemore"
+      ],
+      "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120815/img",
+      "runtime": "169 min"
     },
     {
       "id": "tt0104257",
       "type": "movie",
       "name": "A Few Good Men",
       "poster": "https://images.metahub.space/poster/medium/tt0104257/img",
-      "releaseInfo": "1992"
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0104257/img",
+      "cast": [
+        "Tom Cruise",
+        "Jack Nicholson",
+        "Demi Moore"
+      ],
+      "description": "A military lawyer intends to prove that two US Marines charged with murdering a fellow Marine were only following their base commander's orders.",
+      "director": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0104257/img",
+      "runtime": "138 min"
     },
     {
       "id": "tt0093058",
       "type": "movie",
       "name": "Full Metal Jacket",
       "poster": "https://images.metahub.space/poster/medium/tt0093058/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093058/img",
+      "cast": [
+        "Matthew Modine",
+        "R. Lee Ermey",
+        "Vincent D&apos;Onofrio"
+      ],
+      "description": "A pragmatic U.S. Marine observes the dehumanizing effects the Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0093058/img",
+      "runtime": "117 min"
     },
     {
       "id": "tt0078788",
       "type": "movie",
       "name": "Apocalypse Now",
       "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
-      "releaseInfo": "1979"
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0078788/img",
+      "cast": [
+        "Martin Sheen",
+        "Marlon Brando",
+        "Robert Duvall"
+      ],
+      "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god.",
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "War"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0078788/img",
+      "runtime": "147 min"
     }
   ]
 }

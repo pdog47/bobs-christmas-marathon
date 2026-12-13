@@ -5,700 +5,2417 @@
       "type": "movie",
       "name": "Lady in White",
       "poster": "https://images.metahub.space/poster/medium/tt0095484/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095484/img",
+      "cast": [
+        "Lukas Haas",
+        "Len Cariou",
+        "Alex Rocco"
+      ],
+      "description": "An author tells the story of how, as a young boy growing up in a 1960s small town, he was haunted after witnessing the murder of a little girl.",
+      "director": [
+        "Frank LaLoggia"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0095484/img",
+      "runtime": "113 min"
     },
     {
       "id": "tt0109809",
       "type": "movie",
       "name": "FleshEater",
       "poster": "https://images.metahub.space/poster/medium/tt0109809/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0109809/img",
+      "cast": [
+        "S. William Hinzman",
+        "John Mowod",
+        "Leslie Ann Wick"
+      ],
+      "description": "A group of college students on an overnite hayride come across a group of maneating zombies. They must fight for their lives while trying to escape and warn the authorities.",
+      "director": [
+        "S. William Hinzman"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0109809/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0090917",
       "type": "movie",
       "name": "Deadly Friend",
       "poster": "https://images.metahub.space/poster/medium/tt0090917/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0090917/img",
+      "cast": [
+        "Matthew Labyorteaux",
+        "Kristy Swanson",
+        "Michael Sharrett"
+      ],
+      "description": "After his friend is killed by her abusive father, the new kid in town attempts to save her by implanting a robotic microchip into her brain.",
+      "director": [
+        "Wes Craven"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0090917/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0090930",
       "type": "movie",
       "name": "Demons 2",
       "poster": "https://images.metahub.space/poster/medium/tt0090930/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0090930/img",
+      "cast": [
+        "David Edwin Knight",
+        "Nancy Brilli",
+        "Coralina Cataldi-Tassoni"
+      ],
+      "description": "A group of tenants and visitors are trapped in a 10-story high-rise apartment building infested with demons who proceed to hunt the dwindling humans down.",
+      "director": [
+        "Lamberto Bava"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0090930/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0092112",
       "type": "movie",
       "name": "Trick or Treat",
       "poster": "https://images.metahub.space/poster/medium/tt0092112/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0092112/img",
+      "cast": [
+        "Marc Price",
+        "Tony Fields",
+        "Lisa Orgolini"
+      ],
+      "description": "A bullied teenage boy is devastated after the death of his heavy metal idol, Sammi Curr. But as Halloween night approaches, he discovers that he may be the only one who can stop Sammi from making a Satanic comeback from beyond the...",
+      "director": [
+        "Charles Martin Smith"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Music"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0092112/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0089593",
       "type": "movie",
       "name": "The Midnight Hour",
       "poster": "https://images.metahub.space/poster/medium/tt0089593/img",
-      "releaseInfo": "1985"
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0089593/img",
+      "cast": [
+        "Jonelle Allen",
+        "Shari Belafonte",
+        "LeVar Burton"
+      ],
+      "description": "Phil, Melissa, Mitch, Mary, and Vinnie are high school friends, who unwittingly raise the dead on Halloween night. Once the dead have returned, Pitchford Cove will never be the same again....or will it?",
+      "director": [
+        "Jack Bender"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0089593/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0218088",
       "type": "movie",
       "name": "Cemetery of Terror",
       "poster": "https://images.metahub.space/poster/medium/tt0218088/img",
-      "releaseInfo": "1985"
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0218088/img",
+      "cast": [
+        "Hugo Stiglitz",
+        "Usi Velasco",
+        "Erika Buenfil"
+      ],
+      "description": "On Halloween, a group of medical students steal the corpse a serial killer from a morgue and raise him from the dead, inadvertently putting themselves and a group of young neighborhood children in danger.",
+      "director": [
+        "Rubén Galindo Jr."
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0218088/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0086896",
       "type": "movie",
       "name": "Angel",
       "poster": "https://images.metahub.space/poster/medium/tt0086896/img",
-      "releaseInfo": "1984"
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0086896/img",
+      "cast": [
+        "Cliff Gorman",
+        "Susan Tyrrell",
+        "Dick Shawn"
+      ],
+      "description": "Molly, a highschooler, secretly earns her living as Angel, a prostitute whose only family and friends are the ones she works with on the streets. She has to survive against a serial killer who is targeting people of her profession.",
+      "director": [
+        "Robert Vincent O&apos;Neil"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0086896/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0083310",
       "type": "movie",
       "name": "Wacko",
       "poster": "https://images.metahub.space/poster/medium/tt0083310/img",
-      "releaseInfo": "1982"
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083310/img",
+      "cast": [
+        "Joe Don Baker",
+        "Stella Stevens",
+        "George Kennedy"
+      ],
+      "description": "Thirteen years after the \"Lawnmower Killer\" killed her sister, high school student Mary Graves and obsessed detective Dick Harbinger are on the lookout for the killer to reappear during the annual Halloween Pumpkin Prom.",
+      "director": [
+        "Greydon Clark"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0083310/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt0084825",
       "type": "movie",
       "name": "Trick or Treats",
       "poster": "https://images.metahub.space/poster/medium/tt0084825/img",
-      "releaseInfo": "1982"
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0084825/img",
+      "cast": [
+        "Jacqueline Giroux",
+        "Peter Jason",
+        "Chris Graver"
+      ],
+      "description": "A baby sitter is stuck watching over a young brat on Halloween night who keeps playing vicious pranks on her. To add to her trouble the boy's deranged father has escaped from an asylum and is planning on making a visit.",
+      "director": [
+        "Gary Graver"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0084825/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0085636",
       "type": "movie",
       "name": "Halloween III: Season of the Witch",
       "poster": "https://images.metahub.space/poster/medium/tt0085636/img",
-      "releaseInfo": "1982"
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0085636/img",
+      "cast": [
+        "Tom Atkins",
+        "Stacey Nelkin",
+        "Dan O&apos;Herlihy"
+      ],
+      "description": "Kids all over America want Silver Shamrock masks for Halloween. Doctor Daniel Challis seeks to uncover a plot by Silver Shamrock owner Conal Cochran.",
+      "director": [
+        "Tommy Lee Wallace"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0085636/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0082235",
       "type": "movie",
       "name": "Dark Night of the Scarecrow",
       "poster": "https://images.metahub.space/poster/medium/tt0082235/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082235/img",
+      "cast": [
+        "Charles Durning",
+        "Robert F. Lyons",
+        "Claude Earl Jones"
+      ],
+      "description": "In a small Southern town, four vigilantes wrongfully execute a mentally-challenged man, but after the court sets them free, they begin to mysteriously experience deadly \"accidents.\"",
+      "director": [
+        "Frank De Felitta"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0082235/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0082495",
       "type": "movie",
       "name": "Halloween II",
       "poster": "https://images.metahub.space/poster/medium/tt0082495/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082495/img",
+      "cast": [
+        "Jamie Lee Curtis",
+        "Donald Pleasence",
+        "Charles Cyphers"
+      ],
+      "description": "While Dr. Loomis hunts for Michael Myers, a traumatized Laurie is rushed to Haddonfield Memorial Hospital, and The Shape is not far behind her.",
+      "director": [
+        "Rick Rosenthal"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0082495/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0082776",
       "type": "movie",
       "name": "Ms .45",
       "poster": "https://images.metahub.space/poster/medium/tt0082776/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082776/img",
+      "cast": [
+        "Zoë Lund",
+        "Bogey",
+        "Albert Sinkys"
+      ],
+      "description": "After being attacked and raped twice in one day, a timid, mute seamstress takes to the streets of New York City with a .45 caliber pistol and a thirst for revenge.",
+      "director": [
+        "Abel Ferrara"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0082776/img",
+      "runtime": "81 min"
     },
     {
       "id": "tt0077651",
       "type": "movie",
       "name": "Halloween",
       "poster": "https://images.metahub.space/poster/medium/tt0077651/img",
-      "releaseInfo": "1978"
+      "releaseInfo": "1978",
+      "background": "https://images.metahub.space/background/medium/tt0077651/img",
+      "cast": [
+        "Donald Pleasence",
+        "Jamie Lee Curtis",
+        "Tony Moran"
+      ],
+      "description": "Fifteen years after murdering his sister on Halloween night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois, to kill again.",
+      "director": [
+        "John Carpenter"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0077651/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0075838",
       "type": "movie",
       "name": "The Child",
       "poster": "https://images.metahub.space/poster/medium/tt0075838/img",
-      "releaseInfo": "1977"
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0075838/img",
+      "cast": [
+        "Laurel Barnett",
+        "Rosalie Cole",
+        "Frank Janson"
+      ],
+      "description": "A newly hired housekeeper arrives to her employer's house in the countryside. She slowly discovers that the only child in the house, an eleven-year-old girl, hides a deadly secret.",
+      "director": [
+        "Robert Voskanian"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0075838/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt0072792",
       "type": "movie",
       "name": "The Clown Murders",
       "poster": "https://images.metahub.space/poster/medium/tt0072792/img",
-      "releaseInfo": "1976"
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0072792/img",
+      "cast": [
+        "Stephen Young",
+        "Susan Keller",
+        "Lawrence Dane"
+      ],
+      "description": "Four men kidnap an old girlfriend on Halloween night as a joke to ruin a real estate deal, only to have a very real clown-masked killer stalk them seeking revenge.",
+      "director": [
+        "Martyn Burke"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0072792/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0075334",
       "type": "movie",
       "name": "To the Devil a Daughter",
       "poster": "https://images.metahub.space/poster/medium/tt0075334/img",
-      "releaseInfo": "1976"
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0075334/img",
+      "cast": [
+        "Richard Widmark",
+        "Christopher Lee",
+        "Honor Blackman"
+      ],
+      "description": "An occult novelist is entrusted to protect a brainwashed teenage girl from a devil-worshipping cult masquerading as a Christian sect.",
+      "director": [
+        "Peter Sykes",
+        "Don Sharp"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0075334/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0067977",
       "type": "movie",
       "name": "When Michael Calls",
       "poster": "https://images.metahub.space/poster/medium/tt0067977/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://live.metahub.space/background/medium/tt0067977/img",
+      "cast": [
+        "Ben Gazzara",
+        "Elizabeth Ashley",
+        "Michael Douglas"
+      ],
+      "description": "A woman begins to receive ominous phone calls from her nephew, who died 15 years earlier. With each phone call, a family member dies. Will she be the next in line?",
+      "director": [
+        "Philip Leacock"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller",
+        "TV Movie"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://live.metahub.space/logo/medium/tt0067977/img",
+      "runtime": "73 min"
     },
     {
       "id": "tt0066132",
       "type": "movie",
       "name": "Web of the Spider",
       "poster": "https://images.metahub.space/poster/medium/tt0066132/img",
-      "releaseInfo": "1971"
+      "releaseInfo": "1971",
+      "background": "https://images.metahub.space/background/medium/tt0066132/img",
+      "cast": [
+        "Anthony Franciosa",
+        "Michèle Mercier",
+        "Klaus Kinski"
+      ],
+      "description": "A journalist bets he can stay overnight in haunted Blackwood Castle. He discovers real ghosts seeking blood on All Soul's Eve and falls in love with Elizabeth Blackwood.",
+      "director": [
+        "Antonio Margheriti"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0066132/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt0057993",
       "type": "movie",
       "name": "Castle of Blood",
       "poster": "https://images.metahub.space/poster/medium/tt0057993/img",
-      "releaseInfo": "1964"
+      "releaseInfo": "1964",
+      "background": "https://images.metahub.space/background/medium/tt0057993/img",
+      "cast": [
+        "Barbara Steele",
+        "Georges Rivière",
+        "Margrete Robsahm"
+      ],
+      "description": "A journalist spends All Hallow's Eve in a castle on a bet with Edgar Allan Poe, where he falls in love with a beautiful ghost as the mansion's gruesome past comes to life before him.",
+      "director": [
+        "Antonio Margheriti",
+        "Sergio Corbucci"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0057993/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0054042",
       "type": "movie",
       "name": "Macario",
       "poster": "https://images.metahub.space/poster/medium/tt0054042/img",
-      "releaseInfo": "1960"
+      "releaseInfo": "1960",
+      "background": "https://images.metahub.space/background/medium/tt0054042/img",
+      "cast": [
+        "Ignacio López Tarso",
+        "Pina Pellicer",
+        "Enrique Lucero"
+      ],
+      "description": "Poor and hungry peasant Macario wishes to have a good meal for All Saint's Day. After his wife cooks him a turkey he has three apparitions: The Devil, God, and the Death.",
+      "director": [
+        "Roberto Gavaldón"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdbRating": "8.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0054042/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0013223",
       "type": "movie",
       "name": "The Headless Horseman",
       "poster": "https://images.metahub.space/poster/medium/tt0013223/img",
-      "releaseInfo": "1922"
+      "releaseInfo": "1922",
+      "background": "https://images.metahub.space/background/medium/tt0013223/img",
+      "cast": [
+        "Will Rogers",
+        "Lois Meredith",
+        "Ben Hendricks Jr.",
+        "Charles Graham"
+      ],
+      "description": "The village of Sleepy Hollow is getting ready to greet the new schoolteacher, Ichabod Crane, who is coming from New York. Crane has already heard of the village's legendary ghost, a headless horseman who is said to be searching for the head that he lost in battle. The schoolteacher has barely arrived when he begins to pursue the beautiful young heiress Katrina Van Tassel, angering Abraham Van Brunt, who is courting her. Crane's harsh, small-minded approach to teaching also turns some of the villagers against him. Soon there many who would like to see him leave the village altogether.",
+      "director": [
+        "Edward D. Venturini"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0013223/img",
+      "runtime": "68 min"
     },
     {
       "id": "tt4094724",
       "type": "movie",
       "name": "The Purge: Election Year",
       "poster": "https://images.metahub.space/poster/medium/tt4094724/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4094724/img",
+      "cast": [
+        "Frank Grillo",
+        "Elizabeth Mitchell",
+        "Mykelti Williamson"
+      ],
+      "description": "Senator Charlie Roan and her head of security must survive an annual night of terror where all crime is legal.",
+      "director": [
+        "James DeMonaco"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt4094724/img",
+      "runtime": "109 min"
     },
     {
       "id": "tt34609685",
       "type": "movie",
       "name": "Gobblefoot",
       "poster": "https://images.metahub.space/poster/medium/tt34609685/img",
-      "releaseInfo": "2025"
+      "releaseInfo": "2025",
+      "background": "https://live.metahub.space/background/medium/tt34609685/img",
+      "cast": [
+        "Rudy Ledbetter",
+        "Christopher Korek",
+        "Daniel Schoenau"
+      ],
+      "description": "Something terrifying has returned to the tiny village of Salem’s Bluff. It’s a week before Thanksgiving, but this time, it’s the humans who are being carved up. Vicki Stanton, a professor of New England folklore, believes the culprit is none other than the dreaded \"Gobblefoot\"—a mythical creature, half turkey, half Bigfoot, that stalked these very forests 200 years ago. Will the residents of Salem’s Bluff survive to enjoy their pumpkin pie, or will they all fall prey to the monstrous Gobblefoot?",
+      "director": [
+        "Matt Jaissle"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "2.1",
+      "logo": "https://live.metahub.space/logo/medium/tt34609685/img",
+      "runtime": "71 min"
     },
     {
       "id": "tt37594278",
       "type": "movie",
       "name": "The Priest: Thanksgiving Massacre",
       "poster": "https://images.metahub.space/poster/medium/tt37594278/img",
-      "releaseInfo": "2025"
+      "releaseInfo": "2025",
+      "background": "https://live.metahub.space/background/medium/tt37594278/img",
+      "cast": [
+        "Jo Krayer",
+        "Liz Soutar",
+        "Holly Higbee"
+      ],
+      "description": "A family gather to spend Thanksgiving at an isolated cabin, unaware that the site has a horrific history of murder and cannibalism and that the Priest responsible did not rest in peace. Now they are on the menu for Thanksgiving dinner.",
+      "director": [
+        "Steve Lawson"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.0",
+      "logo": "https://live.metahub.space/logo/medium/tt37594278/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt26421126",
       "type": "movie",
       "name": "Amityville Turkey Day",
       "poster": "https://images.metahub.space/poster/medium/tt26421126/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://live.metahub.space/background/medium/tt26421126/img",
+      "cast": [
+        "Mark C. Fullhardt",
+        "Steven Kiseleski",
+        "Jen Elyse Feldy"
+      ],
+      "description": "A turkey from hell comes home for dinner on Thanksgiving, terrorizing the film set of an indie horror film. It's Turkey Time Mother Clucker.",
+      "director": [
+        "Will Collazo Jr.",
+        "Julie Anne Prescott"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "2.5",
+      "logo": "https://live.metahub.space/logo/medium/tt26421126/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt1448754",
       "type": "movie",
       "name": "Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt1448754/img",
+      "cast": [
+        "Patrick Dempsey",
+        "Ty Olsson",
+        "Gina Gershon"
+      ],
+      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts, the birthplace of the infamous holiday.",
+      "director": [
+        "Eli Roth"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1448754/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt6205888",
       "type": "movie",
       "name": "My Apocalyptic Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt6205888/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://live.metahub.space/background/medium/tt6205888/img",
+      "cast": [
+        "Joshua Warren Bush",
+        "Ray Chang",
+        "Chris Wu"
+      ],
+      "description": "A zombie-obsessed, special needs adult who searches for his absent mom while a Korean family and gang compete to be his family. But he teaches everyone forgiveness with the help of his favorite zombie television show.",
+      "director": [
+        "Charles B. Unger"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://live.metahub.space/logo/medium/tt6205888/img"
     },
     {
       "id": "tt11649338",
       "type": "movie",
       "name": "Black Friday",
       "poster": "https://images.metahub.space/poster/medium/tt11649338/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11649338/img",
+      "cast": [
+        "Devon Sawa",
+        "Ivana Baquero",
+        "Ryan Lee"
+      ],
+      "description": "A group of toy store employees must protect each other from a horde of parasite-infected shoppers.",
+      "director": [
+        "Casey Tebo"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt11649338/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt10809006",
       "type": "movie",
       "name": "The Last Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt10809006/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt10809006/img",
+      "cast": [
+        "Linnea Quigley",
+        "Samantha Ferrand",
+        "Michael Vitovich"
+      ],
+      "description": "A family of cannibalistic pilgrims attacks a restaurant that stays open for Thanksgiving.",
+      "director": [
+        "Erick Lorinc"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.0",
+      "logo": "https://live.metahub.space/logo/medium/tt10809006/img",
+      "runtime": "73 min"
     },
     {
       "id": "tt5886046",
       "type": "movie",
       "name": "Escape Room",
       "poster": "https://images.metahub.space/poster/medium/tt5886046/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt5886046/img",
+      "cast": [
+        "Taylor Russell",
+        "Logan Miller",
+        "Jay Ellis"
+      ],
+      "description": "Six strangers find themselves in a maze of deadly mystery rooms and must use their wits to survive.",
+      "director": [
+        "Adam Robitel"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt5886046/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt7461200",
       "type": "movie",
       "name": "The Oath",
       "poster": "https://images.metahub.space/poster/medium/tt7461200/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt7461200/img",
+      "cast": [
+        "Ike Barinholtz",
+        "Tiffany Haddish",
+        "Nora Dunn"
+      ],
+      "description": "In a politically divided America, a man struggles to make it through the Thanksgiving holiday without destroying his family.",
+      "director": [
+        "Ike Barinholtz"
+      ],
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt7461200/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt7642602",
       "type": "movie",
       "name": "Pilgrim",
       "poster": "https://images.metahub.space/poster/medium/tt7642602/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "cast": [
+        "Nasrullah Bahrami",
+        "Martin Bretschneider"
+      ],
+      "description": "Pilgrim is a former British Soldier. On returning from international tours of duty, his everyday life was characterized by violence and depression. Now, as a civilian, the problems follow him to his new home, Paderborn.",
+      "director": [
+        "Julian Jakobsmeyer"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "runtime": "124 min"
     },
     {
       "id": "tt4922524",
       "type": "movie",
       "name": "Flesh and Blood",
       "poster": "https://images.metahub.space/poster/medium/tt4922524/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4922524/img",
+      "cast": [
+        "Madeline Brewer",
+        "Mark Webber",
+        "Rocco Rosanio"
+      ],
+      "description": "Mark Webber explores family dynamics, in a bold way using his real life family members.",
+      "director": [
+        "Mark Webber"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt4922524/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt5109302",
       "type": "movie",
       "name": "Ghost Note",
       "poster": "https://images.metahub.space/poster/medium/tt5109302/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5109302/img",
+      "cast": [
+        "Alicia Underwood",
+        "Justin A Duncan",
+        "Kenny Gardner"
+      ],
+      "description": "An immortal blues musician terrorizes childhood sweethearts reunited over the Thanksgiving holiday.",
+      "director": [
+        "Troy Hart"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt5109302/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt6689414",
       "type": "movie",
       "name": "Grandma Werewolf",
       "poster": "https://images.metahub.space/poster/medium/tt6689414/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt6689414/img",
+      "cast": [
+        "Trevor Brooks",
+        "James Wosochlo",
+        "America Ramos"
+      ],
+      "description": "When a dysfunctional family goes to their recently widowed grandmother's cabin for Thanksgiving, they find out that their grandmother is actually a werewolf.",
+      "director": [
+        "Zachary Willis"
+      ],
+      "genres": [
+        "Horror",
+        "Fantasy",
+        "Comedy"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://live.metahub.space/logo/medium/tt6689414/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt7566944",
       "type": "movie",
       "name": "Derelicts",
       "poster": "https://images.metahub.space/poster/medium/tt7566944/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt7566944/img",
+      "cast": [
+        "Dalton Allen",
+        "Emily Ammon",
+        "Les Best"
+      ],
+      "description": "A strained suburban family’s Thanksgiving is disrupted by a gang of vicious vagrants. Barbarity abounds and secrets are brought to the table in this pitch black burlesque.",
+      "director": [
+        "Brett Glassberg"
+      ],
+      "genres": [
+        "Horror",
+        "Drama"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://live.metahub.space/logo/medium/tt7566944/img",
+      "runtime": "74 min"
     },
     {
       "id": "tt2027136",
       "type": "movie",
       "name": "Kristy",
       "poster": "https://images.metahub.space/poster/medium/tt2027136/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2027136/img",
+      "cast": [
+        "Haley Bennett",
+        "Ashley Greene",
+        "Lucas Till"
+      ],
+      "description": "When a college girl who is alone on campus over the Thanksgiving break is targeted by a group of outcasts, she must conquer her deepest fears to outwit them and fight back.",
+      "director": [
+        "Olly Blackburn"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt2027136/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt2106675",
       "type": "movie",
       "name": "ThanksKilling 3",
       "poster": "https://images.metahub.space/poster/medium/tt2106675/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2106675/img",
+      "cast": [
+        "Daniel Usaj",
+        "Joe Hartzler",
+        "Preston Altree"
+      ],
+      "description": "Fowl-mouthed villain Turkie carves through the likes of a rapping grandma, a mindless puppet, a wig-wearing inventor, a bisexual space worm, and their equally ridiculous friends on his quest to recover the last copy of \"ThanksKill...",
+      "director": [
+        "Jordan Downey"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2106675/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt1129441",
       "type": "movie",
       "name": "ThanksKilling",
       "poster": "https://images.metahub.space/poster/medium/tt1129441/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt1129441/img",
+      "cast": [
+        "Wanda Lust",
+        "Natasha Cordova",
+        "Lindsey Anderson"
+      ],
+      "description": "A homicidal turkey axes off college kids during Thanksgiving break.",
+      "director": [
+        "Jordan Downey"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1129441/img",
+      "runtime": "67 min"
     },
     {
       "id": "tt1267319",
       "type": "movie",
       "name": "Home Movie",
       "poster": "https://images.metahub.space/poster/medium/tt1267319/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt1267319/img",
+      "cast": [
+        "Lucian Maisel",
+        "Cady McClain",
+        "Adrian Pasdar"
+      ],
+      "description": "In the remote woods of Upstate New York, David and Clare Poe are attempting to live an idyllic life. However, their twin children's bizarre behavior might just tear the family apart.",
+      "director": [
+        "Christopher Denham"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1267319/img",
+      "runtime": "77 min"
     },
     {
       "id": "tt0462322",
       "type": "movie",
       "name": "Grindhouse",
       "poster": "https://images.metahub.space/poster/medium/tt0462322/img",
-      "releaseInfo": "2007"
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0462322/img",
+      "cast": [
+        "Kurt Russell",
+        "Rose McGowan",
+        "Danny Trejo"
+      ],
+      "description": "Quentin Tarantino and Robert Rodriguez's homage to exploitation double features in the '60s and '70s with two back-to-back cult films that include previews of coming attractions between them.",
+      "director": [
+        "Robert Rodriguez",
+        "Eli Roth",
+        "Quentin Tarantino"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0462322/img",
+      "runtime": "191 min"
     },
     {
       "id": "tt0814343",
       "type": "movie",
       "name": "Séance",
       "poster": "https://images.metahub.space/poster/medium/tt0814343/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0814343/img",
+      "cast": [
+        "Bridget Shergalis",
+        "Tori White",
+        "Chauntal Lewis"
+      ],
+      "description": "In an attempt to rid their dorm of a troublesome little girl ghost a group of college students inadvertently bring back the little girl's killer.",
+      "director": [
+        "Mark L. Smith"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0814343/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0878717",
       "type": "movie",
       "name": "ThanXgiving",
       "poster": "https://images.metahub.space/poster/medium/tt0878717/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://live.metahub.space/background/medium/tt0878717/img",
+      "cast": [
+        "Ari Lehman",
+        "Cody Matthew Blymire",
+        "Suki Peters"
+      ],
+      "description": "A group of film students travel deep into the woods to make a movie, thinking that they've found the perfect location in the form of an abandoned campground.",
+      "director": [
+        "Bobby Ray Akers Jr."
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://live.metahub.space/logo/medium/tt0878717/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0357507",
       "type": "movie",
       "name": "Boogeyman",
       "poster": "https://images.metahub.space/poster/medium/tt0357507/img",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0357507/img",
+      "cast": [
+        "Barry Watson",
+        "Emily Deschanel",
+        "Lucy Lawless"
+      ],
+      "description": "A young man tries to deal with the childhood terror that has never stopped haunting him.",
+      "director": [
+        "Stephen Kay"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0357507/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0260866",
       "type": "movie",
       "name": "Don't Say a Word",
       "poster": "https://images.metahub.space/poster/medium/tt0260866/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0260866/img",
+      "cast": [
+        "Michael Douglas",
+        "Sean Bean",
+        "Brittany Murphy"
+      ],
+      "description": "A prominent New York psychiatrist must coax a traumatized teen into divulging a mysterious code number.",
+      "director": [
+        "Gary Fleder"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0260866/img",
+      "runtime": "113 min"
     },
     {
       "id": "tt0221111",
       "type": "movie",
       "name": "Dead or Alive",
       "poster": "https://images.metahub.space/poster/medium/tt0221111/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0221111/img",
+      "cast": [
+        "Shô Aikawa",
+        "Riki Takeuchi",
+        "Renji Ishibashi"
+      ],
+      "description": "A yakuza of Chinese descent and a Japanese cop each wage their own war against the Japanese mafia. But they are destined to meet. Their encounter will change the world.",
+      "director": [
+        "Takashi Miike"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0221111/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0142074",
       "type": "movie",
       "name": "Alien Abduction: Incident in Lake County",
       "poster": "https://images.metahub.space/poster/medium/tt0142074/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0142074/img",
+      "cast": [
+        "Benz Antoine",
+        "Kristian Ayre",
+        "Gillian Barber"
+      ],
+      "description": "After a mysterious blackout, a son goes out to investigate and captures footage of actual aliens. When the aliens follow him and his brothers back to their home, all hell breaks loose.",
+      "director": [
+        "Dean Alioto"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0142074/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0118350",
       "type": "movie",
       "name": "Intensity",
       "poster": "https://images.metahub.space/poster/medium/tt0118350/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0118350/img",
+      "cast": [
+        "John C. McGinley",
+        "Molly Parker",
+        "Blu Mankuma"
+      ],
+      "description": "A woman spending Thanksgiving at the home of her friend's family in the rural Pacific Northwest finds herself in the clutches of a disturbed serial killer.",
+      "director": [
+        "Yves Simoneau"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0118350/img",
+      "runtime": "186 min"
     },
     {
       "id": "tt0101497",
       "type": "movie",
       "name": "The Boneyard",
       "poster": "https://images.metahub.space/poster/medium/tt0101497/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101497/img",
+      "cast": [
+        "Ed Nelson",
+        "Deborah Rose",
+        "Norman Fell"
+      ],
+      "description": "Children turned into zombies wreak havoc in a coroner's building with just a burned-out psychic, an experienced cop and two coroners to stop the madness.",
+      "director": [
+        "James Cummins"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0101497/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0095322",
       "type": "movie",
       "name": "Hostile Takeover",
       "poster": "https://images.metahub.space/poster/medium/tt0095322/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095322/img",
+      "cast": [
+        "David Warner",
+        "Michael Ironside",
+        "Kate Vernon"
+      ],
+      "description": "A man takes three co-workers hostage while working overtime on Thanksgiving weekend. He has no demands.",
+      "director": [
+        "George Mihalka"
+      ],
+      "genres": [
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0095322/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0085253",
       "type": "movie",
       "name": "Blood Rage",
       "poster": "https://images.metahub.space/poster/medium/tt0085253/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0085253/img",
+      "cast": [
+        "Louise Lasser",
+        "Mark Soper",
+        "Julie Gordon"
+      ],
+      "description": "A boy kills a man and accuses his twin brother of the murder, and the innocent brother ends up institutionalized, while his psychotic twin goes free. 10 years later, the innocent twin escapes, which triggers his brother into killi...",
+      "director": [
+        "John Grissmer"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0085253/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt0082522",
       "type": "movie",
       "name": "Home Sweet Home",
       "poster": "https://images.metahub.space/poster/medium/tt0082522/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082522/img",
+      "cast": [
+        "Jake Steinfeld",
+        "Vinessa Shaw",
+        "Peter De Paula"
+      ],
+      "description": "An escaped mental patient steals a station wagon and makes his way to the Bradleys' Thanksgiving celebration, where he plans to make them a little less thankful...",
+      "director": [
+        "Nettie Peña"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0082522/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt0077681",
       "type": "movie",
       "name": "The Hills Have Eyes",
       "poster": "https://images.metahub.space/poster/medium/tt0077681/img",
-      "releaseInfo": "1977"
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0077681/img",
+      "cast": [
+        "Susan Lanier",
+        "Robert Houston",
+        "John Steadman"
+      ],
+      "description": "On the way to California, a family has the misfortune to have their car break down in an area closed to the public, and inhabited by violent savages ready to attack.",
+      "director": [
+        "Wes Craven"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0077681/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0132888",
       "type": "movie",
       "name": "Blood Freak",
       "poster": "https://images.metahub.space/poster/medium/tt0132888/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://live.metahub.space/background/medium/tt0132888/img",
+      "cast": [
+        "Steve Hawkes",
+        "Dana Cullivan",
+        "Heather Hughes"
+      ],
+      "description": "A biker comes upon a girl with a flat tire and offers her a ride home. He winds up at a drug party with the girl's sister, then follows her to a turkey farm owned by her father, a mad scientist. The father turns the biker into a giant turkey monster who goes after drug dealers.",
+      "director": [
+        "Brad F. Grinter",
+        "Steve Hawkes"
+      ],
+      "genres": [
+        "Science Fiction",
+        "Horror"
+      ],
+      "imdbRating": "3.6",
+      "logo": "https://live.metahub.space/logo/medium/tt0132888/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt2562146",
       "type": "movie",
       "name": "Hanukkah",
       "poster": "https://images.metahub.space/poster/medium/tt2562146/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://live.metahub.space/background/medium/tt2562146/img",
+      "cast": [
+        "Charles Fleischer",
+        "Sid Haig",
+        "Caroline Williams"
+      ],
+      "description": "A group of Jewish teens are getting ready to party for the holidays but are in for a Festival of Frights. With the help of a wise rabbi, they deduce that the murder victims have violated Judaic law and that their only chance at survival is to embrace their faith.",
+      "director": [
+        "Eben McGarr"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.3",
+      "logo": "https://live.metahub.space/logo/medium/tt2562146/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt34508974",
       "type": "movie",
       "name": "Silent Night, Deadly Night",
       "poster": "https://images.metahub.space/poster/medium/tt34508974/img",
-      "releaseInfo": "2025"
+      "releaseInfo": "2025",
+      "background": "https://images.metahub.space/background/medium/tt34508974/img",
+      "cast": [
+        "Rohan Campbell",
+        "Ruby Modine",
+        "Mark Acheson"
+      ],
+      "description": "After seeing his parents killed by someone dressed as Santa, a grown man later wears a Santa suit himself and seeks violent revenge.",
+      "director": [
+        "Mike P. Nelson"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt34508974/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt28652996",
       "type": "movie",
       "name": "Carnage for Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt28652996/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://live.metahub.space/background/medium/tt28652996/img",
+      "cast": [
+        "Jeremy Moineau",
+        "Dominique Booth",
+        "Zarif"
+      ],
+      "description": "It’s Christmas, so come with us on a blood-soaked sleigh ride to the conservative hometown of trans true-crime podcaster, Lola. Worried about the town’s reaction to her transition, Lola is ready to take on anyone this holiday season! However, she didn't expect that person to be a Santa masked killer - paying grisly homage to the town’s own haunted legend, The Toymaker. Now Lola - who has her own connection to the original Toymaker murders - must put an end to these gruesome murders.",
+      "director": [
+        "Alice Maio Mackay"
+      ],
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Mystery",
+        "Drama"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://live.metahub.space/logo/medium/tt28652996/img",
+      "runtime": "70 min"
     },
     {
       "id": "tt32632888",
       "type": "movie",
       "name": "A Very Flattened Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt32632888/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://live.metahub.space/background/medium/tt32632888/img",
+      "cast": [
+        "Key Tawn Toothman",
+        "Trevor Vincent Farney",
+        "Mark Mannette"
+      ],
+      "description": "Christmas at a roadkill collection company gets bloody as employees are killed off one by one by an evil reindeer who is dead set on killing them all. Will they figure out who's the killer? Or will they all be Flattened?",
+      "director": [
+        "Shane Wallace"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://live.metahub.space/logo/medium/tt32632888/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt20114976",
       "type": "movie",
       "name": "The Sacrifice Game",
       "poster": "https://images.metahub.space/poster/medium/tt20114976/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt20114976/img",
+      "cast": [
+        "Mena Massoud",
+        "Olivia Scott Welch",
+        "Chloë Levine"
+      ],
+      "description": "It's bad enough that boarding school students Samantha and Clara can't go home for the holidays, but things take a deadly turn when a murderous gang arrives on their doorstep - just in time for Christmas.",
+      "director": [
+        "Jenn Wexler"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt20114976/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt22037872",
       "type": "movie",
       "name": "Santa Isn't Real",
       "poster": "https://images.metahub.space/poster/medium/tt22037872/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://live.metahub.space/background/medium/tt22037872/img",
+      "cast": [
+        "Kaya Coleman",
+        "Scarlett Sperduto",
+        "Trey Anderson"
+      ],
+      "description": "After suffering a brutal attack on Christmas Eve, Nikki struggles to convince her friends that the assailant was none other than Ol' Kris Kringle. When Santa returns to terrorize the group in their remote cabin the next Christmas, Nikki and her friends must overcome disbelief as they fight to stay alive.",
+      "director": [
+        "Zac Locke"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.0",
+      "logo": "https://live.metahub.space/logo/medium/tt22037872/img",
+      "runtime": "76 min"
     },
     {
       "id": "tt23060796",
       "type": "movie",
       "name": "There's Something in the Barn",
       "poster": "https://images.metahub.space/poster/medium/tt23060796/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt23060796/img",
+      "cast": [
+        "Martin Starr",
+        "Amrita Acharia",
+        "Kiran Shah"
+      ],
+      "description": "An American family fulfills their dream of moving back to their roots after inheriting a remote cabin in the mountains of Norway, but there's a surprise waiting for them.",
+      "director": [
+        "Magnus Martens"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt23060796/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt27619382",
       "type": "movie",
       "name": "It's a Wonderful Knife",
       "poster": "https://images.metahub.space/poster/medium/tt27619382/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt27619382/img",
+      "cast": [
+        "Jane Widdop",
+        "Joel McHale",
+        "Justin Long"
+      ],
+      "description": "After saving her town from a psychotic killer, Winnie Carruthers' life is less than wonderful. When she wishes she'd never been born, she finds herself in a nightmare parallel universe where without her, things could be much, much...",
+      "director": [
+        "Tyler MacIntyre"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt27619382/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt28361249",
       "type": "movie",
       "name": "Yule Log",
       "poster": "https://images.metahub.space/poster/medium/tt28361249/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://live.metahub.space/background/medium/tt28361249/img",
+      "cast": [
+        "Jeff Kirkendall",
+        "Michael Korotitsch",
+        "Tim Hatch"
+      ],
+      "description": "Two friends take their buddy to a secluded cabin to take his mind off the recent loss of his wife. What they don't expect is a night of terror after they unknowingly burn wood from a tree that has grown from a mound once used to burn a powerful witch! The cursed timber re-awakens dark spirits and creatures, forcing them, and a stranded woman, to fight for their lives during the Night of Mothers. This Yule Log burns forever, in hell!",
+      "director": [
+        "Mark Polonia"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt28361249/img",
+      "runtime": "71 min"
     },
     {
       "id": "tt11525390",
       "type": "movie",
       "name": "Hellblazers",
       "poster": "https://images.metahub.space/poster/medium/tt11525390/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11525390/img",
+      "cast": [
+        "Ed Morrone",
+        "Crash Buist",
+        "Tony Todd"
+      ],
+      "description": "A satanic cult focused on unleashing hell on Earth conjure a demon and set to the task of feeding it the populous of a nearby southwestern town.",
+      "director": [
+        "Justin Lee"
+      ],
+      "genres": [
+        "Action",
+        "Horror"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt11525390/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt12003946",
       "type": "movie",
       "name": "Violent Night",
       "poster": "https://images.metahub.space/poster/medium/tt12003946/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt12003946/img",
+      "cast": [
+        "David Harbour",
+        "John Leguizamo",
+        "Beverly D&apos;Angelo"
+      ],
+      "description": "When an elite team of mercenaries breaks into a family compound on Christmas Eve, a disgruntled Santa Claus must take them out to save both the hostages and his Holiday.",
+      "director": [
+        "Tommy Wirkola"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt12003946/img",
+      "runtime": "112 min"
     },
     {
       "id": "tt13998454",
       "type": "movie",
       "name": "The Leech",
       "poster": "https://images.metahub.space/poster/medium/tt13998454/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt13998454/img",
+      "cast": [
+        "Jeremy Gardner",
+        "Graham Skipper",
+        "Taylor Zaudtke"
+      ],
+      "description": "A devout priest welcomes a struggling couple into his house at Christmas time. What begins as a simple act of kindness quickly becomes the ultimate test of faith once the sanctity of his home is jeopardized.",
+      "director": [
+        "Eric Pennycoff"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt13998454/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt16899216",
       "type": "movie",
       "name": "The Killing Tree",
       "poster": "https://images.metahub.space/poster/medium/tt16899216/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt16899216/img",
+      "cast": [
+        "Sarah Alexandra Marks",
+        "Marcus Massey",
+        "Judy Tcherniak"
+      ],
+      "description": "On Christmas Eve, a widow casts a spell to resurrect her executed husband, but the spell goes wrong and the husband is brought back as an Evil Christmas Tree hell-bent on getting revenge on the one who caused his execution.",
+      "director": [
+        "Rhys Frake-Waterfield"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "3.3",
+      "logo": "https://images.metahub.space/logo/medium/tt16899216/img",
+      "runtime": "73 min"
     },
     {
       "id": "tt18938222",
       "type": "movie",
       "name": "The Christmas Tapes",
       "poster": "https://images.metahub.space/poster/medium/tt18938222/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://live.metahub.space/background/medium/tt18938222/img",
+      "cast": [
+        "Dave Sheridan",
+        "Greg Sestero",
+        "Vernon Wells"
+      ],
+      "description": "The Christmas Tapes (2022) is a found-footage horror anthology that assembles a series of unsettling recordings tied together by the Christmas season. Through a collection of cursed videos, paranormal encounters, and disturbing home footage, the film explores how festive traditions become a backdrop for escalating supernatural terror. Directed by Robert Livings and Randy Nundlall Jr (INFRARED).",
+      "director": [
+        "Robert Livings",
+        "Randy Nundlall Jr."
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://live.metahub.space/logo/medium/tt18938222/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt20853816",
       "type": "movie",
       "name": "The Mean One",
       "poster": "https://images.metahub.space/poster/medium/tt20853816/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt20853816/img",
+      "cast": [
+        "David Howard Thornton",
+        "Krystle Martin",
+        "Chase Mullins"
+      ],
+      "description": "In a sleepy mountain town, Cindy's parents are murdered and her Christmas is stolen by a bloodthirsty green figure in a red Santa suit.",
+      "director": [
+        "Steven LaMorte"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "3.9",
+      "logo": "https://images.metahub.space/logo/medium/tt20853816/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt22042742",
       "type": "movie",
       "name": "Christmas Bloody Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt22042742/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt22042742/img",
+      "cast": [
+        "Riley Dandy",
+        "Sam Delich",
+        "Jonah Ray"
+      ],
+      "description": "It's Christmas Eve and Tori just wants to get drunk and party, but when a robotic Santa Claus at a nearby toy store goes haywire and begins a rampant killing spree through her small town, she's forced into a battle for survival.",
+      "director": [
+        "Joe Begos"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt22042742/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt22494914",
       "type": "movie",
       "name": "The Apology",
       "poster": "https://images.metahub.space/poster/medium/tt22494914/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt22494914/img",
+      "cast": [
+        "Anna Gunn",
+        "Linus Roache",
+        "Janeane Garofalo"
+      ],
+      "description": "Twenty years after the disappearance of her daughter, a recovering alcoholic is preparing to host her family's Christmas celebration when her estranged ex-brother-in-law arrives unannounced, bearing nostalgic gifts and a heavy sec...",
+      "director": [
+        "Alison Locke"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt22494914/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt24248198",
       "type": "movie",
       "name": "Adult Swim Yule Log",
       "poster": "https://images.metahub.space/poster/medium/tt24248198/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt24248198/img",
+      "cast": [
+        "Megan Hayes",
+        "Tordy Clark",
+        "Brendan Patrick Connor"
+      ],
+      "description": "What starts as a simple yule log feed devolves into a surrealist nightmare, as a couple and a group of podcasters spend the night in a double-booked cabin that is secretly occupied by evil and murderous forces.",
+      "director": [
+        "Casper Kelly"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt24248198/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt11261830",
       "type": "movie",
       "name": "The Retaliators",
       "poster": "https://images.metahub.space/poster/medium/tt11261830/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11261830/img",
+      "cast": [
+        "Michael Lombardi",
+        "Marc Menchaca",
+        "Joseph Gatt"
+      ],
+      "description": "An upstanding pastor uncovers a dark and twisted underworld as he searches for answers surrounding his daughter's brutal murder.",
+      "director": [
+        "Samuel Gonzalez Jr.",
+        "Bridget Smith"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt11261830/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt11628854",
       "type": "movie",
       "name": "Silent Night",
       "poster": "https://images.metahub.space/poster/medium/tt11628854/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11628854/img",
+      "cast": [
+        "Keira Knightley",
+        "Matthew Goode",
+        "Roman Griffin Davis"
+      ],
+      "description": "Nell, Simon, and their 3 sons are ready to welcome friends and family for what promises to be a perfect Christmas gathering. Perfect except for one thing: everyone is going to die.",
+      "director": [
+        "Camille Griffin"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt11628854/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt12059016",
       "type": "movie",
       "name": "Red Snow",
       "poster": "https://images.metahub.space/poster/medium/tt12059016/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt12059016/img",
+      "cast": [
+        "Dennice Cisneros",
+        "Nico Bellamy",
+        "Laura Kennon"
+      ],
+      "description": "A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe.",
+      "director": [
+        "Sean Nichols Lynch"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt12059016/img",
+      "runtime": "80 min"
     },
     {
       "id": "tt12496706",
       "type": "movie",
       "name": "The Advent Calendar",
       "poster": "https://images.metahub.space/poster/medium/tt12496706/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt12496706/img",
+      "cast": [
+        "Eugénie Derouand",
+        "Honorine Magnier",
+        "Clément Olivieri"
+      ],
+      "description": "Eva Roussel gets a cursed antique advent calendar for her birthday that grants wishes if she obeys its rules, forcing her to choose between the life she lost and the price of taking it back.",
+      "director": [
+        "Patrick Ridremont"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt12496706/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt19872770",
       "type": "movie",
       "name": "Hell on the Shelf",
       "poster": "https://images.metahub.space/poster/medium/tt19872770/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://live.metahub.space/background/medium/tt19872770/img",
+      "cast": [
+        "Mark Polonia",
+        "Titus Himmelberger",
+        "Dave Fife"
+      ],
+      "description": "An antique Christmas Elf decoration holds the key to decades of pent up evil and anger from beyond the grave. Three Paranormal investigators are hired by a desperate real estate agent to cleanse a house, or find the reason as to why no tenant stays very long in the ominous structure. Over the course of 3 nights, the team discovers more about the supernatural happenings than they care to uncover. It's a holiday wrapping of horror with no escape!",
+      "director": [
+        "Mark Polonia",
+        "Anthony Polonia"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.2",
+      "logo": "https://live.metahub.space/logo/medium/tt19872770/img",
+      "runtime": "75 min"
     },
     {
       "id": "tt11140488",
       "type": "movie",
       "name": "The Wolf of Snow Hollow",
       "poster": "https://images.metahub.space/poster/medium/tt11140488/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt11140488/img",
+      "cast": [
+        "Jim Cummings",
+        "Riki Lindhome",
+        "Robert Forster"
+      ],
+      "description": "John Marshall, a struggling officer battling relapse and family strain, must confront a series of brutal mountain town killings while doubting his sanity and facing pressure to solve a case that feels myth driven.",
+      "director": [
+        "Jim Cummings"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt11140488/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt11813822",
       "type": "movie",
       "name": "It Cuts Deep",
       "poster": "https://images.metahub.space/poster/medium/tt11813822/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt11813822/img",
+      "cast": [
+        "Charles Gould",
+        "Quinn Jackson",
+        "John Anderson"
+      ],
+      "description": "A couple's Christmas vacation turns turbulent when marriage talks and a rival suitor expose relationship tensions. Sam struggles to keep Ashley as she's drawn to the more marriage-minded Nolan.",
+      "director": [
+        "Nicholas Santos"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt11813822/img",
+      "runtime": "77 min"
     },
     {
       "id": "tt13046014",
       "type": "movie",
       "name": "The Fright Before Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt13046014/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt13046014/img",
+      "cast": [
+        "Tobias Doesken",
+        "Monique Dupree",
+        "Matthew Ewald"
+      ],
+      "description": "A man calling himself Saint Nick crashes a Christmas party to tell tales and murder the guests.",
+      "director": [
+        "John Johnson"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.2",
+      "logo": "https://live.metahub.space/logo/medium/tt13046014/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt13316062",
       "type": "movie",
       "name": "Toys of Terror",
       "poster": "https://images.metahub.space/poster/medium/tt13316062/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt13316062/img",
+      "cast": [
+        "Kyana Teresa",
+        "Georgia Waters",
+        "Verity Marks"
+      ],
+      "description": "Just before Christmas, young Zoe, her brother Franklin and their family move into a secluded mansion with a dark past. While the adults focus on renovating the place, the bored kids find a toy chest hidden in the attic, and are de...",
+      "director": [
+        "Nicholas Verso"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://images.metahub.space/logo/medium/tt13316062/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt13665354",
       "type": "movie",
       "name": "13 Slays Till X-Mas",
       "poster": "https://images.metahub.space/poster/medium/tt13665354/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt13665354/img",
+      "cast": [
+        "Jeffrey Reddick",
+        "Sadie Katz",
+        "Jessica Anderson"
+      ],
+      "description": "On December 24th, five seemingly random men are invited to a dive bar by a mysterious e-mail. They decide to pass the time by resurrecting the old tradition of telling scary stories on Christmas Eve.",
+      "director": [
+        "Brittany Blanton",
+        "Sean Blevins",
+        "Jed Brian"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt13665354/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt9543062",
       "type": "movie",
       "name": "Hosts",
       "poster": "https://images.metahub.space/poster/medium/tt9543062/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt9543062/img",
+      "cast": [
+        "Neal Ward",
+        "Frank Jakeman",
+        "Samantha Loxley"
+      ],
+      "description": "A family invite their neighbours over for Christmas dinner with disastrous consequences.",
+      "director": [
+        "Adam Leader",
+        "Richard Oakes"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt9543062/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt10481868",
       "type": "movie",
       "name": "Black Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt10481868/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt10481868/img",
+      "cast": [
+        "Imogen Poots",
+        "Aleyse Shannon",
+        "Lily Donoghue"
+      ],
+      "description": "A group of female students is stalked by a stranger during their Christmas break. That is until the young sorority pledges discover that the killer is part of an underground college conspiracy.",
+      "director": [
+        "Sophia Takal"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://images.metahub.space/logo/medium/tt10481868/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt7347846",
       "type": "movie",
       "name": "The Lodge",
       "poster": "https://images.metahub.space/poster/medium/tt7347846/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt7347846/img",
+      "cast": [
+        "Riley Keough",
+        "Jaeden Martell",
+        "Lia McHugh"
+      ],
+      "description": "A soon-to-be stepmom is snowed in with her fiancé's two children at a remote holiday village. Just as relations begin to thaw between the trio, some strange and frightening events take place.",
+      "director": [
+        "Severin Fiala",
+        "Veronika Franz"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt7347846/img",
+      "runtime": "108 min"
     },
     {
       "id": "tt8708304",
       "type": "movie",
       "name": "I Trapped the Devil",
       "poster": "https://images.metahub.space/poster/medium/tt8708304/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8708304/img",
+      "cast": [
+        "Scott Poythress",
+        "AJ Bowen",
+        "Susan Burke"
+      ],
+      "description": "A man descends into paranoia after trapping what he believes to be the devil in his basement, but things take a dark turn when his family unexpectedly arrive for Christmas.",
+      "director": [
+        "Josh Lobo"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt8708304/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt9301428",
       "type": "movie",
       "name": "Deathcember",
       "poster": "https://images.metahub.space/poster/medium/tt9301428/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt9301428/img",
+      "cast": [
+        "Barbara Crampton",
+        "Clarke Wolfe",
+        "Tiffany Shepis"
+      ],
+      "description": "A collection of 24 films that take a look at the dark side of the festive season. 24 international directors with the most diverse ideas and styles; linked by short animated segments that deal with the Advent calendar itself.",
+      "director": [
+        "Lazar Bodroza",
+        "B.J. Colangelo",
+        "John Cook Lynch"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt9301428/img",
+      "runtime": "145 min"
     },
     {
       "id": "tt3526622",
       "type": "movie",
       "name": "Slay Belles",
       "poster": "https://images.metahub.space/poster/medium/tt3526622/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt3526622/img",
+      "cast": [
+        "Barry Bostwick",
+        "Kristina Klebe",
+        "Susan Slaughter",
+        "Hannah Wagner"
+      ],
+      "director": [
+        "Dan Walker"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "logo": "https://images.metahub.space/logo/medium/tt3526622/img"
     },
     {
       "id": "tt4572700",
       "type": "movie",
       "name": "Mother Krampus 2: Slay Ride",
       "poster": "https://images.metahub.space/poster/medium/tt4572700/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt4572700/img",
+      "cast": [
+        "KateLynn E. Newberry",
+        "Tiffani Hilton",
+        "Robbie Barnes"
+      ],
+      "description": "It's Christmas time in Cleveland, Ohio and four young ladies are on the verge of completing their mandatory thirty days of community service. With only one night to go, they are required to make a series of in-home visits to the o...",
+      "director": [
+        "Eddie Lengyel"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4572700/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt4602554",
       "type": "movie",
       "name": "Sick for Toys",
       "poster": "https://images.metahub.space/poster/medium/tt4602554/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt4602554/img",
+      "cast": [
+        "Camille Montgomery",
+        "Jon Paul Burkhart",
+        "Chloe Jade Skye"
+      ],
+      "description": "Roy accepts an invitation to Christmas dinner with Emilia. He soon realizes that the evening is not what it seems and ends up fighting for his life.",
+      "director": [
+        "David Del Rio"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4602554/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt4971408",
       "type": "movie",
       "name": "Await Further Instructions",
       "poster": "https://images.metahub.space/poster/medium/tt4971408/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt4971408/img",
+      "cast": [
+        "Sam Gittins",
+        "Neerja Naik",
+        "Abigail Cruttenden"
+      ],
+      "description": "A family's Christmas takes a strange turn when they awake to find themselves trapped inside and begin receiving mysterious instructions through the television.",
+      "director": [
+        "Johnny Kevorkian"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt4971408/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt5273720",
       "type": "movie",
       "name": "All the Creatures Were Stirring",
       "poster": "https://images.metahub.space/poster/medium/tt5273720/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt5273720/img",
+      "cast": [
+        "Constance Wu",
+        "Jonathan Kite",
+        "Jocelin Donahue"
+      ],
+      "description": "When an awkward date on Christmas Eve leads a couple into a strange theater, they're treated to a bizarre and frightening collection of Christmas stories, featuring a wide ensemble of characters doing their best to avoid the horro...",
+      "director": [
+        "David Ian McKendry",
+        "Rebekah McKendry"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt5273720/img",
+      "runtime": "80 min"
     },
     {
       "id": "tt6328004",
       "type": "movie",
       "name": "Secret Santa",
       "poster": "https://images.metahub.space/poster/medium/tt6328004/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt6328004/img",
+      "cast": [
+        "Michael Rady",
+        "Drew Lynch",
+        "Debra Sullivan"
+      ],
+      "description": "Christmas dinner brings tidings of death when someone enacts revenge, and out of the bloody madness rises a hero who must face all odds to stop an outbreak before it's too late.",
+      "director": [
+        "Adam Marcus"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt6328004/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt6998650",
       "type": "movie",
       "name": "Christmas Presence",
       "poster": "https://images.metahub.space/poster/medium/tt6998650/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt6998650/img",
+      "cast": [
+        "Charlotte Atkinson",
+        "Elsie Bennett",
+        "Lorna Brown"
+      ],
+      "description": "A diverse group of friends gather for the festive season in a remote lodge but soon plans go awry. One of the friends goes missing and the truth behind why the lodge was booked for the holiday is disclosed. Christmas quickly turns...",
+      "director": [
+        "James Edward Cook"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "3.9",
+      "logo": "https://images.metahub.space/logo/medium/tt6998650/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt8305692",
       "type": "movie",
       "name": "Santa Jaws",
       "poster": "https://images.metahub.space/poster/medium/tt8305692/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8305692/img",
+      "cast": [
+        "Reid Miller",
+        "Courtney Lauren Cummings",
+        "Jim Klock"
+      ],
+      "description": "Trying to survive his family Christmas, Cody makes a wish to be alone, which ends up backfiring when a shark manifests and kills his entire family.",
+      "director": [
+        "Misty Talley"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "4.0",
+      "logo": "https://images.metahub.space/logo/medium/tt8305692/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt4906164",
       "type": "movie",
       "name": "Mercy Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt4906164/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4906164/img",
+      "cast": [
+        "David Rupprecht",
+        "Casey O&apos;Keefe",
+        "Steven T. Bartlett"
+      ],
+      "description": "When Michael Briskett meets the perfect woman, his ideal Christmas dream comes true when she invites him to her family's holiday celebration. Dreams shattered, Michael struggles to survive once he realizes HE will be Christmas din...",
+      "director": [
+        "Ryan Nelson"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt4906164/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt5565200",
       "type": "movie",
       "name": "Let's Kill Grandpa This Christmas",
       "poster": "https://images.metahub.space/poster/medium/tt5565200/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt5565200/img",
+      "cast": [
+        "Diana Bologna",
+        "Alexandra Cohler",
+        "Brian Gianci"
+      ],
+      "description": "A downtrodden unemployed pushover is lured into a sordid family conspiracy to murder his wife's grandfather on Christmas day.",
+      "director": [
+        "Brian Gianci"
+      ],
+      "genres": [
+        "Thriller",
+        "Comedy"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://live.metahub.space/logo/medium/tt5565200/img",
+      "runtime": "79 min"
     },
     {
       "id": "tt6126492",
       "type": "movie",
       "name": "Mother Krampus",
       "poster": "https://images.metahub.space/poster/medium/tt6126492/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt6126492/img",
+      "cast": [
+        "Claire-Maria Fox",
+        "Tony Manders",
+        "Faye Goodwin"
+      ],
+      "description": "Based on the myth of Frau Perchta, a witch that comes on the 12 days of Christmas taking children each night.",
+      "director": [
+        "James Klass"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.2",
+      "logo": "https://images.metahub.space/logo/medium/tt6126492/img",
+      "runtime": "90 min"
     }
   ]
 }

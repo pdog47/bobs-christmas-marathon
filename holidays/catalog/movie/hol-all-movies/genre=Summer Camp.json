@@ -5,84 +5,291 @@
       "type": "movie",
       "name": "You Might Be the Killer",
       "poster": "https://images.metahub.space/poster/medium/tt8998472/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8998472/img",
+      "cast": [
+        "Fran Kranz",
+        "Alyson Hannigan",
+        "Brittany S. Hall"
+      ],
+      "description": "A camp counselor suffering from blackouts finds himself surrounded by murder victims. He turns to his horror movie enthusiast friend for advice, and to contend with the idea he may be the killer.",
+      "director": [
+        "Brett Simmons"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt8998472/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt2118624",
       "type": "movie",
       "name": "The Final Girls",
       "poster": "https://images.metahub.space/poster/medium/tt2118624/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2118624/img",
+      "cast": [
+        "Taissa Farmiga",
+        "Malin Akerman",
+        "Adam Devine"
+      ],
+      "description": "A young woman grieving the loss of her mother, a famous scream queen from the 1980s, finds herself pulled into the world of her mom's most famous movie. Reunited, the women must fight off the film's maniacal killer.",
+      "director": [
+        "Todd Strauss-Schulson"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2118624/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt2190838",
       "type": "movie",
       "name": "Stage Fright",
       "poster": "https://images.metahub.space/poster/medium/tt2190838/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2190838/img",
+      "cast": [
+        "Allie MacDonald",
+        "Meat Loaf",
+        "Douglas Smith"
+      ],
+      "description": "A snobby musical theater camp is terrorized by a blood-thirsty killer who hates musical theater.",
+      "director": [
+        "Jerome Sable"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Musical"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2190838/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0092744",
       "type": "movie",
       "name": "Cheerleader Camp",
       "poster": "https://images.metahub.space/poster/medium/tt0092744/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0092744/img",
+      "cast": [
+        "Betsy Russell",
+        "Leif Garrett",
+        "Lucinda Dickey"
+      ],
+      "description": "A group of cheerleaders become the targets of an unknown killer at a remote summer camp.",
+      "director": [
+        "John Quinn"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0092744/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0096118",
       "type": "movie",
       "name": "Sleepaway Camp II: Unhappy Campers",
       "poster": "https://images.metahub.space/poster/medium/tt0096118/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0096118/img",
+      "cast": [
+        "Pamela Springsteen",
+        "Renée Estevez",
+        "Tony Higgins"
+      ],
+      "description": "A sex-changed slasher returns as a camp counselor.",
+      "director": [
+        "Michael A. Simpson"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0096118/img",
+      "runtime": "80 min"
     },
     {
       "id": "tt0134167",
       "type": "movie",
       "name": "Twisted Nightmare",
       "poster": "https://images.metahub.space/poster/medium/tt0134167/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0134167/img",
+      "cast": [
+        "Rhonda Gray",
+        "Cleve Hall",
+        "Robert Padilla"
+      ],
+      "description": "Group of teens visits childhood summer camp. Members start vanishing mysteriously. Survivors suspect link to prior death of disabled child. Hunt for truth as disappearances escalate.",
+      "director": [
+        "Paul Hunt"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0134167/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0094070",
       "type": "movie",
       "name": "Summer Camp Nightmare",
       "poster": "https://images.metahub.space/poster/medium/tt0094070/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0094070/img",
+      "cast": [
+        "Chuck Connors",
+        "Charlie Stratton",
+        "Harold Pruett"
+      ],
+      "description": "A group of campers revolt against their strict camp director and take over the camp for themselves.",
+      "director": [
+        "Bert L. Dragin"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0094070/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0086320",
       "type": "movie",
       "name": "Sleepaway Camp",
       "poster": "https://images.metahub.space/poster/medium/tt0086320/img",
-      "releaseInfo": "1983"
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0086320/img",
+      "cast": [
+        "Felissa Rose",
+        "Jonathan Tiersten",
+        "Karen Fields"
+      ],
+      "description": "Bunks and showers are a mad stabber's beat at a summer camp strictly for teens.",
+      "director": [
+        "Robert Hiltzik"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0086320/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt0082118",
       "type": "movie",
       "name": "The Burning",
       "poster": "https://images.metahub.space/poster/medium/tt0082118/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082118/img",
+      "cast": [
+        "Brian Matthews",
+        "Leah Ayres",
+        "Brian Backer"
+      ],
+      "description": "Abusive former summer camp caretaker Cropsy, horribly burned from a prank gone wrong five years earlier, lurks around upstate NY summer Camp Stonewater with garden shears and bent on killing the teenagers responsible for his disfi...",
+      "director": [
+        "Tony Maylam"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0082118/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0082592",
       "type": "movie",
       "name": "Just Before Dawn",
       "poster": "https://images.metahub.space/poster/medium/tt0082592/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082592/img",
+      "cast": [
+        "George Kennedy",
+        "Mike Kellin",
+        "Chris Lemmon"
+      ],
+      "description": "Five young people venture into the backwoods of Oregon to claim a property, and find themselves being stalked by a hulking, machete-wielding psychopath.",
+      "director": [
+        "Jeff Lieberman"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0082592/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0082696",
       "type": "movie",
       "name": "Madman",
       "poster": "https://images.metahub.space/poster/medium/tt0082696/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082696/img",
+      "cast": [
+        "Gaylen Ross",
+        "Tony Nunziata",
+        "Harriet Bass"
+      ],
+      "description": "A legendary psychopathic murderer stalks a summer camp.",
+      "director": [
+        "Joe Giannone"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0082696/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0080761",
       "type": "movie",
       "name": "Friday the 13th",
       "poster": "https://images.metahub.space/poster/medium/tt0080761/img",
-      "releaseInfo": "1980"
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0080761/img",
+      "cast": [
+        "Betsy Palmer",
+        "Adrienne King",
+        "Jeannine Taylor"
+      ],
+      "description": "A group of teenage camp counselors attempt to re-open an abandoned summer camp with a tragic past, but they are stalked by a mysterious, relentless killer.",
+      "director": [
+        "Sean S. Cunningham"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0080761/img",
+      "runtime": "95 min"
     }
   ]
 }

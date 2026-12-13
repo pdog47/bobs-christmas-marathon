@@ -5,133 +5,465 @@
       "type": "movie",
       "name": "Shotgun Wedding",
       "poster": "https://images.metahub.space/poster/medium/tt9686790/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt9686790/img",
+      "cast": [
+        "Jennifer Lopez",
+        "Josh Duhamel",
+        "Lenny Kravitz"
+      ],
+      "description": "Darcy and Tom gather their families for the ultimate destination wedding, but when the entire wedding party is taken hostage the bride and groom must save their loved ones--if they don't kill each other first.",
+      "director": [
+        "Jason Moore"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt9686790/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt3104988",
       "type": "movie",
       "name": "Crazy Rich Asians",
       "poster": "https://images.metahub.space/poster/medium/tt3104988/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt3104988/img",
+      "cast": [
+        "Constance Wu",
+        "Henry Golding",
+        "Michelle Yeoh"
+      ],
+      "description": "This contemporary romantic comedy based on a global bestseller follows native New Yorker Rachel Chu to Singapore to meet her boyfriend's family.",
+      "director": [
+        "Jon M. Chu"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt3104988/img",
+      "runtime": "121 min"
     },
     {
       "id": "tt1478338",
       "type": "movie",
       "name": "Bridesmaids",
       "poster": "https://images.metahub.space/poster/medium/tt1478338/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1478338/img",
+      "cast": [
+        "Kristen Wiig",
+        "Maya Rudolph",
+        "Rose Byrne"
+      ],
+      "description": "Competition between the maid of honor and a bridesmaid, over who is the bride's best friend, threatens to upend the life of an out-of-work pastry chef.",
+      "director": [
+        "Paul Feig"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt1478338/img",
+      "runtime": "125 min"
     },
     {
       "id": "tt0795421",
       "type": "movie",
       "name": "Mamma Mia!",
       "poster": "https://images.metahub.space/poster/medium/tt0795421/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0795421/img",
+      "cast": [
+        "Meryl Streep",
+        "Pierce Brosnan",
+        "Amanda Seyfried"
+      ],
+      "description": "Independent hotelier Donna is preparing for her daughter's wedding with the help of two old friends. Meanwhile, spirited bride-to-be Sophie invites three men from her mother's past in order to discern which is her biological father.",
+      "director": [
+        "Phyllida Lloyd"
+      ],
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0795421/img",
+      "runtime": "108 min"
     },
     {
       "id": "tt0866439",
       "type": "movie",
       "name": "Made of Honor",
       "poster": "https://images.metahub.space/poster/medium/tt0866439/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0866439/img",
+      "cast": [
+        "Patrick Dempsey",
+        "Michelle Monaghan",
+        "Kevin McKidd"
+      ],
+      "description": "Hannah surprises Tom, her best friend who is secretly in love with her, with the news of her engagement to a wealthy man. Things take a complicated turn when she asks Tom to be her main attendant.",
+      "director": [
+        "Paul Weiland"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0866439/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt0988595",
       "type": "movie",
       "name": "27 Dresses",
       "poster": "https://images.metahub.space/poster/medium/tt0988595/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0988595/img",
+      "cast": [
+        "Katherine Heigl",
+        "James Marsden",
+        "Malin Akerman"
+      ],
+      "description": "After serving as a bridesmaid 27 times, a young woman wrestles with the idea of standing by her sister's side as her sibling marries the man she's secretly in love with.",
+      "director": [
+        "Anne Fletcher"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0988595/img",
+      "runtime": "111 min"
     },
     {
       "id": "tt1084950",
       "type": "movie",
       "name": "Rachel Getting Married",
       "poster": "https://images.metahub.space/poster/medium/tt1084950/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt1084950/img",
+      "cast": [
+        "Anne Hathaway",
+        "Rosemarie DeWitt",
+        "Debra Winger"
+      ],
+      "description": "A young woman who has been in and out of rehab for the past ten years returns home for the weekend for her sister's wedding.",
+      "director": [
+        "Jonathan Demme"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1084950/img",
+      "runtime": "113 min"
     },
     {
       "id": "tt0369735",
       "type": "movie",
       "name": "Monster-in-Law",
       "poster": "https://images.metahub.space/poster/medium/tt0369735/img",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0369735/img",
+      "cast": [
+        "Jennifer Lopez",
+        "Michael Vartan",
+        "Jane Fonda"
+      ],
+      "description": "Charlotte's love life is reduced to an endless string of disastrous blind dates--until she meets the perfect man, Kevin. Unfortunately, his merciless mother will do anything to destroy their relationship.",
+      "director": [
+        "Robert Luketic"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0369735/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt0396269",
       "type": "movie",
       "name": "Wedding Crashers",
       "poster": "https://images.metahub.space/poster/medium/tt0396269/img",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0396269/img",
+      "cast": [
+        "Owen Wilson",
+        "Vince Vaughn",
+        "Rachel McAdams"
+      ],
+      "description": "John Beckwith and Jeremy Grey, a pair of committed womanizers who sneak into weddings to take advantage of the romantic tinge in the air, find themselves at odds with one another when John meets and falls for Claire Cleary.",
+      "director": [
+        "David Dobkin"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0396269/img",
+      "runtime": "119 min"
     },
     {
       "id": "tt0259446",
       "type": "movie",
       "name": "My Big Fat Greek Wedding",
       "poster": "https://images.metahub.space/poster/medium/tt0259446/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0259446/img",
+      "cast": [
+        "Nia Vardalos",
+        "John Corbett",
+        "Michael Constantine"
+      ],
+      "description": "A young Greek woman falls in love with a non-Greek and struggles to get her family to accept him while she comes to terms with her heritage and cultural identity.",
+      "director": [
+        "Joel Zwick"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0259446/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0209475",
       "type": "movie",
       "name": "The Wedding Planner",
       "poster": "https://images.metahub.space/poster/medium/tt0209475/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0209475/img",
+      "cast": [
+        "Jennifer Lopez",
+        "Matthew McConaughey",
+        "Bridgette Wilson-Sampras"
+      ],
+      "description": "Mary Fiore is San Francisco's most successful supplier of romance and glamor. She knows all the tricks. She knows all the rules. But then she breaks the most important rule of all: she falls in love with the groom.",
+      "director": [
+        "Adam Shankman"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0209475/img",
+      "runtime": "103 min"
     },
     {
       "id": "tt0265343",
       "type": "movie",
       "name": "Monsoon Wedding",
       "poster": "https://images.metahub.space/poster/medium/tt0265343/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0265343/img",
+      "cast": [
+        "Naseeruddin Shah",
+        "Lillete Dubey",
+        "Shefali Shah"
+      ],
+      "description": "A stressed father, a bride-to-be with a secret, a smitten event planner, and relatives from around the world create much ado about the preparations for an arranged marriage in India.",
+      "director": [
+        "Mira Nair"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0265343/img",
+      "runtime": "114 min"
     },
     {
       "id": "tt0163187",
       "type": "movie",
       "name": "Runaway Bride",
       "poster": "https://images.metahub.space/poster/medium/tt0163187/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0163187/img",
+      "cast": [
+        "Julia Roberts",
+        "Richard Gere",
+        "Joan Cusack"
+      ],
+      "description": "For his latest column in USA Today, Ike Graham writes about Maggie, who always leaves all her fiances standing at the altar. He is fired as she complains to the newspaper for inaccuracies in her story.",
+      "director": [
+        "Garry Marshall"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0163187/img",
+      "runtime": "116 min"
     },
     {
       "id": "tt0120888",
       "type": "movie",
       "name": "The Wedding Singer",
       "poster": "https://images.metahub.space/poster/medium/tt0120888/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120888/img",
+      "cast": [
+        "Adam Sandler",
+        "Drew Barrymore",
+        "Christine Taylor"
+      ],
+      "description": "Robbie, a singer, and Julia, a waitress, are both engaged, but to the wrong people. Fortune intervenes to help them discover each other.",
+      "director": [
+        "Frank Coraci"
+      ],
+      "genres": [
+        "Comedy",
+        "Music",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0120888/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0119738",
       "type": "movie",
       "name": "My Best Friend's Wedding",
       "poster": "https://images.metahub.space/poster/medium/tt0119738/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0119738/img",
+      "cast": [
+        "Julia Roberts",
+        "Dermot Mulroney",
+        "Cameron Diaz"
+      ],
+      "description": "When a woman's long-time friend reveals he's engaged, she realizes she loves him herself and sets out to get him, with only days before the wedding.",
+      "director": [
+        "P.J. Hogan"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0119738/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0109831",
       "type": "movie",
       "name": "Four Weddings and a Funeral",
       "poster": "https://images.metahub.space/poster/medium/tt0109831/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0109831/img",
+      "cast": [
+        "Hugh Grant",
+        "Andie MacDowell",
+        "James Fleet"
+      ],
+      "description": "Over the course of five social occasions, a committed bachelor must consider the notion that he may have discovered love.",
+      "director": [
+        "Mike Newell"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0109831/img",
+      "runtime": "117 min"
     },
     {
       "id": "tt0110598",
       "type": "movie",
       "name": "Muriel's Wedding",
       "poster": "https://images.metahub.space/poster/medium/tt0110598/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0110598/img",
+      "cast": [
+        "Toni Collette",
+        "Rachel Griffiths",
+        "Bill Hunter"
+      ],
+      "description": "A young social outcast in Australia steals money from her parents to finance a vacation where she hopes to find happiness, and perhaps love.",
+      "director": [
+        "P.J. Hogan"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0110598/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt0104438",
       "type": "movie",
       "name": "Honeymoon in Vegas",
       "poster": "https://images.metahub.space/poster/medium/tt0104438/img",
-      "releaseInfo": "1992"
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0104438/img",
+      "cast": [
+        "James Caan",
+        "Nicolas Cage",
+        "Sarah Jessica Parker"
+      ],
+      "description": "Jack loses $65,000 in poker in Las Vegas, where he's marrying Betsy. The wedding will have to wait as the poker winner wants the weekend with Betsy to cancel the debt. She accepts. Whom will she marry?",
+      "director": [
+        "Andrew Bergman"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0104438/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0101862",
       "type": "movie",
       "name": "Father of the Bride",
       "poster": "https://images.metahub.space/poster/medium/tt0101862/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101862/img",
+      "cast": [
+        "Steve Martin",
+        "Diane Keaton",
+        "Martin Short"
+      ],
+      "description": "With his daughter's wedding approaching, a father finds himself reluctant to let her go.",
+      "director": [
+        "Charles Shyer"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0101862/img",
+      "runtime": "105 min"
     }
   ]
 }

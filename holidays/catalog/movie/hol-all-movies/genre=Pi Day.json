@@ -5,7 +5,22 @@
       "type": "movie",
       "name": "Pi Day Die Day",
       "poster": "https://images.metahub.space/poster/medium/tt4791458/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://live.metahub.space/background/medium/tt4791458/img",
+      "cast": [
+        "Colton Tapp",
+        "Kaitlin Herrick"
+      ],
+      "description": "Pi Day Die Day centers around Euclid High School in a small Ohio town when a serial killer begins murdering kids from the school.",
+      "director": [
+        "Michael E. Cullen II"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://live.metahub.space/logo/medium/tt4791458/img",
+      "runtime": "92 min"
     }
   ]
 }

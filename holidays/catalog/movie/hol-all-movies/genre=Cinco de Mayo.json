@@ -5,7 +5,24 @@
       "type": "movie",
       "name": "Cinco De Mayo",
       "poster": "https://images.metahub.space/poster/medium/tt2586394/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://live.metahub.space/background/medium/tt2586394/img",
+      "cast": [
+        "Anthony Iava To'omata",
+        "Lindsay Amaral",
+        "Spencer Reza"
+      ],
+      "description": "After being unjustly fired, harassed by his students and labeled a potential menace to society, El Maestro sets out to teach everyone one final lesson.",
+      "director": [
+        "Paul Ragsdale"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://live.metahub.space/logo/medium/tt2586394/img",
+      "runtime": "71 min"
     }
   ]
 }

@@ -5,14 +5,49 @@
       "type": "movie",
       "name": "Thanksgiving",
       "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt1448754/img",
+      "cast": [
+        "Patrick Dempsey",
+        "Ty Olsson",
+        "Gina Gershon"
+      ],
+      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts, the birthplace of the infamous holiday.",
+      "director": [
+        "Eli Roth"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1448754/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt11649338",
       "type": "movie",
       "name": "Black Friday",
       "poster": "https://images.metahub.space/poster/medium/tt11649338/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11649338/img",
+      "cast": [
+        "Devon Sawa",
+        "Ivana Baquero",
+        "Ryan Lee"
+      ],
+      "description": "A group of toy store employees must protect each other from a horde of parasite-infected shoppers.",
+      "director": [
+        "Casey Tebo"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt11649338/img",
+      "runtime": "84 min"
     }
   ]
 }

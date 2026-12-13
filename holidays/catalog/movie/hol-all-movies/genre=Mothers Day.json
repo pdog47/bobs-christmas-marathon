@@ -5,35 +5,125 @@
       "type": "movie",
       "name": "Holidays",
       "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4419364/img",
+      "cast": [
+        "Madeleine Coghlan",
+        "Savannah Kennick",
+        "Rick Peters"
+      ],
+      "description": "'Holidays' is an anthology feature film that puts a uniquely dark and original spin on some of the most iconic and beloved holidays of all time by challenging our folklore, traditions and assumptions.",
+      "director": [
+        "Anthony Scott Burns",
+        "Kevin Kölsch",
+        "Nicholas McCarthy"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4419364/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt1434435",
       "type": "movie",
       "name": "Mother's Day",
       "poster": "https://images.metahub.space/poster/medium/tt1434435/img",
-      "releaseInfo": "2010"
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt1434435/img",
+      "cast": [
+        "Rebecca De Mornay",
+        "Jaime King",
+        "Shawn Ashmore"
+      ],
+      "description": "The sadistic members of a villainous family return to their childhood home to terrorize the new home owners and their guests.",
+      "director": [
+        "Darren Lynn Bousman"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1434435/img",
+      "runtime": "112 min"
     },
     {
       "id": "tt0847212",
       "type": "movie",
       "name": "Mother's Day Massacre",
       "poster": "https://images.metahub.space/poster/medium/tt0847212/img",
-      "releaseInfo": "2007"
+      "releaseInfo": "2007",
+      "background": "https://live.metahub.space/background/medium/tt0847212/img",
+      "cast": [
+        "Adam Scarimbolo",
+        "Heidi Kristoffer",
+        "Greg Travis"
+      ],
+      "description": "Cheap thrills! It’s bargain basement horror time: a young man’s search for his estranged mother leads him to a terrifying encounter with ‘Pineys’, backwoods hillbillies with a taste for violence.",
+      "director": [
+        "Jeff Roenning"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.2",
+      "logo": "https://live.metahub.space/logo/medium/tt0847212/img",
+      "runtime": "77 min"
     },
     {
       "id": "tt0111127",
       "type": "movie",
       "name": "Serial Mom",
       "poster": "https://images.metahub.space/poster/medium/tt0111127/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0111127/img",
+      "cast": [
+        "Kathleen Turner",
+        "Sam Waterston",
+        "Ricki Lake"
+      ],
+      "description": "She's the perfect all-American parent: a great cook and homemaker, a devoted recycler, and a woman who'll literally kill to keep her children happy.",
+      "director": [
+        "John Waters"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0111127/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0081186",
       "type": "movie",
       "name": "Mother's Day",
       "poster": "https://images.metahub.space/poster/medium/tt0081186/img",
-      "releaseInfo": "1980"
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0081186/img",
+      "cast": [
+        "Tiana Pierce",
+        "Nancy Hendrickson",
+        "Deborah Luce"
+      ],
+      "description": "Two brothers kidnap and brutalize three women for the pleasure of their demented mother.",
+      "director": [
+        "Charles Kaufman"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0081186/img",
+      "runtime": "91 min"
     }
   ]
 }

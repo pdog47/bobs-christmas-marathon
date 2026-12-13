@@ -5,84 +5,294 @@
       "type": "movie",
       "name": "Friday the 13th",
       "poster": "https://images.metahub.space/poster/medium/tt0758746/img",
-      "releaseInfo": "2009"
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt0758746/img",
+      "cast": [
+        "Jared Padalecki",
+        "Amanda Righetti",
+        "Derek Mears"
+      ],
+      "description": "A group of young adults visit a boarded up campsite named Crystal Lake where they soon encounter the mysterious Jason Voorhees and his deadly intentions.",
+      "director": [
+        "Marcus Nispel"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0758746/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0329101",
       "type": "movie",
       "name": "Freddy vs. Jason",
       "poster": "https://images.metahub.space/poster/medium/tt0329101/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0329101/img",
+      "cast": [
+        "Robert Englund",
+        "Ken Kirzinger",
+        "Kelly Rowland"
+      ],
+      "description": "Freddy Krueger and Jason Voorhees return to terrorize the teenagers of Elm Street. Only this time, they're out to get each other, too.",
+      "director": [
+        "Ronny Yu"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0329101/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0211443",
       "type": "movie",
       "name": "Jason X",
       "poster": "https://images.metahub.space/poster/medium/tt0211443/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0211443/img",
+      "cast": [
+        "Kane Hodder",
+        "Lexa Doig",
+        "Jeff Geddis"
+      ],
+      "description": "Jason Voorhees is cryogenically frozen at the beginning of the 21st century, and is discovered in the 25th century and taken to space. He gets thawed, and begins stalking and killing the crew of the spaceship that's transporting him.",
+      "director": [
+        "James Isaac"
+      ],
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0211443/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0107254",
       "type": "movie",
       "name": "Jason Goes to Hell: The Final Friday",
       "poster": "https://images.metahub.space/poster/medium/tt0107254/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0107254/img",
+      "cast": [
+        "John D. LeMay",
+        "Kari Keegan",
+        "Kane Hodder"
+      ],
+      "description": "Serial killer Jason Voorhees' supernatural origins are revealed.",
+      "director": [
+        "Adam Marcus"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0107254/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0097388",
       "type": "movie",
       "name": "Friday the 13th Part VIII: Jason Takes Manhattan",
       "poster": "https://images.metahub.space/poster/medium/tt0097388/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097388/img",
+      "cast": [
+        "Jensen Daggett",
+        "Kane Hodder",
+        "Todd Caldecott"
+      ],
+      "description": "Jason Voorhees is accidentally awakened from his watery grave and ends up stalking a ship full of graduating high-school students headed to Manhattan, New York.",
+      "director": [
+        "Rob Hedden"
+      ],
+      "genres": [
+        "Adventure",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0097388/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0095179",
       "type": "movie",
       "name": "Friday the 13th: The New Blood",
       "poster": "https://images.metahub.space/poster/medium/tt0095179/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095179/img",
+      "cast": [
+        "Terry Kiser",
+        "Jennifer Banko",
+        "John Otrin"
+      ],
+      "description": "Jason Voorhees is accidentally freed from his watery prison by a telekinetic teenager. Now, only she can stop him.",
+      "director": [
+        "John Carl Buechler"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0095179/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0091080",
       "type": "movie",
       "name": "Friday the 13th Part VI: Jason Lives",
       "poster": "https://images.metahub.space/poster/medium/tt0091080/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091080/img",
+      "cast": [
+        "Thom Mathews",
+        "Jennifer Cooke",
+        "David Kagen"
+      ],
+      "description": "Tommy Jarvis exhumes Jason Voorhees to cremate his corpse, but inadvertently brings him back to life instead. The newly revived killer seeks revenge, and Tommy may be the only one who can stop him.",
+      "director": [
+        "Tom McLoughlin"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0091080/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0089173",
       "type": "movie",
       "name": "Friday the 13th: A New Beginning",
       "poster": "https://images.metahub.space/poster/medium/tt0089173/img",
-      "releaseInfo": "1985"
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0089173/img",
+      "cast": [
+        "Melanie Kinnaman",
+        "John Shepherd",
+        "Anthony Barrile"
+      ],
+      "description": "Still haunted by his past, Tommy Jarvis, who, as a child, killed Jason Voorhees, is sent to a secluded halfway house in the countryside, where the killing of a young man triggers a brutal series of murders in the area.",
+      "director": [
+        "Danny Steinmann"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0089173/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0087298",
       "type": "movie",
       "name": "Friday the 13th: The Final Chapter",
       "poster": "https://images.metahub.space/poster/medium/tt0087298/img",
-      "releaseInfo": "1984"
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0087298/img",
+      "cast": [
+        "Erich Anderson",
+        "Judie Aronson",
+        "Peter Barton"
+      ],
+      "description": "After being pronounced dead and taken to a morgue, Jason Voorhees spontaneously revives, escapes from the hospital, and stalks a group of friends renting a house in the countryside near Crystal Lake.",
+      "director": [
+        "Joseph Zito"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0087298/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0083972",
       "type": "movie",
       "name": "Friday the 13th: Part 3",
       "poster": "https://images.metahub.space/poster/medium/tt0083972/img",
-      "releaseInfo": "1982"
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083972/img",
+      "cast": [
+        "Dana Kimmell",
+        "Tracie Savage",
+        "Richard Brooker"
+      ],
+      "description": "Jason Voorhees stalks a group of friends who have just arrived to spend the weekend at a cabin near Crystal Lake.",
+      "director": [
+        "Steve Miner"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0083972/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0082418",
       "type": "movie",
       "name": "Friday the 13th: Part 2",
       "poster": "https://images.metahub.space/poster/medium/tt0082418/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082418/img",
+      "cast": [
+        "Betsy Palmer",
+        "Amy Steel",
+        "John Furey"
+      ],
+      "description": "Five years after the events of the first film, a summer camp next to the infamous Camp Crystal Lake is preparing to open, but the legend of Jason is weighing heavy on the proceedings.",
+      "director": [
+        "Steve Miner"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0082418/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0080761",
       "type": "movie",
       "name": "Friday the 13th",
       "poster": "https://images.metahub.space/poster/medium/tt0080761/img",
-      "releaseInfo": "1980"
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0080761/img",
+      "cast": [
+        "Betsy Palmer",
+        "Adrienne King",
+        "Jeannine Taylor"
+      ],
+      "description": "A group of teenage camp counselors attempt to re-open an abandoned summer camp with a tragic past, but they are stalked by a mysterious, relentless killer.",
+      "director": [
+        "Sean S. Cunningham"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0080761/img",
+      "runtime": "95 min"
     }
   ]
 }

@@ -5,7 +5,25 @@
       "type": "movie",
       "name": "The Blackening",
       "poster": "https://images.metahub.space/poster/medium/tt11703244/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11703244/img",
+      "cast": [
+        "Grace Byers",
+        "Jermaine Fowler",
+        "Melvin Gregg"
+      ],
+      "description": "Seven friends go away for the weekend and end up trapped in a cabin with a killer who has a vendetta. Will their street smarts and knowledge of horror movies help them stay alive? Probably not.",
+      "director": [
+        "Tim Story"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt11703244/img",
+      "runtime": "97 min"
     }
   ]
 }

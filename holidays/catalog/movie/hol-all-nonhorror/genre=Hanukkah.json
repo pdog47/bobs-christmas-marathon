@@ -5,35 +5,121 @@
       "type": "movie",
       "name": "Love, Lights, Hanukkah!",
       "poster": "https://images.metahub.space/poster/medium/tt13342190/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt13342190/img",
+      "cast": [
+        "Mia Kirshner",
+        "Ben Savage",
+        "Marilu Henner"
+      ],
+      "description": "As Christina prepares her restaurant for its busiest time of year, she gets her DNA test revealing that she's Jewish. The discovery leads her to a new family and an unlikely romance over eight nights.",
+      "director": [
+        "Mark Jean"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt13342190/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt0317640",
       "type": "movie",
       "name": "The Hebrew Hammer",
       "poster": "https://images.metahub.space/poster/medium/tt0317640/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0317640/img",
+      "cast": [
+        "Adam Goldberg",
+        "Andy Dick",
+        "Judy Greer"
+      ],
+      "description": "An orthodox Jewish blaxploitation hero saves Hanukkah from the clutches of Santa Claus' evil son.",
+      "director": [
+        "Jonathan Kesselman"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0317640/img",
+      "runtime": "81 min"
     },
     {
       "id": "tt0382142",
       "type": "movie",
       "name": "Full-Court Miracle",
       "poster": "https://images.metahub.space/poster/medium/tt0382142/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://live.metahub.space/background/medium/tt0382142/img",
+      "cast": [
+        "Alex D. Linz",
+        "Richard T. Jones",
+        "R.H. Thomson"
+      ],
+      "description": "Inspired by the true story of University of Virginia basketball star Lamont Carr, the film centers on a group of young Jewish basketball players who search for a coach to help them out of a slump. The main character Alex Schlotsky is inspired by the true story of Alex Barbag and Chad Korpeck.",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "TV Movie",
+        "Family"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://live.metahub.space/logo/medium/tt0382142/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0271263",
       "type": "movie",
       "name": "Eight Crazy Nights",
       "poster": "https://images.metahub.space/poster/medium/tt0271263/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0271263/img",
+      "cast": [
+        "Adam Sandler",
+        "Rob Schneider",
+        "Jackie Sandler"
+      ],
+      "description": "Davey Stone, an alcoholic with a criminal record, is sentenced to community service under the supervision of an elderly referee. Davey is then faced with trying to reform and abandon his bad habits.",
+      "director": [
+        "Seth Kearsley"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Musical"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0271263/img",
+      "runtime": "76 min"
     },
     {
       "id": "tt0090633",
       "type": "movie",
       "name": "An American Tail",
       "poster": "https://images.metahub.space/poster/medium/tt0090633/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0090633/img",
+      "cast": [
+        "Dom DeLuise",
+        "Christopher Plummer",
+        "Erica Yohn"
+      ],
+      "description": "While emigrating to the United States, a young Russian mouse gets separated from his family and must locate them while trying to survive in a new country.",
+      "director": [
+        "Don Bluth"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0090633/img",
+      "runtime": "80 min"
     }
   ]
 }

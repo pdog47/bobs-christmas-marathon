@@ -5,14 +5,49 @@
       "type": "movie",
       "name": "Presidents Day",
       "poster": "https://images.metahub.space/poster/medium/tt5903870/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://live.metahub.space/background/medium/tt5903870/img",
+      "cast": [
+        "Monica Ricketts",
+        "David Zuckerman",
+        "Jud Zumwalt"
+      ],
+      "description": "The zombified leaders of the free world rise from the dead to hunt down a group of ill-fated teens and give them a lethal lesson in American history. Their only hope for survival is to summon the demonic spirit of John Wilkes Booth.",
+      "director": [
+        "David Zuckerman"
+      ],
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://live.metahub.space/logo/medium/tt5903870/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt1581336",
       "type": "movie",
       "name": "President's Day",
       "poster": "https://images.metahub.space/poster/medium/tt1581336/img",
-      "releaseInfo": "2010"
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt1581336/img",
+      "cast": [
+        "Bennie Mack McCoy IV",
+        "Lizzy Denning",
+        "Nicolette le Faye"
+      ],
+      "description": "A high school election turns deadly when a homicidal maniac dressed like Abe Lincoln starts killing off candidates.",
+      "director": [
+        "Chris LaMartina"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1581336/img",
+      "runtime": "82 min"
     }
   ]
 }

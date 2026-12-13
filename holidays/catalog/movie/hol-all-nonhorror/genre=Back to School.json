@@ -5,70 +5,247 @@
       "type": "movie",
       "name": "Inside Out",
       "poster": "https://images.metahub.space/poster/medium/tt2096673/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2096673/img",
+      "cast": [
+        "Amy Poehler",
+        "Bill Hader",
+        "Lewis Black"
+      ],
+      "description": "After a young girl is uprooted from her Midwest life and moved to San Francisco, her emotions conflict on how best to navigate her new reality.",
+      "director": [
+        "Ronnie Del Carmen",
+        "Pete Docter"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt2096673/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt1453405",
       "type": "movie",
       "name": "Monsters University",
       "poster": "https://images.metahub.space/poster/medium/tt1453405/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1453405/img",
+      "cast": [
+        "Billy Crystal",
+        "John Goodman",
+        "Steve Buscemi"
+      ],
+      "description": "A look at the relationship between Mike Wazowski and James P. \"Sully\" Sullivan during their days at Monsters University, when they weren't necessarily the best of friends.",
+      "director": [
+        "Dan Scanlon"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1453405/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt1232829",
       "type": "movie",
       "name": "21 Jump Street",
       "poster": "https://images.metahub.space/poster/medium/tt1232829/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1232829/img",
+      "cast": [
+        "Jonah Hill",
+        "Channing Tatum",
+        "Ice Cube"
+      ],
+      "description": "A pair of underachieving cops are sent back to a local high school to blend in and bring down a synthetic drug ring.",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1232829/img",
+      "runtime": "109 min"
     },
     {
       "id": "tt1196141",
       "type": "movie",
       "name": "Diary of a Wimpy Kid",
       "poster": "https://images.metahub.space/poster/medium/tt1196141/img",
-      "releaseInfo": "2010"
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt1196141/img",
+      "cast": [
+        "Zachary Gordon",
+        "Robert Capron",
+        "Rachael Harris"
+      ],
+      "description": "Greg Heffley is a 12-year-old who is fresh out of elementary and transitions to middle school, where he has to learn the consequences and responsibility to survive the year.",
+      "director": [
+        "Thor Freudenthal"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1196141/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0377092",
       "type": "movie",
       "name": "Mean Girls",
       "poster": "https://images.metahub.space/poster/medium/tt0377092/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0377092/img",
+      "cast": [
+        "Lindsay Lohan",
+        "Jonathan Bennett",
+        "Rachel McAdams"
+      ],
+      "description": "Cady Heron is a hit with The Plastics, the A-list girl clique at her new school, until she makes the mistake of falling for Aaron Samuels, the ex-boyfriend of alpha Plastic Regina George.",
+      "director": [
+        "Mark Waters"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0377092/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0145487",
       "type": "movie",
       "name": "Spider-Man",
       "poster": "https://images.metahub.space/poster/medium/tt0145487/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0145487/img",
+      "cast": [
+        "Tobey Maguire",
+        "Kirsten Dunst",
+        "Willem Dafoe"
+      ],
+      "description": "A shy teenager is bitten by a genetically modified spider and uses his new spider-like abilities to fight injustice as a masked superhero.",
+      "director": [
+        "Sam Raimi"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0145487/img",
+      "runtime": "121 min"
     },
     {
       "id": "tt0241527",
       "type": "movie",
       "name": "Harry Potter and the Sorcerer's Stone",
       "poster": "https://images.metahub.space/poster/medium/tt0241527/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0241527/img",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson"
+      ],
+      "description": "An orphaned boy enrolls in a school of wizardry, where he learns the truth about himself, his family and the terrible evil that haunts the magical world.",
+      "director": [
+        "Chris Columbus"
+      ],
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
+      "runtime": "152 min"
     },
     {
       "id": "tt0112508",
       "type": "movie",
       "name": "Billy Madison",
       "poster": "https://images.metahub.space/poster/medium/tt0112508/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0112508/img",
+      "cast": [
+        "Adam Sandler",
+        "Darren McGavin",
+        "Bridgette Wilson-Sampras"
+      ],
+      "description": "In order to inherit his fed-up father Brian's hotel empire, immature and lazy Billy Madison must repeat grades one through twelve all over again. The further Billy progresses, the harder his hated rival Eric Gordon tries to stop him.",
+      "director": [
+        "Tamra Davis"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0112508/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0097165",
       "type": "movie",
       "name": "Dead Poets Society",
       "poster": "https://images.metahub.space/poster/medium/tt0097165/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097165/img",
+      "cast": [
+        "Robin Williams",
+        "Robert Sean Leonard",
+        "Ethan Hawke"
+      ],
+      "description": "A maverick teacher at a prestigious New England boys' boarding school uses poetry to embolden his pupils to new heights of self-expression.",
+      "director": [
+        "Peter Weir"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0097165/img",
+      "runtime": "129 min"
     },
     {
       "id": "tt0077631",
       "type": "movie",
       "name": "Grease",
       "poster": "https://images.metahub.space/poster/medium/tt0077631/img",
-      "releaseInfo": "1978"
+      "releaseInfo": "1978",
+      "background": "https://images.metahub.space/background/medium/tt0077631/img",
+      "cast": [
+        "John Travolta",
+        "Olivia Newton-John",
+        "Stockard Channing"
+      ],
+      "description": "Good girl Sandy Olsson and greaser Danny Zuko fell in love over the summer. When they unexpectedly discover they're now in the same high school, will they be able to rekindle their romance?",
+      "director": [
+        "Randal Kleiser"
+      ],
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0077631/img",
+      "runtime": "110 min"
     }
   ]
 }

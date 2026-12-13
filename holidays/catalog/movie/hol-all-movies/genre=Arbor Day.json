@@ -5,14 +5,49 @@
       "type": "movie",
       "name": "Arbor Demon",
       "poster": "https://images.metahub.space/poster/medium/tt4375268/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4375268/img",
+      "cast": [
+        "Fiona Dourif",
+        "Kevin Ryan",
+        "Jake Busey"
+      ],
+      "description": "An adventurous woman with a secret from her husband insists the couple go camping to reconnect. Something in the woods wipes out a group of hunters nearby, preventing the couple from leaving their tent. Secrets and supernatural st...",
+      "director": [
+        "Patrick Rea"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4375268/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt19637512",
       "type": "movie",
       "name": "Arbor Day",
       "poster": "https://images.metahub.space/poster/medium/tt19637512/img",
-      "releaseInfo": "1990"
+      "releaseInfo": "1990",
+      "background": "https://live.metahub.space/background/medium/tt19637512/img",
+      "cast": [
+        "Scott Bradshaw",
+        "Chris Calomino",
+        "Michael Calomino"
+      ],
+      "description": "While planting a tree as part of an Arbor Day celebration, Elmer Jacobs witnesses the horrifying slaughter of his parents by a grizzly bear. Catatonic for 20 years, he is taunted by apathetic doctors and a cruel hospital staff when he finally snaps like the branch of a tree, and begins a vengeful slaughter, reaping a crop of victims using gardening tools. Unaware of Elmer's rampage, a group of teens party in his abandoned house only to be chopped down one by one.",
+      "director": [
+        "Joseph Sikorski"
+      ],
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://live.metahub.space/logo/medium/tt19637512/img",
+      "runtime": "80 min"
     }
   ]
 }

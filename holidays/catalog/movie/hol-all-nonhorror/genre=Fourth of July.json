@@ -5,119 +5,423 @@
       "type": "movie",
       "name": "Top Gun: Maverick",
       "poster": "https://images.metahub.space/poster/medium/tt1745960/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt1745960/img",
+      "cast": [
+        "Tom Cruise",
+        "Jennifer Connelly",
+        "Miles Teller"
+      ],
+      "description": "The story involves Maverick confronting his past while training a group of younger Top Gun graduates, including the son of his deceased best friend, for a dangerous mission.",
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1745960/img",
+      "runtime": "131 min"
     },
     {
       "id": "tt1628841",
       "type": "movie",
       "name": "Independence Day: Resurgence",
       "poster": "https://images.metahub.space/poster/medium/tt1628841/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt1628841/img",
+      "cast": [
+        "Liam Hemsworth",
+        "Jeff Goldblum",
+        "Bill Pullman"
+      ],
+      "description": "Two decades after the first Independence Day invasion, Earth is faced with a new extra-Solar threat. But will mankind's new space defenses be enough?",
+      "director": [
+        "Roland Emmerich"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1628841/img",
+      "runtime": "120 min"
     },
     {
       "id": "tt4846340",
       "type": "movie",
       "name": "Hidden Figures",
       "poster": "https://images.metahub.space/poster/medium/tt4846340/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4846340/img",
+      "cast": [
+        "Taraji P. Henson",
+        "Octavia Spencer",
+        "Janelle Monáe"
+      ],
+      "description": "Three female African-American mathematicians play a pivotal role in astronaut John Glenn's launch into orbit while dealing with racial and gender discrimination.",
+      "director": [
+        "Theodore Melfi"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt4846340/img",
+      "runtime": "127 min"
     },
     {
       "id": "tt0458339",
       "type": "movie",
       "name": "Captain America: The First Avenger",
       "poster": "https://images.metahub.space/poster/medium/tt0458339/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt0458339/img",
+      "cast": [
+        "Chris Evans",
+        "Hugo Weaving",
+        "Samuel L. Jackson"
+      ],
+      "description": "Steve Rogers, a rejected military soldier, transforms into Captain America after taking a dose of a \"Super-Soldier serum\". But being Captain America comes at a price as he attempts to take down a warmonger and a terrorist organiza...",
+      "director": [
+        "Joe Johnston"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0458339/img",
+      "runtime": "124 min"
     },
     {
       "id": "tt0349825",
       "type": "movie",
       "name": "Miracle",
       "poster": "https://images.metahub.space/poster/medium/tt0349825/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0349825/img",
+      "cast": [
+        "Kurt Russell",
+        "Patricia Clarkson",
+        "Nathan West"
+      ],
+      "description": "The true story of Herb Brooks, the player-turned-coach who led the 1980 U.S. Olympic hockey team to victory over the seemingly invincible Soviet squad.",
+      "director": [
+        "Gavin O&apos;Connor"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0349825/img",
+      "runtime": "135 min"
     },
     {
       "id": "tt0368891",
       "type": "movie",
       "name": "National Treasure",
       "poster": "https://images.metahub.space/poster/medium/tt0368891/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0368891/img",
+      "cast": [
+        "Nicolas Cage",
+        "Diane Kruger",
+        "Justin Bartha"
+      ],
+      "description": "A historian races to find the legendary Templar Treasure before a team of mercenaries.",
+      "director": [
+        "Jon Turteltaub"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0368891/img",
+      "runtime": "131 min"
     },
     {
       "id": "tt0187393",
       "type": "movie",
       "name": "The Patriot",
       "poster": "https://images.metahub.space/poster/medium/tt0187393/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0187393/img",
+      "cast": [
+        "Mel Gibson",
+        "Heath Ledger",
+        "Joely Richardson"
+      ],
+      "description": "Peaceful farmer Benjamin Martin is driven to lead the Colonial Militia during the American Revolution when a sadistic British officer murders his son.",
+      "director": [
+        "Roland Emmerich"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0187393/img",
+      "runtime": "165 min"
     },
     {
       "id": "tt0118571",
       "type": "movie",
       "name": "Air Force One",
       "poster": "https://images.metahub.space/poster/medium/tt0118571/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0118571/img",
+      "cast": [
+        "Harrison Ford",
+        "Gary Oldman",
+        "Glenn Close"
+      ],
+      "description": "The US President must save himself and his family when Air Force One is hijacked by communist radicals with them on board.",
+      "director": [
+        "Wolfgang Petersen"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0118571/img",
+      "runtime": "124 min"
     },
     {
       "id": "tt0116629",
       "type": "movie",
       "name": "Independence Day",
       "poster": "https://images.metahub.space/poster/medium/tt0116629/img",
-      "releaseInfo": "1996"
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0116629/img",
+      "cast": [
+        "Will Smith",
+        "Bill Pullman",
+        "Jeff Goldblum"
+      ],
+      "description": "The aliens are coming and their goal is to invade and destroy Earth. Fighting superior technology, mankind's best weapon is the will to survive.",
+      "director": [
+        "Roland Emmerich"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0116629/img",
+      "runtime": "145 min"
     },
     {
       "id": "tt0112346",
       "type": "movie",
       "name": "The American President",
       "poster": "https://images.metahub.space/poster/medium/tt0112346/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0112346/img",
+      "cast": [
+        "Michael Douglas",
+        "Annette Bening",
+        "Martin Sheen"
+      ],
+      "description": "The U.S. President falls for a lobbyist during a re-election battle that's already tough enough.",
+      "director": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0112346/img",
+      "runtime": "113 min"
     },
     {
       "id": "tt0108037",
       "type": "movie",
       "name": "The Sandlot",
       "poster": "https://images.metahub.space/poster/medium/tt0108037/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0108037/img",
+      "cast": [
+        "Tom Guiry",
+        "Mike Vitar",
+        "Art LaFleur"
+      ],
+      "description": "In the summer of 1962, a new kid in town is taken under the wing of a young baseball prodigy and his rowdy team, resulting in many adventures.",
+      "director": [
+        "David Mickey Evans"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0108037/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt0104694",
       "type": "movie",
       "name": "A League of Their Own",
       "poster": "https://images.metahub.space/poster/medium/tt0104694/img",
-      "releaseInfo": "1992"
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0104694/img",
+      "cast": [
+        "Tom Hanks",
+        "Geena Davis",
+        "Lori Petty"
+      ],
+      "description": "During World War II, sisters Dottie and Kit join the first female professional baseball league and struggle to help it succeed amid their own growing rivalry.",
+      "director": [
+        "Penny Marshall"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0104694/img",
+      "runtime": "128 min"
     },
     {
       "id": "tt0096969",
       "type": "movie",
       "name": "Born on the Fourth of July",
       "poster": "https://images.metahub.space/poster/medium/tt0096969/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0096969/img",
+      "cast": [
+        "Tom Cruise",
+        "Bryan Larkin",
+        "Raymond J. Barry"
+      ],
+      "description": "The biography of Ron Kovic. Paralyzed in the Vietnam war, he becomes an anti-war and pro-human rights political activist after feeling betrayed by the country for which he fought.",
+      "director": [
+        "Oliver Stone"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0096969/img",
+      "runtime": "145 min"
     },
     {
       "id": "tt0097441",
       "type": "movie",
       "name": "Glory",
       "poster": "https://images.metahub.space/poster/medium/tt0097441/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097441/img",
+      "cast": [
+        "Matthew Broderick",
+        "Denzel Washington",
+        "Cary Elwes"
+      ],
+      "description": "Robert Gould Shaw leads the U.S. Civil War's first all-black volunteer company, fighting prejudices from both his own Union Army, and the Confederates.",
+      "director": [
+        "Edward Zwick"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0097441/img",
+      "runtime": "122 min"
     },
     {
       "id": "tt0068156",
       "type": "movie",
       "name": "1776",
       "poster": "https://images.metahub.space/poster/medium/tt0068156/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0068156/img",
+      "cast": [
+        "William Daniels",
+        "Howard Da Silva",
+        "Ken Howard"
+      ],
+      "description": "A musical retelling of the American Revolution's political struggle in the Continental Congress to declare independence.",
+      "director": [
+        "Peter H. Hunt"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "History"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0068156/img",
+      "runtime": "141 min"
     },
     {
       "id": "tt0035575",
       "type": "movie",
       "name": "Yankee Doodle Dandy",
       "poster": "https://images.metahub.space/poster/medium/tt0035575/img",
-      "releaseInfo": "1942"
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0035575/img",
+      "cast": [
+        "James Cagney",
+        "Joan Leslie",
+        "Walter Huston"
+      ],
+      "description": "The life of the renowned musical composer, playwright, actor, dancer, and singer George M. Cohan.",
+      "director": [
+        "Michael Curtiz"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0035575/img",
+      "runtime": "126 min"
     },
     {
       "id": "tt0031679",
       "type": "movie",
       "name": "Mr. Smith Goes to Washington",
       "poster": "https://images.metahub.space/poster/medium/tt0031679/img",
-      "releaseInfo": "1939"
+      "releaseInfo": "1939",
+      "background": "https://images.metahub.space/background/medium/tt0031679/img",
+      "cast": [
+        "James Stewart",
+        "Jean Arthur",
+        "Claude Rains"
+      ],
+      "description": "A naive youth leader is appointed to fill a vacancy in the U.S. Senate. His idealistic plans promptly collide with corruption at home and subterfuge from his hero in Washington, but he tries to forge ahead despite attacks on his c...",
+      "director": [
+        "Frank Capra"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0031679/img",
+      "runtime": "130 min"
     }
   ]
 }

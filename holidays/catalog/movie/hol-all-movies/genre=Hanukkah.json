@@ -5,21 +5,73 @@
       "type": "movie",
       "name": "Happy Horror Days",
       "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt2562146",
       "type": "movie",
       "name": "Hanukkah",
       "poster": "https://images.metahub.space/poster/medium/tt2562146/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://live.metahub.space/background/medium/tt2562146/img",
+      "cast": [
+        "Charles Fleischer",
+        "Sid Haig",
+        "Caroline Williams"
+      ],
+      "description": "A group of Jewish teens are getting ready to party for the holidays but are in for a Festival of Frights. With the help of a wise rabbi, they deduce that the murder victims have violated Judaic law and that their only chance at survival is to embrace their faith.",
+      "director": [
+        "Eben McGarr"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.3",
+      "logo": "https://live.metahub.space/logo/medium/tt2562146/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt7841536",
       "type": "movie",
       "name": "Holiday Hell",
       "poster": "https://images.metahub.space/poster/medium/tt7841536/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://live.metahub.space/background/medium/tt7841536/img",
+      "cast": [
+        "Jeffrey Combs",
+        "Lisa Coronado",
+        "Joel Murray"
+      ],
+      "description": "A mysterious shopkeeper narrates four horror tales, each set during a different holiday.",
+      "director": [
+        "David Burns",
+        "Jeff Ferrell",
+        "Jeremy Berg",
+        "Jeff Vigil"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://live.metahub.space/logo/medium/tt7841536/img",
+      "runtime": "100 min"
     }
   ]
 }

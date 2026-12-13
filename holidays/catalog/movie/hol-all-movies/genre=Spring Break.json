@@ -5,49 +5,169 @@
       "type": "movie",
       "name": "Piranha 3D",
       "poster": "https://images.metahub.space/poster/medium/tt0464154/img",
-      "releaseInfo": "2010"
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt0464154/img",
+      "cast": [
+        "Elisabeth Shue",
+        "Jerry O&apos;Connell",
+        "Richard Dreyfuss"
+      ],
+      "description": "After a sudden underwater tremor sets free scores of the prehistoric man-eating fish, an unlikely group of strangers must band together to stop themselves from becoming fish food for the area's new razor-toothed residents.",
+      "director": [
+        "Alexandre Aja"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0464154/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0458480",
       "type": "movie",
       "name": "Simon Says",
       "poster": "https://images.metahub.space/poster/medium/tt0458480/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0458480/img",
+      "cast": [
+        "Crispin Glover",
+        "Margo Harshman",
+        "Greg Cipes"
+      ],
+      "description": "Five high school seniors (3 cute girls) in a VW van on their way to camp by a river in the forest hear about a boy, who once killed his identical twin and parents in the area. They ignore the warning.",
+      "director": [
+        "William Dear"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0458480/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt0264323",
       "type": "movie",
       "name": "2001 Maniacs",
       "poster": "https://images.metahub.space/poster/medium/tt0264323/img",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0264323/img",
+      "cast": [
+        "Robert Englund",
+        "Lin Shaye",
+        "Giuseppe Andrews"
+      ],
+      "description": "Eight college students travelling to Florida for Spring Break stumble into a remote town in Georgia, where they are set upon by the residents.",
+      "director": [
+        "Tim Sullivan"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0264323/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt0331953",
       "type": "movie",
       "name": "Club Dread",
       "poster": "https://images.metahub.space/poster/medium/tt0331953/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0331953/img",
+      "cast": [
+        "Jay Chandrasekhar",
+        "Bill Paxton",
+        "Kevin Heffernan"
+      ],
+      "description": "When a serial killer interrupts the fun at the swanky Coconut Pete's Coconut Beach Resort--a hedonistic island paradise for swingers--it's up to the club's staff to stop the violence...or at least hide it.",
+      "director": [
+        "Jay Chandrasekhar"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0331953/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt0103077",
       "type": "movie",
       "name": "There's Nothing Out There",
       "poster": "https://images.metahub.space/poster/medium/tt0103077/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0103077/img",
+      "cast": [
+        "Craig Peck",
+        "Wendy Bednarz",
+        "Mark Collver"
+      ],
+      "description": "When a horror film buff tries to warn his friends spending spring break in a house in the woods of impending danger, they scoff at him, that is, until a huge mutant frog starts to pick them up one by one.",
+      "director": [
+        "Rolfe Kanefsky"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0103077/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0095740",
       "type": "movie",
       "name": "Nightmare Beach",
       "poster": "https://images.metahub.space/poster/medium/tt0095740/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0095740/img",
+      "cast": [
+        "Nicolas De Toth",
+        "Sarah Buxton",
+        "Rawley Valverde"
+      ],
+      "description": "After the execution of a motorcycle gang leader convicted of murder, a helmeted biker goes on a killing spree during spring break in Florida.",
+      "director": [
+        "James Justice",
+        "Umberto Lenzi"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0095740/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0207093",
       "type": "movie",
       "name": "Shallow Grave",
       "poster": "https://images.metahub.space/poster/medium/tt0207093/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0207093/img",
+      "cast": [
+        "Tony March",
+        "Lisa Stahl",
+        "Tom Law"
+      ],
+      "description": "When four young college girls stumble upon a murder, they find themselves targeted by a killer who will stop at nothing to silence them.",
+      "director": [
+        "Richard Styles"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0207093/img",
+      "runtime": "89 min"
     }
   ]
 }

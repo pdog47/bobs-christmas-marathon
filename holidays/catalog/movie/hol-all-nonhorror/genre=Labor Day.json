@@ -5,49 +5,172 @@
       "type": "movie",
       "name": "Labor Day",
       "poster": "https://images.metahub.space/poster/medium/tt1967545/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1967545/img",
+      "cast": [
+        "Kate Winslet",
+        "Josh Brolin",
+        "Gattlin Griffith"
+      ],
+      "description": "Depressed single mom Adele and her son Henry offer a wounded, fearsome man a ride. As police search town for the escaped convict, the mother and son gradually learn his true story as their options become increasingly limited.",
+      "director": [
+        "Jason Reitman"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1967545/img",
+      "runtime": "111 min"
     },
     {
       "id": "tt0098627",
       "type": "movie",
       "name": "Weekend at Bernie's",
       "poster": "https://images.metahub.space/poster/medium/tt0098627/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098627/img",
+      "cast": [
+        "Andrew McCarthy",
+        "Jonathan Silverman",
+        "Catherine Mary Stewart"
+      ],
+      "description": "Two idiots try to pretend that their murdered employer is really alive, leading the hitman to attempt to track him down to finish him off.",
+      "director": [
+        "Ted Kotcheff"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0098627/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0092890",
       "type": "movie",
       "name": "Dirty Dancing",
       "poster": "https://images.metahub.space/poster/medium/tt0092890/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0092890/img",
+      "cast": [
+        "Patrick Swayze",
+        "Jennifer Grey",
+        "Jerry Orbach"
+      ],
+      "description": "Spending the summer at a Catskills resort with her family, Frances \"Baby\" Houseman falls in love with the camp's dance instructor, Johnny Castle.",
+      "director": [
+        "Emile Ardolino"
+      ],
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0092890/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0092005",
       "type": "movie",
       "name": "Stand by Me",
       "poster": "https://images.metahub.space/poster/medium/tt0092005/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0092005/img",
+      "cast": [
+        "Wil Wheaton",
+        "River Phoenix",
+        "Corey Feldman"
+      ],
+      "description": "A writer recounts a childhood journey with his friends to view the body of a boy who went missing in the woods.",
+      "director": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0092005/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0050839",
       "type": "movie",
       "name": "Peyton Place",
       "poster": "https://images.metahub.space/poster/medium/tt0050839/img",
-      "releaseInfo": "1957"
+      "releaseInfo": "1957",
+      "background": "https://images.metahub.space/background/medium/tt0050839/img",
+      "cast": [
+        "Lana Turner",
+        "Lee Philips",
+        "Lloyd Nolan"
+      ],
+      "description": "A peaceful New England town hides secrets and scandals.",
+      "director": [
+        "Mark Robson"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0050839/img",
+      "runtime": "157 min"
     },
     {
       "id": "tt0048491",
       "type": "movie",
       "name": "Picnic",
       "poster": "https://images.metahub.space/poster/medium/tt0048491/img",
-      "releaseInfo": "1955"
+      "releaseInfo": "1955",
+      "background": "https://images.metahub.space/background/medium/tt0048491/img",
+      "cast": [
+        "William Holden",
+        "Kim Novak",
+        "Betty Field"
+      ],
+      "description": "Emotions are ignited among the complacent townsfolk when a handsome drifter arrives in a small Kansas community on the morning of the Labor Day picnic.",
+      "director": [
+        "Joshua Logan"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0048491/img",
+      "runtime": "114 min"
     },
     {
       "id": "tt0043924",
       "type": "movie",
       "name": "A Place in the Sun",
       "poster": "https://images.metahub.space/poster/medium/tt0043924/img",
-      "releaseInfo": "1951"
+      "releaseInfo": "1951",
+      "background": "https://images.metahub.space/background/medium/tt0043924/img",
+      "cast": [
+        "Montgomery Clift",
+        "Elizabeth Taylor",
+        "Shelley Winters"
+      ],
+      "description": "A poor boy gets a job working for his rich uncle and ends up falling in love with two women.",
+      "director": [
+        "George Stevens"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0043924/img",
+      "runtime": "122 min"
     }
   ]
 }

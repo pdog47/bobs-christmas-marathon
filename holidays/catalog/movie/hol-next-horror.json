@@ -5,266 +5,925 @@
       "type": "movie",
       "name": "The Substance",
       "poster": "https://images.metahub.space/poster/medium/tt17526714/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt17526714/img",
+      "cast": [
+        "Demi Moore",
+        "Margaret Qualley",
+        "Dennis Quaid"
+      ],
+      "description": "A fading celebrity takes a black-market drug: a cell-replicating substance that helps her create a younger, better version of herself.",
+      "director": [
+        "Coralie Fargeat"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt17526714/img",
+      "runtime": "142 min"
     },
     {
       "id": "tt27218960",
       "type": "movie",
       "name": "Y2K",
       "poster": "https://images.metahub.space/poster/medium/tt27218960/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt27218960/img",
+      "cast": [
+        "Jaeden Martell",
+        "Rachel Zegler",
+        "Julian Dennison"
+      ],
+      "description": "Two high-school nobodies make the decision to crash a Y2K party. The night becomes even crazier than they could have ever dreamed when the clock strikes midnight.",
+      "director": [
+        "Kyle Mooney"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt27218960/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt11569658",
       "type": "movie",
       "name": "Snow Falls",
       "poster": "https://images.metahub.space/poster/medium/tt11569658/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt11569658/img",
+      "cast": [
+        "Victoria Moroles",
+        "Anna Grace Barlow",
+        "Johnny Berchtold"
+      ],
+      "description": "After a winter storm strands five friends in a remote cabin with no power and little food, disorientation slowly claims their sanity as each of them succumbs to a fear that the snow itself may be contaminated or somehow evil.",
+      "director": [
+        "Colton Tran"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.0",
+      "logo": "https://images.metahub.space/logo/medium/tt11569658/img",
+      "runtime": "80 min"
     },
     {
       "id": "tt27166743",
       "type": "movie",
       "name": "Amityville Ripper",
       "poster": "https://images.metahub.space/poster/medium/tt27166743/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://live.metahub.space/background/medium/tt27166743/img",
+      "cast": [
+        "Kelsey Ann Baker",
+        "Angel Nichole Bradford",
+        "Anna Clary"
+      ],
+      "description": "When a collector acquires Jack the Ripper's knife at an Amityville auction, she knows it carries the supernatural essence of an infamous killer.",
+      "director": [
+        "Bobby Canipe Jr."
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "2.5",
+      "logo": "https://live.metahub.space/logo/medium/tt27166743/img",
+      "runtime": "79 min"
     },
     {
       "id": "tt12597710",
       "type": "movie",
       "name": "Time's Up",
       "poster": "https://images.metahub.space/poster/medium/tt12597710/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://live.metahub.space/background/medium/tt12597710/img",
+      "cast": [
+        "Damian Maffei",
+        "Hannah Fierman",
+        "L.C. Holt"
+      ],
+      "description": "On New Year's Eve, a faculty party for teachers is beset upon by an unexpected guest with an unusual request: participate in a scavenger hunt or die.",
+      "director": [
+        "L.C. Holt"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://live.metahub.space/logo/medium/tt12597710/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt23854314",
       "type": "movie",
       "name": "Terror Train 2",
       "poster": "https://images.metahub.space/poster/medium/tt23854314/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://live.metahub.space/background/medium/tt23854314/img",
+      "cast": [
+        "Robyn Alomar",
+        "Nadine Bhabha",
+        "Nia Roam"
+      ],
+      "description": "A year has passed since a series of gruesome murders took the lives of multiple college seniors aboard the now infamous Terror Train. The survivors are coerced to go on a New Year's Eve redemption ride aboard the very same train, where a new kind of evil awaits and the terrified passengers must once again fight to survive the ride.",
+      "director": [
+        "Philippe Gagnon"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://live.metahub.space/logo/medium/tt23854314/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt13723064",
       "type": "movie",
       "name": "All My Friends Are Dead",
       "poster": "https://images.metahub.space/poster/medium/tt13723064/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt13723064/img",
+      "cast": [
+        "Julia Wieniawa-Narkiewicz",
+        "Mateusz Wieclawek",
+        "Adam Turczyk"
+      ],
+      "description": "During the New Year's Eve party of a bunch of friends, a series of crazy events brings out secrets, breaks hearts and leads to a shocking ending.",
+      "director": [
+        "Jan Belcl"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt13723064/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt8456656",
       "type": "movie",
       "name": "Happy Horror Days",
       "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt9805504",
       "type": "movie",
       "name": "Break",
       "poster": "https://images.metahub.space/poster/medium/tt9805504/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt9805504/img",
+      "cast": [
+        "Irina Antonenko",
+        "Andrey Nazimov",
+        "Denis Kosyakov"
+      ],
+      "description": "Five young adults, who want to celebrate New Years Eve on top of a mountain, one of them drops out, they get stuck in a gondola lift. What started out as an adventurous party, soon becomes a fight for survival.",
+      "director": [
+        "Tigran Sahakyan"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt9805504/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt3079568",
       "type": "movie",
       "name": "Minutes to Midnight",
       "poster": "https://images.metahub.space/poster/medium/tt3079568/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt3079568/img",
+      "cast": [
+        "Bill Moseley",
+        "Kane Hodder",
+        "Richard Grieco",
+        "John Hennigan"
+      ],
+      "director": [
+        "Eric Forsberg"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "logo": "https://images.metahub.space/logo/medium/tt3079568/img"
     },
     {
       "id": "tt4082644",
       "type": "movie",
       "name": "Canaries",
       "poster": "https://images.metahub.space/poster/medium/tt4082644/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4082644/img",
+      "cast": [
+        "Robert Pugh",
+        "Sophie Melville",
+        "Hannah Daniel"
+      ],
+      "description": "The first wave of an alien invasion coincides with a New Years Eve party in a Welsh valley.",
+      "director": [
+        "Peter Stray"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt4082644/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt5737582",
       "type": "movie",
       "name": "Midnighters",
       "poster": "https://images.metahub.space/poster/medium/tt5737582/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5737582/img",
+      "cast": [
+        "Alexandra Essoe",
+        "Perla Haney-Jardine",
+        "Dylan McTee"
+      ],
+      "description": "Their marriage was already in trouble. Then came the accident and bad decisions. Their troubles just got so much worse.",
+      "director": [
+        "Julius Ramsay"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt5737582/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt6304610",
       "type": "movie",
       "name": "Long Night in a Dead City",
       "poster": "https://images.metahub.space/poster/medium/tt6304610/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt6304610/img",
+      "cast": [
+        "Anna Rizzo",
+        "Alan Rowe Kelly",
+        "Laura Pepper"
+      ],
+      "description": "Long Night in a Dead City is a dark coming of age tale written by celebrated playwright Lenny Schwartz and directed by award-winning filmmaker Richard Griffin.",
+      "director": [
+        "Richard Griffin"
+      ],
+      "genres": [
+        "Mystery",
+        "Horror"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://live.metahub.space/logo/medium/tt6304610/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt7029854",
       "type": "movie",
       "name": "The Mansion",
       "poster": "https://images.metahub.space/poster/medium/tt7029854/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt7029854/img",
+      "cast": [
+        "Marc Jarousseau",
+        "Nathalie Odzierejko",
+        "Ludovik"
+      ],
+      "description": "A band of students comes to celebrate the New Year in an old manor house isolated from everything. But soon after their arrival, strange events disrupt the atmosphere, before the party turns squarely to the nightmare.",
+      "director": [
+        "Tony T. Datis"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt7029854/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt4419364",
       "type": "movie",
       "name": "Holidays",
       "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4419364/img",
+      "cast": [
+        "Madeleine Coghlan",
+        "Savannah Kennick",
+        "Rick Peters"
+      ],
+      "description": "'Holidays' is an anthology feature film that puts a uniquely dark and original spin on some of the most iconic and beloved holidays of all time by challenging our folklore, traditions and assumptions.",
+      "director": [
+        "Anthony Scott Burns",
+        "Kevin Kölsch",
+        "Nicholas McCarthy"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4419364/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt4982166",
       "type": "movie",
       "name": "The Night of the Virgin",
       "poster": "https://images.metahub.space/poster/medium/tt4982166/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4982166/img",
+      "cast": [
+        "Javier Bódalo",
+        "Miriam Martín",
+        "Víctor Amilibia"
+      ],
+      "description": "In this horror-comedy, at a New Year's Eve party, Nico, a naive twenty year old, sets out ready to lose his virginity at all costs that same night. In the middle of the party, his gaze crosses Medea, a cunning and attractive matur...",
+      "director": [
+        "Roberto San Sebastián"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt4982166/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt1836953",
       "type": "movie",
       "name": "The Eve",
       "poster": "https://images.metahub.space/poster/medium/tt1836953/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt1836953/img",
+      "cast": [
+        "Evan Bass",
+        "Miriam LaChioma",
+        "Al Thompson"
+      ],
+      "description": "Friends head off to the remote island of Martha's Vineyard to celebrate New Year's Eve and reconnect. As tensions rise, an unforeseen presence halts celebrations and instead turns their holiday into a fight to live through to the ...",
+      "director": [
+        "Ritchie Steven Filippi"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1836953/img",
+      "runtime": "79 min"
     },
     {
       "id": "tt2772092",
       "type": "movie",
       "name": "Antisocial",
       "poster": "https://images.metahub.space/poster/medium/tt2772092/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt2772092/img",
+      "cast": [
+        "Michelle Mylett",
+        "Cody Ray Thompson",
+        "Adam Christie"
+      ],
+      "description": "Five university friends gather at a house party to ring in the New Year. Unbeknownst to them, an epidemic has erupted outside, causing outbreaks around the world.",
+      "director": [
+        "Cody Calahan"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2772092/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt3390170",
       "type": "movie",
       "name": "You Better Watch Out!",
       "poster": "https://images.metahub.space/poster/medium/tt3390170/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt3390170/img",
+      "cast": [
+        "Vinnie Alley",
+        "Jason Byrne",
+        "David Civitarese"
+      ],
+      "description": "From the dark and twisted imaginations of Jay Byrne and Michael Welch comes a brand new holiday themed anthology film. The Storytellers are gathering on Thanksgiving for their yearly get together. This year Rich, Steve and Lori ea...",
+      "director": [
+        "Jason Byrne",
+        "Michael Welch"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt3390170/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt2049554",
       "type": "movie",
       "name": "The Exhibitionists",
       "poster": "https://images.metahub.space/poster/medium/tt2049554/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2049554/img",
+      "cast": [
+        "Richard Short",
+        "Pepper Binkley",
+        "Ella Rae Peck"
+      ],
+      "description": "Follow filmmaker Walter Todd over 36 deadly hours as he exploits his closest friends and family during a New Year's Eve party, exposing their darkest secrets and sexual perversions. The Exhibitionists is a pulpy exploration of the...",
+      "director": [
+        "Michael Melamedoff"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2049554/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt2603308",
       "type": "movie",
       "name": "Countdown",
       "poster": "https://images.metahub.space/poster/medium/tt2603308/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2603308/img",
+      "cast": [
+        "Pachara Chirathivat",
+        "Jarinporn Joonkiat",
+        "Pattarasaya Kreuasuwansri"
+      ],
+      "description": "Some young people invite a mysterious stranger to their home for a crazy night of fun on New Year's Eve. The drugs they take start to take effect, but the fun turns into real terror.",
+      "director": [
+        "Baz Poonpiriya"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2603308/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt1762358",
       "type": "movie",
       "name": "The Millennium Bug",
       "poster": "https://images.metahub.space/poster/medium/tt1762358/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1762358/img",
+      "cast": [
+        "John Charles Meyer",
+        "Jessica Postrozny",
+        "Christine Haeberman"
+      ],
+      "description": "When the Haskin family seeks refuge from Y2K hysteria in the isolated forests of the Sierra Diablos mountains, madness and terror find them there. Abducted by a vicious hillbilly clan, the Haskins fight for survival, but neither t...",
+      "director": [
+        "Kenneth Cran"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1762358/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt1172571",
       "type": "movie",
       "name": "The Children",
       "poster": "https://images.metahub.space/poster/medium/tt1172571/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt1172571/img",
+      "cast": [
+        "Eva Birthistle",
+        "Stephen Campbell Moore",
+        "Jeremy Sheffield"
+      ],
+      "description": "A relaxing Christmas vacation turns into a terrifying fight for survival as the children begin to turn on their parents.",
+      "director": [
+        "Tom Shankland"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1172571/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt0489842",
       "type": "movie",
       "name": "Sickness House",
       "poster": "https://images.metahub.space/poster/medium/tt0489842/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://live.metahub.space/background/medium/tt0489842/img",
+      "cast": [
+        "Bruce Boatright",
+        "Vanika Brandon",
+        "Amanda Dekker"
+      ],
+      "description": "A group of friends get together for a New Year's Eve party without any idea that they may be trapped there longer than they expected when the house they're in is quarantined with them all inside. Who could know that one of them is carrying a deadly disease?",
+      "director": [
+        "Andrew Patrick Torrez"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "1.9",
+      "logo": "https://live.metahub.space/logo/medium/tt0489842/img",
+      "runtime": "70 min"
     },
     {
       "id": "tt0298127",
       "type": "movie",
       "name": "Resolution",
       "poster": "https://images.metahub.space/poster/medium/tt0298127/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0298127/img",
+      "cast": [
+        "Rob Steinberg",
+        "Stephen Polk",
+        "Sam Sorbo"
+      ],
+      "description": "The last night of the millennium and a suicidal man with a bullet in his head and vengeance on his mind makes his way up the long winding drive to a New Years party winding down...but the party has just begun as he will take them ...",
+      "director": [
+        "Jay Nuzum"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0298127/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0146675",
       "type": "movie",
       "name": "End of Days",
       "poster": "https://images.metahub.space/poster/medium/tt0146675/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0146675/img",
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Gabriel Byrne",
+        "Robin Tunney"
+      ],
+      "description": "A disillusioned former detective protects a young woman predestined to conceive the Antichrist, fighting through a conspiracy of rogue Vatican knights and satanic cultists to prevent the apocalypse at the turn of the millennium.",
+      "director": [
+        "Peter Hyams"
+      ],
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0146675/img",
+      "runtime": "122 min"
     },
     {
       "id": "tt0104029",
       "type": "movie",
       "name": "Cronos",
       "poster": "https://images.metahub.space/poster/medium/tt0104029/img",
-      "releaseInfo": "1992"
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0104029/img",
+      "cast": [
+        "Federico Luppi",
+        "Ron Perlman",
+        "Claudio Brook"
+      ],
+      "description": "A mysterious device designed to provide its owner with eternal life resurfaces after four hundred years, leaving a trail of destruction in its path.",
+      "director": [
+        "Guillermo del Toro"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0104029/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0095350",
       "type": "movie",
       "name": "Iced",
       "poster": "https://images.metahub.space/poster/medium/tt0095350/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://live.metahub.space/background/medium/tt0095350/img",
+      "cast": [
+        "Debra De Liso",
+        "Doug Stevenson",
+        "Ron Kologie"
+      ],
+      "description": "A group of childhood friends are invited to the opening of a posh ski resort, unaware that an old nemesis has murderous plans in mind for them.",
+      "director": [
+        "Jeff Kwitny"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://live.metahub.space/logo/medium/tt0095350/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0097428",
       "type": "movie",
       "name": "Ghostbusters II",
       "poster": "https://images.metahub.space/poster/medium/tt0097428/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097428/img",
+      "cast": [
+        "Bill Murray",
+        "Dan Aykroyd",
+        "Sigourney Weaver"
+      ],
+      "description": "The discovery of a massive river of ectoplasm and a resurgence of spectral activity allows the staff of Ghostbusters to revive the business.",
+      "director": [
+        "Ivan Reitman"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0097428/img",
+      "runtime": "108 min"
     },
     {
       "id": "tt0092676",
       "type": "movie",
       "name": "Bloody New Year",
       "poster": "https://images.metahub.space/poster/medium/tt0092676/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0092676/img",
+      "cast": [
+        "Suzy Aitchison",
+        "Nikki Brooks",
+        "Colin Heywood"
+      ],
+      "description": "A group of friends take refuge in an island hotel that is decorated for New Years. The problem is, it's early summer, and soon enough, even the walls themselves are striking out against them.",
+      "director": [
+        "Norman J. Warren"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0092676/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0092842",
       "type": "movie",
       "name": "Dead of Winter",
       "poster": "https://images.metahub.space/poster/medium/tt0092842/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0092842/img",
+      "cast": [
+        "Mary Steenburgen",
+        "Roddy McDowall",
+        "Jan Rubes"
+      ],
+      "description": "A fledgling actress is lured to a remote mansion for a screen-test, soon discovering she is actually a prisoner in the middle of a blackmail plot.",
+      "director": [
+        "Arthur Penn"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0092842/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0128232",
       "type": "movie",
       "name": "Ghost Keeper",
       "poster": "https://images.metahub.space/poster/medium/tt0128232/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0128232/img",
+      "cast": [
+        "Riva Spier",
+        "Murray Ord",
+        "Sheri McFadden"
+      ],
+      "description": "Three friends on a New Year's Eve snowmobiling excursion find themselves stranded at an abandoned lodge where the elderly female innkeeper is concealing a sinister secret.",
+      "director": [
+        "Jim Makichuk"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0128232/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt0081617",
       "type": "movie",
       "name": "Terror Train",
       "poster": "https://images.metahub.space/poster/medium/tt0081617/img",
-      "releaseInfo": "1980"
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0081617/img",
+      "cast": [
+        "Ben Johnson",
+        "Jamie Lee Curtis",
+        "Hart Bochner"
+      ],
+      "description": "Three years after a prank went terribly awry, the six college students responsible are targeted by a masked killer at a New Year's Eve party aboard a moving train.",
+      "director": [
+        "Roger Spottiswoode"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0081617/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0082806",
       "type": "movie",
       "name": "New Year's Evil",
       "poster": "https://images.metahub.space/poster/medium/tt0082806/img",
-      "releaseInfo": "1980"
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0082806/img",
+      "cast": [
+        "Roz Kelly",
+        "Kip Niven",
+        "Chris Wallace"
+      ],
+      "description": "During a New Year's Eve celebration, a Los Angeles disc jockey receives a phone call saying that when New Year's strikes in each time zone, someone will be murdered - and she will be the last one.",
+      "director": [
+        "Emmett Alston"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0082806/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0067134",
       "type": "movie",
       "name": "The Fifth Cord",
       "poster": "https://images.metahub.space/poster/medium/tt0067134/img",
-      "releaseInfo": "1971"
+      "releaseInfo": "1971",
+      "background": "https://images.metahub.space/background/medium/tt0067134/img",
+      "cast": [
+        "Franco Nero",
+        "Silvia Monti",
+        "Wolfgang Preiss"
+      ],
+      "description": "A maverick, heavy-drinking journalist pursues a killer who is targeting acquaintances of his, prompting the police to brand him a suspect in their investigation.",
+      "director": [
+        "Luigi Bazzoni"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0067134/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0051836",
       "type": "movie",
       "name": "The Phantom Carriage",
       "poster": "https://images.metahub.space/poster/medium/tt0051836/img",
-      "releaseInfo": "1958"
+      "releaseInfo": "1958",
+      "background": "https://live.metahub.space/background/medium/tt0051836/img",
+      "cast": [
+        "George Fant",
+        "Ulla Jacobsson",
+        "Anita Björk"
+      ],
+      "description": "The third film adaptation of Selma Lagerlöf's novel of the same name. The drinker David Holm gets killed right on the stroke of midnight on New Year's Eve will face the death coachman, which happens to be his old friend Georges. Together, reliving the events of the past, and David becomes aware that he ruined the lives of two women who both loved him.",
+      "director": [
+        "Arne Mattsson"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://live.metahub.space/logo/medium/tt0051836/img",
+      "runtime": "109 min"
     },
     {
       "id": "tt0024368",
       "type": "movie",
       "name": "Mystery of the Wax Museum",
       "poster": "https://images.metahub.space/poster/medium/tt0024368/img",
-      "releaseInfo": "1933"
+      "releaseInfo": "1933",
+      "background": "https://images.metahub.space/background/medium/tt0024368/img",
+      "cast": [
+        "Lionel Atwill",
+        "Fay Wray",
+        "Glenda Farrell"
+      ],
+      "description": "The disappearance of people and corpses leads a reporter to a wax museum and a sinister sculptor.",
+      "director": [
+        "Michael Curtiz"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0024368/img",
+      "runtime": "78 min"
     },
     {
       "id": "tt0012364",
       "type": "movie",
       "name": "The Phantom Carriage",
       "poster": "https://images.metahub.space/poster/medium/tt0012364/img",
-      "releaseInfo": "1921"
+      "releaseInfo": "1921",
+      "background": "https://images.metahub.space/background/medium/tt0012364/img",
+      "cast": [
+        "Victor Sjöström",
+        "Hilda Borgström",
+        "Tore Svennberg"
+      ],
+      "description": "On New Year's Eve, the driver of a ghostly carriage forces a drunken man to reflect on his selfish, wasted life.",
+      "director": [
+        "Victor Sjöström"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0012364/img",
+      "runtime": "108 min"
     }
   ]
 }

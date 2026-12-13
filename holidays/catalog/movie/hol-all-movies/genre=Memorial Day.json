@@ -5,28 +5,97 @@
       "type": "movie",
       "name": "Attack of the Meth Gator",
       "poster": "https://images.metahub.space/poster/medium/tt26899693/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt26899693/img",
+      "cast": [
+        "LaRonn Marzett",
+        "Ray Acevedo",
+        "Vanesa Tamayo"
+      ],
+      "description": "When an alligator eats a load of drugs all hell breaks loose in Florida.",
+      "director": [
+        "Christopher Ray"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "3.3",
+      "logo": "https://images.metahub.space/logo/medium/tt26899693/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt3869392",
       "type": "movie",
       "name": "Abandoned Dead",
       "poster": "https://images.metahub.space/poster/medium/tt3869392/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3869392/img",
+      "cast": [
+        "Ivan Adame",
+        "Hannah Johnson",
+        "Sarah Nicklin"
+      ],
+      "description": "A security guard, trapped in a run-down inner-city medical clinic, is terrorized by supernatural forces which threaten to overtake her.",
+      "director": [
+        "Mark W. Curran"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "2.8",
+      "logo": "https://images.metahub.space/logo/medium/tt3869392/img",
+      "runtime": "77 min"
     },
     {
       "id": "tt0168068",
       "type": "movie",
       "name": "Memorial Day",
       "poster": "https://images.metahub.space/poster/medium/tt0168068/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://live.metahub.space/background/medium/tt0168068/img",
+      "cast": [
+        "Jeff Speakman",
+        "Mongo Brownlee",
+        "Frederick Coffin"
+      ],
+      "description": "An embittered satellite expert gets the opportunity for revenge against the USA by aiding terrorists in a plan to destroy the country's military base.",
+      "director": [
+        "Worth Keeter"
+      ],
+      "genres": [
+        "Action"
+      ],
+      "imdbRating": "3.4",
+      "logo": "https://live.metahub.space/logo/medium/tt0168068/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0095611",
       "type": "movie",
       "name": "Memorial Valley Massacre",
       "poster": "https://images.metahub.space/poster/medium/tt0095611/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095611/img",
+      "cast": [
+        "John Kerry",
+        "Mark Mears",
+        "Mark Caso"
+      ],
+      "description": "A newly opened campsite is terrorized by a primitive young man who begins killing campers to defend his territory.",
+      "director": [
+        "Robert Hughes"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0095611/img",
+      "runtime": "93 min"
     }
   ]
 }

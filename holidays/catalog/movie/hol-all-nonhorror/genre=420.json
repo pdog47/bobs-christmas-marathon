@@ -5,133 +5,459 @@
       "type": "movie",
       "name": "American Ultra",
       "poster": "https://images.metahub.space/poster/medium/tt3316948/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3316948/img",
+      "cast": [
+        "Jesse Eisenberg",
+        "Kristen Stewart",
+        "Connie Britton"
+      ],
+      "description": "A stoner - who is in fact a government agent - is marked as a liability and targeted for extermination. But he's too well-trained and too high for them to handle.",
+      "director": [
+        "Nima Nourizadeh"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt3316948/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt1791528",
       "type": "movie",
       "name": "Inherent Vice",
       "poster": "https://images.metahub.space/poster/medium/tt1791528/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt1791528/img",
+      "cast": [
+        "Joaquin Phoenix",
+        "Josh Brolin",
+        "Owen Wilson"
+      ],
+      "description": "In 1970, drug-fueled Los Angeles private investigator Larry \"Doc\" Sportello investigates the disappearance of a former girlfriend.",
+      "director": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1791528/img",
+      "runtime": "149 min"
     },
     {
       "id": "tt1637725",
       "type": "movie",
       "name": "Ted",
       "poster": "https://images.metahub.space/poster/medium/tt1637725/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1637725/img",
+      "cast": [
+        "Mark Wahlberg",
+        "Mila Kunis",
+        "Seth MacFarlane"
+      ],
+      "description": "A man whose childhood wish of bringing his teddy bear to life came true must now decide whether that friendship is more important to him than his girlfriend.",
+      "director": [
+        "Seth MacFarlane"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1637725/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0910936",
       "type": "movie",
       "name": "Pineapple Express",
       "poster": "https://images.metahub.space/poster/medium/tt0910936/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0910936/img",
+      "cast": [
+        "Seth Rogen",
+        "James Franco",
+        "Gary Cole"
+      ],
+      "description": "A process server and his marijuana dealer wind up on the run from hitmen and a corrupt police officer after he witnesses his dealer's boss murder a competitor while trying to serve papers on him.",
+      "director": [
+        "David Gordon Green"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0910936/img",
+      "runtime": "112 min"
     },
     {
       "id": "tt0478311",
       "type": "movie",
       "name": "Knocked Up",
       "poster": "https://images.metahub.space/poster/medium/tt0478311/img",
-      "releaseInfo": "2007"
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0478311/img",
+      "cast": [
+        "Seth Rogen",
+        "Katherine Heigl",
+        "Paul Rudd"
+      ],
+      "description": "For fun-loving party animal Ben Stone, the last thing he ever expected was for his one-night stand to show up on his doorstep eight weeks later to tell him she's pregnant with his child.",
+      "director": [
+        "Judd Apatow"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0478311/img",
+      "runtime": "129 min"
     },
     {
       "id": "tt0456554",
       "type": "movie",
       "name": "Grandma's Boy",
       "poster": "https://images.metahub.space/poster/medium/tt0456554/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0456554/img",
+      "cast": [
+        "Allen Covert",
+        "Linda Cardellini",
+        "Shirley Jones"
+      ],
+      "description": "A thirty-five-year-old video game tester has to move in with his grandma and her two old lady roommates.",
+      "director": [
+        "Nicholaus Goossen"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0456554/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0366551",
       "type": "movie",
       "name": "Harold & Kumar Go to White Castle",
       "poster": "https://images.metahub.space/poster/medium/tt0366551/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0366551/img",
+      "cast": [
+        "John Cho",
+        "Kal Penn",
+        "Ethan Embry"
+      ],
+      "description": "A Korean-American office worker and his Indian-American stoner friend embark on a quest to satisfy their desire for White Castle burgers.",
+      "director": [
+        "Danny Leiner"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0366551/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0247745",
       "type": "movie",
       "name": "Super Troopers",
       "poster": "https://images.metahub.space/poster/medium/tt0247745/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0247745/img",
+      "cast": [
+        "Jay Chandrasekhar",
+        "Kevin Heffernan",
+        "André Vippolis"
+      ],
+      "description": "Five Vermont state troopers, avid pranksters with a knack for screwing up, try to save their jobs and out-do the local police department by solving a crime.",
+      "director": [
+        "Jay Chandrasekhar"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0247745/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0261392",
       "type": "movie",
       "name": "Jay and Silent Bob Strike Back",
       "poster": "https://images.metahub.space/poster/medium/tt0261392/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0261392/img",
+      "cast": [
+        "Jason Mewes",
+        "Kevin Smith",
+        "Amy Noble"
+      ],
+      "description": "The comic \"Bluntman and Chronic\" is based on real-life stoners Jay and Silent Bob, so when they get no profit from a big-screen adaptation, they set out to wreck the movie.",
+      "director": [
+        "Kevin Smith"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0261392/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt0278488",
       "type": "movie",
       "name": "How High",
       "poster": "https://images.metahub.space/poster/medium/tt0278488/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0278488/img",
+      "cast": [
+        "Method Man",
+        "Redman",
+        "Obba Babatundé"
+      ],
+      "description": "Two guys by the name of Silas and Jamal decided to one day smoke something magical, which eventually helps them to ace their college entrance exam.",
+      "director": [
+        "Jesse Dylan"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0278488/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0242423",
       "type": "movie",
       "name": "Dude, Where's My Car?",
       "poster": "https://images.metahub.space/poster/medium/tt0242423/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0242423/img",
+      "cast": [
+        "Ashton Kutcher",
+        "Seann William Scott",
+        "Jennifer Garner"
+      ],
+      "description": "Two potheads wake up after a night of partying and cannot remember where they parked their car.",
+      "director": [
+        "Danny Leiner"
+      ],
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0242423/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt0118715",
       "type": "movie",
       "name": "The Big Lebowski",
       "poster": "https://images.metahub.space/poster/medium/tt0118715/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0118715/img",
+      "cast": [
+        "Jeff Bridges",
+        "John Goodman",
+        "Julianne Moore"
+      ],
+      "description": "Jeff \"The Dude\" Lebowski, mistaken for a millionaire of the same name, seeks restitution for his ruined rug and enlists his bowling buddies to help get it.",
+      "director": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0118715/img",
+      "runtime": "117 min"
     },
     {
       "id": "tt0120669",
       "type": "movie",
       "name": "Fear and Loathing in Las Vegas",
       "poster": "https://images.metahub.space/poster/medium/tt0120669/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120669/img",
+      "cast": [
+        "Johnny Depp",
+        "Benicio Del Toro",
+        "Tobey Maguire"
+      ],
+      "description": "An oddball journalist and his psychopathic lawyer travel to Las Vegas for a series of psychedelic escapades.",
+      "director": [
+        "Terry Gilliam"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0120669/img",
+      "runtime": "118 min"
     },
     {
       "id": "tt0120693",
       "type": "movie",
       "name": "Half Baked",
       "poster": "https://images.metahub.space/poster/medium/tt0120693/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120693/img",
+      "cast": [
+        "Dave Chappelle",
+        "Guillermo Diaz",
+        "Jim Breuer"
+      ],
+      "description": "The story of three not so bright men who come up with a series of crazy schemes to get a friend out of jail.",
+      "director": [
+        "Tamra Davis"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120693/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt0113118",
       "type": "movie",
       "name": "Friday",
       "poster": "https://images.metahub.space/poster/medium/tt0113118/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113118/img",
+      "cast": [
+        "Ice Cube",
+        "Chris Tucker",
+        "Nia Long"
+      ],
+      "description": "It's Friday, and Craig and Smokey must come up with $200 they owe a local bully or there won't be a Saturday.",
+      "director": [
+        "F. Gary Gray"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0113118/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0109445",
       "type": "movie",
       "name": "Clerks",
       "poster": "https://images.metahub.space/poster/medium/tt0109445/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0109445/img",
+      "cast": [
+        "Brian O&apos;Halloran",
+        "Jeff Anderson",
+        "Marilyn Ghigliotti"
+      ],
+      "description": "A day in the lives of two convenience clerks named Dante and Randal as they annoy customers, discuss movies, and play hockey on the store roof.",
+      "director": [
+        "Kevin Smith"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0109445/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0106677",
       "type": "movie",
       "name": "Dazed and Confused",
       "poster": "https://images.metahub.space/poster/medium/tt0106677/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0106677/img",
+      "cast": [
+        "Jason London",
+        "Wiley Wiggins",
+        "Matthew McConaughey"
+      ],
+      "description": "The adventures of high school and junior high students on the last day of school in May 1976.",
+      "director": [
+        "Richard Linklater"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0106677/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt0083929",
       "type": "movie",
       "name": "Fast Times at Ridgemont High",
       "poster": "https://images.metahub.space/poster/medium/tt0083929/img",
-      "releaseInfo": "1982"
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083929/img",
+      "cast": [
+        "Sean Penn",
+        "Jennifer Jason Leigh",
+        "Judge Reinhold"
+      ],
+      "description": "A group of Southern California high school students ignore their studies in favor of indulging in their teenage distractions.",
+      "director": [
+        "Amy Heckerling"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0083929/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0078446",
       "type": "movie",
       "name": "Up in Smoke",
       "poster": "https://images.metahub.space/poster/medium/tt0078446/img",
-      "releaseInfo": "1978"
+      "releaseInfo": "1978",
+      "background": "https://images.metahub.space/background/medium/tt0078446/img",
+      "cast": [
+        "Cheech Marin",
+        "Tommy Chong",
+        "Strother Martin"
+      ],
+      "description": "Stoner musicians Pedro DePacas and Anthony \"Man\" Stoner unknowingly smuggle a van - made entirely of marijuana - from Mexico to Los Angeles with incompetent Police Sergeant Stedenko hot on their trail.",
+      "director": [
+        "Lou Adler",
+        "Tommy Chong"
+      ],
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0078446/img",
+      "runtime": "86 min"
     }
   ]
 }

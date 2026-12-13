@@ -5,119 +5,425 @@
       "type": "movie",
       "name": "Hocus Pocus 2",
       "poster": "https://images.metahub.space/poster/medium/tt11909878/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11909878/img",
+      "cast": [
+        "Bette Midler",
+        "Sarah Jessica Parker",
+        "Kathy Najimy"
+      ],
+      "description": "Two young women accidentally bring back the Sanderson Sisters to modern day Salem and must figure out how to stop the child-hungry witches from wreaking havoc on the world.",
+      "director": [
+        "Anne Fletcher"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt11909878/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt15289240",
       "type": "movie",
       "name": "The Curse of Bridge Hollow",
       "poster": "https://images.metahub.space/poster/medium/tt15289240/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt15289240/img",
+      "cast": [
+        "Marlon Wayans",
+        "Priah Ferguson",
+        "Kelly Rowland"
+      ],
+      "description": "A teenage girl, who accidentally releases an ancient and mischievous spirit on Halloween which causes decorations to come alive and wreak havoc, must team up with the last person she'd want to in order to save their town - her fat...",
+      "director": [
+        "Jeff Wadlow"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt15289240/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt1623288",
       "type": "movie",
       "name": "ParaNorman",
       "poster": "https://images.metahub.space/poster/medium/tt1623288/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1623288/img",
+      "cast": [
+        "Kodi Smit-McPhee",
+        "Anna Kendrick",
+        "Christopher Mintz-Plasse"
+      ],
+      "description": "A misunderstood boy takes on ghosts, zombies and grown-ups to save his town from a centuries-old curse.",
+      "director": [
+        "Chris Butler",
+        "Sam Fell"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1623288/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt1663143",
       "type": "movie",
       "name": "Fun Size",
       "poster": "https://images.metahub.space/poster/medium/tt1663143/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1663143/img",
+      "cast": [
+        "Victoria Justice",
+        "Johnny Knoxville",
+        "Chelsea Handler"
+      ],
+      "description": "Wren's Halloween plans go awry when she's made to babysit her brother, who disappears into a sea of trick-or-treaters. With her best friend and two nerds at her side, she needs to find her brother before her mom finds out he's mis...",
+      "director": [
+        "Josh Schwartz"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt1663143/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt2326087",
       "type": "movie",
       "name": "Girl Vs. Monster",
       "poster": "https://images.metahub.space/poster/medium/tt2326087/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2326087/img",
+      "cast": [
+        "Olivia Holt",
+        "Kerris Dorsey",
+        "Brendan Meyer"
+      ],
+      "description": "A teen girl goes on a mission to recapture a dangerous monster that she accidentally released before it can do harm to her parents.",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2326087/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0327597",
       "type": "movie",
       "name": "Coraline",
       "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
-      "releaseInfo": "2009"
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt0327597/img",
+      "cast": [
+        "Dakota Fanning",
+        "Teri Hatcher",
+        "John Hodgman"
+      ],
+      "description": "Wandering her rambling old house in her boring new town, a young girl discovers a hidden door to a strangely idealized version of her life that seems too good to be true.",
+      "director": [
+        "Henry Selick"
+      ],
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0327597/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0385880",
       "type": "movie",
       "name": "Monster House",
       "poster": "https://images.metahub.space/poster/medium/tt0385880/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0385880/img",
+      "cast": [
+        "Mitchel Musso",
+        "Sam Lerner",
+        "Spencer Locke"
+      ],
+      "description": "Three teens discover that their neighbor's house is really a living, breathing, scary monster.",
+      "director": [
+        "Gil Kenan"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0385880/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0467421",
       "type": "movie",
       "name": "Twitches",
       "poster": "https://images.metahub.space/poster/medium/tt0467421/img",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0467421/img",
+      "cast": [
+        "Tia Mowry",
+        "Tamera Mowry-Housley",
+        "Kristen Wilson"
+      ],
+      "description": "Twin witches who were separated at birth and were adopted by two different families meet on their 21st birthday and must use their powers to save the world in which they were born, where their birth mother still lives.",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0467421/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0313634",
       "type": "movie",
       "name": "The Scream Team",
       "poster": "https://images.metahub.space/poster/medium/tt0313634/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0313634/img",
+      "cast": [
+        "Mark Rendall",
+        "Kat Dennings",
+        "Robert Bockstael"
+      ],
+      "description": "Richard Carlyle returns to Steeple Falls with his two kids, Claire and Ian, after his father dies. Not having a good relationship with his dad, Richard wants to sell the hardware business and the house before returning to Boston. ...",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0313634/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0120791",
       "type": "movie",
       "name": "Practical Magic",
       "poster": "https://images.metahub.space/poster/medium/tt0120791/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120791/img",
+      "cast": [
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Stockard Channing"
+      ],
+      "description": "Two witch sisters, raised by their eccentric aunts in a small town, face closed-minded prejudice and a curse which threatens to prevent them ever finding lasting love.",
+      "director": [
+        "Griffin Dunne"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0120791/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt0173886",
       "type": "movie",
       "name": "Halloweentown",
       "poster": "https://images.metahub.space/poster/medium/tt0173886/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0173886/img",
+      "cast": [
+        "Debbie Reynolds",
+        "Kimberly J. Brown",
+        "Judith Hoag"
+      ],
+      "description": "When a young girl living with her secret witch mother learns she too is a witch, she must help her witch grandmother save Halloweentown from evil forces.",
+      "director": [
+        "Duwayne Dunham"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0173886/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt0128801",
       "type": "movie",
       "name": "Under Wraps",
       "poster": "https://images.metahub.space/poster/medium/tt0128801/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0128801/img",
+      "cast": [
+        "Adam Wylie",
+        "Mario Yedidia",
+        "Clara Bryant"
+      ],
+      "description": "Three curious teenagers and one very confused mummy collaborate through some risky adventures, with a race against time to reunite the mummy with his lover from 4,500 years ago.",
+      "director": [
+        "Greg Beeman"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Horror"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0128801/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0112642",
       "type": "movie",
       "name": "Casper",
       "poster": "https://images.metahub.space/poster/medium/tt0112642/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0112642/img",
+      "cast": [
+        "Bill Pullman",
+        "Christina Ricci",
+        "Cathy Moriarty"
+      ],
+      "description": "An afterlife therapist and his daughter meet a friendly young ghost when they move into a crumbling mansion in order to rid the premises of wicked spirits.",
+      "director": [
+        "Rob Letterman",
+        "Brad Silberling"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0112642/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0107120",
       "type": "movie",
       "name": "Hocus Pocus",
       "poster": "https://images.metahub.space/poster/medium/tt0107120/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0107120/img",
+      "cast": [
+        "Bette Midler",
+        "Sarah Jessica Parker",
+        "Kathy Najimy"
+      ],
+      "description": "A teenage boy named Max and his little sister move to Salem, where he struggles to fit in before awakening a trio of diabolical witches that were executed in the 17th century.",
+      "director": [
+        "Kenny Ortega"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0107120/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0101272",
       "type": "movie",
       "name": "The Addams Family",
       "poster": "https://images.metahub.space/poster/medium/tt0101272/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101272/img",
+      "cast": [
+        "Anjelica Huston",
+        "Raul Julia",
+        "Christopher Lloyd"
+      ],
+      "description": "Con artists plan to fleece an eccentric family using an accomplice who claims to be their long-lost uncle.",
+      "director": [
+        "Barry Sonnenfeld"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0101272/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0094721",
       "type": "movie",
       "name": "Beetlejuice",
       "poster": "https://images.metahub.space/poster/medium/tt0094721/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0094721/img",
+      "cast": [
+        "Alec Baldwin",
+        "Geena Davis",
+        "Michael Keaton"
+      ],
+      "description": "The spirits of a deceased couple are harassed by an unbearable family that has moved into their home, and hire a malicious spirit to drive them out.",
+      "director": [
+        "Tim Burton"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0094721/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0060550",
       "type": "movie",
       "name": "It's the Great Pumpkin, Charlie Brown",
       "poster": "https://images.metahub.space/poster/medium/tt0060550/img",
-      "releaseInfo": "1966"
+      "releaseInfo": "1966",
+      "background": "https://images.metahub.space/background/medium/tt0060550/img",
+      "cast": [
+        "Peter Robbins",
+        "Christopher Shea",
+        "Sally Dryer"
+      ],
+      "description": "The Peanuts gang celebrates Halloween while Linus waits for the Great Pumpkin.",
+      "director": [
+        "Bill Melendez"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0060550/img",
+      "runtime": "25 min"
     }
   ]
 }

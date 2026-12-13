@@ -5,21 +5,74 @@
       "type": "movie",
       "name": "April Fool's Day",
       "poster": "https://images.metahub.space/poster/medium/tt0090655/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0090655/img",
+      "cast": [
+        "Deborah Foreman",
+        "Griffin O&apos;Neal",
+        "Clayton Rohner"
+      ],
+      "description": "Nine college students staying at a friend's remote island mansion begin to fall victim to an unseen murderer over the April Fool's Day weekend, but nothing is as it seems.",
+      "director": [
+        "Fred Walton"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0090655/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0091338",
       "type": "movie",
       "name": "Killer Party",
       "poster": "https://images.metahub.space/poster/medium/tt0091338/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091338/img",
+      "cast": [
+        "Martin Hewitt",
+        "Ralph Seymour",
+        "Elaine Wilkes"
+      ],
+      "description": "In order to join a sorority, three friends go to a hazing party in an old house where a sadistic bloodthirsty demonic spirit is lying in wait.",
+      "director": [
+        "William Fruet"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0091338/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0091969",
       "type": "movie",
       "name": "Slaughter High",
       "poster": "https://images.metahub.space/poster/medium/tt0091969/img",
-      "releaseInfo": "1985"
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0091969/img",
+      "cast": [
+        "Caroline Munro",
+        "Simon Scuddamore",
+        "Carmine Iannaccone"
+      ],
+      "description": "Eight people are invited to their alma mater for their 10-year reunion, where a fellow former student, disfigured from a prank gone wrong, is out to seek revenge.",
+      "director": [
+        "George Dugdale",
+        "Mark Ezra",
+        "Peter Mackenzie Litten"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0091969/img",
+      "runtime": "91 min"
     }
   ]
 }

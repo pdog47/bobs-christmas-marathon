@@ -5,175 +5,614 @@
       "type": "movie",
       "name": "Holidate",
       "poster": "https://images.metahub.space/poster/medium/tt9866072/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt9866072/img",
+      "cast": [
+        "Emma Roberts",
+        "Luke Bracey",
+        "Kristin Chenoweth"
+      ],
+      "description": "Fed up with being single on holidays, two strangers agree to be each other's platonic plus-ones all year long, only to catch real feelings along the way.",
+      "director": [
+        "John Whitesell"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt9866072/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt8122018",
       "type": "movie",
       "name": "Happy New Year, Colin Burstead",
       "poster": "https://images.metahub.space/poster/medium/tt8122018/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8122018/img",
+      "cast": [
+        "Neil Maskell",
+        "Sura Dohnke",
+        "Marvin Maskell"
+      ],
+      "description": "Colin hires a lavish country manor for his extended family to celebrate New Year. Unfortunately for Colin his position of power in the family is under serious threat from the arrival of his estranged brother David.",
+      "director": [
+        "Ben Wheatley"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt8122018/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt2402927",
       "type": "movie",
       "name": "Carol",
       "poster": "https://images.metahub.space/poster/medium/tt2402927/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2402927/img",
+      "cast": [
+        "Cate Blanchett",
+        "Rooney Mara",
+        "Sarah Paulson"
+      ],
+      "description": "An aspiring photographer develops an intimate relationship with an older woman in 1950s New York.",
+      "director": [
+        "Todd Haynes"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt2402927/img",
+      "runtime": "118 min"
     },
     {
       "id": "tt1598822",
       "type": "movie",
       "name": "New Year's Eve",
       "poster": "https://images.metahub.space/poster/medium/tt1598822/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1598822/img",
+      "cast": [
+        "Sarah Jessica Parker",
+        "Jessica Biel",
+        "Ashton Kutcher"
+      ],
+      "description": "The lives of several couples and singles in New York City intertwine over the course of New Year's Eve.",
+      "director": [
+        "Garry Marshall"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1598822/img",
+      "runtime": "118 min"
     },
     {
       "id": "tt0294870",
       "type": "movie",
       "name": "Rent",
       "poster": "https://images.metahub.space/poster/medium/tt0294870/img",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0294870/img",
+      "cast": [
+        "Taye Diggs",
+        "Wilson Jermaine Heredia",
+        "Rosario Dawson"
+      ],
+      "description": "In New York City's gritty East Village, a group of bohemians strive for success and acceptance while enduring the obstacles of poverty, illness and the AIDS epidemic.",
+      "director": [
+        "Chris Columbus"
+      ],
+      "genres": [
+        "Drama",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0294870/img",
+      "runtime": "135 min"
     },
     {
       "id": "tt0240772",
       "type": "movie",
       "name": "Ocean's Eleven",
       "poster": "https://images.metahub.space/poster/medium/tt0240772/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0240772/img",
+      "cast": [
+        "George Clooney",
+        "Brad Pitt",
+        "Julia Roberts"
+      ],
+      "description": "A thief and his team of associates plan a sophisticated heist to rob three Las Vegas casinos at the same time.",
+      "director": [
+        "Steven Soderbergh"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0240772/img",
+      "runtime": "116 min"
     },
     {
       "id": "tt0243155",
       "type": "movie",
       "name": "Bridget Jones's Diary",
       "poster": "https://images.metahub.space/poster/medium/tt0243155/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0243155/img",
+      "cast": [
+        "Renée Zellweger",
+        "Colin Firth",
+        "Hugh Grant"
+      ],
+      "description": "Bridget Jones is determined to improve herself while she looks for love in a year in which she keeps a personal diary.",
+      "director": [
+        "Sharon Maguire"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0243155/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0244970",
       "type": "movie",
       "name": "Someone Like You",
       "poster": "https://images.metahub.space/poster/medium/tt0244970/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0244970/img",
+      "cast": [
+        "Ashley Judd",
+        "Greg Kinnear",
+        "Hugh Jackman"
+      ],
+      "description": "After being jilted by her boyfriend, a talk show talent scout writes a column on the relationship habits of men which gains her national fame.",
+      "director": [
+        "Tony Goldwyn"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0244970/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0113101",
       "type": "movie",
       "name": "Four Rooms",
       "poster": "https://images.metahub.space/poster/medium/tt0113101/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113101/img",
+      "cast": [
+        "Tim Roth",
+        "Antonio Banderas",
+        "Sammi Davis"
+      ],
+      "description": "Four interlocking tales that take place in a fading hotel on New Year's Eve.",
+      "director": [
+        "Allison Anders",
+        "Alexandre Rockwell",
+        "Robert Rodriguez"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0113101/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0113845",
       "type": "movie",
       "name": "Money Train",
       "poster": "https://images.metahub.space/poster/medium/tt0113845/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113845/img",
+      "cast": [
+        "Wesley Snipes",
+        "Woody Harrelson",
+        "Jennifer Lopez"
+      ],
+      "description": "A vengeful New York City transit cop decides to steal a trainload of subway fares. His foster brother, a fellow cop, tries to protect him.",
+      "director": [
+        "Joseph Ruben"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0113845/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt0114558",
       "type": "movie",
       "name": "Strange Days",
       "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0114558/img",
+      "cast": [
+        "Ralph Fiennes",
+        "Angela Bassett",
+        "Juliette Lewis"
+      ],
+      "description": "During the last days of 1999 in a gritty, futuristic Los Angeles, an ex-cop turned street hustler finds himself thrown into a conspiracy of murder and blackmail.",
+      "director": [
+        "Kathryn Bigelow"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0114558/img",
+      "runtime": "145 min"
     },
     {
       "id": "tt0114885",
       "type": "movie",
       "name": "Waiting to Exhale",
       "poster": "https://images.metahub.space/poster/medium/tt0114885/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0114885/img",
+      "cast": [
+        "Whitney Houston",
+        "Angela Bassett",
+        "Loretta Devine"
+      ],
+      "description": "Follows four very different African-American women and their relationships with men.",
+      "director": [
+        "Forest Whitaker"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0114885/img",
+      "runtime": "127 min"
     },
     {
       "id": "tt0114924",
       "type": "movie",
       "name": "While You Were Sleeping",
       "poster": "https://images.metahub.space/poster/medium/tt0114924/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0114924/img",
+      "cast": [
+        "Sandra Bullock",
+        "Bill Pullman",
+        "Peter Gallagher"
+      ],
+      "description": "A subway clerk falls for a comatose man's brother.",
+      "director": [
+        "Jon Turteltaub"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0114924/img",
+      "runtime": "103 min"
     },
     {
       "id": "tt0109830",
       "type": "movie",
       "name": "Forrest Gump",
       "poster": "https://images.metahub.space/poster/medium/tt0109830/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0109830/img",
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise"
+      ],
+      "description": "The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0109830/img",
+      "runtime": "142 min"
     },
     {
       "id": "tt0108160",
       "type": "movie",
       "name": "Sleepless in Seattle",
       "poster": "https://images.metahub.space/poster/medium/tt0108160/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0108160/img",
+      "cast": [
+        "Tom Hanks",
+        "Meg Ryan",
+        "Ross Malinger"
+      ],
+      "description": "A recently widowed man's son calls a radio talk-show in an attempt to find his father a partner.",
+      "director": [
+        "Nora Ephron"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0108160/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0105130",
       "type": "movie",
       "name": "Peter's Friends",
       "poster": "https://images.metahub.space/poster/medium/tt0105130/img",
-      "releaseInfo": "1992"
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0105130/img",
+      "cast": [
+        "Hugh Laurie",
+        "Stephen Fry",
+        "Emma Thompson"
+      ],
+      "description": "Six former college friends, with two new friends, gather for a New Year's Eve weekend reunion at a large English countryside manor after ten years to reminisce about the good times now long gone.",
+      "director": [
+        "Kenneth Branagh"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0105130/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt0100140",
       "type": "movie",
       "name": "Mermaids",
       "poster": "https://images.metahub.space/poster/medium/tt0100140/img",
-      "releaseInfo": "1990"
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100140/img",
+      "cast": [
+        "Cher",
+        "Bob Hoskins",
+        "Winona Ryder"
+      ],
+      "description": "An unconventional single mother relocates with her two daughters to a small Massachusetts town in 1963, where a number of events and relationships both challenge and strengthen their familial bonds.",
+      "director": [
+        "Richard Benjamin"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0100140/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt0100142",
       "type": "movie",
       "name": "Metropolitan",
       "poster": "https://images.metahub.space/poster/medium/tt0100142/img",
-      "releaseInfo": "1990"
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100142/img",
+      "cast": [
+        "Carolyn Farina",
+        "Edward Clements",
+        "Chris Eigeman"
+      ],
+      "description": "A group of young upper-class Manhattanites are blithely passing through the gala debutante season, when an unusual outsider joins them and stirs them up.",
+      "director": [
+        "Whit Stillman"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0100142/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt0098635",
       "type": "movie",
       "name": "When Harry Met Sally...",
       "poster": "https://images.metahub.space/poster/medium/tt0098635/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098635/img",
+      "cast": [
+        "Billy Crystal",
+        "Meg Ryan",
+        "Carrie Fisher"
+      ],
+      "description": "Harry and Sally have known each other for years, and are very good friends, but they fear sex would ruin the friendship.",
+      "director": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0098635/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0071562",
       "type": "movie",
       "name": "The Godfather Part II",
       "poster": "https://images.metahub.space/poster/medium/tt0071562/img",
-      "releaseInfo": "1974"
+      "releaseInfo": "1974",
+      "background": "https://images.metahub.space/background/medium/tt0071562/img",
+      "cast": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Robert Duvall"
+      ],
+      "description": "The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate.",
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "9.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0071562/img",
+      "runtime": "202 min"
     },
     {
       "id": "tt0069113",
       "type": "movie",
       "name": "The Poseidon Adventure",
       "poster": "https://images.metahub.space/poster/medium/tt0069113/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0069113/img",
+      "cast": [
+        "Gene Hackman",
+        "Ernest Borgnine",
+        "Shelley Winters"
+      ],
+      "description": "A group of passengers must embark on a harrowing struggle for survival after a rogue wave capsizes their cruise ship at sea.",
+      "director": [
+        "Ronald Neame"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0069113/img",
+      "runtime": "117 min"
     },
     {
       "id": "tt0043014",
       "type": "movie",
       "name": "Sunset Boulevard",
       "poster": "https://images.metahub.space/poster/medium/tt0043014/img",
-      "releaseInfo": "1950"
+      "releaseInfo": "1950",
+      "background": "https://images.metahub.space/background/medium/tt0043014/img",
+      "cast": [
+        "William Holden",
+        "Gloria Swanson",
+        "Erich von Stroheim"
+      ],
+      "description": "A failed screenwriter falls into a mercenary romance with a faded silent-film star.",
+      "director": [
+        "Billy Wilder"
+      ],
+      "genres": [
+        "Drama",
+        "Film-Noir"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0043014/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt0039761",
       "type": "movie",
       "name": "Repeat Performance",
       "poster": "https://images.metahub.space/poster/medium/tt0039761/img",
-      "releaseInfo": "1947"
+      "releaseInfo": "1947",
+      "background": "https://live.metahub.space/background/medium/tt0039761/img",
+      "cast": [
+        "Louis Hayward",
+        "Joan Leslie",
+        "Virginia Field"
+      ],
+      "description": "On New Year's Eve 1946, Sheila Page kills her husband Barney. She wishes that she could relive 1946 and avoid the mistakes that she made throughout the year. Her wish comes true but cheating fate proves more difficult than she anticipated.",
+      "director": [
+        "Alfred L. Werker"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Crime"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://live.metahub.space/logo/medium/tt0039761/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0030241",
       "type": "movie",
       "name": "Holiday",
       "poster": "https://images.metahub.space/poster/medium/tt0030241/img",
-      "releaseInfo": "1938"
+      "releaseInfo": "1938",
+      "background": "https://images.metahub.space/background/medium/tt0030241/img",
+      "cast": [
+        "Katharine Hepburn",
+        "Cary Grant",
+        "Doris Nolan"
+      ],
+      "description": "A young man in love with a girl from a rich family finds his unorthodox plan to go on holiday for the early years of his life met with skepticism by everyone except for his fiancée's eccentric sister and long-suffering brother.",
+      "director": [
+        "George Cukor"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0030241/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0027260",
       "type": "movie",
       "name": "After the Thin Man",
       "poster": "https://images.metahub.space/poster/medium/tt0027260/img",
-      "releaseInfo": "1936"
+      "releaseInfo": "1936",
+      "background": "https://images.metahub.space/background/medium/tt0027260/img",
+      "cast": [
+        "William Powell",
+        "Myrna Loy",
+        "James Stewart"
+      ],
+      "description": "Private detective Nick Charles and his wealthy wife Nora are back home at last and hoping for a quiet New Year when there is a murder. The obvious suspect is his wife, Nora's cousin, Selma.",
+      "director": [
+        "W.S. Van Dyke"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0027260/img",
+      "runtime": "112 min"
     }
   ]
 }

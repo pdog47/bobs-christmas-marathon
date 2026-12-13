@@ -5,21 +5,75 @@
       "type": "movie",
       "name": "Last of the Grads",
       "poster": "https://images.metahub.space/poster/medium/tt13361442/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://live.metahub.space/background/medium/tt13361442/img",
+      "cast": [
+        "Jessica Lang",
+        "Jadon Cal",
+        "Charles White Jr."
+      ],
+      "description": "A class of graduating high school seniors, nearing the crossroads of their lives, celebrate their last night together at the annual school lock-in. They never could have guessed that they’re about to encounter the harbinger of death, the legendary “Coast to Coast Killer”.",
+      "director": [
+        "Jay Jenkins",
+        "Collin Kliewe"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://live.metahub.space/logo/medium/tt13361442/img",
+      "runtime": "113 min"
     },
     {
       "id": "tt0082467",
       "type": "movie",
       "name": "Graduation Day",
       "poster": "https://images.metahub.space/poster/medium/tt0082467/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082467/img",
+      "cast": [
+        "Christopher George",
+        "Patch Mackenzie",
+        "E. Danny Murphy"
+      ],
+      "description": "A masked killer begins murdering students on the school track team after a track runner dies upon completion of a 30 second 200-meter race.",
+      "director": [
+        "Herb Freed"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0082467/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0082951",
       "type": "movie",
       "name": "The Prowler",
       "poster": "https://images.metahub.space/poster/medium/tt0082951/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082951/img",
+      "cast": [
+        "Vicky Dawson",
+        "Christopher Goutman",
+        "Lawrence Tierney"
+      ],
+      "description": "An unknown killer, clad in World War II U.S. Army fatigues, stalks a small California town, bent on reliving a 35 year-old double murder by focusing on a group of college kids holding an annual graduation dance.",
+      "director": [
+        "Joseph Zito"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0082951/img",
+      "runtime": "89 min"
     }
   ]
 }

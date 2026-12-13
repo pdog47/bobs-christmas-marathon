@@ -5,35 +5,124 @@
       "type": "movie",
       "name": "Coco",
       "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt2380307/img",
+      "cast": [
+        "Anthony Gonzalez",
+        "Gael García Bernal",
+        "Benjamin Bratt"
+      ],
+      "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer.",
+      "director": [
+        "Adrian Molina",
+        "Lee Unkrich"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2380307/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt2379713",
       "type": "movie",
       "name": "Spectre",
       "poster": "https://images.metahub.space/poster/medium/tt2379713/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2379713/img",
+      "cast": [
+        "Daniel Craig",
+        "Christoph Waltz",
+        "Léa Seydoux"
+      ],
+      "description": "A cryptic message from James Bond's past sends him on a trail to uncover the existence of a sinister organisation named SPECTRE. With a new threat dawning, Bond learns the terrible truth about the author of all his pain in his mos...",
+      "director": [
+        "Sam Mendes"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt2379713/img",
+      "runtime": "148 min"
     },
     {
       "id": "tt2262227",
       "type": "movie",
       "name": "The Book of Life",
       "poster": "https://images.metahub.space/poster/medium/tt2262227/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2262227/img",
+      "cast": [
+        "Diego Luna",
+        "Zoe Saldaña",
+        "Channing Tatum"
+      ],
+      "description": "Manolo, a young man who is torn between fulfilling the expectations of his family and following his heart, embarks on an adventure that spans three fantastic worlds where he must face his greatest fears.",
+      "director": [
+        "Jorge R. Gutiérrez"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2262227/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0191173",
       "type": "movie",
       "name": "The Halloween Tree",
       "poster": "https://images.metahub.space/poster/medium/tt0191173/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0191173/img",
+      "cast": [
+        "Ray Bradbury",
+        "Leonard Nimoy",
+        "Annie Barker"
+      ],
+      "description": "Four children learn the origins of Halloween customs while trying to save the life of their friend.",
+      "director": [
+        "Mario Piluso"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0191173/img",
+      "runtime": "69 min"
     },
     {
       "id": "tt0088322",
       "type": "movie",
       "name": "Under the Volcano",
       "poster": "https://images.metahub.space/poster/medium/tt0088322/img",
-      "releaseInfo": "1984"
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0088322/img",
+      "cast": [
+        "Albert Finney",
+        "Jacqueline Bisset",
+        "Anthony Andrews"
+      ],
+      "description": "A day in the life of a self-destructive British consul in Mexico on the eve of World War II.",
+      "director": [
+        "John Huston"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0088322/img",
+      "runtime": "112 min"
     }
   ]
 }

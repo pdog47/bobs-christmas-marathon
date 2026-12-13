@@ -5,105 +5,369 @@
       "type": "movie",
       "name": "Prey for the Bride",
       "poster": "https://images.metahub.space/poster/medium/tt30493168/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://live.metahub.space/background/medium/tt30493168/img",
+      "cast": [
+        "Spencer Borgeson",
+        "Getenesh Berhe",
+        "Megan Peta Hill"
+      ],
+      "description": "A group of friends at a bachelorette party are stalked, tortured and murdered by a masked figure, who forces them to face a long-buried secret.",
+      "director": [
+        "Danny J. Boyle"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller",
+        "TV Movie"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://live.metahub.space/logo/medium/tt30493168/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt12873562",
       "type": "movie",
       "name": "The Invitation",
       "poster": "https://images.metahub.space/poster/medium/tt12873562/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt12873562/img",
+      "cast": [
+        "Nathalie Emmanuel",
+        "Thomas Doherty",
+        "Sean Pertwee"
+      ],
+      "description": "A woman learns the shocking and bloody truth about her family history while staying at an estate.",
+      "director": [
+        "Jessica M. Thompson"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt12873562/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt13976876",
       "type": "movie",
       "name": "Courtney Gets Possessed",
       "poster": "https://images.metahub.space/poster/medium/tt13976876/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://live.metahub.space/background/medium/tt13976876/img",
+      "cast": [
+        "Lauren Buglioli",
+        "Madison Hatfield",
+        "Jonathon Pawlowski"
+      ],
+      "description": "A bumbling wedding party must battle the forces of hell when a bride becomes possessed by the Devil the night before her wedding.",
+      "director": [
+        "Madison Hatfield",
+        "Jono Mitchell"
+      ],
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "imdbRating": "4.4",
+      "logo": "https://live.metahub.space/logo/medium/tt13976876/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt7798634",
       "type": "movie",
       "name": "Ready or Not",
       "poster": "https://images.metahub.space/poster/medium/tt7798634/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt7798634/img",
+      "cast": [
+        "Samara Weaving",
+        "Adam Brody",
+        "Mark O&apos;Brien"
+      ],
+      "description": "A bride's wedding night takes a sinister turn when her eccentric new in-laws force her to take part in a terrifying game.",
+      "director": [
+        "Matt Bettinelli-Olpin",
+        "Tyler Gillett"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt7798634/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt2554274",
       "type": "movie",
       "name": "Crimson Peak",
       "poster": "https://images.metahub.space/poster/medium/tt2554274/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2554274/img",
+      "cast": [
+        "Mia Wasikowska",
+        "Jessica Chastain",
+        "Tom Hiddleston"
+      ],
+      "description": "A new bride investigates ghostly visions at a remote gothic mansion that holds dark secrets.",
+      "director": [
+        "Guillermo del Toro"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2554274/img",
+      "runtime": "119 min"
     },
     {
       "id": "tt4935158",
       "type": "movie",
       "name": "Demon",
       "poster": "https://images.metahub.space/poster/medium/tt4935158/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt4935158/img",
+      "cast": [
+        "Itay Tiran",
+        "Agnieszka Zulewska",
+        "Andrzej Grabowski"
+      ],
+      "description": "A bridegroom is possessed by an unquiet spirit in the midst of his own wedding celebration, in this clever take on the Jewish legend of the dybbuk.",
+      "director": [
+        "Marcin Wrona"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4935158/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt1649444",
       "type": "movie",
       "name": "[REC] 3: Genesis",
       "poster": "https://images.metahub.space/poster/medium/tt1649444/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1649444/img",
+      "cast": [
+        "Leticia Dolera",
+        "Diego Martín",
+        "Ismael Martínez"
+      ],
+      "description": "A couple's wedding day turns horrific as some of the guests start showing signs of a strange illness.",
+      "director": [
+        "Paco Plaza"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1649444/img",
+      "runtime": "80 min"
     },
     {
       "id": "tt0144120",
       "type": "movie",
       "name": "Bride of Chucky",
       "poster": "https://images.metahub.space/poster/medium/tt0144120/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0144120/img",
+      "cast": [
+        "Jennifer Tilly",
+        "Brad Dourif",
+        "Katherine Heigl"
+      ],
+      "description": "Chucky, the doll possessed by a serial killer, discovers the perfect mate to kill and revive into the body of another doll.",
+      "director": [
+        "Ronny Yu"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0144120/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0098385",
       "type": "movie",
       "name": "Stepfather II: Make Room for Daddy",
       "poster": "https://images.metahub.space/poster/medium/tt0098385/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098385/img",
+      "cast": [
+        "Terry O&apos;Quinn",
+        "Meg Foster",
+        "Caroline Williams"
+      ],
+      "description": "After escaping the asylum in which he was incarcerated, Jerry Blake impersonates a marriage counselor and manages to win over a patient and her young son.",
+      "director": [
+        "Jeff Burr"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0098385/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0080850",
       "type": "movie",
       "name": "He Knows You're Alone",
       "poster": "https://images.metahub.space/poster/medium/tt0080850/img",
-      "releaseInfo": "1980"
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0080850/img",
+      "cast": [
+        "Don Scardino",
+        "Caitlin O'Heaney",
+        "Elizabeth Kemp"
+      ],
+      "description": "A young bride-to-be is being stalked upon by a serial killer in Staten Island. She gets help from a former lover, but will they manage to escape?",
+      "director": [
+        "Armand Mastroianni"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0080850/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0070547",
       "type": "movie",
       "name": "The Devil's Wedding Night",
       "poster": "https://images.metahub.space/poster/medium/tt0070547/img",
-      "releaseInfo": "1973"
+      "releaseInfo": "1973",
+      "background": "https://images.metahub.space/background/medium/tt0070547/img",
+      "cast": [
+        "Mark Damon",
+        "Rosalba Neri",
+        "Esmeralda Barros"
+      ],
+      "description": "Lady Dracula uses Dracula's ring to lure beautiful girls to her castle, where she murders them so she can bathe in their blood.",
+      "director": [
+        "Luigi Batzella",
+        "Joe D'Amato"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0070547/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt0069029",
       "type": "movie",
       "name": "The Blood Spattered Bride",
       "poster": "https://images.metahub.space/poster/medium/tt0069029/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0069029/img",
+      "cast": [
+        "Simón Andreu",
+        "Maribel Martín",
+        "Alexandra Bastedo"
+      ],
+      "description": "Newlywed Susan is haunted by visions of Mircalla Karnstein, a centuries-old bride who murdered her husband on their wedding night.",
+      "director": [
+        "Vicente Aranda"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0069029/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0064904",
       "type": "movie",
       "name": "Hatchet for the Honeymoon",
       "poster": "https://images.metahub.space/poster/medium/tt0064904/img",
-      "releaseInfo": "1970"
+      "releaseInfo": "1970",
+      "background": "https://images.metahub.space/background/medium/tt0064904/img",
+      "cast": [
+        "Stephen Forsyth",
+        "Dagmar Lassander",
+        "Laura Betti"
+      ],
+      "description": "A cleaver-wielding bridal designer murders various young brides-to-be in an attempt to unlock a repressed childhood trauma.",
+      "director": [
+        "Mario Bava"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0064904/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt0026138",
       "type": "movie",
       "name": "Bride of Frankenstein",
       "poster": "https://images.metahub.space/poster/medium/tt0026138/img",
-      "releaseInfo": "1935"
+      "releaseInfo": "1935",
+      "background": "https://images.metahub.space/background/medium/tt0026138/img",
+      "cast": [
+        "Boris Karloff",
+        "Elsa Lanchester",
+        "Colin Clive"
+      ],
+      "description": "Mary Shelley reveals the main characters of her novel survived: Baron Henry Frankenstein, goaded by an even madder scientist, builds his monster a mate.",
+      "director": [
+        "James Whale"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0026138/img",
+      "runtime": "75 min"
     },
     {
       "id": "tt0022913",
       "type": "movie",
       "name": "Freaks",
       "poster": "https://images.metahub.space/poster/medium/tt0022913/img",
-      "releaseInfo": "1932"
+      "releaseInfo": "1932",
+      "background": "https://images.metahub.space/background/medium/tt0022913/img",
+      "cast": [
+        "Wallace Ford",
+        "Leila Hyams",
+        "Olga Baclanova"
+      ],
+      "description": "When a sideshow performer's friends discover that a trapeze artist only wants to marry him for his inheritance, they seek revenge.",
+      "director": [
+        "Tod Browning"
+      ],
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0022913/img",
+      "runtime": "64 min"
     }
   ]
 }

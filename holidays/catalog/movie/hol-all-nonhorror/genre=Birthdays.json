@@ -5,49 +5,173 @@
       "type": "movie",
       "name": "Wine Country",
       "poster": "https://images.metahub.space/poster/medium/tt8169446/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8169446/img",
+      "cast": [
+        "Amy Poehler",
+        "Rachel Dratch",
+        "Ana Gasteyer"
+      ],
+      "description": "During a vacation to Napa Valley, a group of long time friends reunite and revisit past choices in this hilarious and heartfelt comedy from director Amy Poehler.",
+      "director": [
+        "Amy Poehler"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt8169446/img",
+      "runtime": "103 min"
     },
     {
       "id": "tt6663582",
       "type": "movie",
       "name": "The Spy Who Dumped Me",
       "poster": "https://images.metahub.space/poster/medium/tt6663582/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt6663582/img",
+      "cast": [
+        "Justin Theroux",
+        "Kate McKinnon",
+        "Blanka Györfi-Tóth"
+      ],
+      "description": "Best friends Audrey and Morgan unwittingly become entangled in an international conspiracy when one of them discovers that the boyfriend who dumped her was actually a spy.",
+      "director": [
+        "Susanna Fogel"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt6663582/img",
+      "runtime": "117 min"
     },
     {
       "id": "tt1711425",
       "type": "movie",
       "name": "21 & Over",
       "poster": "https://images.metahub.space/poster/medium/tt1711425/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1711425/img",
+      "cast": [
+        "Miles Teller",
+        "Justin Chon",
+        "Jonathan Keltz"
+      ],
+      "description": "The night before his big medical school interview, a promising student celebrates his 21st birthday with his two best friends.",
+      "director": [
+        "Jon Lucas",
+        "Scott Moore"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt1711425/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0337563",
       "type": "movie",
       "name": "13 Going on 30",
       "poster": "https://images.metahub.space/poster/medium/tt0337563/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0337563/img",
+      "cast": [
+        "Jennifer Garner",
+        "Mark Ruffalo",
+        "Judy Greer"
+      ],
+      "description": "Unpopular schoolgirl Jenna Rink makes an unusual wish on her birthday. Miraculously, her wish comes true and the 13-year-old Jenna wakes up the next day as a 30-year-old woman.",
+      "director": [
+        "Gary Winick"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0337563/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0119174",
       "type": "movie",
       "name": "The Game",
       "poster": "https://images.metahub.space/poster/medium/tt0119174/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0119174/img",
+      "cast": [
+        "Michael Douglas",
+        "Deborah Kara Unger",
+        "Sean Penn"
+      ],
+      "description": "An arrogant, isolated investment banker is targeted by an enigmatic entertainment company, plunging into an escalating, reality-bending conspiracy orchestrated by his estranged brother to shatter his emotional detachment.",
+      "director": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0119174/img",
+      "runtime": "129 min"
     },
     {
       "id": "tt0100201",
       "type": "movie",
       "name": "Mr. Destiny",
       "poster": "https://images.metahub.space/poster/medium/tt0100201/img",
-      "releaseInfo": "1990"
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100201/img",
+      "cast": [
+        "Jim Belushi",
+        "Linda Hamilton",
+        "Michael Caine"
+      ],
+      "description": "Unhappy Larry Burrows sees what his life could have been like if he had made that winning home run as a teenager.",
+      "director": [
+        "James Orr"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0100201/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt0088128",
       "type": "movie",
       "name": "Sixteen Candles",
       "poster": "https://images.metahub.space/poster/medium/tt0088128/img",
-      "releaseInfo": "1984"
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0088128/img",
+      "cast": [
+        "Molly Ringwald",
+        "Anthony Michael Hall",
+        "Justin Henry"
+      ],
+      "description": "A high school girl's sixteenth birthday is anything but special, her family forgets about it while preparing for her older sister's wedding, the boy she has a crush on has a girlfriend, and she suffers from multitude of embarrassm...",
+      "director": [
+        "John Hughes"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0088128/img",
+      "runtime": "93 min"
     }
   ]
 }

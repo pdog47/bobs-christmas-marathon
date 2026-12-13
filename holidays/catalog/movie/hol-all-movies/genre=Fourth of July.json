@@ -5,98 +5,339 @@
       "type": "movie",
       "name": "I Know What You Did Last Summer",
       "poster": "https://images.metahub.space/poster/medium/tt4045450/img",
-      "releaseInfo": "2025"
+      "releaseInfo": "2025",
+      "background": "https://images.metahub.space/background/medium/tt4045450/img",
+      "cast": [
+        "Madelyn Cline",
+        "Chase Sui Wonders",
+        "Jonah Hauer-King"
+      ],
+      "description": "A group of friends are terrorised by a mysterious killer who knows about a gruesome incident from their past.",
+      "director": [
+        "Jennifer Kaytin Robinson"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4045450/img"
     },
     {
       "id": "tt10342730",
       "type": "movie",
       "name": "Spiral",
       "poster": "https://images.metahub.space/poster/medium/tt10342730/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt10342730/img",
+      "cast": [
+        "Chris Rock",
+        "Samuel L. Jackson",
+        "Max Minghella"
+      ],
+      "description": "In this new chapter from the Book of Saw, a detective and his partner investigate grisly murders that are eerily reminiscent of the past.",
+      "director": [
+        "Darren Lynn Bousman"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt10342730/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt8456656",
       "type": "movie",
       "name": "Happy Horror Days",
       "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt9821834",
       "type": "movie",
       "name": "Re-Elected",
       "poster": "https://images.metahub.space/poster/medium/tt9821834/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt9821834/img",
+      "cast": [
+        "Natasha Mercado",
+        "Cameron Gilliam",
+        "Chloe Mikala"
+      ],
+      "description": "Friends battle former U.S. presidents when they come back from the dead as zombies on the Fourth of July.",
+      "director": [
+        "Max Radbill"
+      ],
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://live.metahub.space/logo/medium/tt9821834/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt1396484",
       "type": "movie",
       "name": "It",
       "poster": "https://images.metahub.space/poster/medium/tt1396484/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt1396484/img",
+      "cast": [
+        "Bill Skarsgård",
+        "Jaeden Martell",
+        "Finn Wolfhard"
+      ],
+      "description": "In the summer of 1989, a group of bullied kids band together to destroy a shape-shifting monster, which disguises itself as a clown and preys on the children of Derry, their small Maine town.",
+      "director": [
+        "Andy Muschietti"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1396484/img",
+      "runtime": "135 min"
     },
     {
       "id": "tt3602128",
       "type": "movie",
       "name": "Night of the Living Deb",
       "poster": "https://images.metahub.space/poster/medium/tt3602128/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3602128/img",
+      "cast": [
+        "Maria Thayer",
+        "Michael Cassidy",
+        "Julie Brister"
+      ],
+      "description": "After a girls' night out, endearingly awkward Deb wakes up in the apartment of the most attractive guy in Portland, Maine. Pretty boy Ryan only knows it was a mistake and ushers her out the door into a full-scale zombie apocalypse.",
+      "director": [
+        "Kyle Rankin"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt3602128/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt1713476",
       "type": "movie",
       "name": "The Bay",
       "poster": "https://images.metahub.space/poster/medium/tt1713476/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1713476/img",
+      "cast": [
+        "Will Rogers",
+        "Kristen Connolly",
+        "Kether Donohue"
+      ],
+      "description": "Chaos breaks out in a small Maryland town after an ecological disaster occurs.",
+      "director": [
+        "Barry Levinson"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1713476/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt0443706",
       "type": "movie",
       "name": "Zodiac",
       "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
-      "releaseInfo": "2007"
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0443706/img",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
+      ],
+      "description": "Between 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree.",
+      "director": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0443706/img",
+      "runtime": "157 min"
     },
     {
       "id": "tt0119345",
       "type": "movie",
       "name": "I Know What You Did Last Summer",
       "poster": "https://images.metahub.space/poster/medium/tt0119345/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0119345/img",
+      "cast": [
+        "Jennifer Love Hewitt",
+        "Sarah Michelle Gellar",
+        "Anne Heche"
+      ],
+      "description": "Four young friends bound by a tragic accident are reunited when they find themselves being stalked by a hook-wielding maniac in their small seaside town.",
+      "director": [
+        "Jim Gillespie"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0119345/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt0099697",
       "type": "movie",
       "name": "Graveyard Shift",
       "poster": "https://images.metahub.space/poster/medium/tt0099697/img",
-      "releaseInfo": "1990"
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0099697/img",
+      "cast": [
+        "David Andrews",
+        "Kelly Wolf",
+        "Stephen Macht"
+      ],
+      "description": "In a very old textile mill with a serious rat infestation, deadly accidents start happening, but the corrupt foreman continues to put his workers in danger, until they discover a horrifying secret deep in the basement.",
+      "director": [
+        "Ralph S. Singleton"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0099697/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0089907",
       "type": "movie",
       "name": "The Return of the Living Dead",
       "poster": "https://images.metahub.space/poster/medium/tt0089907/img",
-      "releaseInfo": "1985"
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0089907/img",
+      "cast": [
+        "Clu Gulager",
+        "James Karen",
+        "Don Calfa"
+      ],
+      "description": "Two employees at a medical supply warehouse accidentally release a toxic gas from a misplaced top-secret U.S. Army shipment, causing the dead to rise from a nearby cemetery with an insatiable hunger for human brains.",
+      "director": [
+        "Dan O&apos;Bannon"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0089907/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0090021",
       "type": "movie",
       "name": "Silver Bullet",
       "poster": "https://images.metahub.space/poster/medium/tt0090021/img",
-      "releaseInfo": "1985"
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0090021/img",
+      "cast": [
+        "Gary Busey",
+        "Everett McGill",
+        "Corey Haim"
+      ],
+      "description": "In a small town, brutal killings start to plague the close-knit community. Marty Coslaw, a paraplegic boy, is convinced the murders are the doings of a werewolf.",
+      "director": [
+        "Daniel Attias"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0090021/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0073195",
       "type": "movie",
       "name": "Jaws",
       "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
-      "releaseInfo": "1975"
+      "releaseInfo": "1975",
+      "background": "https://images.metahub.space/background/medium/tt0073195/img",
+      "cast": [
+        "Roy Scheider",
+        "Robert Shaw",
+        "Richard Dreyfuss"
+      ],
+      "description": "When a massive killer shark unleashes chaos on a beach community off Long Island, it's up to the local police chief, a marine biologist, and an old seafarer to hunt the beast down.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0073195/img",
+      "runtime": "124 min"
     },
     {
       "id": "tt0068615",
       "type": "movie",
       "name": "Frogs",
       "poster": "https://images.metahub.space/poster/medium/tt0068615/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0068615/img",
+      "cast": [
+        "Ray Milland",
+        "Sam Elliott",
+        "Joan Van Ark"
+      ],
+      "description": "A group of helpless victims celebrate a birthday on an island estate crawling with killer amphibians, birds, insects, and reptiles.",
+      "director": [
+        "George McCowan"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0068615/img",
+      "runtime": "90 min"
     }
   ]
 }

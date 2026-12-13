@@ -5,7 +5,23 @@
       "type": "movie",
       "name": "Miss Juneteenth",
       "poster": "https://images.metahub.space/poster/medium/tt11394158/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt11394158/img",
+      "cast": [
+        "Nicole Beharie",
+        "Liz Mikel",
+        "Marcus M. Mauldin"
+      ],
+      "description": "A former beauty queen and single mom prepares her rebellious teenage daughter for the \"Miss Juneteenth\" pageant.",
+      "director": [
+        "Channing Godfrey Peoples"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt11394158/img",
+      "runtime": "103 min"
     }
   ]
 }

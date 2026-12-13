@@ -5,70 +5,241 @@
       "type": "movie",
       "name": "Fat Tuesday",
       "poster": "https://images.metahub.space/poster/medium/tt6843652/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://live.metahub.space/background/medium/tt6843652/img",
+      "cast": [
+        "Hannah Gross",
+        "Dizzy Incirlioglu",
+        "Michelle Nicolette Kowalski"
+      ],
+      "description": "Behind the mask of Mardi Gras, something sinister stalks the streets of New Orleans. Filmed on-location during the final days of Carnival, a group of friends is preyed upon by a mysterious killer.",
+      "director": [
+        "Jorge Torres-Torres"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://live.metahub.space/logo/medium/tt6843652/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt7657364",
       "type": "movie",
       "name": "Gothic Harvest",
       "poster": "https://images.metahub.space/poster/medium/tt7657364/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt7657364/img",
+      "cast": [
+        "Bill Moseley",
+        "Lin Shaye",
+        "Sofia Mattsson"
+      ],
+      "description": "When a young woman disappears during Mardi Gras, her friends race to find her before she falls victim to a sadistic Southern family plagued by a centuries old voodoo curse.",
+      "director": [
+        "Ashley Hamilton"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.6",
+      "logo": "https://images.metahub.space/logo/medium/tt7657364/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt0443435",
       "type": "movie",
       "name": "Autopsy",
       "poster": "https://images.metahub.space/poster/medium/tt0443435/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0443435/img",
+      "cast": [
+        "Jessica Lowndes",
+        "Ross Kohn",
+        "Ross McCall"
+      ],
+      "description": "A young woman tries to find her injured boyfriend in a bizarre and dangerous hospital.",
+      "director": [
+        "Adam Gierasch"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0443435/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt0422401",
       "type": "movie",
       "name": "Hatchet",
       "poster": "https://images.metahub.space/poster/medium/tt0422401/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0422401/img",
+      "cast": [
+        "Kane Hodder",
+        "Joel David Moore",
+        "Deon Richmond"
+      ],
+      "description": "When a group of tourists in a New Orleans haunted swamp tour find themselves stranded in the wilderness, their evening of fun and spooks turns into a horrific nightmare.",
+      "director": [
+        "Adam Green"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0422401/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt0462341",
       "type": "movie",
       "name": "Hoodoo for Voodoo",
       "poster": "https://images.metahub.space/poster/medium/tt0462341/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://live.metahub.space/background/medium/tt0462341/img",
+      "cast": [
+        "Linnea Quigley",
+        "Brunhilda Zekthi",
+        "Chris McDaniel"
+      ],
+      "description": "After winning an all-expenses-paid Mardis Gras vacation in New Orleans, a tight-knit group of college friends prepare for the time of their lives. But boobs, beads and debauchery get pushed to the back burner when murder bubbles up to the surface. A local tourist trap hawking voodoo trinkets seems to be the source of all the trouble, but no one's sure who's pulling the strings when it comes to orchestrating the killings.",
+      "director": [
+        "Steven Shea"
+      ],
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://live.metahub.space/logo/medium/tt0462341/img",
+      "runtime": "79 min"
     },
     {
       "id": "tt0219653",
       "type": "movie",
       "name": "Dracula 2000",
       "poster": "https://images.metahub.space/poster/medium/tt0219653/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0219653/img",
+      "cast": [
+        "Gerard Butler",
+        "Justine Waddell",
+        "Jonny Lee Miller"
+      ],
+      "description": "Dracula slakes his blood thirst and renews his search for love in New Orleans.",
+      "director": [
+        "Patrick Lussier"
+      ],
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0219653/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt0112625",
       "type": "movie",
       "name": "Candyman: Farewell to the Flesh",
       "poster": "https://images.metahub.space/poster/medium/tt0112625/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0112625/img",
+      "cast": [
+        "Tony Todd",
+        "Kelly Rowan",
+        "Caroline Barclay"
+      ],
+      "description": "The Candyman arrives in New Orleans and sets his sights on a young woman whose family was ruined by the immortal killer years before.",
+      "director": [
+        "Bill Condon"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0112625/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0107684",
       "type": "movie",
       "name": "Night Trap",
       "poster": "https://images.metahub.space/poster/medium/tt0107684/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0107684/img",
+      "cast": [
+        "Robert Davi",
+        "Michael Ironside",
+        "Lesley-Anne Down"
+      ],
+      "description": "A New Orleans cop tries to track down and stop a vicious and demonic killer who has sold his soul to the devil for invulnerability and immortality.",
+      "director": [
+        "David A. Prior"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0107684/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0077912",
       "type": "movie",
       "name": "Mardi Gras Massacre",
       "poster": "https://images.metahub.space/poster/medium/tt0077912/img",
-      "releaseInfo": "1978"
+      "releaseInfo": "1978",
+      "background": "https://images.metahub.space/background/medium/tt0077912/img",
+      "cast": [
+        "Curt Dawson",
+        "Gwen Arment",
+        "William Metzo"
+      ],
+      "description": "Police try to capture someone who is commiting ritual murders of women during Mardi Gras in New Orleans.",
+      "director": [
+        "Jack Weis"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0077912/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0075166",
       "type": "movie",
       "name": "The Savage Bees",
       "poster": "https://images.metahub.space/poster/medium/tt0075166/img",
-      "releaseInfo": "1976"
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0075166/img",
+      "cast": [
+        "Ben Johnson",
+        "Michael Parks",
+        "Paul Hecht"
+      ],
+      "description": "Sheriff McKew and experts face killer bees at Mardi Gras.",
+      "director": [
+        "Bruce Geller"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0075166/img",
+      "runtime": "90 min"
     }
   ]
 }

@@ -5,105 +5,368 @@
       "type": "movie",
       "name": "Senior Year",
       "poster": "https://images.metahub.space/poster/medium/tt5315212/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt5315212/img",
+      "cast": [
+        "Rebel Wilson",
+        "Angourie Rice",
+        "Mary Holland"
+      ],
+      "description": "A cheerleading stunt gone wrong landed her in a 20-year coma. Now she's 37, newly awake, and ready to live out her high-school dream: becoming prom queen.",
+      "director": [
+        "Alex Hardcastle"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt5315212/img",
+      "runtime": "114 min"
     },
     {
       "id": "tt10161886",
       "type": "movie",
       "name": "The Prom",
       "poster": "https://images.metahub.space/poster/medium/tt10161886/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt10161886/img",
+      "cast": [
+        "Meryl Streep",
+        "James Corden",
+        "Nicole Kidman"
+      ],
+      "description": "A troupe of hilariously self-obsessed theater stars swarm into a small conservative Indiana town in support of a high-school girl who wants to take her girlfriend to the prom.",
+      "director": [
+        "Ryan Murphy"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Musical"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt10161886/img",
+      "runtime": "131 min"
     },
     {
       "id": "tt2531344",
       "type": "movie",
       "name": "Blockers",
       "poster": "https://images.metahub.space/poster/medium/tt2531344/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt2531344/img",
+      "cast": [
+        "Leslie Mann",
+        "John Cena",
+        "Ike Barinholtz"
+      ],
+      "description": "Three parents try to stop their daughters from losing their virginity on prom night.",
+      "director": [
+        "Kay Cannon"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2531344/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt1232829",
       "type": "movie",
       "name": "21 Jump Street",
       "poster": "https://images.metahub.space/poster/medium/tt1232829/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1232829/img",
+      "cast": [
+        "Jonah Hill",
+        "Channing Tatum",
+        "Ice Cube"
+      ],
+      "description": "A pair of underachieving cops are sent back to a local high school to blend in and bring down a synthetic drug ring.",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1232829/img",
+      "runtime": "109 min"
     },
     {
       "id": "tt1659337",
       "type": "movie",
       "name": "The Perks of Being a Wallflower",
       "poster": "https://images.metahub.space/poster/medium/tt1659337/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1659337/img",
+      "cast": [
+        "Logan Lerman",
+        "Emma Watson",
+        "Ezra Miller"
+      ],
+      "description": "A pair of charismatic seniors take socially awkward Charlie under their wing.",
+      "director": [
+        "Stephen Chbosky"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1659337/img",
+      "runtime": "103 min"
     },
     {
       "id": "tt0332375",
       "type": "movie",
       "name": "Saved!",
       "poster": "https://images.metahub.space/poster/medium/tt0332375/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0332375/img",
+      "cast": [
+        "Jena Malone",
+        "Mandy Moore",
+        "Macaulay Culkin"
+      ],
+      "description": "When a girl attending a Christian high school becomes pregnant, all of her former friends turn on her and she is ostracized and demonized.",
+      "director": [
+        "Brian Dannelly"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0332375/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0277371",
       "type": "movie",
       "name": "Not Another Teen Movie",
       "poster": "https://images.metahub.space/poster/medium/tt0277371/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0277371/img",
+      "cast": [
+        "Chyler Leigh",
+        "Jaime Pressly",
+        "Chris Evans"
+      ],
+      "description": "A sendup of all the teen movies that have accumulated in the past two decades.",
+      "director": [
+        "Joel Gallen"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0277371/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0202402",
       "type": "movie",
       "name": "Whatever It Takes",
       "poster": "https://images.metahub.space/poster/medium/tt0202402/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0202402/img",
+      "cast": [
+        "Shane West",
+        "Marla Sokoloff",
+        "Jodi Lyn O&apos;Keefe"
+      ],
+      "description": "A modern-day remake of the Cyrano DeBergerac tale.",
+      "director": [
+        "David Raynr"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0202402/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0151738",
       "type": "movie",
       "name": "Never Been Kissed",
       "poster": "https://images.metahub.space/poster/medium/tt0151738/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0151738/img",
+      "cast": [
+        "Drew Barrymore",
+        "David Arquette",
+        "Michael Vartan"
+      ],
+      "description": "A newspaper reporter enrolls in high school as part of research for a story.",
+      "director": [
+        "Raja Gosnell"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0151738/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0155776",
       "type": "movie",
       "name": "Jawbreaker",
       "poster": "https://images.metahub.space/poster/medium/tt0155776/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0155776/img",
+      "cast": [
+        "Rose McGowan",
+        "Rebecca Gayheart",
+        "Julie Benz"
+      ],
+      "description": "Three of the most popular girls at Reagan High accidentally kill the prom queen with a jawbreaker when a kidnapping goes horribly wrong.",
+      "director": [
+        "Darren Stein"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0155776/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt0160862",
       "type": "movie",
       "name": "She's All That",
       "poster": "https://images.metahub.space/poster/medium/tt0160862/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0160862/img",
+      "cast": [
+        "Freddie Prinze Jr.",
+        "Rachael Leigh Cook",
+        "Matthew Lillard"
+      ],
+      "description": "When Zack's famous girlfriend, Taylor, cheats on him with another boy and parts ways with him, he makes a bet with his friends to turn a socially inept Laney into their high school's next prom queen.",
+      "director": [
+        "Robert Iscove"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0160862/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0164114",
       "type": "movie",
       "name": "Drive Me Crazy",
       "poster": "https://images.metahub.space/poster/medium/tt0164114/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0164114/img",
+      "cast": [
+        "Melissa Joan Hart",
+        "Adrian Grenier",
+        "Stephen Collins"
+      ],
+      "description": "Nicole and Chase used to be BFFs, then junior high happened. The high school centennial dance is coming but Nicole gets dumped. So does Chase. They stage a relationship to get at their exes. They visit each other's worlds. Love in...",
+      "director": [
+        "John Schultz"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0164114/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0092718",
       "type": "movie",
       "name": "Can't Buy Me Love",
       "poster": "https://images.metahub.space/poster/medium/tt0092718/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0092718/img",
+      "cast": [
+        "Patrick Dempsey",
+        "Amanda Peterson",
+        "Courtney Gains"
+      ],
+      "description": "An outcast secretly pays the most popular girl in school one thousand dollars to pretend to be his girlfriend for a month.",
+      "director": [
+        "Steve Rash"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0092718/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0091790",
       "type": "movie",
       "name": "Pretty in Pink",
       "poster": "https://images.metahub.space/poster/medium/tt0091790/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091790/img",
+      "cast": [
+        "Molly Ringwald",
+        "Jon Cryer",
+        "Harry Dean Stanton"
+      ],
+      "description": "A poor girl must choose between the affections of dating her childhood sweetheart or a rich but sensitive playboy.",
+      "director": [
+        "Howard Deutch"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0091790/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0083929",
       "type": "movie",
       "name": "Fast Times at Ridgemont High",
       "poster": "https://images.metahub.space/poster/medium/tt0083929/img",
-      "releaseInfo": "1982"
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083929/img",
+      "cast": [
+        "Sean Penn",
+        "Jennifer Jason Leigh",
+        "Judge Reinhold"
+      ],
+      "description": "A group of Southern California high school students ignore their studies in favor of indulging in their teenage distractions.",
+      "director": [
+        "Amy Heckerling"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0083929/img",
+      "runtime": "90 min"
     }
   ]
 }

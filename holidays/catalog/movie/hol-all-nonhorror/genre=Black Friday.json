@@ -5,7 +5,25 @@
       "type": "movie",
       "name": "Paul Blart: Mall Cop",
       "poster": "https://images.metahub.space/poster/medium/tt1114740/img",
-      "releaseInfo": "2009"
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt1114740/img",
+      "cast": [
+        "Kevin James",
+        "Keir O&apos;Donnell",
+        "Jayma Mays"
+      ],
+      "description": "When a shopping mall is taken over by a gang of organized crooks, it's up to a mild-mannered security guard to save the day.",
+      "director": [
+        "Steve Carr"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1114740/img",
+      "runtime": "91 min"
     }
   ]
 }

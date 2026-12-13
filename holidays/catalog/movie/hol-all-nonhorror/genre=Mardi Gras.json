@@ -5,49 +5,172 @@
       "type": "movie",
       "name": "Jack Reacher: Never Go Back",
       "poster": "https://images.metahub.space/poster/medium/tt3393786/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3393786/img",
+      "cast": [
+        "Tom Cruise",
+        "Cobie Smulders",
+        "Aldis Hodge"
+      ],
+      "description": "Investigator Jack Reacher goes on the lam to uncover the truth behind a major government conspiracy that involves the death of U.S. soldiers.",
+      "director": [
+        "Edward Zwick"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt3393786/img",
+      "runtime": "118 min"
     },
     {
       "id": "tt1656186",
       "type": "movie",
       "name": "Stolen",
       "poster": "https://images.metahub.space/poster/medium/tt1656186/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1656186/img",
+      "cast": [
+        "Nicolas Cage",
+        "Malin Akerman",
+        "Josh Lucas"
+      ],
+      "description": "A former thief frantically searches for his missing daughter, who has been kidnapped and locked in the trunk of a taxi.",
+      "director": [
+        "Simon West"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1656186/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0088272",
       "type": "movie",
       "name": "Tightrope",
       "poster": "https://images.metahub.space/poster/medium/tt0088272/img",
-      "releaseInfo": "1984"
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0088272/img",
+      "cast": [
+        "Clint Eastwood",
+        "Geneviève Bujold",
+        "Dan Hedaya"
+      ],
+      "description": "New Orleans single dad and cop Wes Block goes after a serial rapist-killer, but when he gets too close the hunter suddenly becomes the hunted.",
+      "director": [
+        "Richard Tuggle"
+      ],
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0088272/img",
+      "runtime": "115 min"
     },
     {
       "id": "tt0064276",
       "type": "movie",
       "name": "Easy Rider",
       "poster": "https://images.metahub.space/poster/medium/tt0064276/img",
-      "releaseInfo": "1969"
+      "releaseInfo": "1969",
+      "background": "https://images.metahub.space/background/medium/tt0064276/img",
+      "cast": [
+        "Peter Fonda",
+        "Dennis Hopper",
+        "Jack Nicholson"
+      ],
+      "description": "Two bikers head from L.A. to New Orleans through the open country and desert lands, and along the way they meet a man who bridges a counter-culture gap of which they had been unaware.",
+      "director": [
+        "Dennis Hopper"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0064276/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0051908",
       "type": "movie",
       "name": "Mardi Gras",
       "poster": "https://images.metahub.space/poster/medium/tt0051908/img",
-      "releaseInfo": "1958"
+      "releaseInfo": "1958",
+      "background": "https://images.metahub.space/background/medium/tt0051908/img",
+      "cast": [
+        "Pat Boone",
+        "Christine Carère",
+        "Tommy Sands"
+      ],
+      "description": "A military school cadet Boone wins a date with a French movie goddess (Carère) who happens to be the queen of the \"Mardi Gras\" parade. They fall in love, but Carère's movie studio wants to capitalize on this newly found love for p...",
+      "director": [
+        "Edmund Goulding"
+      ],
+      "genres": [
+        "Musical"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0051908/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0045468",
       "type": "movie",
       "name": "Abbott and Costello Go to Mars",
       "poster": "https://images.metahub.space/poster/medium/tt0045468/img",
-      "releaseInfo": "1953"
+      "releaseInfo": "1953",
+      "background": "https://images.metahub.space/background/medium/tt0045468/img",
+      "cast": [
+        "Bud Abbott",
+        "Lou Costello",
+        "Robert Paige"
+      ],
+      "description": "Two workmen accidentally launch a space rocket intended for Mars, and find mistakenly landing in New Orleans just the beginning of their misadventures.",
+      "director": [
+        "Charles Lamont"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0045468/img",
+      "runtime": "77 min"
     },
     {
       "id": "tt0035885",
       "type": "movie",
       "name": "Flesh and Fantasy",
       "poster": "https://images.metahub.space/poster/medium/tt0035885/img",
-      "releaseInfo": "1943"
+      "releaseInfo": "1943",
+      "background": "https://live.metahub.space/background/medium/tt0035885/img",
+      "cast": [
+        "Charles Boyer",
+        "Edward G. Robinson",
+        "Barbara Stanwyck"
+      ],
+      "description": "Anthology film of three tales of the supernatural. The first story is set at the Mardi Gras in New Orleans. The second involves a psychic who predicts murder. The third is about a man who literally meets the girl of his dreams.",
+      "director": [
+        "Julien Duvivier"
+      ],
+      "genres": [
+        "Mystery",
+        "Romance",
+        "Thriller",
+        "Horror"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://live.metahub.space/logo/medium/tt0035885/img",
+      "runtime": "93 min"
     }
   ]
 }

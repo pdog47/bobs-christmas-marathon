@@ -5,21 +5,72 @@
       "type": "movie",
       "name": "Stand by Me",
       "poster": "https://images.metahub.space/poster/medium/tt0092005/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0092005/img",
+      "cast": [
+        "Wil Wheaton",
+        "River Phoenix",
+        "Corey Feldman"
+      ],
+      "description": "A writer recounts a childhood journey with his friends to view the body of a boy who went missing in the woods.",
+      "director": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0092005/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0067144",
       "type": "movie",
       "name": "The Go-Between",
       "poster": "https://images.metahub.space/poster/medium/tt0067144/img",
-      "releaseInfo": "1971"
+      "releaseInfo": "1971",
+      "background": "https://images.metahub.space/background/medium/tt0067144/img",
+      "cast": [
+        "Julie Christie",
+        "Alan Bates",
+        "Dominic Guard"
+      ],
+      "description": "A tale of torrid and forbidden love between a couple in the English countryside.",
+      "director": [
+        "Joseph Losey"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0067144/img",
+      "runtime": "116 min"
     },
     {
       "id": "tt0046345",
       "type": "movie",
       "name": "Summer with Monika",
       "poster": "https://images.metahub.space/poster/medium/tt0046345/img",
-      "releaseInfo": "1953"
+      "releaseInfo": "1953",
+      "background": "https://images.metahub.space/background/medium/tt0046345/img",
+      "cast": [
+        "Harriet Andersson",
+        "Lars Ekborg",
+        "Dagmar Ebbesen"
+      ],
+      "description": "A pair of teenagers meet one summer day, start a reckless affair and abandon their families to be with one another.",
+      "director": [
+        "Ingmar Bergman"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0046345/img",
+      "runtime": "98 min"
     }
   ]
 }

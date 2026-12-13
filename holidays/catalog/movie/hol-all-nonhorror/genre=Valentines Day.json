@@ -5,63 +5,221 @@
       "type": "movie",
       "name": "Obvious Child",
       "poster": "https://images.metahub.space/poster/medium/tt2910274/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2910274/img",
+      "cast": [
+        "Jenny Slate",
+        "Jake Lacy",
+        "Gaby Hoffmann"
+      ],
+      "description": "A twenty-something comedienne's unplanned pregnancy forces her to confront the realities of independent womanhood for the first time.",
+      "director": [
+        "Gillian Robespierre"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2910274/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt0817230",
       "type": "movie",
       "name": "Valentine's Day",
       "poster": "https://images.metahub.space/poster/medium/tt0817230/img",
-      "releaseInfo": "2010"
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt0817230/img",
+      "cast": [
+        "Julia Roberts",
+        "Jamie Foxx",
+        "Anne Hathaway"
+      ],
+      "description": "Intertwining couples and singles in Los Angeles break-up and make-up based on the pressures and expectations of Valentine's Day.",
+      "director": [
+        "Garry Marshall"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0817230/img",
+      "runtime": "125 min"
     },
     {
       "id": "tt0762105",
       "type": "movie",
       "name": "I Hate Valentine's Day",
       "poster": "https://images.metahub.space/poster/medium/tt0762105/img",
-      "releaseInfo": "2009"
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt0762105/img",
+      "cast": [
+        "Nia Vardalos",
+        "John Corbett",
+        "Judah Friedlander"
+      ],
+      "description": "A florist, who abides by a strict five-date limit with any man, finds herself wanting more with the new restaurateur in town.",
+      "director": [
+        "Nia Vardalos"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0762105/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0338013",
       "type": "movie",
       "name": "Eternal Sunshine of the Spotless Mind",
       "poster": "https://images.metahub.space/poster/medium/tt0338013/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0338013/img",
+      "cast": [
+        "Jim Carrey",
+        "Kate Winslet",
+        "Tom Wilkinson"
+      ],
+      "description": "When their relationship turns sour, a couple undergoes a medical procedure to have each other erased from their memories forever.",
+      "director": [
+        "Michel Gondry"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "imdbRating": "8.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0338013/img",
+      "runtime": "108 min"
     },
     {
       "id": "tt0108160",
       "type": "movie",
       "name": "Sleepless in Seattle",
       "poster": "https://images.metahub.space/poster/medium/tt0108160/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0108160/img",
+      "cast": [
+        "Tom Hanks",
+        "Meg Ryan",
+        "Ross Malinger"
+      ],
+      "description": "A recently widowed man's son calls a radio talk-show in an attempt to find his father a partner.",
+      "director": [
+        "Nora Ephron"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0108160/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0073540",
       "type": "movie",
       "name": "Picnic at Hanging Rock",
       "poster": "https://images.metahub.space/poster/medium/tt0073540/img",
-      "releaseInfo": "1975"
+      "releaseInfo": "1975",
+      "background": "https://images.metahub.space/background/medium/tt0073540/img",
+      "cast": [
+        "Rachel Roberts",
+        "Anne-Louise Lambert",
+        "Vivean Gray"
+      ],
+      "description": "During a rural summer picnic, a few students and a teacher from an Australian girls' school vanish without a trace. Their absence frustrates and haunts the people left behind.",
+      "director": [
+        "Peter Weir"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0073540/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0062301",
       "type": "movie",
       "name": "The St. Valentine's Day Massacre",
       "poster": "https://images.metahub.space/poster/medium/tt0062301/img",
-      "releaseInfo": "1967"
+      "releaseInfo": "1967",
+      "background": "https://images.metahub.space/background/medium/tt0062301/img",
+      "cast": [
+        "Jason Robards",
+        "George Segal",
+        "Ralph Meeker"
+      ],
+      "description": "Al Capone's Valentine's Day surprise for the rival Bugs Moran gang in 1929 Chicago.",
+      "director": [
+        "Roger Corman"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0062301/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0053291",
       "type": "movie",
       "name": "Some Like It Hot",
       "poster": "https://images.metahub.space/poster/medium/tt0053291/img",
-      "releaseInfo": "1959"
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0053291/img",
+      "cast": [
+        "Marilyn Monroe",
+        "Tony Curtis",
+        "Jack Lemmon"
+      ],
+      "description": "After two male musicians witness a mob hit, they flee the state in an all-female band disguised as women, but further complications set in.",
+      "director": [
+        "Billy Wilder"
+      ],
+      "genres": [
+        "Comedy",
+        "Music",
+        "Romance"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0053291/img",
+      "runtime": "123 min"
     },
     {
       "id": "tt0050105",
       "type": "movie",
       "name": "An Affair to Remember",
       "poster": "https://images.metahub.space/poster/medium/tt0050105/img",
-      "releaseInfo": "1957"
+      "releaseInfo": "1957",
+      "background": "https://images.metahub.space/background/medium/tt0050105/img",
+      "cast": [
+        "Cary Grant",
+        "Deborah Kerr",
+        "Richard Denning"
+      ],
+      "description": "A couple falls in love and agrees to meet in six months at the Empire State Building - but will it happen?",
+      "director": [
+        "Leo McCarey"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0050105/img",
+      "runtime": "111 min"
     }
   ]
 }

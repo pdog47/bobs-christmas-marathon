@@ -5,35 +5,124 @@
       "type": "movie",
       "name": "Fractured",
       "poster": "https://images.metahub.space/poster/medium/tt4332232/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt4332232/img",
+      "cast": [
+        "Sam Worthington",
+        "Lily Rabe",
+        "Lucy Capri"
+      ],
+      "description": "A couple stops at a gas station, where their 6 y.o. daughter's arm is fractured. They hurry to a hospital. Something strange is going on there. The wife and daughter go missing.",
+      "director": [
+        "Brad Anderson"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt4332232/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt8772262",
       "type": "movie",
       "name": "Midsommar",
       "poster": "https://images.metahub.space/poster/medium/tt8772262/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8772262/img",
+      "cast": [
+        "Florence Pugh",
+        "Jack Reynor",
+        "Vilhelm Blomgren"
+      ],
+      "description": "A couple travels to Northern Europe to visit a rural hometown's fabled Swedish mid-summer festival. What begins as an idyllic retreat quickly devolves into an increasingly violent and bizarre competition at the hands of a pagan cult.",
+      "director": [
+        "Ari Aster"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt8772262/img",
+      "runtime": "147 min"
     },
     {
       "id": "tt1905005",
       "type": "movie",
       "name": "Rage: Midsummer's Eve",
       "poster": "https://images.metahub.space/poster/medium/tt1905005/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt1905005/img",
+      "cast": [
+        "Michael Vardian",
+        "Holly Georgia",
+        "Johnny Sachon"
+      ],
+      "description": "American and British friends studying in Finland decide to take up an offer to travel to the Arctic Circle and experience the mysterious, pagan celebration of Midsummer's Eve.",
+      "director": [
+        "Tii Ricks"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "3.4",
+      "logo": "https://images.metahub.space/logo/medium/tt1905005/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0473267",
       "type": "movie",
       "name": "Solstice",
       "poster": "https://images.metahub.space/poster/medium/tt0473267/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0473267/img",
+      "cast": [
+        "Elisabeth Harnois",
+        "Shawn Ashmore",
+        "Hilarie Burton Morgan"
+      ],
+      "description": "While on a summer trip with her friends, Megan begins to feel the presence of Sophie, her twin sister who recently committed suicide.",
+      "director": [
+        "Daniel Myrick"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0473267/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0339385",
       "type": "movie",
       "name": "Midsommer",
       "poster": "https://images.metahub.space/poster/medium/tt0339385/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0339385/img",
+      "cast": [
+        "Kristian Leth",
+        "Laura Christensen",
+        "Tuva Novotny"
+      ],
+      "description": "Christian's sister commits suicide. Why? After his 4 friends graduate secondary school, they head off to a Swedish cabin for midsummer as previous years. Strange things happen. Is it his sister's spirit?",
+      "director": [
+        "Carsten Myllerup"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0339385/img",
+      "runtime": "94 min"
     }
   ]
 }

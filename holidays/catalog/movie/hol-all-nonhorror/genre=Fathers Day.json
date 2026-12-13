@@ -5,98 +5,339 @@
       "type": "movie",
       "name": "King Richard",
       "poster": "https://images.metahub.space/poster/medium/tt9620288/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt9620288/img",
+      "cast": [
+        "Will Smith",
+        "Aunjanue Ellis-Taylor",
+        "Jon Bernthal"
+      ],
+      "description": "A look at how tennis superstars Venus and Serena Williams became who they are after the coaching from their father Richard.",
+      "director": [
+        "Reinaldo Marcus Green"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt9620288/img",
+      "runtime": "144 min"
     },
     {
       "id": "tt1821549",
       "type": "movie",
       "name": "Nebraska",
       "poster": "https://images.metahub.space/poster/medium/tt1821549/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1821549/img",
+      "cast": [
+        "Bruce Dern",
+        "Will Forte",
+        "June Squibb"
+      ],
+      "description": "An aging, booze-addled father makes the trip from Montana to Nebraska with his estranged son in order to claim a million-dollar Mega Sweepstakes Marketing prize.",
+      "director": [
+        "Alexander Payne"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1821549/img",
+      "runtime": "115 min"
     },
     {
       "id": "tt1389137",
       "type": "movie",
       "name": "We Bought a Zoo",
       "poster": "https://images.metahub.space/poster/medium/tt1389137/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1389137/img",
+      "cast": [
+        "Matt Damon",
+        "Scarlett Johansson",
+        "Thomas Haden Church"
+      ],
+      "description": "Set in Southern California, a father moves his young family to the countryside to renovate and re-open a struggling zoo.",
+      "director": [
+        "Cameron Crowe"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1389137/img",
+      "runtime": "124 min"
     },
     {
       "id": "tt0266543",
       "type": "movie",
       "name": "Finding Nemo",
       "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0266543/img",
+      "cast": [
+        "Albert Brooks",
+        "Ellen DeGeneres",
+        "Alexander Gould"
+      ],
+      "description": "After his son is captured in the Great Barrier Reef and taken to Sydney, a timid clownfish sets out on a journey to bring him home.",
+      "director": [
+        "Andrew Stanton",
+        "Lee Unkrich"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0264464",
       "type": "movie",
       "name": "Catch Me If You Can",
       "poster": "https://images.metahub.space/poster/medium/tt0264464/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0264464/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Tom Hanks",
+        "Christopher Walken"
+      ],
+      "description": "A runaway teenager lives an exciting life by forging checks and impersonating several professions, but his fraudulent activities soon attract the attention of the FBI.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0264464/img",
+      "runtime": "141 min"
     },
     {
       "id": "tt0265666",
       "type": "movie",
       "name": "The Royal Tenenbaums",
       "poster": "https://images.metahub.space/poster/medium/tt0265666/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0265666/img",
+      "cast": [
+        "Gene Hackman",
+        "Gwyneth Paltrow",
+        "Anjelica Huston"
+      ],
+      "description": "The eccentric members of a dysfunctional family reluctantly gather under the same roof for various reasons.",
+      "director": [
+        "Wes Anderson"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0265666/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt0101862",
       "type": "movie",
       "name": "Father of the Bride",
       "poster": "https://images.metahub.space/poster/medium/tt0101862/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101862/img",
+      "cast": [
+        "Steve Martin",
+        "Diane Keaton",
+        "Martin Short"
+      ],
+      "description": "With his daughter's wedding approaching, a father finds himself reluctant to let her go.",
+      "director": [
+        "Charles Shyer"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0101862/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0097351",
       "type": "movie",
       "name": "Field of Dreams",
       "poster": "https://images.metahub.space/poster/medium/tt0097351/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097351/img",
+      "cast": [
+        "Kevin Costner",
+        "James Earl Jones",
+        "Ray Liotta"
+      ],
+      "description": "Iowa farmer Ray Kinsella is inspired by a voice he can't ignore to pursue a dream he can hardly believe. Supported by his wife, Ray begins the quest by turning his ordinary cornfield into a place where dreams can come true.",
+      "director": [
+        "Phil Alden Robinson"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0097351/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0097576",
       "type": "movie",
       "name": "Indiana Jones and the Last Crusade",
       "poster": "https://images.metahub.space/poster/medium/tt0097576/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097576/img",
+      "cast": [
+        "Harrison Ford",
+        "Sean Connery",
+        "Alison Doody"
+      ],
+      "description": "In 1938, after his father goes missing while pursuing the Holy Grail, Indiana Jones finds himself up against the Nazis again to stop them from obtaining its powers.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Adventure"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0097576/img",
+      "runtime": "127 min"
     },
     {
       "id": "tt0085995",
       "type": "movie",
       "name": "National Lampoon's Vacation",
       "poster": "https://images.metahub.space/poster/medium/tt0085995/img",
-      "releaseInfo": "1983"
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085995/img",
+      "cast": [
+        "Chevy Chase",
+        "Beverly D&apos;Angelo",
+        "Imogene Coca"
+      ],
+      "description": "The Griswold family's cross-country drive in their brand new Wagon Family Truckster to the Walley World theme park in California proves to be much more arduous than they ever anticipated.",
+      "director": [
+        "Harold Ramis"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0085995/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt0079417",
       "type": "movie",
       "name": "Kramer vs. Kramer",
       "poster": "https://images.metahub.space/poster/medium/tt0079417/img",
-      "releaseInfo": "1979"
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0079417/img",
+      "cast": [
+        "Dustin Hoffman",
+        "Meryl Streep",
+        "Jane Alexander"
+      ],
+      "description": "After his wife leaves him, a work-obsessed Manhattan advertising executive is forced to learn long-neglected parenting skills, but a heated custody battle over the couple's young son deepens the wounds left by the separation.",
+      "director": [
+        "Robert Benton"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0079417/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0068646",
       "type": "movie",
       "name": "The Godfather",
       "poster": "https://images.metahub.space/poster/medium/tt0068646/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0068646/img",
+      "cast": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan"
+      ],
+      "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "9.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
+      "runtime": "175 min"
     },
     {
       "id": "tt0056592",
       "type": "movie",
       "name": "To Kill a Mockingbird",
       "poster": "https://images.metahub.space/poster/medium/tt0056592/img",
-      "releaseInfo": "1962"
+      "releaseInfo": "1962",
+      "background": "https://images.metahub.space/background/medium/tt0056592/img",
+      "cast": [
+        "Gregory Peck",
+        "John Megna",
+        "Frank Overton"
+      ],
+      "description": "A widowed lawyer in Depression-era Alabama defends a black man against a false rape charge while teaching his young children about the sad reality of prejudice.",
+      "director": [
+        "Robert Mulligan"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0056592/img",
+      "runtime": "129 min"
     },
     {
       "id": "tt0040522",
       "type": "movie",
       "name": "Bicycle Thieves",
       "poster": "https://images.metahub.space/poster/medium/tt0040522/img",
-      "releaseInfo": "1948"
+      "releaseInfo": "1948",
+      "background": "https://images.metahub.space/background/medium/tt0040522/img",
+      "cast": [
+        "Lamberto Maggiorani",
+        "Enzo Staiola",
+        "Lianella Carell"
+      ],
+      "description": "In post-war Italy, a working-class man's bicycle is stolen, endangering his efforts to find work. He and his son set out to find it.",
+      "director": [
+        "Vittorio De Sica"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0040522/img",
+      "runtime": "89 min"
     }
   ]
 }

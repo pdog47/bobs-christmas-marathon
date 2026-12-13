@@ -5,56 +5,199 @@
       "type": "movie",
       "name": "Don't Look Up",
       "poster": "https://images.metahub.space/poster/medium/tt11286314/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11286314/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Jennifer Lawrence",
+        "Meryl Streep"
+      ],
+      "description": "Two low-level astronomers must go on a giant media tour to warn humankind of an approaching comet that will destroy planet Earth.",
+      "director": [
+        "Adam McKay"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt11286314/img",
+      "runtime": "138 min"
     },
     {
       "id": "tt9071322",
       "type": "movie",
       "name": "Dark Waters",
       "poster": "https://images.metahub.space/poster/medium/tt9071322/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt9071322/img",
+      "cast": [
+        "Mark Ruffalo",
+        "Anne Hathaway",
+        "Tim Robbins"
+      ],
+      "description": "A corporate defense attorney takes on an environmental lawsuit against a chemical company that exposes a lengthy history of pollution.",
+      "director": [
+        "Todd Haynes"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt9071322/img",
+      "runtime": "126 min"
     },
     {
       "id": "tt8969332",
       "type": "movie",
       "name": "The Biggest Little Farm",
       "poster": "https://images.metahub.space/poster/medium/tt8969332/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8969332/img",
+      "cast": [
+        "John Chester",
+        "Molly Chester",
+        "Todd"
+      ],
+      "description": "Documentarian John Chester and his wife Molly work to develop a sustainable farm on 200 acres outside of Los Angeles.",
+      "director": [
+        "John Chester"
+      ],
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt8969332/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt3967856",
       "type": "movie",
       "name": "Okja",
       "poster": "https://images.metahub.space/poster/medium/tt3967856/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt3967856/img",
+      "cast": [
+        "Tilda Swinton",
+        "Paul Dano",
+        "Ahn Seo-hyun"
+      ],
+      "description": "A young girl risks everything to prevent a powerful, multinational company from kidnapping her best friend - a fascinating beast named Okja.",
+      "director": [
+        "Bong Joon Ho"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt3967856/img",
+      "runtime": "120 min"
     },
     {
       "id": "tt1482459",
       "type": "movie",
       "name": "The Lorax",
       "poster": "https://images.metahub.space/poster/medium/tt1482459/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1482459/img",
+      "cast": [
+        "Zac Efron",
+        "Taylor Swift",
+        "Danny DeVito"
+      ],
+      "description": "A 12-year-old boy searches for the one thing that will enable him to win the affection of the girl of his dreams. To find it he must discover the story of the Lorax, the grumpy yet charming creature who fights to protect his world.",
+      "director": [
+        "Kyle Balda",
+        "Chris Renaud"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt1482459/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0499549",
       "type": "movie",
       "name": "Avatar",
       "poster": "https://images.metahub.space/poster/medium/tt0499549/img",
-      "releaseInfo": "2009"
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt0499549/img",
+      "cast": [
+        "Sam Worthington",
+        "Zoe Saldaña",
+        "Sigourney Weaver"
+      ],
+      "description": "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.",
+      "director": [
+        "James Cameron"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0499549/img",
+      "runtime": "162 min"
     },
     {
       "id": "tt0910970",
       "type": "movie",
       "name": "WALL·E",
       "poster": "https://images.metahub.space/poster/medium/tt0910970/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0910970/img",
+      "cast": [
+        "Ben Burtt",
+        "Elissa Knight",
+        "Jeff Garlin"
+      ],
+      "description": "In a future where humans have temporarily abandoned Earth, a trash-compacting robot falls in love with a flying droid and helps her on her quest to restore hope to mankind.",
+      "director": [
+        "Andrew Stanton"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0910970/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0195685",
       "type": "movie",
       "name": "Erin Brockovich",
       "poster": "https://images.metahub.space/poster/medium/tt0195685/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0195685/img",
+      "cast": [
+        "Julia Roberts",
+        "Albert Finney",
+        "David Brisbin"
+      ],
+      "description": "A flamboyant law firm secretary works tirelessly to gain justice for a small town wrecked by a utility company's pollution.",
+      "director": [
+        "Steven Soderbergh"
+      ],
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0195685/img",
+      "runtime": "131 min"
     }
   ]
 }

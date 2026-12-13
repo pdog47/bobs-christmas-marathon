@@ -5,7 +5,25 @@
       "type": "movie",
       "name": "Groundhog Day",
       "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0107048/img",
+      "cast": [
+        "Bill Murray",
+        "Andie MacDowell",
+        "Chris Elliott"
+      ],
+      "description": "A curmudgeonly weatherman finds himself stuck in a time loop and is forced to relive the same day over and over again.",
+      "director": [
+        "Harold Ramis"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0107048/img",
+      "runtime": "101 min"
     }
   ]
 }

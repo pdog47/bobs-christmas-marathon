@@ -5,7 +5,24 @@
       "type": "movie",
       "name": "Earth Day",
       "poster": "https://images.metahub.space/poster/medium/tt1468715/img",
-      "releaseInfo": "2009"
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt1468715/img",
+      "cast": [
+        "Christopher Anglin",
+        "Courtney Anglin",
+        "Dawn Baby"
+      ],
+      "description": "Tells the tale of a group of ex eco-crusaders who find themselves being systematically slaughtered as the one year anniversary of the tragic Earth Day death of their leader, Pixie, approaches.",
+      "director": [
+        "Mister Ooh-La-La"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt1468715/img",
+      "runtime": "101 min"
     }
   ]
 }

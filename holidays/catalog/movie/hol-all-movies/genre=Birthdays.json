@@ -5,105 +5,370 @@
       "type": "movie",
       "name": "Longlegs",
       "poster": "https://images.metahub.space/poster/medium/tt23468450/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt23468450/img",
+      "cast": [
+        "Maika Monroe",
+        "Nicolas Cage",
+        "Blair Underwood"
+      ],
+      "description": "In pursuit of a serial killer, an FBI agent uncovers a series of occult clues that she must solve to end his terrifying killing spree.",
+      "director": [
+        "Osgood Perkins"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt23468450/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt21149558",
       "type": "movie",
       "name": "Happy Birthday",
       "poster": "https://images.metahub.space/poster/medium/tt21149558/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://live.metahub.space/background/medium/tt21149558/img",
+      "cast": [
+        "Lavanya Tripathi",
+        "Satya",
+        "Vennela Kishore"
+      ],
+      "description": "A motley crew congregates at an upscale hotel for various reasons right after a bill is passed, allowing citizens to carry firearms. A madcap journey reveals everyone’s hidden motives.",
+      "director": [
+        "Ritesh Rana"
+      ],
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://live.metahub.space/logo/medium/tt21149558/img",
+      "runtime": "154 min"
     },
     {
       "id": "tt8155288",
       "type": "movie",
       "name": "Happy Death Day 2U",
       "poster": "https://images.metahub.space/poster/medium/tt8155288/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8155288/img",
+      "cast": [
+        "Jessica Rothe",
+        "Israel Broussard",
+        "Phi Vu"
+      ],
+      "description": "Tree Gelbman discovers that dying over and over was surprisingly easier than the dangers that lie ahead.",
+      "director": [
+        "Christopher Landon"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt8155288/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt8663516",
       "type": "movie",
       "name": "Child's Play",
       "poster": "https://images.metahub.space/poster/medium/tt8663516/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8663516/img",
+      "cast": [
+        "Tim Matheson",
+        "Ben Daon",
+        "Zahra Anderson"
+      ],
+      "description": "A mother gives her 13-year-old son a toy doll for his birthday, unaware of its more sinister nature.",
+      "director": [
+        "Lars Klevberg"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt8663516/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt8772262",
       "type": "movie",
       "name": "Midsommar",
       "poster": "https://images.metahub.space/poster/medium/tt8772262/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8772262/img",
+      "cast": [
+        "Florence Pugh",
+        "Jack Reynor",
+        "Vilhelm Blomgren"
+      ],
+      "description": "A couple travels to Northern Europe to visit a rural hometown's fabled Swedish mid-summer festival. What begins as an idyllic retreat quickly devolves into an increasingly violent and bizarre competition at the hands of a pagan cult.",
+      "director": [
+        "Ari Aster"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt8772262/img",
+      "runtime": "147 min"
     },
     {
       "id": "tt5159414",
       "type": "movie",
       "name": "Escape Room",
       "poster": "https://images.metahub.space/poster/medium/tt5159414/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5159414/img",
+      "cast": [
+        "Evan Williams",
+        "Annabelle Stephenson",
+        "Elisabeth Hower"
+      ],
+      "description": "Six friends test their intelligence when an escape room they participate in takes a dark and twisted turn.",
+      "director": [
+        "Will Wernick"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt5159414/img",
+      "runtime": "81 min"
     },
     {
       "id": "tt5308322",
       "type": "movie",
       "name": "Happy Death Day",
       "poster": "https://images.metahub.space/poster/medium/tt5308322/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5308322/img",
+      "cast": [
+        "Jessica Rothe",
+        "Israel Broussard",
+        "Ruby Modine"
+      ],
+      "description": "A college student must relive the day of her murder over and over again, in a loop that will end only when she discovers her killer's identity.",
+      "director": [
+        "Christopher Landon"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt5308322/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt1780798",
       "type": "movie",
       "name": "Clown",
       "poster": "https://images.metahub.space/poster/medium/tt1780798/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt1780798/img",
+      "cast": [
+        "Andy Powers",
+        "Laura Allen",
+        "Peter Stormare"
+      ],
+      "description": "A loving father finds a clown suit for his son's birthday party, only to realize that it's cursed.",
+      "director": [
+        "Jon Watts"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1780798/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt2126362",
       "type": "movie",
       "name": "Stitches",
       "poster": "https://images.metahub.space/poster/medium/tt2126362/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2126362/img",
+      "cast": [
+        "Ross Noble",
+        "Tommy Knight",
+        "Eoghan McQuinn"
+      ],
+      "description": "A clown comes back from the dead to haunt those who took his life during a fatal party mishap.",
+      "director": [
+        "Conor McMahon"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2126362/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0872230",
       "type": "movie",
       "name": "My Soul to Take",
       "poster": "https://images.metahub.space/poster/medium/tt0872230/img",
-      "releaseInfo": "2010"
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt0872230/img",
+      "cast": [
+        "Max Thieriot",
+        "John Magaro",
+        "Denzel Whitaker"
+      ],
+      "description": "A serial killer returns to his hometown to stalk seven children who share the same birthday as the date he was allegedly put to rest.",
+      "director": [
+        "Wes Craven"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0872230/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0402063",
       "type": "movie",
       "name": "The Birthday",
       "poster": "https://images.metahub.space/poster/medium/tt0402063/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0402063/img",
+      "cast": [
+        "Corey Feldman",
+        "Erica Prior",
+        "Jack Taylor"
+      ],
+      "description": "Norman, a young man very much in love with his girlfriend, attends her father's birthday party, held in a hotel where a sect happens to be preparing for the birth of the god it worships.",
+      "director": [
+        "Eugenio Mira"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0402063/img",
+      "runtime": "119 min"
     },
     {
       "id": "tt0094862",
       "type": "movie",
       "name": "Child's Play",
       "poster": "https://images.metahub.space/poster/medium/tt0094862/img",
-      "releaseInfo": "1988"
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0094862/img",
+      "cast": [
+        "Catherine Hicks",
+        "Chris Sarandon",
+        "Alex Vincent"
+      ],
+      "description": "A dying serial killer transfers his consciousness into a popular kids doll using voodoo. A struggling single mother gifts her six-year-old son the much sought-after doll for his birthday, and the doll slowly begins to show its tru...",
+      "director": [
+        "Tom Holland"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0094862/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt0082084",
       "type": "movie",
       "name": "Bloody Birthday",
       "poster": "https://images.metahub.space/poster/medium/tt0082084/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082084/img",
+      "cast": [
+        "Lori Lethin",
+        "Melinda Cordell",
+        "Julie Brown"
+      ],
+      "description": "Three children are born at the height of an eclipse of the sun. Ten years later, they begin to murder the people around them - even their family members.",
+      "director": [
+        "Ed Hunt"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0082084/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt0082498",
       "type": "movie",
       "name": "Happy Birthday to Me",
       "poster": "https://images.metahub.space/poster/medium/tt0082498/img",
-      "releaseInfo": "1981"
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082498/img",
+      "cast": [
+        "Melissa Sue Anderson",
+        "Glenn Ford",
+        "Lawrence Dane"
+      ],
+      "description": "At the snobby Crawford Academy, Virginia's group of friends start to go missing years after horrible events that happened to her as a child around her birthday.",
+      "director": [
+        "J. Lee Thompson"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0082498/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt0070423",
       "type": "movie",
       "name": "The Mutations",
       "poster": "https://images.metahub.space/poster/medium/tt0070423/img",
-      "releaseInfo": "1974"
+      "releaseInfo": "1974",
+      "background": "https://images.metahub.space/background/medium/tt0070423/img",
+      "cast": [
+        "Donald Pleasence",
+        "Tom Baker",
+        "Brad Harris"
+      ],
+      "description": "A rogue biologist abducts students to accelerate evolution through genetic hybridization. He grafts botanical traits onto human subjects within a secluded laboratory while employing a disfigured assistant to procure fresh biologic...",
+      "director": [
+        "Jack Cardiff"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0070423/img",
+      "runtime": "92 min"
     }
   ]
 }

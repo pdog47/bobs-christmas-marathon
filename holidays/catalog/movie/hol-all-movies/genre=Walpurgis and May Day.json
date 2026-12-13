@@ -5,56 +5,198 @@
       "type": "movie",
       "name": "Oddity",
       "poster": "https://images.metahub.space/poster/medium/tt26470109/img",
-      "releaseInfo": "2024"
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt26470109/img",
+      "cast": [
+        "Carolyn Bracken",
+        "Gwilym Lee",
+        "Steve Wall"
+      ],
+      "description": "A psychic medium attempts to uncover the truth behind her sister's murder at the site of the crime.",
+      "director": [
+        "Damian McCarthy"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt26470109/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0323808",
       "type": "movie",
       "name": "The Wicker Tree",
       "poster": "https://images.metahub.space/poster/medium/tt0323808/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt0323808/img",
+      "cast": [
+        "Brittania Nicol",
+        "Henry Garrett",
+        "Graham McTavish"
+      ],
+      "description": "Charmed by the residents of Tressock, Scotland, two young missionaries accept the invitation to participate in a local festival, fully unaware of the consequences of their decision.",
+      "director": [
+        "Robin Hardy"
+      ],
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0323808/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0450345",
       "type": "movie",
       "name": "The Wicker Man",
       "poster": "https://images.metahub.space/poster/medium/tt0450345/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0450345/img",
+      "cast": [
+        "Nicolas Cage",
+        "Ellen Burstyn",
+        "Leelee Sobieski"
+      ],
+      "description": "A sheriff investigating the disappearance of a young girl from a small island discovers there's a larger mystery to solve among the island's secretive, neo-pagan community.",
+      "director": [
+        "Neil LaBute"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0450345/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt0365960",
       "type": "movie",
       "name": "Zero Day",
       "poster": "https://images.metahub.space/poster/medium/tt0365960/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0365960/img",
+      "cast": [
+        "Cal Robertson",
+        "Andre Keuck",
+        "Serataren Adragna"
+      ],
+      "description": "Two troubled adolescents chronicle the events that ultimately lead up to a terrifying assault on their school.",
+      "director": [
+        "Ben Coccio"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0365960/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0091829",
       "type": "movie",
       "name": "Rawhead Rex",
       "poster": "https://images.metahub.space/poster/medium/tt0091829/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091829/img",
+      "cast": [
+        "David Dukes",
+        "Kelly Piper",
+        "Hugh O'Conor"
+      ],
+      "description": "An ancient creature called Rawhead is awakened from its slumber near an Irish village and goes on a rampage killing anyone in sight.",
+      "director": [
+        "George Pavlou"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0091829/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0070917",
       "type": "movie",
       "name": "The Wicker Man",
       "poster": "https://images.metahub.space/poster/medium/tt0070917/img",
-      "releaseInfo": "1973"
+      "releaseInfo": "1973",
+      "background": "https://images.metahub.space/background/medium/tt0070917/img",
+      "cast": [
+        "Edward Woodward",
+        "Christopher Lee",
+        "Diane Cilento"
+      ],
+      "description": "A puritan police sergeant arrives in a Scottish island village in search of a missing girl, who the pagan locals claim never existed.",
+      "director": [
+        "Robin Hardy"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0070917/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0021814",
       "type": "movie",
       "name": "Dracula",
       "poster": "https://images.metahub.space/poster/medium/tt0021814/img",
-      "releaseInfo": "1931"
+      "releaseInfo": "1931",
+      "background": "https://images.metahub.space/background/medium/tt0021814/img",
+      "cast": [
+        "Bela Lugosi",
+        "Helen Chandler",
+        "David Manners"
+      ],
+      "description": "Transylvanian vampire Count Dracula bends a naive real estate agent to his will, then takes up residence at a London estate where he sleeps in his coffin by day and searches for potential victims by night.",
+      "director": [
+        "Tod Browning",
+        "Karl Freund"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0021814/img",
+      "runtime": "74 min"
     },
     {
       "id": "tt0013257",
       "type": "movie",
       "name": "Häxan",
       "poster": "https://images.metahub.space/poster/medium/tt0013257/img",
-      "releaseInfo": "1922"
+      "releaseInfo": "1922",
+      "background": "https://images.metahub.space/background/medium/tt0013257/img",
+      "cast": [
+        "Benjamin Christensen",
+        "Elisabeth Christensen",
+        "Maren Pedersen"
+      ],
+      "description": "Fictionalized documentary showing the evolution of witchcraft, from its pagan roots to its confusion with hysteria in Eastern Europe.",
+      "director": [
+        "Benjamin Christensen"
+      ],
+      "genres": [
+        "Documentary",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0013257/img",
+      "runtime": "105 min"
     }
   ]
 }

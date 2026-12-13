@@ -5,105 +5,374 @@
       "type": "movie",
       "name": "Greyhound",
       "poster": "https://images.metahub.space/poster/medium/tt6048922/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt6048922/img",
+      "cast": [
+        "Tom Hanks",
+        "Elisabeth Shue",
+        "Stephen Graham"
+      ],
+      "description": "Several months after the U.S. entry into World War II, an inexperienced U.S. Navy commander must lead an Allied convoy being stalked by a German submarine wolf pack.",
+      "director": [
+        "Aaron Schneider"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt6048922/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt2179136",
       "type": "movie",
       "name": "American Sniper",
       "poster": "https://images.metahub.space/poster/medium/tt2179136/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2179136/img",
+      "cast": [
+        "Bradley Cooper",
+        "Sienna Miller",
+        "Kyle Gallner"
+      ],
+      "description": "Navy S.E.A.L. sniper Chris Kyle's pinpoint accuracy saves countless lives on the battlefield and turns him into a legend. Back home with his family after four tours of duty, however, Chris finds that it is the war he can't leave b...",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "genres": [
+        "Action",
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt2179136/img",
+      "runtime": "133 min"
     },
     {
       "id": "tt1091191",
       "type": "movie",
       "name": "Lone Survivor",
       "poster": "https://images.metahub.space/poster/medium/tt1091191/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1091191/img",
+      "cast": [
+        "Mark Wahlberg",
+        "Taylor Kitsch",
+        "Emile Hirsch"
+      ],
+      "description": "Marcus Luttrell and his team set out on a mission to capture or kill notorious Taliban leader Ahmad Shah, in late June 2005. Marcus and his team are left to fight for their lives in one of the most valiant efforts of modern warfare.",
+      "director": [
+        "Peter Berg"
+      ],
+      "genres": [
+        "Action",
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1091191/img",
+      "runtime": "121 min"
     },
     {
       "id": "tt0887912",
       "type": "movie",
       "name": "The Hurt Locker",
       "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0887912/img",
+      "cast": [
+        "Jeremy Renner",
+        "Anthony Mackie",
+        "Brian Geraghty"
+      ],
+      "description": "During the Iraq War, a Sergeant recently assigned to an army bomb squad is put at odds with his squad mates due to his maverick way of handling his work.",
+      "director": [
+        "Kathryn Bigelow"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "War"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0887912/img",
+      "runtime": "131 min"
     },
     {
       "id": "tt0418689",
       "type": "movie",
       "name": "Flags of Our Fathers",
       "poster": "https://images.metahub.space/poster/medium/tt0418689/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0418689/img",
+      "cast": [
+        "Ryan Phillippe",
+        "Barry Pepper",
+        "Joseph Cross"
+      ],
+      "description": "The life stories of the six men who raised the flag at the Battle of Iwo Jima, a turning point in World War II.",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0418689/img",
+      "runtime": "135 min"
     },
     {
       "id": "tt0265086",
       "type": "movie",
       "name": "Black Hawk Down",
       "poster": "https://images.metahub.space/poster/medium/tt0265086/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0265086/img",
+      "cast": [
+        "Josh Hartnett",
+        "Ewan McGregor",
+        "Tom Sizemore"
+      ],
+      "description": "The story of one hundred and sixty elite U.S. soldiers who dropped into Mogadishu in October 1993 to capture two top lieutenants of a renegade warlord, but found themselves in a desperate battle with a large force of heavily armed...",
+      "director": [
+        "Ridley Scott"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0265086/img",
+      "runtime": "145 min"
     },
     {
       "id": "tt0120815",
       "type": "movie",
       "name": "Saving Private Ryan",
       "poster": "https://images.metahub.space/poster/medium/tt0120815/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120815/img",
+      "cast": [
+        "Tom Hanks",
+        "Matt Damon",
+        "Tom Sizemore"
+      ],
+      "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120815/img",
+      "runtime": "169 min"
     },
     {
       "id": "tt0100133",
       "type": "movie",
       "name": "Memphis Belle",
       "poster": "https://images.metahub.space/poster/medium/tt0100133/img",
-      "releaseInfo": "1990"
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100133/img",
+      "cast": [
+        "Matthew Modine",
+        "Eric Stoltz",
+        "Tate Donovan"
+      ],
+      "description": "In 1943, the crew of a B-17 based in the UK prepares for its 25th and final bombing mission over Germany before returning home to the USA.",
+      "director": [
+        "Michael Caton-Jones"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0100133/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0091763",
       "type": "movie",
       "name": "Platoon",
       "poster": "https://images.metahub.space/poster/medium/tt0091763/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091763/img",
+      "cast": [
+        "Charlie Sheen",
+        "Tom Berenger",
+        "Willem Dafoe"
+      ],
+      "description": "Chris Taylor, a naive American, volunteers for Vietnam combat. He feels insignificant among experienced soldiers. Two sergeants, harsh Barnes and cooperative Elias, clash over an illegal killing during a raid. Chris faces meltdown.",
+      "director": [
+        "Oliver Stone"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0091763/img",
+      "runtime": "120 min"
     },
     {
       "id": "tt0075784",
       "type": "movie",
       "name": "A Bridge Too Far",
       "poster": "https://images.metahub.space/poster/medium/tt0075784/img",
-      "releaseInfo": "1977"
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0075784/img",
+      "cast": [
+        "Sean Connery",
+        "Ryan O&apos;Neal",
+        "Michael Caine"
+      ],
+      "description": "Operation Market Garden, September 1944: The Allies attempt to capture several strategically important bridges in the Netherlands in the hope of breaking the German lines.",
+      "director": [
+        "Richard Attenborough"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0075784/img",
+      "runtime": "175 min"
     },
     {
       "id": "tt0066206",
       "type": "movie",
       "name": "Patton",
       "poster": "https://images.metahub.space/poster/medium/tt0066206/img",
-      "releaseInfo": "1970"
+      "releaseInfo": "1970",
+      "background": "https://images.metahub.space/background/medium/tt0066206/img",
+      "cast": [
+        "George C. Scott",
+        "Karl Malden",
+        "Stephen Young"
+      ],
+      "description": "The World War II phase of the career of controversial American general George S. Patton.",
+      "director": [
+        "Franklin J. Schaffner"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0066206/img",
+      "runtime": "172 min"
     },
     {
       "id": "tt0056197",
       "type": "movie",
       "name": "The Longest Day",
       "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
-      "releaseInfo": "1962"
+      "releaseInfo": "1962",
+      "background": "https://images.metahub.space/background/medium/tt0056197/img",
+      "cast": [
+        "John Wayne",
+        "Robert Ryan",
+        "Richard Burton"
+      ],
+      "description": "The events of D-Day, told on a grand scale from both the Allied and German points of view.",
+      "director": [
+        "Gerd Oswald",
+        "Darryl F. Zanuck"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0056197/img",
+      "runtime": "178 min"
     },
     {
       "id": "tt0036868",
       "type": "movie",
       "name": "The Best Years of Our Lives",
       "poster": "https://images.metahub.space/poster/medium/tt0036868/img",
-      "releaseInfo": "1946"
+      "releaseInfo": "1946",
+      "background": "https://images.metahub.space/background/medium/tt0036868/img",
+      "cast": [
+        "Myrna Loy",
+        "Dana Andrews",
+        "Fredric March"
+      ],
+      "description": "Three WWII veterans return home forever changed and find it difficult to adjust to their new realities.",
+      "director": [
+        "William Wyler"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0036868/img",
+      "runtime": "171 min"
     },
     {
       "id": "tt0035575",
       "type": "movie",
       "name": "Yankee Doodle Dandy",
       "poster": "https://images.metahub.space/poster/medium/tt0035575/img",
-      "releaseInfo": "1942"
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0035575/img",
+      "cast": [
+        "James Cagney",
+        "Joan Leslie",
+        "Walter Huston"
+      ],
+      "description": "The life of the renowned musical composer, playwright, actor, dancer, and singer George M. Cohan.",
+      "director": [
+        "Michael Curtiz"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0035575/img",
+      "runtime": "126 min"
     },
     {
       "id": "tt0034167",
       "type": "movie",
       "name": "Sergeant York",
       "poster": "https://images.metahub.space/poster/medium/tt0034167/img",
-      "releaseInfo": "1941"
+      "releaseInfo": "1941",
+      "background": "https://images.metahub.space/background/medium/tt0034167/img",
+      "cast": [
+        "Gary Cooper",
+        "Walter Brennan",
+        "Joan Leslie"
+      ],
+      "description": "A Tennessee farmer and marksman is drafted in World War I, and struggles with his pacifist inclinations before becoming one of the most celebrated war heroes.",
+      "director": [
+        "Howard Hawks"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0034167/img",
+      "runtime": "134 min"
     }
   ]
 }

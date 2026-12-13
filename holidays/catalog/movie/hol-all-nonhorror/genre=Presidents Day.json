@@ -5,56 +5,197 @@
       "type": "movie",
       "name": "Vice",
       "poster": "https://images.metahub.space/poster/medium/tt6266538/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt6266538/img",
+      "cast": [
+        "Christian Bale",
+        "Amy Adams",
+        "Steve Carell"
+      ],
+      "description": "The story of Dick Cheney, an unassuming bureaucratic Washington insider, who quietly wielded immense power as Vice President to George W. Bush, reshaping the country and the globe in ways that are still felt today.",
+      "director": [
+        "Adam McKay"
+      ],
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt6266538/img",
+      "runtime": "132 min"
     },
     {
       "id": "tt1327773",
       "type": "movie",
       "name": "The Butler",
       "poster": "https://images.metahub.space/poster/medium/tt1327773/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1327773/img",
+      "cast": [
+        "Forest Whitaker",
+        "Oprah Winfrey",
+        "John Cusack"
+      ],
+      "description": "As Cecil Gaines serves eight presidents during his tenure as a butler at the White House, the civil rights movement, Vietnam, and other major events affect this man's life, family, and American society.",
+      "director": [
+        "Lee Daniels"
+      ],
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1327773/img",
+      "runtime": "132 min"
     },
     {
       "id": "tt0443272",
       "type": "movie",
       "name": "Lincoln",
       "poster": "https://images.metahub.space/poster/medium/tt0443272/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt0443272/img",
+      "cast": [
+        "Daniel Day-Lewis",
+        "Sally Field",
+        "David Strathairn"
+      ],
+      "description": "As the Civil War rages on, U.S President Abraham Lincoln struggles with continuing carnage on the battlefield as he fights with many inside his own cabinet on his decision to emancipate the slaves.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0443272/img",
+      "runtime": "150 min"
     },
     {
       "id": "tt0146309",
       "type": "movie",
       "name": "Thirteen Days",
       "poster": "https://images.metahub.space/poster/medium/tt0146309/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0146309/img",
+      "cast": [
+        "Kevin Costner",
+        "Bruce Greenwood",
+        "Shawn Driscoll"
+      ],
+      "description": "In October 1962, the Kennedy administration struggles to contain the Cuban Missile Crisis.",
+      "director": [
+        "Roger Donaldson"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0146309/img",
+      "runtime": "145 min"
     },
     {
       "id": "tt0119942",
       "type": "movie",
       "name": "Primary Colors",
       "poster": "https://images.metahub.space/poster/medium/tt0119942/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0119942/img",
+      "cast": [
+        "John Travolta",
+        "Emma Thompson",
+        "Kathy Bates"
+      ],
+      "description": "A man joins the political campaign of a smooth-operator candidate for President of the United States of America.",
+      "director": [
+        "Mike Nichols"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0119942/img",
+      "runtime": "143 min"
     },
     {
       "id": "tt0116996",
       "type": "movie",
       "name": "Mars Attacks!",
       "poster": "https://images.metahub.space/poster/medium/tt0116996/img",
-      "releaseInfo": "1996"
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0116996/img",
+      "cast": [
+        "Jack Nicholson",
+        "Pierce Brosnan",
+        "Sarah Jessica Parker"
+      ],
+      "description": "Earth is invaded by Martians with unbeatable weapons and a cruel sense of humor.",
+      "director": [
+        "Tim Burton"
+      ],
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0116996/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt0102138",
       "type": "movie",
       "name": "JFK",
       "poster": "https://images.metahub.space/poster/medium/tt0102138/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0102138/img",
+      "cast": [
+        "Kevin Costner",
+        "Gary Oldman",
+        "Jack Lemmon"
+      ],
+      "description": "New Orleans District Attorney Jim Garrison discovers there's more to the Kennedy assassination than the official story.",
+      "director": [
+        "Oliver Stone"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0102138/img",
+      "runtime": "189 min"
     },
     {
       "id": "tt0074119",
       "type": "movie",
       "name": "All the President's Men",
       "poster": "https://images.metahub.space/poster/medium/tt0074119/img",
-      "releaseInfo": "1976"
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0074119/img",
+      "cast": [
+        "Dustin Hoffman",
+        "Robert Redford",
+        "Jack Warden"
+      ],
+      "description": "\"The Washington Post\" reporters Bob Woodward and Carl Bernstein uncover the details of the Watergate scandal that leads to President Richard Nixon's resignation.",
+      "director": [
+        "Alan J. Pakula"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0074119/img",
+      "runtime": "138 min"
     }
   ]
 }

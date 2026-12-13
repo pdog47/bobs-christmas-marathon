@@ -5,105 +5,372 @@
       "type": "movie",
       "name": "Easter Sunday",
       "poster": "https://images.metahub.space/poster/medium/tt11952606/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11952606/img",
+      "cast": [
+        "Jo Koy",
+        "Lydia Gaston",
+        "Brandon Wardell"
+      ],
+      "description": "Set around a family gathering to celebrate Easter Sunday, the comedy is based on Jo Koy's life experiences and stand-up comedy.",
+      "director": [
+        "Jay Chandrasekhar"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt11952606/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt9876418",
       "type": "movie",
       "name": "Easter Under Wraps",
       "poster": "https://images.metahub.space/poster/medium/tt9876418/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt9876418/img",
+      "cast": [
+        "Fiona Gubelmann",
+        "Brendan Penny",
+        "Fred Henderson"
+      ],
+      "description": "Erin Cavendish goes undercover at her family's chocolate plant to see why sales are down when she meets head chocolatier, Bryan, who has new ideas on how to update the Easter product line.",
+      "director": [
+        "Gary Yates"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt9876418/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt4902904",
       "type": "movie",
       "name": "The Resurrection of Gavin Stone",
       "poster": "https://images.metahub.space/poster/medium/tt4902904/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4902904/img",
+      "cast": [
+        "Brett Dalton",
+        "Anjelah Johnson-Reyes",
+        "Neil Flynn"
+      ],
+      "description": "A washed-up former child star, forced to do community service at a local megachurch, pretends to be a Christian to land the part of Jesus in their annual Passion Play, only to discover that the most important role of his life is f...",
+      "director": [
+        "Dallas Jenkins"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt4902904/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt1002563",
       "type": "movie",
       "name": "The Young Messiah",
       "poster": "https://images.metahub.space/poster/medium/tt1002563/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt1002563/img",
+      "cast": [
+        "Adam Greaves-Neal",
+        "Vincent Walsh",
+        "Sara Lazzaro"
+      ],
+      "description": "Tells the story of Jesus Christ at age seven as he and his family depart Egypt to return home to Nazareth. Told from his childhood perspective, it follows young Jesus as he grows into his religious identity.",
+      "director": [
+        "Cyrus Nowrasteh"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1002563/img",
+      "runtime": "120 min"
     },
     {
       "id": "tt3231054",
       "type": "movie",
       "name": "Risen",
       "poster": "https://images.metahub.space/poster/medium/tt3231054/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3231054/img",
+      "cast": [
+        "Joseph Fiennes",
+        "Tom Felton",
+        "Peter Firth"
+      ],
+      "description": "In 33 AD, a Roman Tribune in Judea is tasked to find the missing body of Jesus Christ, who rose from the dead.",
+      "director": [
+        "Kevin Reynolds"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3231054/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt5480340",
       "type": "movie",
       "name": "Ice Age: The Great Egg-Scapade",
       "poster": "https://images.metahub.space/poster/medium/tt5480340/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt5480340/img",
+      "cast": [
+        "Blake Anderson",
+        "Tyree Brown",
+        "David Cowgill",
+        "Jennifer Elrod"
+      ],
+      "description": "When Sid takes a job as an egg nanny, he's unaware an old enemy has plans of his own. The shenanigans lead to the first egg hunt and creation of popular Easter traditions.",
+      "director": [
+        "Ricardo Curtis",
+        "Paul Stodolny",
+        "Steve Martino",
+        "Mike Thurmeier"
+      ],
+      "genres": [
+        "Animation",
+        "Short",
+        "Adventure"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt5480340/img",
+      "runtime": "25 min"
     },
     {
       "id": "tt1446192",
       "type": "movie",
       "name": "Rise of the Guardians",
       "poster": "https://images.metahub.space/poster/medium/tt1446192/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1446192/img",
+      "cast": [
+        "Hugh Jackman",
+        "Alec Baldwin",
+        "Isla Fisher"
+      ],
+      "description": "When the evil spirit Pitch launches an assault on Earth, the Immortal Guardians team up to protect the innocence of children all around the world.",
+      "director": [
+        "Peter Ramsey"
+      ],
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1446192/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt1411704",
       "type": "movie",
       "name": "Hop",
       "poster": "https://images.metahub.space/poster/medium/tt1411704/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1411704/img",
+      "cast": [
+        "Russell Brand",
+        "James Marsden",
+        "Elizabeth Perkins"
+      ],
+      "description": "E.B., the Easter Bunny's teenage son, heads to Hollywood, determined to become a drummer in a rock 'n' roll band. In LA, he's taken in by Fred after the out-of-work slacker hits E.B. with his car.",
+      "director": [
+        "Tim Hill"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt1411704/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0241303",
       "type": "movie",
       "name": "Chocolat",
       "poster": "https://images.metahub.space/poster/medium/tt0241303/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0241303/img",
+      "cast": [
+        "Juliette Binoche",
+        "Johnny Depp",
+        "Judi Dench"
+      ],
+      "description": "Single mother Vianne Rocher and her young daughter arrive in a rural French town in the winter of 1959, and open an unusual chocolate shop that disrupts the moral fiber of the strictly Catholic townsfolk and mayor.",
+      "director": [
+        "Lasse Hallström"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0241303/img",
+      "runtime": "121 min"
     },
     {
       "id": "tt0198033",
       "type": "movie",
       "name": "Yogi the Easter Bear",
       "poster": "https://images.metahub.space/poster/medium/tt0198033/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0198033/img",
+      "cast": [
+        "Charlie Adler",
+        "Gregg Berger",
+        "Greg Burson"
+      ],
+      "description": "When Yogi eats all of the candy for Jellystone's Easter Jamboree, Ranger Smith threatens to send him to a Siberian Circus. The only way for Yogi to save the day is to find the real Easter Bunny and bring him to the Jamboree.",
+      "director": [
+        "Robert Alvarez",
+        "Hawley Pratt"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0198033/img",
+      "runtime": "46 min"
     },
     {
       "id": "tt0098384",
       "type": "movie",
       "name": "Steel Magnolias",
       "poster": "https://images.metahub.space/poster/medium/tt0098384/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098384/img",
+      "cast": [
+        "Shirley MacLaine",
+        "Olympia Dukakis",
+        "Sally Field"
+      ],
+      "description": "A young beautician, newly arrived in a small Louisiana town, finds work at the local salon, where a small group of women share a close bond of friendship, and welcome her into the fold.",
+      "director": [
+        "Herbert Ross"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0098384/img",
+      "runtime": "117 min"
     },
     {
       "id": "tt0079470",
       "type": "movie",
       "name": "Monty Python's Life of Brian",
       "poster": "https://images.metahub.space/poster/medium/tt0079470/img",
-      "releaseInfo": "1979"
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0079470/img",
+      "cast": [
+        "Graham Chapman",
+        "John Cleese",
+        "Michael Palin"
+      ],
+      "description": "Born on the original Christmas day in the stable next door to Jesus Christ, Brian of Nazareth spends his life being mistaken for the messiah.",
+      "director": [
+        "Terry Jones"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0079470/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0070239",
       "type": "movie",
       "name": "Jesus Christ Superstar",
       "poster": "https://images.metahub.space/poster/medium/tt0070239/img",
-      "releaseInfo": "1973"
+      "releaseInfo": "1973",
+      "background": "https://images.metahub.space/background/medium/tt0070239/img",
+      "cast": [
+        "Ted Neeley",
+        "Carl Anderson",
+        "Yvonne Elliman"
+      ],
+      "description": "Film version of the musical stage play, presenting the last few weeks of Christ's life told in an anachronistic manner.",
+      "director": [
+        "Norman Jewison"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "Musical"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0070239/img",
+      "runtime": "108 min"
     },
     {
       "id": "tt0052618",
       "type": "movie",
       "name": "Ben-Hur",
       "poster": "https://images.metahub.space/poster/medium/tt0052618/img",
-      "releaseInfo": "1959"
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0052618/img",
+      "cast": [
+        "Charlton Heston",
+        "Jack Hawkins",
+        "Stephen Boyd"
+      ],
+      "description": "A Jewish prince is betrayed and sent into slavery by a Roman friend in 1st-century Jerusalem, but it's not long before he regains his freedom and comes back for revenge.",
+      "director": [
+        "William Wyler"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0052618/img",
+      "runtime": "212 min"
     },
     {
       "id": "tt0040308",
       "type": "movie",
       "name": "Easter Parade",
       "poster": "https://images.metahub.space/poster/medium/tt0040308/img",
-      "releaseInfo": "1948"
+      "releaseInfo": "1948",
+      "background": "https://images.metahub.space/background/medium/tt0040308/img",
+      "cast": [
+        "Judy Garland",
+        "Fred Astaire",
+        "Peter Lawford"
+      ],
+      "description": "A nightclub performer hires a naive chorus girl to become his new dance partner to make his former partner jealous and to prove he can make any partner a star.",
+      "director": [
+        "Charles Walters"
+      ],
+      "genres": [
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0040308/img",
+      "runtime": "103 min"
     }
   ]
 }

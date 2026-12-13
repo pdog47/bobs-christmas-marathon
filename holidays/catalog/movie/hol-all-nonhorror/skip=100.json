@@ -5,700 +5,2455 @@
       "type": "movie",
       "name": "Jay and Silent Bob Strike Back",
       "poster": "https://images.metahub.space/poster/medium/tt0261392/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0261392/img",
+      "cast": [
+        "Jason Mewes",
+        "Kevin Smith",
+        "Amy Noble"
+      ],
+      "description": "The comic \"Bluntman and Chronic\" is based on real-life stoners Jay and Silent Bob, so when they get no profit from a big-screen adaptation, they set out to wreck the movie.",
+      "director": [
+        "Kevin Smith"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0261392/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt0278488",
       "type": "movie",
       "name": "How High",
       "poster": "https://images.metahub.space/poster/medium/tt0278488/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0278488/img",
+      "cast": [
+        "Method Man",
+        "Redman",
+        "Obba Babatundé"
+      ],
+      "description": "Two guys by the name of Silas and Jamal decided to one day smoke something magical, which eventually helps them to ace their college entrance exam.",
+      "director": [
+        "Jesse Dylan"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0278488/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0242423",
       "type": "movie",
       "name": "Dude, Where's My Car?",
       "poster": "https://images.metahub.space/poster/medium/tt0242423/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0242423/img",
+      "cast": [
+        "Ashton Kutcher",
+        "Seann William Scott",
+        "Jennifer Garner"
+      ],
+      "description": "Two potheads wake up after a night of partying and cannot remember where they parked their car.",
+      "director": [
+        "Danny Leiner"
+      ],
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0242423/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt0118715",
       "type": "movie",
       "name": "The Big Lebowski",
       "poster": "https://images.metahub.space/poster/medium/tt0118715/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0118715/img",
+      "cast": [
+        "Jeff Bridges",
+        "John Goodman",
+        "Julianne Moore"
+      ],
+      "description": "Jeff \"The Dude\" Lebowski, mistaken for a millionaire of the same name, seeks restitution for his ruined rug and enlists his bowling buddies to help get it.",
+      "director": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0118715/img",
+      "runtime": "117 min"
     },
     {
       "id": "tt0120669",
       "type": "movie",
       "name": "Fear and Loathing in Las Vegas",
       "poster": "https://images.metahub.space/poster/medium/tt0120669/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120669/img",
+      "cast": [
+        "Johnny Depp",
+        "Benicio Del Toro",
+        "Tobey Maguire"
+      ],
+      "description": "An oddball journalist and his psychopathic lawyer travel to Las Vegas for a series of psychedelic escapades.",
+      "director": [
+        "Terry Gilliam"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0120669/img",
+      "runtime": "118 min"
     },
     {
       "id": "tt0120693",
       "type": "movie",
       "name": "Half Baked",
       "poster": "https://images.metahub.space/poster/medium/tt0120693/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120693/img",
+      "cast": [
+        "Dave Chappelle",
+        "Guillermo Diaz",
+        "Jim Breuer"
+      ],
+      "description": "The story of three not so bright men who come up with a series of crazy schemes to get a friend out of jail.",
+      "director": [
+        "Tamra Davis"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120693/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt0113118",
       "type": "movie",
       "name": "Friday",
       "poster": "https://images.metahub.space/poster/medium/tt0113118/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113118/img",
+      "cast": [
+        "Ice Cube",
+        "Chris Tucker",
+        "Nia Long"
+      ],
+      "description": "It's Friday, and Craig and Smokey must come up with $200 they owe a local bully or there won't be a Saturday.",
+      "director": [
+        "F. Gary Gray"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0113118/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0109445",
       "type": "movie",
       "name": "Clerks",
       "poster": "https://images.metahub.space/poster/medium/tt0109445/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0109445/img",
+      "cast": [
+        "Brian O&apos;Halloran",
+        "Jeff Anderson",
+        "Marilyn Ghigliotti"
+      ],
+      "description": "A day in the lives of two convenience clerks named Dante and Randal as they annoy customers, discuss movies, and play hockey on the store roof.",
+      "director": [
+        "Kevin Smith"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0109445/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0106677",
       "type": "movie",
       "name": "Dazed and Confused",
       "poster": "https://images.metahub.space/poster/medium/tt0106677/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0106677/img",
+      "cast": [
+        "Jason London",
+        "Wiley Wiggins",
+        "Matthew McConaughey"
+      ],
+      "description": "The adventures of high school and junior high students on the last day of school in May 1976.",
+      "director": [
+        "Richard Linklater"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0106677/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt0083929",
       "type": "movie",
       "name": "Fast Times at Ridgemont High",
       "poster": "https://images.metahub.space/poster/medium/tt0083929/img",
-      "releaseInfo": "1982"
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083929/img",
+      "cast": [
+        "Sean Penn",
+        "Jennifer Jason Leigh",
+        "Judge Reinhold"
+      ],
+      "description": "A group of Southern California high school students ignore their studies in favor of indulging in their teenage distractions.",
+      "director": [
+        "Amy Heckerling"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0083929/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0078446",
       "type": "movie",
       "name": "Up in Smoke",
       "poster": "https://images.metahub.space/poster/medium/tt0078446/img",
-      "releaseInfo": "1978"
+      "releaseInfo": "1978",
+      "background": "https://images.metahub.space/background/medium/tt0078446/img",
+      "cast": [
+        "Cheech Marin",
+        "Tommy Chong",
+        "Strother Martin"
+      ],
+      "description": "Stoner musicians Pedro DePacas and Anthony \"Man\" Stoner unknowingly smuggle a van - made entirely of marijuana - from Mexico to Los Angeles with incompetent Police Sergeant Stedenko hot on their trail.",
+      "director": [
+        "Lou Adler",
+        "Tommy Chong"
+      ],
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0078446/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt11286314",
       "type": "movie",
       "name": "Don't Look Up",
       "poster": "https://images.metahub.space/poster/medium/tt11286314/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11286314/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Jennifer Lawrence",
+        "Meryl Streep"
+      ],
+      "description": "Two low-level astronomers must go on a giant media tour to warn humankind of an approaching comet that will destroy planet Earth.",
+      "director": [
+        "Adam McKay"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt11286314/img",
+      "runtime": "138 min"
     },
     {
       "id": "tt9071322",
       "type": "movie",
       "name": "Dark Waters",
       "poster": "https://images.metahub.space/poster/medium/tt9071322/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt9071322/img",
+      "cast": [
+        "Mark Ruffalo",
+        "Anne Hathaway",
+        "Tim Robbins"
+      ],
+      "description": "A corporate defense attorney takes on an environmental lawsuit against a chemical company that exposes a lengthy history of pollution.",
+      "director": [
+        "Todd Haynes"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt9071322/img",
+      "runtime": "126 min"
     },
     {
       "id": "tt8969332",
       "type": "movie",
       "name": "The Biggest Little Farm",
       "poster": "https://images.metahub.space/poster/medium/tt8969332/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8969332/img",
+      "cast": [
+        "John Chester",
+        "Molly Chester",
+        "Todd"
+      ],
+      "description": "Documentarian John Chester and his wife Molly work to develop a sustainable farm on 200 acres outside of Los Angeles.",
+      "director": [
+        "John Chester"
+      ],
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt8969332/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt3967856",
       "type": "movie",
       "name": "Okja",
       "poster": "https://images.metahub.space/poster/medium/tt3967856/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt3967856/img",
+      "cast": [
+        "Tilda Swinton",
+        "Paul Dano",
+        "Ahn Seo-hyun"
+      ],
+      "description": "A young girl risks everything to prevent a powerful, multinational company from kidnapping her best friend - a fascinating beast named Okja.",
+      "director": [
+        "Bong Joon Ho"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt3967856/img",
+      "runtime": "120 min"
     },
     {
       "id": "tt1482459",
       "type": "movie",
       "name": "The Lorax",
       "poster": "https://images.metahub.space/poster/medium/tt1482459/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1482459/img",
+      "cast": [
+        "Zac Efron",
+        "Taylor Swift",
+        "Danny DeVito"
+      ],
+      "description": "A 12-year-old boy searches for the one thing that will enable him to win the affection of the girl of his dreams. To find it he must discover the story of the Lorax, the grumpy yet charming creature who fights to protect his world.",
+      "director": [
+        "Kyle Balda",
+        "Chris Renaud"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt1482459/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0499549",
       "type": "movie",
       "name": "Avatar",
       "poster": "https://images.metahub.space/poster/medium/tt0499549/img",
-      "releaseInfo": "2009"
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt0499549/img",
+      "cast": [
+        "Sam Worthington",
+        "Zoe Saldaña",
+        "Sigourney Weaver"
+      ],
+      "description": "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.",
+      "director": [
+        "James Cameron"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0499549/img",
+      "runtime": "162 min"
     },
     {
       "id": "tt0910970",
       "type": "movie",
       "name": "WALL·E",
       "poster": "https://images.metahub.space/poster/medium/tt0910970/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0910970/img",
+      "cast": [
+        "Ben Burtt",
+        "Elissa Knight",
+        "Jeff Garlin"
+      ],
+      "description": "In a future where humans have temporarily abandoned Earth, a trash-compacting robot falls in love with a flying droid and helps her on her quest to restore hope to mankind.",
+      "director": [
+        "Andrew Stanton"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0910970/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0195685",
       "type": "movie",
       "name": "Erin Brockovich",
       "poster": "https://images.metahub.space/poster/medium/tt0195685/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0195685/img",
+      "cast": [
+        "Julia Roberts",
+        "Albert Finney",
+        "David Brisbin"
+      ],
+      "description": "A flamboyant law firm secretary works tirelessly to gain justice for a small town wrecked by a utility company's pollution.",
+      "director": [
+        "Steven Soderbergh"
+      ],
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0195685/img",
+      "runtime": "131 min"
     },
     {
       "id": "tt2380307",
       "type": "movie",
       "name": "Coco",
       "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt2380307/img",
+      "cast": [
+        "Anthony Gonzalez",
+        "Gael García Bernal",
+        "Benjamin Bratt"
+      ],
+      "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer.",
+      "director": [
+        "Adrian Molina",
+        "Lee Unkrich"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2380307/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt2097298",
       "type": "movie",
       "name": "McFarland, USA",
       "poster": "https://images.metahub.space/poster/medium/tt2097298/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2097298/img",
+      "cast": [
+        "Kevin Costner",
+        "Maria Bello",
+        "Ramiro Rodriguez"
+      ],
+      "description": "Jim White moves his family after losing his last job as a football coach, and at his new school he turns seven disappointing students into one of the best cross-country teams in the region.",
+      "director": [
+        "Niki Caro"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2097298/img",
+      "runtime": "128 min"
     },
     {
       "id": "tt2262227",
       "type": "movie",
       "name": "The Book of Life",
       "poster": "https://images.metahub.space/poster/medium/tt2262227/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2262227/img",
+      "cast": [
+        "Diego Luna",
+        "Zoe Saldaña",
+        "Channing Tatum"
+      ],
+      "description": "Manolo, a young man who is torn between fulfilling the expectations of his family and following his heart, embarks on an adventure that spans three fantastic worlds where he must face his greatest fears.",
+      "director": [
+        "Jorge R. Gutiérrez"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2262227/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0457510",
       "type": "movie",
       "name": "Nacho Libre",
       "poster": "https://images.metahub.space/poster/medium/tt0457510/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0457510/img",
+      "cast": [
+        "Jack Black",
+        "Ana de la Reguera",
+        "Héctor Jiménez"
+      ],
+      "description": "Berated all his life by those around him, a monk follows his dream and dons a mask to moonlight as a Luchador (Mexican wrestler).",
+      "director": [
+        "Jared Hess"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Sport"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0457510/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0120746",
       "type": "movie",
       "name": "The Mask of Zorro",
       "poster": "https://images.metahub.space/poster/medium/tt0120746/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120746/img",
+      "cast": [
+        "Antonio Banderas",
+        "Anthony Hopkins",
+        "Catherine Zeta-Jones"
+      ],
+      "description": "A young thief seeking revenge for his brother's death is trained by the once-great, aging Zorro, who is pursuing his own vengeance.",
+      "director": [
+        "Martin Campbell"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0120746/img",
+      "runtime": "138 min"
     },
     {
       "id": "tt0120094",
       "type": "movie",
       "name": "Selena",
       "poster": "https://images.metahub.space/poster/medium/tt0120094/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0120094/img",
+      "cast": [
+        "Jennifer Lopez",
+        "Edward James Olmos",
+        "Jon Seda"
+      ],
+      "description": "The true story of Selena, a Texas-born Tejana singer who rose from cult status to performing at the Astrodome, as well as having chart-topping albums on the Latin music charts.",
+      "director": [
+        "Gregory Nava"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0120094/img",
+      "runtime": "127 min"
     },
     {
       "id": "tt0092086",
       "type": "movie",
       "name": "¡Three Amigos!",
       "poster": "https://images.metahub.space/poster/medium/tt0092086/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0092086/img",
+      "cast": [
+        "Steve Martin",
+        "Chevy Chase",
+        "Martin Short"
+      ],
+      "description": "Three actors accept an invitation to a Mexican village to perform their onscreen bandit fighter roles, unaware that it is the real thing.",
+      "director": [
+        "John Landis"
+      ],
+      "genres": [
+        "Comedy",
+        "Western"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0092086/img",
+      "runtime": "103 min"
     },
     {
       "id": "tt5315212",
       "type": "movie",
       "name": "Senior Year",
       "poster": "https://images.metahub.space/poster/medium/tt5315212/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt5315212/img",
+      "cast": [
+        "Rebel Wilson",
+        "Angourie Rice",
+        "Mary Holland"
+      ],
+      "description": "A cheerleading stunt gone wrong landed her in a 20-year coma. Now she's 37, newly awake, and ready to live out her high-school dream: becoming prom queen.",
+      "director": [
+        "Alex Hardcastle"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt5315212/img",
+      "runtime": "114 min"
     },
     {
       "id": "tt10161886",
       "type": "movie",
       "name": "The Prom",
       "poster": "https://images.metahub.space/poster/medium/tt10161886/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt10161886/img",
+      "cast": [
+        "Meryl Streep",
+        "James Corden",
+        "Nicole Kidman"
+      ],
+      "description": "A troupe of hilariously self-obsessed theater stars swarm into a small conservative Indiana town in support of a high-school girl who wants to take her girlfriend to the prom.",
+      "director": [
+        "Ryan Murphy"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Musical"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt10161886/img",
+      "runtime": "131 min"
     },
     {
       "id": "tt2531344",
       "type": "movie",
       "name": "Blockers",
       "poster": "https://images.metahub.space/poster/medium/tt2531344/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt2531344/img",
+      "cast": [
+        "Leslie Mann",
+        "John Cena",
+        "Ike Barinholtz"
+      ],
+      "description": "Three parents try to stop their daughters from losing their virginity on prom night.",
+      "director": [
+        "Kay Cannon"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2531344/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt1232829",
       "type": "movie",
       "name": "21 Jump Street",
       "poster": "https://images.metahub.space/poster/medium/tt1232829/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1232829/img",
+      "cast": [
+        "Jonah Hill",
+        "Channing Tatum",
+        "Ice Cube"
+      ],
+      "description": "A pair of underachieving cops are sent back to a local high school to blend in and bring down a synthetic drug ring.",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1232829/img",
+      "runtime": "109 min"
     },
     {
       "id": "tt1659337",
       "type": "movie",
       "name": "The Perks of Being a Wallflower",
       "poster": "https://images.metahub.space/poster/medium/tt1659337/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1659337/img",
+      "cast": [
+        "Logan Lerman",
+        "Emma Watson",
+        "Ezra Miller"
+      ],
+      "description": "A pair of charismatic seniors take socially awkward Charlie under their wing.",
+      "director": [
+        "Stephen Chbosky"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1659337/img",
+      "runtime": "103 min"
     },
     {
       "id": "tt0332375",
       "type": "movie",
       "name": "Saved!",
       "poster": "https://images.metahub.space/poster/medium/tt0332375/img",
-      "releaseInfo": "2004"
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0332375/img",
+      "cast": [
+        "Jena Malone",
+        "Mandy Moore",
+        "Macaulay Culkin"
+      ],
+      "description": "When a girl attending a Christian high school becomes pregnant, all of her former friends turn on her and she is ostracized and demonized.",
+      "director": [
+        "Brian Dannelly"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0332375/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0277371",
       "type": "movie",
       "name": "Not Another Teen Movie",
       "poster": "https://images.metahub.space/poster/medium/tt0277371/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0277371/img",
+      "cast": [
+        "Chyler Leigh",
+        "Jaime Pressly",
+        "Chris Evans"
+      ],
+      "description": "A sendup of all the teen movies that have accumulated in the past two decades.",
+      "director": [
+        "Joel Gallen"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0277371/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0202402",
       "type": "movie",
       "name": "Whatever It Takes",
       "poster": "https://images.metahub.space/poster/medium/tt0202402/img",
-      "releaseInfo": "2000"
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0202402/img",
+      "cast": [
+        "Shane West",
+        "Marla Sokoloff",
+        "Jodi Lyn O&apos;Keefe"
+      ],
+      "description": "A modern-day remake of the Cyrano DeBergerac tale.",
+      "director": [
+        "David Raynr"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0202402/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0151738",
       "type": "movie",
       "name": "Never Been Kissed",
       "poster": "https://images.metahub.space/poster/medium/tt0151738/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0151738/img",
+      "cast": [
+        "Drew Barrymore",
+        "David Arquette",
+        "Michael Vartan"
+      ],
+      "description": "A newspaper reporter enrolls in high school as part of research for a story.",
+      "director": [
+        "Raja Gosnell"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0151738/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0155776",
       "type": "movie",
       "name": "Jawbreaker",
       "poster": "https://images.metahub.space/poster/medium/tt0155776/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0155776/img",
+      "cast": [
+        "Rose McGowan",
+        "Rebecca Gayheart",
+        "Julie Benz"
+      ],
+      "description": "Three of the most popular girls at Reagan High accidentally kill the prom queen with a jawbreaker when a kidnapping goes horribly wrong.",
+      "director": [
+        "Darren Stein"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0155776/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt0160862",
       "type": "movie",
       "name": "She's All That",
       "poster": "https://images.metahub.space/poster/medium/tt0160862/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0160862/img",
+      "cast": [
+        "Freddie Prinze Jr.",
+        "Rachael Leigh Cook",
+        "Matthew Lillard"
+      ],
+      "description": "When Zack's famous girlfriend, Taylor, cheats on him with another boy and parts ways with him, he makes a bet with his friends to turn a socially inept Laney into their high school's next prom queen.",
+      "director": [
+        "Robert Iscove"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0160862/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0164114",
       "type": "movie",
       "name": "Drive Me Crazy",
       "poster": "https://images.metahub.space/poster/medium/tt0164114/img",
-      "releaseInfo": "1999"
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0164114/img",
+      "cast": [
+        "Melissa Joan Hart",
+        "Adrian Grenier",
+        "Stephen Collins"
+      ],
+      "description": "Nicole and Chase used to be BFFs, then junior high happened. The high school centennial dance is coming but Nicole gets dumped. So does Chase. They stage a relationship to get at their exes. They visit each other's worlds. Love in...",
+      "director": [
+        "John Schultz"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0164114/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0092718",
       "type": "movie",
       "name": "Can't Buy Me Love",
       "poster": "https://images.metahub.space/poster/medium/tt0092718/img",
-      "releaseInfo": "1987"
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0092718/img",
+      "cast": [
+        "Patrick Dempsey",
+        "Amanda Peterson",
+        "Courtney Gains"
+      ],
+      "description": "An outcast secretly pays the most popular girl in school one thousand dollars to pretend to be his girlfriend for a month.",
+      "director": [
+        "Steve Rash"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0092718/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0091790",
       "type": "movie",
       "name": "Pretty in Pink",
       "poster": "https://images.metahub.space/poster/medium/tt0091790/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091790/img",
+      "cast": [
+        "Molly Ringwald",
+        "Jon Cryer",
+        "Harry Dean Stanton"
+      ],
+      "description": "A poor girl must choose between the affections of dating her childhood sweetheart or a rich but sensitive playboy.",
+      "director": [
+        "Howard Deutch"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0091790/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt6710474",
       "type": "movie",
       "name": "Everything Everywhere All at Once",
       "poster": "https://images.metahub.space/poster/medium/tt6710474/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt6710474/img",
+      "cast": [
+        "Michelle Yeoh",
+        "Stephanie Hsu",
+        "Jamie Lee Curtis"
+      ],
+      "description": "A middle-aged Chinese immigrant is swept up into an insane adventure in which she alone can save existence by exploring other universes and connecting with the lives she could have led.",
+      "director": [
+        "Daniel Kwan",
+        "Daniel Scheinert"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt6710474/img",
+      "runtime": "140 min"
     },
     {
       "id": "tt8097030",
       "type": "movie",
       "name": "Turning Red",
       "poster": "https://images.metahub.space/poster/medium/tt8097030/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt8097030/img",
+      "cast": [
+        "Rosalie Chiang",
+        "Sandra Oh",
+        "Ava Morse"
+      ],
+      "description": "A thirteen-year-old girl named Mei Lee is torn between staying her mother's dutiful daughter and the changes of adolescence. And as if the challenges were not enough, whenever she gets overly excited Mei transforms into a giant re...",
+      "director": [
+        "Domee Shi"
+      ],
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt8097030/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt8521876",
       "type": "movie",
       "name": "Yes Day",
       "poster": "https://images.metahub.space/poster/medium/tt8521876/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt8521876/img",
+      "cast": [
+        "Jennifer Garner",
+        "Edgar Ramírez",
+        "Jenna Ortega"
+      ],
+      "description": "A mom and dad who usually say no decide to say yes to their kids' wildest requests with a few ground rules on a whirlwind day of fun and adventure.",
+      "director": [
+        "Miguel Arteta"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt8521876/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt4925292",
       "type": "movie",
       "name": "Lady Bird",
       "poster": "https://images.metahub.space/poster/medium/tt4925292/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4925292/img",
+      "cast": [
+        "Saoirse Ronan",
+        "Laurie Metcalf",
+        "Tracy Letts"
+      ],
+      "description": "A fiercely independent teenager tries to make her own way in the world while wanting to get out of her hometown of Sacramento, California, and to get away from her complicated mother and recently-unemployed father.",
+      "director": [
+        "Greta Gerwig"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt4925292/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt4651520",
       "type": "movie",
       "name": "Bad Moms",
       "poster": "https://images.metahub.space/poster/medium/tt4651520/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4651520/img",
+      "cast": [
+        "Mila Kunis",
+        "Kathryn Hahn",
+        "Kristen Bell"
+      ],
+      "description": "When three overworked and under-appreciated moms are pushed beyond their limits, they ditch their conventional responsibilities for a jolt of long overdue freedom, fun and comedic self-indulgence.",
+      "director": [
+        "Jon Lucas",
+        "Scott Moore"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt4651520/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt4824302",
       "type": "movie",
       "name": "Mother's Day",
       "poster": "https://images.metahub.space/poster/medium/tt4824302/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4824302/img",
+      "cast": [
+        "Jennifer Aniston",
+        "Kate Hudson",
+        "Julia Roberts"
+      ],
+      "description": "Three generations come together in the week leading up to Mother's Day.",
+      "director": [
+        "Garry Marshall"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt4824302/img",
+      "runtime": "118 min"
     },
     {
       "id": "tt1217209",
       "type": "movie",
       "name": "Brave",
       "poster": "https://images.metahub.space/poster/medium/tt1217209/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1217209/img",
+      "cast": [
+        "Kelly Macdonald",
+        "Billy Connolly",
+        "Emma Thompson"
+      ],
+      "description": "Determined to make her own path in life, Princess Merida defies a custom that brings chaos to her kingdom. Granted one wish, Merida must rely on her bravery and her archery skills to undo a beastly curse.",
+      "director": [
+        "Mark Andrews",
+        "Brenda Chapman",
+        "Steve Purcell"
+      ],
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt1217209/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0878804",
       "type": "movie",
       "name": "The Blind Side",
       "poster": "https://images.metahub.space/poster/medium/tt0878804/img",
-      "releaseInfo": "2009"
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt0878804/img",
+      "cast": [
+        "Quinton Aaron",
+        "Sandra Bullock",
+        "Tim McGraw"
+      ],
+      "description": "The story of Michael Oher, a homeless and traumatized boy who became an All-American football player and first-round NFL draft pick with the help of a caring woman and her family.",
+      "director": [
+        "John Lee Hancock"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0878804/img",
+      "runtime": "129 min"
     },
     {
       "id": "tt0795421",
       "type": "movie",
       "name": "Mamma Mia!",
       "poster": "https://images.metahub.space/poster/medium/tt0795421/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0795421/img",
+      "cast": [
+        "Meryl Streep",
+        "Pierce Brosnan",
+        "Amanda Seyfried"
+      ],
+      "description": "Independent hotelier Donna is preparing for her daughter's wedding with the help of two old friends. Meanwhile, spirited bride-to-be Sophie invites three men from her mother's past in order to discern which is her biological father.",
+      "director": [
+        "Phyllida Lloyd"
+      ],
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0795421/img",
+      "runtime": "108 min"
     },
     {
       "id": "tt0322330",
       "type": "movie",
       "name": "Freaky Friday",
       "poster": "https://images.metahub.space/poster/medium/tt0322330/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0322330/img",
+      "cast": [
+        "Jamie Lee Curtis",
+        "Lindsay Lohan",
+        "Mark Harmon"
+      ],
+      "description": "Dr. Tess Coleman and her daughter, Anna, do not get along with each other. However, things take a turn when, in a freak accident, they switch bodies and are forced to live each other's lives.",
+      "director": [
+        "Mark Waters"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0322330/img",
+      "runtime": "97 min"
     },
     {
       "id": "tt0296166",
       "type": "movie",
       "name": "Real Women Have Curves",
       "poster": "https://images.metahub.space/poster/medium/tt0296166/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0296166/img",
+      "cast": [
+        "America Ferrera",
+        "Lupe Ontiveros",
+        "Ingrid Oliu"
+      ],
+      "description": "In East Los Angeles, an 18-year-old struggles between her ambitions of going to college and the desires of her domineering mother for her to get married, have children, and oversee the small, rundown family-owned textile factory.",
+      "director": [
+        "Patricia Cardoso"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0296166/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0120686",
       "type": "movie",
       "name": "Stepmom",
       "poster": "https://images.metahub.space/poster/medium/tt0120686/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120686/img",
+      "cast": [
+        "Julia Roberts",
+        "Susan Sarandon",
+        "Ed Harris"
+      ],
+      "description": "A terminally ill woman must deal with her ex-husband's new lover, who will be their children's stepmother.",
+      "director": [
+        "Chris Columbus"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0120686/img",
+      "runtime": "125 min"
     },
     {
       "id": "tt0110367",
       "type": "movie",
       "name": "Little Women",
       "poster": "https://images.metahub.space/poster/medium/tt0110367/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0110367/img",
+      "cast": [
+        "Susan Sarandon",
+        "Winona Ryder",
+        "Kirsten Dunst"
+      ],
+      "description": "Jo struggles for independence and sometimes clashes with her beloved mother and sisters Meg, Amy and Beth. She also contends with their cranky Aunt March, their impulsive neighbor Laurie and kindly linguistics professor Friedrich ...",
+      "director": [
+        "Gillian Armstrong"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0110367/img",
+      "runtime": "115 min"
     },
     {
       "id": "tt0107282",
       "type": "movie",
       "name": "The Joy Luck Club",
       "poster": "https://images.metahub.space/poster/medium/tt0107282/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0107282/img",
+      "cast": [
+        "Tamlyn Tomita",
+        "Rosalind Chao",
+        "Kieu Chinh"
+      ],
+      "description": "Four Chinese women along with their mothers delve into their past and try to find answers. Slowly, this search helps them to understand the complex relationship they share with each other.",
+      "director": [
+        "Wayne Wang"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0107282/img",
+      "runtime": "139 min"
     },
     {
       "id": "tt0103074",
       "type": "movie",
       "name": "Thelma & Louise",
       "poster": "https://images.metahub.space/poster/medium/tt0103074/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0103074/img",
+      "cast": [
+        "Susan Sarandon",
+        "Geena Davis",
+        "Harvey Keitel"
+      ],
+      "description": "An Arkansas waitress and a housewife shoot a rapist and take off in a '66 Thunderbird.",
+      "director": [
+        "Ridley Scott"
+      ],
+      "genres": [
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0103074/img",
+      "runtime": "130 min"
     },
     {
       "id": "tt0085970",
       "type": "movie",
       "name": "Mr. Mom",
       "poster": "https://images.metahub.space/poster/medium/tt0085970/img",
-      "releaseInfo": "1983"
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085970/img",
+      "cast": [
+        "Michael Keaton",
+        "Teri Garr",
+        "Frederick Koehler"
+      ],
+      "description": "After he's suddenly laid off, a husband switches roles with his wife. She returns to the workforce, and he becomes a stay-at-home dad, and he has to take care of three young children, a job he has no clue how to do.",
+      "director": [
+        "Stan Dragoti"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0085970/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0086425",
       "type": "movie",
       "name": "Terms of Endearment",
       "poster": "https://images.metahub.space/poster/medium/tt0086425/img",
-      "releaseInfo": "1983"
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0086425/img",
+      "cast": [
+        "Shirley MacLaine",
+        "Debra Winger",
+        "Jack Nicholson"
+      ],
+      "description": "Widow Aurora Greenway juggles her own struggles with a new romantic interest while trying to sort out the emotional problems of her daughter who's married to a philandering husband.",
+      "director": [
+        "James L. Brooks"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0086425/img",
+      "runtime": "132 min"
     },
     {
       "id": "tt0037913",
       "type": "movie",
       "name": "Mildred Pierce",
       "poster": "https://images.metahub.space/poster/medium/tt0037913/img",
-      "releaseInfo": "1945"
+      "releaseInfo": "1945",
+      "background": "https://images.metahub.space/background/medium/tt0037913/img",
+      "cast": [
+        "Joan Crawford",
+        "Jack Carson",
+        "Zachary Scott"
+      ],
+      "description": "A hard-working mother inches towards disaster as she divorces her husband and starts a successful restaurant business to support her spoiled daughter.",
+      "director": [
+        "Michael Curtiz"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Film-Noir"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0037913/img",
+      "runtime": "111 min"
     },
     {
       "id": "tt6048922",
       "type": "movie",
       "name": "Greyhound",
       "poster": "https://images.metahub.space/poster/medium/tt6048922/img",
-      "releaseInfo": "2020"
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt6048922/img",
+      "cast": [
+        "Tom Hanks",
+        "Elisabeth Shue",
+        "Stephen Graham"
+      ],
+      "description": "Several months after the U.S. entry into World War II, an inexperienced U.S. Navy commander must lead an Allied convoy being stalked by a German submarine wolf pack.",
+      "director": [
+        "Aaron Schneider"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt6048922/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt2179136",
       "type": "movie",
       "name": "American Sniper",
       "poster": "https://images.metahub.space/poster/medium/tt2179136/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2179136/img",
+      "cast": [
+        "Bradley Cooper",
+        "Sienna Miller",
+        "Kyle Gallner"
+      ],
+      "description": "Navy S.E.A.L. sniper Chris Kyle's pinpoint accuracy saves countless lives on the battlefield and turns him into a legend. Back home with his family after four tours of duty, however, Chris finds that it is the war he can't leave b...",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "genres": [
+        "Action",
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt2179136/img",
+      "runtime": "133 min"
     },
     {
       "id": "tt1091191",
       "type": "movie",
       "name": "Lone Survivor",
       "poster": "https://images.metahub.space/poster/medium/tt1091191/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1091191/img",
+      "cast": [
+        "Mark Wahlberg",
+        "Taylor Kitsch",
+        "Emile Hirsch"
+      ],
+      "description": "Marcus Luttrell and his team set out on a mission to capture or kill notorious Taliban leader Ahmad Shah, in late June 2005. Marcus and his team are left to fight for their lives in one of the most valiant efforts of modern warfare.",
+      "director": [
+        "Peter Berg"
+      ],
+      "genres": [
+        "Action",
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1091191/img",
+      "runtime": "121 min"
     },
     {
       "id": "tt0887912",
       "type": "movie",
       "name": "The Hurt Locker",
       "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0887912/img",
+      "cast": [
+        "Jeremy Renner",
+        "Anthony Mackie",
+        "Brian Geraghty"
+      ],
+      "description": "During the Iraq War, a Sergeant recently assigned to an army bomb squad is put at odds with his squad mates due to his maverick way of handling his work.",
+      "director": [
+        "Kathryn Bigelow"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "War"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0887912/img",
+      "runtime": "131 min"
     },
     {
       "id": "tt0418689",
       "type": "movie",
       "name": "Flags of Our Fathers",
       "poster": "https://images.metahub.space/poster/medium/tt0418689/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0418689/img",
+      "cast": [
+        "Ryan Phillippe",
+        "Barry Pepper",
+        "Joseph Cross"
+      ],
+      "description": "The life stories of the six men who raised the flag at the Battle of Iwo Jima, a turning point in World War II.",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0418689/img",
+      "runtime": "135 min"
     },
     {
       "id": "tt0265086",
       "type": "movie",
       "name": "Black Hawk Down",
       "poster": "https://images.metahub.space/poster/medium/tt0265086/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0265086/img",
+      "cast": [
+        "Josh Hartnett",
+        "Ewan McGregor",
+        "Tom Sizemore"
+      ],
+      "description": "The story of one hundred and sixty elite U.S. soldiers who dropped into Mogadishu in October 1993 to capture two top lieutenants of a renegade warlord, but found themselves in a desperate battle with a large force of heavily armed...",
+      "director": [
+        "Ridley Scott"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0265086/img",
+      "runtime": "145 min"
     },
     {
       "id": "tt0120815",
       "type": "movie",
       "name": "Saving Private Ryan",
       "poster": "https://images.metahub.space/poster/medium/tt0120815/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120815/img",
+      "cast": [
+        "Tom Hanks",
+        "Matt Damon",
+        "Tom Sizemore"
+      ],
+      "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120815/img",
+      "runtime": "169 min"
     },
     {
       "id": "tt0100133",
       "type": "movie",
       "name": "Memphis Belle",
       "poster": "https://images.metahub.space/poster/medium/tt0100133/img",
-      "releaseInfo": "1990"
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100133/img",
+      "cast": [
+        "Matthew Modine",
+        "Eric Stoltz",
+        "Tate Donovan"
+      ],
+      "description": "In 1943, the crew of a B-17 based in the UK prepares for its 25th and final bombing mission over Germany before returning home to the USA.",
+      "director": [
+        "Michael Caton-Jones"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0100133/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt0091763",
       "type": "movie",
       "name": "Platoon",
       "poster": "https://images.metahub.space/poster/medium/tt0091763/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091763/img",
+      "cast": [
+        "Charlie Sheen",
+        "Tom Berenger",
+        "Willem Dafoe"
+      ],
+      "description": "Chris Taylor, a naive American, volunteers for Vietnam combat. He feels insignificant among experienced soldiers. Two sergeants, harsh Barnes and cooperative Elias, clash over an illegal killing during a raid. Chris faces meltdown.",
+      "director": [
+        "Oliver Stone"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0091763/img",
+      "runtime": "120 min"
     },
     {
       "id": "tt0075784",
       "type": "movie",
       "name": "A Bridge Too Far",
       "poster": "https://images.metahub.space/poster/medium/tt0075784/img",
-      "releaseInfo": "1977"
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0075784/img",
+      "cast": [
+        "Sean Connery",
+        "Ryan O&apos;Neal",
+        "Michael Caine"
+      ],
+      "description": "Operation Market Garden, September 1944: The Allies attempt to capture several strategically important bridges in the Netherlands in the hope of breaking the German lines.",
+      "director": [
+        "Richard Attenborough"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0075784/img",
+      "runtime": "175 min"
     },
     {
       "id": "tt0066206",
       "type": "movie",
       "name": "Patton",
       "poster": "https://images.metahub.space/poster/medium/tt0066206/img",
-      "releaseInfo": "1970"
+      "releaseInfo": "1970",
+      "background": "https://images.metahub.space/background/medium/tt0066206/img",
+      "cast": [
+        "George C. Scott",
+        "Karl Malden",
+        "Stephen Young"
+      ],
+      "description": "The World War II phase of the career of controversial American general George S. Patton.",
+      "director": [
+        "Franklin J. Schaffner"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0066206/img",
+      "runtime": "172 min"
     },
     {
       "id": "tt0056197",
       "type": "movie",
       "name": "The Longest Day",
       "poster": "https://images.metahub.space/poster/medium/tt0056197/img",
-      "releaseInfo": "1962"
+      "releaseInfo": "1962",
+      "background": "https://images.metahub.space/background/medium/tt0056197/img",
+      "cast": [
+        "John Wayne",
+        "Robert Ryan",
+        "Richard Burton"
+      ],
+      "description": "The events of D-Day, told on a grand scale from both the Allied and German points of view.",
+      "director": [
+        "Gerd Oswald",
+        "Darryl F. Zanuck"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0056197/img",
+      "runtime": "178 min"
     },
     {
       "id": "tt0036868",
       "type": "movie",
       "name": "The Best Years of Our Lives",
       "poster": "https://images.metahub.space/poster/medium/tt0036868/img",
-      "releaseInfo": "1946"
+      "releaseInfo": "1946",
+      "background": "https://images.metahub.space/background/medium/tt0036868/img",
+      "cast": [
+        "Myrna Loy",
+        "Dana Andrews",
+        "Fredric March"
+      ],
+      "description": "Three WWII veterans return home forever changed and find it difficult to adjust to their new realities.",
+      "director": [
+        "William Wyler"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0036868/img",
+      "runtime": "171 min"
     },
     {
       "id": "tt0035575",
       "type": "movie",
       "name": "Yankee Doodle Dandy",
       "poster": "https://images.metahub.space/poster/medium/tt0035575/img",
-      "releaseInfo": "1942"
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0035575/img",
+      "cast": [
+        "James Cagney",
+        "Joan Leslie",
+        "Walter Huston"
+      ],
+      "description": "The life of the renowned musical composer, playwright, actor, dancer, and singer George M. Cohan.",
+      "director": [
+        "Michael Curtiz"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0035575/img",
+      "runtime": "126 min"
     },
     {
       "id": "tt0034167",
       "type": "movie",
       "name": "Sergeant York",
       "poster": "https://images.metahub.space/poster/medium/tt0034167/img",
-      "releaseInfo": "1941"
+      "releaseInfo": "1941",
+      "background": "https://images.metahub.space/background/medium/tt0034167/img",
+      "cast": [
+        "Gary Cooper",
+        "Walter Brennan",
+        "Joan Leslie"
+      ],
+      "description": "A Tennessee farmer and marksman is drafted in World War I, and struggles with his pacifist inclinations before becoming one of the most celebrated war heroes.",
+      "director": [
+        "Howard Hawks"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0034167/img",
+      "runtime": "134 min"
     },
     {
       "id": "tt1489887",
       "type": "movie",
       "name": "Booksmart",
       "poster": "https://images.metahub.space/poster/medium/tt1489887/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt1489887/img",
+      "cast": [
+        "Kaitlyn Dever",
+        "Beanie Feldstein",
+        "Jessica Williams"
+      ],
+      "description": "On the eve of their high-school graduation, two academic superstars and best friends realize they should have worked less and played more. Determined not to fall short of their peers, the girls try to cram four years of fun into o...",
+      "director": [
+        "Olivia Wilde"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt1489887/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt0829482",
       "type": "movie",
       "name": "Superbad",
       "poster": "https://images.metahub.space/poster/medium/tt0829482/img",
-      "releaseInfo": "2007"
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0829482/img",
+      "cast": [
+        "Michael Cera",
+        "Jonah Hill",
+        "Christopher Mintz-Plasse"
+      ],
+      "description": "Two co-dependent high school seniors are forced to deal with separation anxiety after their plan to stage a booze-soaked party goes awry.",
+      "director": [
+        "Greg Mottola"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0829482/img",
+      "runtime": "113 min"
     },
     {
       "id": "tt0306841",
       "type": "movie",
       "name": "The Lizzie McGuire Movie",
       "poster": "https://images.metahub.space/poster/medium/tt0306841/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0306841/img",
+      "cast": [
+        "Hilary Duff",
+        "Adam Lamberg",
+        "Clayton Snyder"
+      ],
+      "description": "Lizzie McGuire has graduated from middle school and takes a trip to Rome, Italy with her class. And what was supposed to be only a normal trip, becomes a teenager's dream come true.",
+      "director": [
+        "Jim Fall"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0306841/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0162346",
       "type": "movie",
       "name": "Ghost World",
       "poster": "https://images.metahub.space/poster/medium/tt0162346/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0162346/img",
+      "cast": [
+        "Steve Buscemi",
+        "Thora Birch",
+        "Scarlett Johansson"
+      ],
+      "description": "Two eccentric best friends graduate high school and respond to a man's romance-seeking newspaper ad as a gag, only to find their lives becoming increasingly complicated.",
+      "director": [
+        "Terry Zwigoff"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0162346/img",
+      "runtime": "111 min"
     },
     {
       "id": "tt0113537",
       "type": "movie",
       "name": "Kicking and Screaming",
       "poster": "https://images.metahub.space/poster/medium/tt0113537/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113537/img",
+      "cast": [
+        "Josh Hamilton",
+        "Eric Stoltz",
+        "Samuel Gould"
+      ],
+      "description": "A bunch of guys hang around their college for months after graduation, continuing a life much like the one before graduation.",
+      "director": [
+        "Noah Baumbach"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0113537/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0098258",
       "type": "movie",
       "name": "Say Anything",
       "poster": "https://images.metahub.space/poster/medium/tt0098258/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098258/img",
+      "cast": [
+        "John Cusack",
+        "Ione Skye",
+        "John Mahoney"
+      ],
+      "description": "A noble underachiever and a beautiful valedictorian fall in love the summer before she goes off to college.",
+      "director": [
+        "Cameron Crowe"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0098258/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0069704",
       "type": "movie",
       "name": "American Graffiti",
       "poster": "https://images.metahub.space/poster/medium/tt0069704/img",
-      "releaseInfo": "1973"
+      "releaseInfo": "1973",
+      "background": "https://images.metahub.space/background/medium/tt0069704/img",
+      "cast": [
+        "Richard Dreyfuss",
+        "Ron Howard",
+        "Paul Le Mat"
+      ],
+      "description": "A group of teenagers in California's central valley spend one final night after their 1962 high school graduation cruising the strip with their buddies before they pursue their varying goals.",
+      "director": [
+        "George Lucas"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0069704/img",
+      "runtime": "112 min"
     },
     {
       "id": "tt0061722",
       "type": "movie",
       "name": "The Graduate",
       "poster": "https://images.metahub.space/poster/medium/tt0061722/img",
-      "releaseInfo": "1967"
+      "releaseInfo": "1967",
+      "background": "https://images.metahub.space/background/medium/tt0061722/img",
+      "cast": [
+        "Dustin Hoffman",
+        "Anne Bancroft",
+        "Katharine Ross"
+      ],
+      "description": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
+      "director": [
+        "Mike Nichols"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0061722/img",
+      "runtime": "107 min"
     },
     {
       "id": "tt9620288",
       "type": "movie",
       "name": "King Richard",
       "poster": "https://images.metahub.space/poster/medium/tt9620288/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt9620288/img",
+      "cast": [
+        "Will Smith",
+        "Aunjanue Ellis-Taylor",
+        "Jon Bernthal"
+      ],
+      "description": "A look at how tennis superstars Venus and Serena Williams became who they are after the coaching from their father Richard.",
+      "director": [
+        "Reinaldo Marcus Green"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt9620288/img",
+      "runtime": "144 min"
     },
     {
       "id": "tt1821549",
       "type": "movie",
       "name": "Nebraska",
       "poster": "https://images.metahub.space/poster/medium/tt1821549/img",
-      "releaseInfo": "2013"
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1821549/img",
+      "cast": [
+        "Bruce Dern",
+        "Will Forte",
+        "June Squibb"
+      ],
+      "description": "An aging, booze-addled father makes the trip from Montana to Nebraska with his estranged son in order to claim a million-dollar Mega Sweepstakes Marketing prize.",
+      "director": [
+        "Alexander Payne"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1821549/img",
+      "runtime": "115 min"
     },
     {
       "id": "tt1389137",
       "type": "movie",
       "name": "We Bought a Zoo",
       "poster": "https://images.metahub.space/poster/medium/tt1389137/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1389137/img",
+      "cast": [
+        "Matt Damon",
+        "Scarlett Johansson",
+        "Thomas Haden Church"
+      ],
+      "description": "Set in Southern California, a father moves his young family to the countryside to renovate and re-open a struggling zoo.",
+      "director": [
+        "Cameron Crowe"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1389137/img",
+      "runtime": "124 min"
     },
     {
       "id": "tt0266543",
       "type": "movie",
       "name": "Finding Nemo",
       "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0266543/img",
+      "cast": [
+        "Albert Brooks",
+        "Ellen DeGeneres",
+        "Alexander Gould"
+      ],
+      "description": "After his son is captured in the Great Barrier Reef and taken to Sydney, a timid clownfish sets out on a journey to bring him home.",
+      "director": [
+        "Andrew Stanton",
+        "Lee Unkrich"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0264464",
       "type": "movie",
       "name": "Catch Me If You Can",
       "poster": "https://images.metahub.space/poster/medium/tt0264464/img",
-      "releaseInfo": "2002"
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0264464/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Tom Hanks",
+        "Christopher Walken"
+      ],
+      "description": "A runaway teenager lives an exciting life by forging checks and impersonating several professions, but his fraudulent activities soon attract the attention of the FBI.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0264464/img",
+      "runtime": "141 min"
     },
     {
       "id": "tt0265666",
       "type": "movie",
       "name": "The Royal Tenenbaums",
       "poster": "https://images.metahub.space/poster/medium/tt0265666/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0265666/img",
+      "cast": [
+        "Gene Hackman",
+        "Gwyneth Paltrow",
+        "Anjelica Huston"
+      ],
+      "description": "The eccentric members of a dysfunctional family reluctantly gather under the same roof for various reasons.",
+      "director": [
+        "Wes Anderson"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0265666/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt0101862",
       "type": "movie",
       "name": "Father of the Bride",
       "poster": "https://images.metahub.space/poster/medium/tt0101862/img",
-      "releaseInfo": "1991"
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101862/img",
+      "cast": [
+        "Steve Martin",
+        "Diane Keaton",
+        "Martin Short"
+      ],
+      "description": "With his daughter's wedding approaching, a father finds himself reluctant to let her go.",
+      "director": [
+        "Charles Shyer"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0101862/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0097351",
       "type": "movie",
       "name": "Field of Dreams",
       "poster": "https://images.metahub.space/poster/medium/tt0097351/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097351/img",
+      "cast": [
+        "Kevin Costner",
+        "James Earl Jones",
+        "Ray Liotta"
+      ],
+      "description": "Iowa farmer Ray Kinsella is inspired by a voice he can't ignore to pursue a dream he can hardly believe. Supported by his wife, Ray begins the quest by turning his ordinary cornfield into a place where dreams can come true.",
+      "director": [
+        "Phil Alden Robinson"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0097351/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0097576",
       "type": "movie",
       "name": "Indiana Jones and the Last Crusade",
       "poster": "https://images.metahub.space/poster/medium/tt0097576/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097576/img",
+      "cast": [
+        "Harrison Ford",
+        "Sean Connery",
+        "Alison Doody"
+      ],
+      "description": "In 1938, after his father goes missing while pursuing the Holy Grail, Indiana Jones finds himself up against the Nazis again to stop them from obtaining its powers.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Adventure"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0097576/img",
+      "runtime": "127 min"
     },
     {
       "id": "tt0085995",
       "type": "movie",
       "name": "National Lampoon's Vacation",
       "poster": "https://images.metahub.space/poster/medium/tt0085995/img",
-      "releaseInfo": "1983"
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085995/img",
+      "cast": [
+        "Chevy Chase",
+        "Beverly D&apos;Angelo",
+        "Imogene Coca"
+      ],
+      "description": "The Griswold family's cross-country drive in their brand new Wagon Family Truckster to the Walley World theme park in California proves to be much more arduous than they ever anticipated.",
+      "director": [
+        "Harold Ramis"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0085995/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt0079417",
       "type": "movie",
       "name": "Kramer vs. Kramer",
       "poster": "https://images.metahub.space/poster/medium/tt0079417/img",
-      "releaseInfo": "1979"
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0079417/img",
+      "cast": [
+        "Dustin Hoffman",
+        "Meryl Streep",
+        "Jane Alexander"
+      ],
+      "description": "After his wife leaves him, a work-obsessed Manhattan advertising executive is forced to learn long-neglected parenting skills, but a heated custody battle over the couple's young son deepens the wounds left by the separation.",
+      "director": [
+        "Robert Benton"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0079417/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0068646",
       "type": "movie",
       "name": "The Godfather",
       "poster": "https://images.metahub.space/poster/medium/tt0068646/img",
-      "releaseInfo": "1972"
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0068646/img",
+      "cast": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan"
+      ],
+      "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "9.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
+      "runtime": "175 min"
     },
     {
       "id": "tt0056592",
       "type": "movie",
       "name": "To Kill a Mockingbird",
       "poster": "https://images.metahub.space/poster/medium/tt0056592/img",
-      "releaseInfo": "1962"
+      "releaseInfo": "1962",
+      "background": "https://images.metahub.space/background/medium/tt0056592/img",
+      "cast": [
+        "Gregory Peck",
+        "John Megna",
+        "Frank Overton"
+      ],
+      "description": "A widowed lawyer in Depression-era Alabama defends a black man against a false rape charge while teaching his young children about the sad reality of prejudice.",
+      "director": [
+        "Robert Mulligan"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0056592/img",
+      "runtime": "129 min"
     },
     {
       "id": "tt0040522",
       "type": "movie",
       "name": "Bicycle Thieves",
       "poster": "https://images.metahub.space/poster/medium/tt0040522/img",
-      "releaseInfo": "1948"
+      "releaseInfo": "1948",
+      "background": "https://images.metahub.space/background/medium/tt0040522/img",
+      "cast": [
+        "Lamberto Maggiorani",
+        "Enzo Staiola",
+        "Lianella Carell"
+      ],
+      "description": "In post-war Italy, a working-class man's bicycle is stolen, endangering his efforts to find work. He and his son set out to find it.",
+      "director": [
+        "Vittorio De Sica"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0040522/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt9686790",
       "type": "movie",
       "name": "Shotgun Wedding",
       "poster": "https://images.metahub.space/poster/medium/tt9686790/img",
-      "releaseInfo": "2022"
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt9686790/img",
+      "cast": [
+        "Jennifer Lopez",
+        "Josh Duhamel",
+        "Lenny Kravitz"
+      ],
+      "description": "Darcy and Tom gather their families for the ultimate destination wedding, but when the entire wedding party is taken hostage the bride and groom must save their loved ones--if they don't kill each other first.",
+      "director": [
+        "Jason Moore"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt9686790/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt3104988",
       "type": "movie",
       "name": "Crazy Rich Asians",
       "poster": "https://images.metahub.space/poster/medium/tt3104988/img",
-      "releaseInfo": "2018"
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt3104988/img",
+      "cast": [
+        "Constance Wu",
+        "Henry Golding",
+        "Michelle Yeoh"
+      ],
+      "description": "This contemporary romantic comedy based on a global bestseller follows native New Yorker Rachel Chu to Singapore to meet her boyfriend's family.",
+      "director": [
+        "Jon M. Chu"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt3104988/img",
+      "runtime": "121 min"
     },
     {
       "id": "tt1478338",
       "type": "movie",
       "name": "Bridesmaids",
       "poster": "https://images.metahub.space/poster/medium/tt1478338/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1478338/img",
+      "cast": [
+        "Kristen Wiig",
+        "Maya Rudolph",
+        "Rose Byrne"
+      ],
+      "description": "Competition between the maid of honor and a bridesmaid, over who is the bride's best friend, threatens to upend the life of an out-of-work pastry chef.",
+      "director": [
+        "Paul Feig"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt1478338/img",
+      "runtime": "125 min"
     },
     {
       "id": "tt0866439",
       "type": "movie",
       "name": "Made of Honor",
       "poster": "https://images.metahub.space/poster/medium/tt0866439/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0866439/img",
+      "cast": [
+        "Patrick Dempsey",
+        "Michelle Monaghan",
+        "Kevin McKidd"
+      ],
+      "description": "Hannah surprises Tom, her best friend who is secretly in love with her, with the news of her engagement to a wealthy man. Things take a complicated turn when she asks Tom to be her main attendant.",
+      "director": [
+        "Paul Weiland"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0866439/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt0988595",
       "type": "movie",
       "name": "27 Dresses",
       "poster": "https://images.metahub.space/poster/medium/tt0988595/img",
-      "releaseInfo": "2008"
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0988595/img",
+      "cast": [
+        "Katherine Heigl",
+        "James Marsden",
+        "Malin Akerman"
+      ],
+      "description": "After serving as a bridesmaid 27 times, a young woman wrestles with the idea of standing by her sister's side as her sibling marries the man she's secretly in love with.",
+      "director": [
+        "Anne Fletcher"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0988595/img",
+      "runtime": "111 min"
     }
   ]
 }

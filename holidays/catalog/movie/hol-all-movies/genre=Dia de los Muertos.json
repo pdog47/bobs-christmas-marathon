@@ -5,21 +5,72 @@
       "type": "movie",
       "name": "All Souls Day: Dia de los Muertos",
       "poster": "https://images.metahub.space/poster/medium/tt0428212/img",
-      "releaseInfo": "2005"
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0428212/img",
+      "cast": [
+        "Marisa Ramirez",
+        "Travis Wester",
+        "Nichole Hiltz"
+      ],
+      "description": "During a Day of the Dead celebration, the dead come to life to prey upon the living.",
+      "director": [
+        "Jeremy Kasten"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0428212/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0059440",
       "type": "movie",
       "name": "At Midnight I'll Take Your Soul",
       "poster": "https://images.metahub.space/poster/medium/tt0059440/img",
-      "releaseInfo": "1964"
+      "releaseInfo": "1964",
+      "background": "https://images.metahub.space/background/medium/tt0059440/img",
+      "cast": [
+        "José Mojica Marins",
+        "Magda Mei",
+        "Nivaldo Lima"
+      ],
+      "description": "A gravedigger prowls the city in search of a female to bear him a son.",
+      "director": [
+        "José Mojica Marins"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0059440/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt0054042",
       "type": "movie",
       "name": "Macario",
       "poster": "https://images.metahub.space/poster/medium/tt0054042/img",
-      "releaseInfo": "1960"
+      "releaseInfo": "1960",
+      "background": "https://images.metahub.space/background/medium/tt0054042/img",
+      "cast": [
+        "Ignacio López Tarso",
+        "Pina Pellicer",
+        "Enrique Lucero"
+      ],
+      "description": "Poor and hungry peasant Macario wishes to have a good meal for All Saint's Day. After his wife cooks him a turkey he has three apparitions: The Devil, God, and the Death.",
+      "director": [
+        "Roberto Gavaldón"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdbRating": "8.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0054042/img",
+      "runtime": "91 min"
     }
   ]
 }

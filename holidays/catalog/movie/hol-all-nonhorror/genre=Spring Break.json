@@ -5,7 +5,25 @@
       "type": "movie",
       "name": "Spring Breakers",
       "poster": "https://images.metahub.space/poster/medium/tt2101441/img",
-      "releaseInfo": "2012"
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2101441/img",
+      "cast": [
+        "Vanessa Hudgens",
+        "Selena Gomez",
+        "Ashley Benson"
+      ],
+      "description": "Four college girls hold up a restaurant in order to fund their spring break vacation. While partying, drinking, and taking drugs, they are arrested, only to be bailed out by a drug and arms dealer.",
+      "director": [
+        "Harmony Korine"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt2101441/img",
+      "runtime": "94 min"
     }
   ]
 }

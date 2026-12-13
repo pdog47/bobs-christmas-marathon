@@ -5,7 +5,24 @@
       "type": "movie",
       "name": "Groundhog",
       "poster": "https://images.metahub.space/poster/medium/tt4338252/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4338252/img",
+      "cast": [
+        "Teena Marie",
+        "Lilith Astaroth",
+        "James Balsamo"
+      ],
+      "description": "Witness a man, Logan Tanner. Who years ago, lost everything he holds dear, during the dawn of a long winter. Now, watch as the cracks begin to show. Until he reaches his breaking point. On a homicidal mission, slashing through eve...",
+      "director": [
+        "Dave Maggot"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt4338252/img",
+      "runtime": "59 min"
     }
   ]
 }

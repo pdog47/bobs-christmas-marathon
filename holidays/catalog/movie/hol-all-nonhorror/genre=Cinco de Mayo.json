@@ -5,49 +5,175 @@
       "type": "movie",
       "name": "Coco",
       "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt2380307/img",
+      "cast": [
+        "Anthony Gonzalez",
+        "Gael García Bernal",
+        "Benjamin Bratt"
+      ],
+      "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer.",
+      "director": [
+        "Adrian Molina",
+        "Lee Unkrich"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2380307/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt2097298",
       "type": "movie",
       "name": "McFarland, USA",
       "poster": "https://images.metahub.space/poster/medium/tt2097298/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2097298/img",
+      "cast": [
+        "Kevin Costner",
+        "Maria Bello",
+        "Ramiro Rodriguez"
+      ],
+      "description": "Jim White moves his family after losing his last job as a football coach, and at his new school he turns seven disappointing students into one of the best cross-country teams in the region.",
+      "director": [
+        "Niki Caro"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2097298/img",
+      "runtime": "128 min"
     },
     {
       "id": "tt2262227",
       "type": "movie",
       "name": "The Book of Life",
       "poster": "https://images.metahub.space/poster/medium/tt2262227/img",
-      "releaseInfo": "2014"
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2262227/img",
+      "cast": [
+        "Diego Luna",
+        "Zoe Saldaña",
+        "Channing Tatum"
+      ],
+      "description": "Manolo, a young man who is torn between fulfilling the expectations of his family and following his heart, embarks on an adventure that spans three fantastic worlds where he must face his greatest fears.",
+      "director": [
+        "Jorge R. Gutiérrez"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2262227/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0457510",
       "type": "movie",
       "name": "Nacho Libre",
       "poster": "https://images.metahub.space/poster/medium/tt0457510/img",
-      "releaseInfo": "2006"
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0457510/img",
+      "cast": [
+        "Jack Black",
+        "Ana de la Reguera",
+        "Héctor Jiménez"
+      ],
+      "description": "Berated all his life by those around him, a monk follows his dream and dons a mask to moonlight as a Luchador (Mexican wrestler).",
+      "director": [
+        "Jared Hess"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Sport"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0457510/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0120746",
       "type": "movie",
       "name": "The Mask of Zorro",
       "poster": "https://images.metahub.space/poster/medium/tt0120746/img",
-      "releaseInfo": "1998"
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120746/img",
+      "cast": [
+        "Antonio Banderas",
+        "Anthony Hopkins",
+        "Catherine Zeta-Jones"
+      ],
+      "description": "A young thief seeking revenge for his brother's death is trained by the once-great, aging Zorro, who is pursuing his own vengeance.",
+      "director": [
+        "Martin Campbell"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0120746/img",
+      "runtime": "138 min"
     },
     {
       "id": "tt0120094",
       "type": "movie",
       "name": "Selena",
       "poster": "https://images.metahub.space/poster/medium/tt0120094/img",
-      "releaseInfo": "1997"
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0120094/img",
+      "cast": [
+        "Jennifer Lopez",
+        "Edward James Olmos",
+        "Jon Seda"
+      ],
+      "description": "The true story of Selena, a Texas-born Tejana singer who rose from cult status to performing at the Astrodome, as well as having chart-topping albums on the Latin music charts.",
+      "director": [
+        "Gregory Nava"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0120094/img",
+      "runtime": "127 min"
     },
     {
       "id": "tt0092086",
       "type": "movie",
       "name": "¡Three Amigos!",
       "poster": "https://images.metahub.space/poster/medium/tt0092086/img",
-      "releaseInfo": "1986"
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0092086/img",
+      "cast": [
+        "Steve Martin",
+        "Chevy Chase",
+        "Martin Short"
+      ],
+      "description": "Three actors accept an invitation to a Mexican village to perform their onscreen bandit fighter roles, unaware that it is the real thing.",
+      "director": [
+        "John Landis"
+      ],
+      "genres": [
+        "Comedy",
+        "Western"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0092086/img",
+      "runtime": "103 min"
     }
   ]
 }

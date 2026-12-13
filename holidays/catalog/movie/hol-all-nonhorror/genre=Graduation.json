@@ -5,70 +5,241 @@
       "type": "movie",
       "name": "Booksmart",
       "poster": "https://images.metahub.space/poster/medium/tt1489887/img",
-      "releaseInfo": "2019"
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt1489887/img",
+      "cast": [
+        "Kaitlyn Dever",
+        "Beanie Feldstein",
+        "Jessica Williams"
+      ],
+      "description": "On the eve of their high-school graduation, two academic superstars and best friends realize they should have worked less and played more. Determined not to fall short of their peers, the girls try to cram four years of fun into o...",
+      "director": [
+        "Olivia Wilde"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt1489887/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt4925292",
       "type": "movie",
       "name": "Lady Bird",
       "poster": "https://images.metahub.space/poster/medium/tt4925292/img",
-      "releaseInfo": "2017"
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4925292/img",
+      "cast": [
+        "Saoirse Ronan",
+        "Laurie Metcalf",
+        "Tracy Letts"
+      ],
+      "description": "A fiercely independent teenager tries to make her own way in the world while wanting to get out of her hometown of Sacramento, California, and to get away from her complicated mother and recently-unemployed father.",
+      "director": [
+        "Greta Gerwig"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt4925292/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0829482",
       "type": "movie",
       "name": "Superbad",
       "poster": "https://images.metahub.space/poster/medium/tt0829482/img",
-      "releaseInfo": "2007"
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0829482/img",
+      "cast": [
+        "Michael Cera",
+        "Jonah Hill",
+        "Christopher Mintz-Plasse"
+      ],
+      "description": "Two co-dependent high school seniors are forced to deal with separation anxiety after their plan to stage a booze-soaked party goes awry.",
+      "director": [
+        "Greg Mottola"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0829482/img",
+      "runtime": "113 min"
     },
     {
       "id": "tt0306841",
       "type": "movie",
       "name": "The Lizzie McGuire Movie",
       "poster": "https://images.metahub.space/poster/medium/tt0306841/img",
-      "releaseInfo": "2003"
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0306841/img",
+      "cast": [
+        "Hilary Duff",
+        "Adam Lamberg",
+        "Clayton Snyder"
+      ],
+      "description": "Lizzie McGuire has graduated from middle school and takes a trip to Rome, Italy with her class. And what was supposed to be only a normal trip, becomes a teenager's dream come true.",
+      "director": [
+        "Jim Fall"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0306841/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0162346",
       "type": "movie",
       "name": "Ghost World",
       "poster": "https://images.metahub.space/poster/medium/tt0162346/img",
-      "releaseInfo": "2001"
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0162346/img",
+      "cast": [
+        "Steve Buscemi",
+        "Thora Birch",
+        "Scarlett Johansson"
+      ],
+      "description": "Two eccentric best friends graduate high school and respond to a man's romance-seeking newspaper ad as a gag, only to find their lives becoming increasingly complicated.",
+      "director": [
+        "Terry Zwigoff"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0162346/img",
+      "runtime": "111 min"
     },
     {
       "id": "tt0113537",
       "type": "movie",
       "name": "Kicking and Screaming",
       "poster": "https://images.metahub.space/poster/medium/tt0113537/img",
-      "releaseInfo": "1995"
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113537/img",
+      "cast": [
+        "Josh Hamilton",
+        "Eric Stoltz",
+        "Samuel Gould"
+      ],
+      "description": "A bunch of guys hang around their college for months after graduation, continuing a life much like the one before graduation.",
+      "director": [
+        "Noah Baumbach"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0113537/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0106677",
       "type": "movie",
       "name": "Dazed and Confused",
       "poster": "https://images.metahub.space/poster/medium/tt0106677/img",
-      "releaseInfo": "1993"
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0106677/img",
+      "cast": [
+        "Jason London",
+        "Wiley Wiggins",
+        "Matthew McConaughey"
+      ],
+      "description": "The adventures of high school and junior high students on the last day of school in May 1976.",
+      "director": [
+        "Richard Linklater"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0106677/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt0098258",
       "type": "movie",
       "name": "Say Anything",
       "poster": "https://images.metahub.space/poster/medium/tt0098258/img",
-      "releaseInfo": "1989"
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098258/img",
+      "cast": [
+        "John Cusack",
+        "Ione Skye",
+        "John Mahoney"
+      ],
+      "description": "A noble underachiever and a beautiful valedictorian fall in love the summer before she goes off to college.",
+      "director": [
+        "Cameron Crowe"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0098258/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt0069704",
       "type": "movie",
       "name": "American Graffiti",
       "poster": "https://images.metahub.space/poster/medium/tt0069704/img",
-      "releaseInfo": "1973"
+      "releaseInfo": "1973",
+      "background": "https://images.metahub.space/background/medium/tt0069704/img",
+      "cast": [
+        "Richard Dreyfuss",
+        "Ron Howard",
+        "Paul Le Mat"
+      ],
+      "description": "A group of teenagers in California's central valley spend one final night after their 1962 high school graduation cruising the strip with their buddies before they pursue their varying goals.",
+      "director": [
+        "George Lucas"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0069704/img",
+      "runtime": "112 min"
     },
     {
       "id": "tt0061722",
       "type": "movie",
       "name": "The Graduate",
       "poster": "https://images.metahub.space/poster/medium/tt0061722/img",
-      "releaseInfo": "1967"
+      "releaseInfo": "1967",
+      "background": "https://images.metahub.space/background/medium/tt0061722/img",
+      "cast": [
+        "Dustin Hoffman",
+        "Anne Bancroft",
+        "Katharine Ross"
+      ],
+      "description": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
+      "director": [
+        "Mike Nichols"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0061722/img",
+      "runtime": "107 min"
     }
   ]
 }

@@ -5,35 +5,125 @@
       "type": "movie",
       "name": "80 for Brady",
       "poster": "https://images.metahub.space/poster/medium/tt18079362/img",
-      "releaseInfo": "2023"
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt18079362/img",
+      "cast": [
+        "Lily Tomlin",
+        "Jane Fonda",
+        "Rita Moreno"
+      ],
+      "description": "A group of friends made it their life-long mission to go to the Super Bowl and meet NFL superstar Tom Brady.",
+      "director": [
+        "Kyle Marvin"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt18079362/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt11729298",
       "type": "movie",
       "name": "American Underdog",
       "poster": "https://images.metahub.space/poster/medium/tt11729298/img",
-      "releaseInfo": "2021"
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11729298/img",
+      "cast": [
+        "Zachary Levi",
+        "Anna Paquin",
+        "Hayden Zaller"
+      ],
+      "description": "The story of NFL MVP and Hall of Fame quarterback Kurt Warner, who went from stocking shelves at a supermarket to becoming an American Football star.",
+      "director": [
+        "Andrew Erwin",
+        "Jon Erwin"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt11729298/img",
+      "runtime": "112 min"
     },
     {
       "id": "tt0109040",
       "type": "movie",
       "name": "Ace Ventura: Pet Detective",
       "poster": "https://images.metahub.space/poster/medium/tt0109040/img",
-      "releaseInfo": "1994"
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0109040/img",
+      "cast": [
+        "Jim Carrey",
+        "Courteney Cox",
+        "Sean Young"
+      ],
+      "description": "A goofy detective specializing in animals goes in search of the missing mascot of the Miami Dolphins.",
+      "director": [
+        "Tom Shadyac"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0109040/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0077663",
       "type": "movie",
       "name": "Heaven Can Wait",
       "poster": "https://images.metahub.space/poster/medium/tt0077663/img",
-      "releaseInfo": "1978"
+      "releaseInfo": "1978",
+      "background": "https://images.metahub.space/background/medium/tt0077663/img",
+      "cast": [
+        "Warren Beatty",
+        "James Mason",
+        "Julie Christie"
+      ],
+      "description": "A Los Angeles Rams quarterback, accidentally taken away from his body by an overanxious angel before he was meant to die, returns to life in the body of a recently murdered millionaire.",
+      "director": [
+        "Warren Beatty",
+        "Buck Henry"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0077663/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt0075765",
       "type": "movie",
       "name": "Black Sunday",
       "poster": "https://images.metahub.space/poster/medium/tt0075765/img",
-      "releaseInfo": "1977"
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0075765/img",
+      "cast": [
+        "Robert Shaw",
+        "Bruce Dern",
+        "Marthe Keller"
+      ],
+      "description": "When a Black September terrorist group begins a plot to carry out a massive terrorist attack in the United States, an Israeli commando works with the FBI to identify the target and conspirators, and prevent the plan from succeeding.",
+      "director": [
+        "John Frankenheimer"
+      ],
+      "genres": [
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0075765/img",
+      "runtime": "143 min"
     }
   ]
 }

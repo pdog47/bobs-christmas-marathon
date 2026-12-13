@@ -5,35 +5,126 @@
       "type": "movie",
       "name": "Holidays",
       "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
-      "releaseInfo": "2016"
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4419364/img",
+      "cast": [
+        "Madeleine Coghlan",
+        "Savannah Kennick",
+        "Rick Peters"
+      ],
+      "description": "'Holidays' is an anthology feature film that puts a uniquely dark and original spin on some of the most iconic and beloved holidays of all time by challenging our folklore, traditions and assumptions.",
+      "director": [
+        "Anthony Scott Burns",
+        "Kevin Kölsch",
+        "Nicholas McCarthy"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4419364/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt3605418",
       "type": "movie",
       "name": "Knock Knock",
       "poster": "https://images.metahub.space/poster/medium/tt3605418/img",
-      "releaseInfo": "2015"
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3605418/img",
+      "cast": [
+        "Keanu Reeves",
+        "Lorenza Izzo",
+        "Ana de Armas"
+      ],
+      "description": "A devoted family man helps two stranded young women who knock on his door, but his kind gesture turns into a deadly game of cat-and-mouse.",
+      "director": [
+        "Eli Roth"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt3605418/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt1727261",
       "type": "movie",
       "name": "Father's Day",
       "poster": "https://images.metahub.space/poster/medium/tt1727261/img",
-      "releaseInfo": "2011"
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1727261/img",
+      "cast": [
+        "Adam Brooks",
+        "Matthew Kennedy",
+        "Conor Sweeney"
+      ],
+      "description": "A murderer, a priest, and a delinquent try to bring down a father-killing madman.",
+      "director": [
+        "Adam Brooks",
+        "Jeremy Gillespie",
+        "Matthew Kennedy"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1727261/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt0105470",
       "type": "movie",
       "name": "Stepfather 3",
       "poster": "https://images.metahub.space/poster/medium/tt0105470/img",
-      "releaseInfo": "1992"
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0105470/img",
+      "cast": [
+        "Robert Wightman",
+        "Priscilla Barnes",
+        "Season Hubley"
+      ],
+      "description": "That psycho stepfather has escaped from the insane asylum and had his face surgically altered. Now he's married again, this time to a woman with a child in a wheelchair. He goes on a killing spree once again.",
+      "director": [
+        "Guy Magar"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0105470/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt0083767",
       "type": "movie",
       "name": "Creepshow",
       "poster": "https://images.metahub.space/poster/medium/tt0083767/img",
-      "releaseInfo": "1982"
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083767/img",
+      "cast": [
+        "Hal Holbrook",
+        "Leslie Nielsen",
+        "Adrienne Barbeau"
+      ],
+      "description": "Five grisly tales from a kid's comic book about a murdered father rising from his grave, a bizarre meteor, a vengeful husband, a mysterious crate's occupant, and a plague of cockroaches.",
+      "director": [
+        "George A. Romero"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0083767/img",
+      "runtime": "120 min"
     }
   ]
 }
