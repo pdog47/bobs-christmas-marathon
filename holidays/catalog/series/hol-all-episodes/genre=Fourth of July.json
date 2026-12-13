@@ -1,0 +1,59 @@
+{
+  "metas": [
+    {
+      "id": "hol-july4-mix",
+      "type": "series",
+      "name": "Fourth of July Episodes: All Shows",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "posterShape": "poster",
+      "description": "6 Fourth of July episodes from 4 shows.",
+      "genres": [
+        "Fourth of July"
+      ]
+    },
+    {
+      "id": "hol-july4-futurama",
+      "type": "series",
+      "name": "Futurama · Fourth of July",
+      "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+      "posterShape": "poster",
+      "description": "1 Fourth of July episodes from Futurama.",
+      "genres": [
+        "Fourth of July"
+      ]
+    },
+    {
+      "id": "hol-july4-king-of-the-hill",
+      "type": "series",
+      "name": "King of the Hill · Fourth of July",
+      "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
+      "posterShape": "poster",
+      "description": "1 Fourth of July episodes from King of the Hill.",
+      "genres": [
+        "Fourth of July"
+      ]
+    },
+    {
+      "id": "hol-july4-south-park",
+      "type": "series",
+      "name": "South Park · Fourth of July",
+      "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+      "posterShape": "poster",
+      "description": "1 Fourth of July episodes from South Park.",
+      "genres": [
+        "Fourth of July"
+      ]
+    },
+    {
+      "id": "hol-july4-the-simpsons",
+      "type": "series",
+      "name": "The Simpsons · Fourth of July",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "posterShape": "poster",
+      "description": "3 Fourth of July episodes from The Simpsons.",
+      "genres": [
+        "Fourth of July"
+      ]
+    }
+  ]
+}

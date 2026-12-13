@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-south-park",
+    "type": "series",
+    "name": "South Park · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+    "background": "https://images.metahub.space/background/medium/tt0121955/img",
+    "description": "2 Valentines Day episodes from South Park.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0121955:1:11",
+        "title": "S1E11 · Tom's Rhinoplasty",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/1/11/w780.jpg",
+        "released": "1998-02-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:26:1",
+        "title": "S26E1 · Cupid Ye",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/26/1/w780.jpg",
+        "released": "2023-02-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

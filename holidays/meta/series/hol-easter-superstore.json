@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-easter-superstore",
+    "type": "series",
+    "name": "Superstore · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+    "background": "https://images.metahub.space/background/medium/tt4477976/img",
+    "description": "2 Easter episodes from Superstore.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt4477976:4:16",
+        "title": "S4E16 · Easter",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/4/16/w780.jpg",
+        "released": "2019-04-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt4477976:6:2",
+        "title": "S6E2 · California (2)",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/6/2/w780.jpg",
+        "released": "2020-11-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-july4-south-park",
+    "type": "series",
+    "name": "South Park · Fourth of July",
+    "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+    "background": "https://images.metahub.space/background/medium/tt0121955/img",
+    "description": "1 Fourth of July episodes from South Park.",
+    "genres": [
+      "Fourth of July"
+    ],
+    "videos": [
+      {
+        "id": "tt0121955:2:8",
+        "title": "S2E8 · Summer Sucks",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/2/8/w780.jpg",
+        "released": "1998-06-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-easter-the-fresh-prince-of-bel-air",
+    "type": "series",
+    "name": "The Fresh Prince of Bel-Air · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+    "background": "https://images.metahub.space/background/medium/tt0098800/img",
+    "description": "1 Easter episodes from The Fresh Prince of Bel-Air.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt0098800:6:18",
+        "title": "S6E18 · Hare Today...",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0098800/6/18/w780.jpg",
+        "released": "1996-04-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-big-mouth",
+    "type": "series",
+    "name": "Big Mouth · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
+    "background": "https://images.metahub.space/background/medium/tt6524350/img",
+    "description": "1 Christmas episodes from Big Mouth.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt6524350:5:8",
+        "title": "S5E8 · A Very Big Mouth Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt6524350/5/8/w780.jpg",
+        "released": "2021-11-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

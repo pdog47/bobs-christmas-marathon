@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-valentines-the-simpsons",
+    "type": "series",
+    "name": "The Simpsons · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "description": "6 Valentines Day episodes from The Simpsons.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0096697:4:15",
+        "title": "S4E15 · I Love Lisa",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/4/15/w780.jpg",
+        "released": "1993-02-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:10:14",
+        "title": "S10E14 · I'm with Cupid",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/10/14/w780.jpg",
+        "released": "1999-02-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:19:12",
+        "title": "S19E12 · Love, Springfieldian Style",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/19/12/w780.jpg",
+        "released": "2008-02-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:23:13",
+        "title": "S23E13 · The Daughter Also Rises",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/23/13/w780.jpg",
+        "released": "2012-02-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:25:11",
+        "title": "S25E11 · Specs and the City",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/25/11/w780.jpg",
+        "released": "2014-01-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:27:13",
+        "title": "S27E13 · Love Is in the N2-O2-Ar-CO2-Ne-He-CH4",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/27/13/w780.jpg",
+        "released": "2016-02-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-easter-rick-and-morty",
+    "type": "series",
+    "name": "Rick and Morty · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
+    "background": "https://images.metahub.space/background/medium/tt2861424/img",
+    "description": "1 Easter episodes from Rick and Morty.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt2861424:8:4",
+        "title": "S8E4 · The Last Temptation of Jerry",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2861424/8/4/w780.jpg",
+        "released": "2025-06-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

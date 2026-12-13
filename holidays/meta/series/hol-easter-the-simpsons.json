@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-easter-the-simpsons",
+    "type": "series",
+    "name": "The Simpsons · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "description": "3 Easter episodes from The Simpsons.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt0096697:10:18",
+        "title": "S10E18 · Simpsons Bible Stories",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/10/18/w780.jpg",
+        "released": "1999-04-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:17:7",
+        "title": "S17E7 · The Last of the Red Hat Mamas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/17/7/w780.jpg",
+        "released": "2005-11-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:24:16",
+        "title": "S24E16 · Dark Knight Court",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/24/16/w780.jpg",
+        "released": "2013-03-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "metas": [
+    {
+      "id": "hol-stpatricks-mix",
+      "type": "series",
+      "name": "St Patricks Day Episodes: All Shows",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "posterShape": "poster",
+      "description": "9 St Patricks Day episodes from 6 shows.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-30-rock",
+      "type": "series",
+      "name": "30 Rock · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+      "posterShape": "poster",
+      "description": "2 St Patricks Day episodes from 30 Rock.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-bob-s-burgers",
+      "type": "series",
+      "name": "Bob's Burgers · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from Bob's Burgers.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-cheers",
+      "type": "series",
+      "name": "Cheers · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+      "posterShape": "poster",
+      "description": "2 St Patricks Day episodes from Cheers.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-futurama",
+      "type": "series",
+      "name": "Futurama · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from Futurama.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-superstore",
+      "type": "series",
+      "name": "Superstore · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+      "posterShape": "poster",
+      "description": "1 St Patricks Day episodes from Superstore.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    },
+    {
+      "id": "hol-stpatricks-the-simpsons",
+      "type": "series",
+      "name": "The Simpsons · St Patricks Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "posterShape": "poster",
+      "description": "2 St Patricks Day episodes from The Simpsons.",
+      "genres": [
+        "St Patricks Day"
+      ]
+    }
+  ]
+}

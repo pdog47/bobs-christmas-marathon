@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-mix",
+    "type": "series",
+    "name": "St Patricks Day Episodes: All Shows",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "description": "9 St Patricks Day episodes from 6 shows.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0083399:8:21",
+        "title": "Cheers · S8E21 · Bar Wars III: The Return of Tecumseh",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/8/21/w780.jpg",
+        "released": "1990-03-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:11:19",
+        "title": "Cheers · S11E19 · Bar Wars VII: The Naked Prey",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/11/19/w780.jpg",
+        "released": "1993-03-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:4:20",
+        "title": "The Simpsons · S4E20 · Whacking Day",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/4/20/w780.jpg",
+        "released": "1993-04-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0149460:3:10",
+        "title": "Futurama · S3E10 · None",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0149460/3/10/w780.jpg",
+        "released": "2001-03-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:20:1",
+        "title": "The Simpsons · S20E1 · Sex, Pies and Idiot Scrapes",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/20/1/w780.jpg",
+        "released": "2008-09-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0496424:3:14",
+        "title": "30 Rock · S3E14 · The Funcooker",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/3/14/w780.jpg",
+        "released": "2009-03-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0496424:6:12",
+        "title": "30 Rock · S6E12 · St. Patrick's Day",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/6/12/w780.jpg",
+        "released": "2012-03-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:10:16",
+        "title": "Bob's Burgers · S10E16 · Flat-Top o' the Morning to Ya",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/10/16/w780.jpg",
+        "released": "2020-03-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt4477976:5:18",
+        "title": "Superstore · S5E18 · Playdate",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/5/18/w780.jpg",
+        "released": "2020-03-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

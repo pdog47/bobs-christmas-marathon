@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-friends",
+    "type": "series",
+    "name": "Friends · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
+    "background": "https://images.metahub.space/background/medium/tt0108778/img",
+    "description": "1 Halloween episodes from Friends.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0108778:8:6",
+        "title": "S8E6 · The One With The Halloween Party",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/8/6/w780.jpg",
+        "released": "2001-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

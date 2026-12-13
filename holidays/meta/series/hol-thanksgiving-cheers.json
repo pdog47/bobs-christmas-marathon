@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-cheers",
+    "type": "series",
+    "name": "Cheers · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+    "background": "https://images.metahub.space/background/medium/tt0083399/img",
+    "description": "2 Thanksgiving episodes from Cheers.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0083399:5:9",
+        "title": "S5E9 · Thanksgiving Orphans",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/5/9/w780.jpg",
+        "released": "1986-11-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:11:8",
+        "title": "S11E8 · Ill-Gotten Gaines",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/11/8/w780.jpg",
+        "released": "1992-11-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

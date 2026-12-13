@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-easter-brooklyn-nine-nine",
+    "type": "series",
+    "name": "Brooklyn Nine-Nine · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+    "background": "https://images.metahub.space/background/medium/tt2467372/img",
+    "description": "1 Easter episodes from Brooklyn Nine-Nine.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt2467372:7:11",
+        "title": "S7E11 · Valloweaster",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/7/11/w780.jpg",
+        "released": "2020-04-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

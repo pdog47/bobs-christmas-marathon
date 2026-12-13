@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-fresh-prince-of-bel-air",
+    "type": "series",
+    "name": "The Fresh Prince of Bel-Air · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+    "background": "https://images.metahub.space/background/medium/tt0098800/img",
+    "description": "4 Christmas episodes from The Fresh Prince of Bel-Air.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0098800:1:15",
+        "title": "S1E15 · Deck the Halls",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0098800/1/15/w780.jpg",
+        "released": "1990-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098800:2:13",
+        "title": "S2E13 · Christmas Show",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0098800/2/13/w780.jpg",
+        "released": "1991-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098800:4:13",
+        "title": "S4E13 · 'Twas the Night Before Christening",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0098800/4/13/w780.jpg",
+        "released": "1993-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098800:6:11",
+        "title": "S6E11 · I, Ooh, Baby, Baby",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0098800/6/11/w780.jpg",
+        "released": "1995-12-11T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-brooklyn-nine-nine",
+    "type": "series",
+    "name": "Brooklyn Nine-Nine · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+    "background": "https://images.metahub.space/background/medium/tt2467372/img",
+    "description": "5 Thanksgiving episodes from Brooklyn Nine-Nine.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt2467372:1:10",
+        "title": "S1E10 · Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/1/10/w780.jpg",
+        "released": "2013-11-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt2467372:2:7",
+        "title": "S2E7 · Lockdown",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/2/7/w780.jpg",
+        "released": "2014-11-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt2467372:3:8",
+        "title": "S3E8 · Ava",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/3/8/w780.jpg",
+        "released": "2015-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt2467372:4:7",
+        "title": "S4E7 · Mr. Santiago",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/4/7/w780.jpg",
+        "released": "2016-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt2467372:5:7",
+        "title": "S5E7 · Two Turkeys",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/5/7/w780.jpg",
+        "released": "2017-11-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

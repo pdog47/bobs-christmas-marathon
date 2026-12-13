@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-easter-american-dad",
+    "type": "series",
+    "name": "American Dad! · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
+    "background": "https://images.metahub.space/background/medium/tt0397306/img",
+    "description": "2 Easter episodes from American Dad!.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt0397306:13:15",
+        "title": "S13E15 · Daesong Heavy Industries",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/13/15/w780.jpg",
+        "released": "2016-05-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0397306:13:16",
+        "title": "S13E16 · Daesong Heavy Industries II: Return to Innocence",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/13/16/w780.jpg",
+        "released": "2016-05-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

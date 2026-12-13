@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-community",
+    "type": "series",
+    "name": "Community · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
+    "background": "https://images.metahub.space/background/medium/tt1439629/img",
+    "description": "1 Thanksgiving episodes from Community.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt1439629:4:5",
+        "title": "S4E5 · Cooperative Escapism in Familial Relations",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/4/5/w780.jpg",
+        "released": "2013-03-07T00:00:00.000Z"
+      }
+    ]
+  }
+}

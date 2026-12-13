@@ -1,0 +1,494 @@
+{
+  "metas": [
+    {
+      "id": "tt0094969",
+      "type": "movie",
+      "name": "Deadly Dreams",
+      "poster": "https://images.metahub.space/poster/medium/tt0094969/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0095125",
+      "type": "movie",
+      "name": "Faceless",
+      "poster": "https://images.metahub.space/poster/medium/tt0095125/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0097100",
+      "type": "movie",
+      "name": "Communion",
+      "poster": "https://images.metahub.space/poster/medium/tt0097100/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0099496",
+      "type": "movie",
+      "name": "Elves",
+      "poster": "https://images.metahub.space/poster/medium/tt0099496/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0097557",
+      "type": "movie",
+      "name": "I, Madman",
+      "poster": "https://images.metahub.space/poster/medium/tt0097557/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0100107",
+      "type": "movie",
+      "name": "Maniac Cop 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0100107/img",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "tt0099740",
+      "type": "movie",
+      "name": "Hardware",
+      "poster": "https://images.metahub.space/poster/medium/tt0099740/img",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "tt0102585",
+      "type": "movie",
+      "name": "Omen IV: The Awakening",
+      "poster": "https://images.metahub.space/poster/medium/tt0102585/img",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "tt0101538",
+      "type": "movie",
+      "name": "Campfire Tales",
+      "poster": "https://images.metahub.space/poster/medium/tt0101538/img",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "tt0112922",
+      "type": "movie",
+      "name": "The Day of the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt0112922/img",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "tt0139465",
+      "type": "movie",
+      "name": "The Minion",
+      "poster": "https://images.metahub.space/poster/medium/tt0139465/img",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "tt0163983",
+      "type": "movie",
+      "name": "Bless the Child",
+      "poster": "https://images.metahub.space/poster/medium/tt0163983/img",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "tt0265349",
+      "type": "movie",
+      "name": "The Mothman Prophecies",
+      "poster": "https://images.metahub.space/poster/medium/tt0265349/img",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt0308152",
+      "type": "movie",
+      "name": "Dead End",
+      "poster": "https://images.metahub.space/poster/medium/tt0308152/img",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "tt0364376",
+      "type": "movie",
+      "name": "The Gingerdead Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0364376/img",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "tt0393685",
+      "type": "movie",
+      "name": "Santa's Slay",
+      "poster": "https://images.metahub.space/poster/medium/tt0393685/img",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "tt0454082",
+      "type": "movie",
+      "name": "Black Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0454082/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0486051",
+      "type": "movie",
+      "name": "Wind Chill",
+      "poster": "https://images.metahub.space/poster/medium/tt0486051/img",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt0856288",
+      "type": "movie",
+      "name": "Inside",
+      "poster": "https://images.metahub.space/poster/medium/tt0856288/img",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt1161646",
+      "type": "movie",
+      "name": "Gingerdead Man 2: Passion of the Crust",
+      "poster": "https://images.metahub.space/poster/medium/tt1161646/img",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt1330216",
+      "type": "movie",
+      "name": "Silent Night, Zombie Night",
+      "poster": "https://images.metahub.space/poster/medium/tt1330216/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt1401143",
+      "type": "movie",
+      "name": "Rare Exports",
+      "poster": "https://images.metahub.space/poster/medium/tt1401143/img",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt1293561",
+      "type": "movie",
+      "name": "Gingerdead Man 3: Saturday Night Cleaver",
+      "poster": "https://images.metahub.space/poster/medium/tt1293561/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt2347497",
+      "type": "movie",
+      "name": "Silent Night",
+      "poster": "https://images.metahub.space/poster/medium/tt2347497/img",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt3409640",
+      "type": "movie",
+      "name": "Christmas Cruelty!",
+      "poster": "https://images.metahub.space/poster/medium/tt3409640/img",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt3234078",
+      "type": "movie",
+      "name": "Gingerdead Man vs. Evil Bong",
+      "poster": "https://images.metahub.space/poster/medium/tt3234078/img",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt2210983",
+      "type": "movie",
+      "name": "Silent Night, Bloody Night: The Homecoming",
+      "poster": "https://images.metahub.space/poster/medium/tt2210983/img",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt2473510",
+      "type": "movie",
+      "name": "Paranormal Activity: The Ghost Dimension",
+      "poster": "https://images.metahub.space/poster/medium/tt2473510/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt4278962",
+      "type": "movie",
+      "name": "All Through the House",
+      "poster": "https://images.metahub.space/poster/medium/tt4278962/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt3688406",
+      "type": "movie",
+      "name": "A Christmas Horror Story",
+      "poster": "https://images.metahub.space/poster/medium/tt3688406/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt3850590",
+      "type": "movie",
+      "name": "Krampus",
+      "poster": "https://images.metahub.space/poster/medium/tt3850590/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt4820312",
+      "type": "movie",
+      "name": "Krampus: The Reckoning",
+      "poster": "https://images.metahub.space/poster/medium/tt4820312/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt5120400",
+      "type": "movie",
+      "name": "Red Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt5120400/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt5714322",
+      "type": "movie",
+      "name": "Krampus Unleashed",
+      "poster": "https://images.metahub.space/poster/medium/tt5714322/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt4443658",
+      "type": "movie",
+      "name": "Better Watch Out",
+      "poster": "https://images.metahub.space/poster/medium/tt4443658/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt6433880",
+      "type": "movie",
+      "name": "Anna and the Apocalypse",
+      "poster": "https://images.metahub.space/poster/medium/tt6433880/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt4906164",
+      "type": "movie",
+      "name": "Mercy Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt4906164/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt6126492",
+      "type": "movie",
+      "name": "Mother Krampus",
+      "poster": "https://images.metahub.space/poster/medium/tt6126492/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt6172696",
+      "type": "movie",
+      "name": "Once Upon a Time at Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt6172696/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt4572700",
+      "type": "movie",
+      "name": "Mother Krampus 2: Slay Ride",
+      "poster": "https://images.metahub.space/poster/medium/tt4572700/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt4971408",
+      "type": "movie",
+      "name": "Await Further Instructions",
+      "poster": "https://images.metahub.space/poster/medium/tt4971408/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt8305692",
+      "type": "movie",
+      "name": "Santa Jaws",
+      "poster": "https://images.metahub.space/poster/medium/tt8305692/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt6328004",
+      "type": "movie",
+      "name": "Secret Santa",
+      "poster": "https://images.metahub.space/poster/medium/tt6328004/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt10481868",
+      "type": "movie",
+      "name": "Black Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt10481868/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt9301428",
+      "type": "movie",
+      "name": "Deathcember",
+      "poster": "https://images.metahub.space/poster/medium/tt9301428/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt13316062",
+      "type": "movie",
+      "name": "Toys of Terror",
+      "poster": "https://images.metahub.space/poster/medium/tt13316062/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt11813822",
+      "type": "movie",
+      "name": "It Cuts Deep",
+      "poster": "https://images.metahub.space/poster/medium/tt11813822/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt12059016",
+      "type": "movie",
+      "name": "Red Snow",
+      "poster": "https://images.metahub.space/poster/medium/tt12059016/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt20853816",
+      "type": "movie",
+      "name": "The Mean One",
+      "poster": "https://images.metahub.space/poster/medium/tt20853816/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt13998454",
+      "type": "movie",
+      "name": "The Leech",
+      "poster": "https://images.metahub.space/poster/medium/tt13998454/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt27619382",
+      "type": "movie",
+      "name": "It's a Wonderful Knife",
+      "poster": "https://images.metahub.space/poster/medium/tt27619382/img",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt27911000",
+      "type": "movie",
+      "name": "Terrifier 3",
+      "poster": "https://images.metahub.space/poster/medium/tt27911000/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt32632888",
+      "type": "movie",
+      "name": "A Very Flattened Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt32632888/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt28652996",
+      "type": "movie",
+      "name": "Carnage for Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt28652996/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt34508974",
+      "type": "movie",
+      "name": "Silent Night, Deadly Night",
+      "poster": "https://images.metahub.space/poster/medium/tt34508974/img",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt22042742",
+      "type": "movie",
+      "name": "Christmas Bloody Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt22042742/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt7347846",
+      "type": "movie",
+      "name": "The Lodge",
+      "poster": "https://images.metahub.space/poster/medium/tt7347846/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt20114976",
+      "type": "movie",
+      "name": "The Sacrifice Game",
+      "poster": "https://images.metahub.space/poster/medium/tt20114976/img",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt11261830",
+      "type": "movie",
+      "name": "The Retaliators",
+      "poster": "https://images.metahub.space/poster/medium/tt11261830/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt24248198",
+      "type": "movie",
+      "name": "Adult Swim Yule Log",
+      "poster": "https://images.metahub.space/poster/medium/tt24248198/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt9543062",
+      "type": "movie",
+      "name": "Hosts",
+      "poster": "https://images.metahub.space/poster/medium/tt9543062/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt12496706",
+      "type": "movie",
+      "name": "The Advent Calendar",
+      "poster": "https://images.metahub.space/poster/medium/tt12496706/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt8708304",
+      "type": "movie",
+      "name": "I Trapped the Devil",
+      "poster": "https://images.metahub.space/poster/medium/tt8708304/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt5273720",
+      "type": "movie",
+      "name": "All the Creatures Were Stirring",
+      "poster": "https://images.metahub.space/poster/medium/tt5273720/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt22494914",
+      "type": "movie",
+      "name": "The Apology",
+      "poster": "https://images.metahub.space/poster/medium/tt22494914/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt1167675",
+      "type": "movie",
+      "name": "Saint",
+      "poster": "https://images.metahub.space/poster/medium/tt1167675/img",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt0887971",
+      "type": "movie",
+      "name": "While She Was Out",
+      "poster": "https://images.metahub.space/poster/medium/tt0887971/img",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt0804516",
+      "type": "movie",
+      "name": "P2",
+      "poster": "https://images.metahub.space/poster/medium/tt0804516/img",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt16899216",
+      "type": "movie",
+      "name": "The Killing Tree",
+      "poster": "https://images.metahub.space/poster/medium/tt16899216/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt1603257",
+      "type": "movie",
+      "name": "ATM",
+      "poster": "https://images.metahub.space/poster/medium/tt1603257/img",
+      "releaseInfo": "2012"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-friends",
+    "type": "series",
+    "name": "Friends · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
+    "background": "https://images.metahub.space/background/medium/tt0108778/img",
+    "description": "9 Thanksgiving episodes from Friends.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0108778:1:9",
+        "title": "S1E9 · The One Where Underdog Gets Away",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/1/9/w780.jpg",
+        "released": "1994-11-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:2:8",
+        "title": "S2E8 · The One With The List",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/2/8/w780.jpg",
+        "released": "1995-11-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:3:9",
+        "title": "S3E9 · The One With The Football",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/3/9/w780.jpg",
+        "released": "1996-11-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:4:8",
+        "title": "S4E8 · The One With Chandler In A Box",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/4/8/w780.jpg",
+        "released": "1997-11-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:5:8",
+        "title": "S5E8 · The One With The Thanksgiving Flashbacks",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/5/8/w780.jpg",
+        "released": "2003-11-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:6:9",
+        "title": "S6E9 · The One Where Ross Got High",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/6/9/w780.jpg",
+        "released": "1999-11-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:7:8",
+        "title": "S7E8 · The One Where Chandler Doesn't Like Dogs",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/7/8/w780.jpg",
+        "released": "2000-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:8:9",
+        "title": "S8E9 · The One With The Rumour",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/8/9/w780.jpg",
+        "released": "2001-11-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:9:8",
+        "title": "S9E8 · The One With Rachel's Other Sister",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/9/8/w780.jpg",
+        "released": "2002-11-21T00:00:00.000Z"
+      }
+    ]
+  }
+}

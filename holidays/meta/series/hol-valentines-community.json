@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-community",
+    "type": "series",
+    "name": "Community · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
+    "background": "https://images.metahub.space/background/medium/tt1439629/img",
+    "description": "2 Valentines Day episodes from Community.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt1439629:1:16",
+        "title": "S1E16 · Communication Studies",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/1/16/w780.jpg",
+        "released": "2010-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt1439629:2:15",
+        "title": "S2E15 · Early 21st Century Romanticism",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/2/15/w780.jpg",
+        "released": "2011-02-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-halloween-family-guy",
+    "type": "series",
+    "name": "Family Guy · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+    "background": "https://images.metahub.space/background/medium/tt0182576/img",
+    "description": "5 Halloween episodes from Family Guy.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0182576:9:4",
+        "title": "S9E4 · Halloween on Spooner Street",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/9/4/w780.jpg",
+        "released": "2010-11-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:12:3",
+        "title": "S12E3 · Quagmire's Quagmire",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/12/3/w780.jpg",
+        "released": "2013-11-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:14:4",
+        "title": "S14E4 · Peternormal Activity",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/14/4/w780.jpg",
+        "released": "2015-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:20:3",
+        "title": "S20E3 · Must Love Dogs",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/20/3/w780.jpg",
+        "released": "2021-10-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:21:6",
+        "title": "S21E6 · Happy Holo-ween",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/21/6/w780.jpg",
+        "released": "2022-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

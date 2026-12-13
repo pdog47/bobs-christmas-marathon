@@ -1,0 +1,704 @@
+{
+  "metas": [
+    {
+      "id": "tt0012364",
+      "type": "movie",
+      "name": "The Phantom Carriage",
+      "poster": "https://images.metahub.space/poster/medium/tt0012364/img",
+      "releaseInfo": "1921"
+    },
+    {
+      "id": "tt0024368",
+      "type": "movie",
+      "name": "Mystery of the Wax Museum",
+      "poster": "https://images.metahub.space/poster/medium/tt0024368/img",
+      "releaseInfo": "1933"
+    },
+    {
+      "id": "tt0051836",
+      "type": "movie",
+      "name": "The Phantom Carriage",
+      "poster": "https://images.metahub.space/poster/medium/tt0051836/img",
+      "releaseInfo": "1958"
+    },
+    {
+      "id": "tt0067134",
+      "type": "movie",
+      "name": "The Fifth Cord",
+      "poster": "https://images.metahub.space/poster/medium/tt0067134/img",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "tt0081617",
+      "type": "movie",
+      "name": "Terror Train",
+      "poster": "https://images.metahub.space/poster/medium/tt0081617/img",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "tt0082806",
+      "type": "movie",
+      "name": "New Year's Evil",
+      "poster": "https://images.metahub.space/poster/medium/tt0082806/img",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "tt0128232",
+      "type": "movie",
+      "name": "Ghost Keeper",
+      "poster": "https://images.metahub.space/poster/medium/tt0128232/img",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "tt0092842",
+      "type": "movie",
+      "name": "Dead of Winter",
+      "poster": "https://images.metahub.space/poster/medium/tt0092842/img",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "tt0095350",
+      "type": "movie",
+      "name": "Iced",
+      "poster": "https://images.metahub.space/poster/medium/tt0095350/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0097428",
+      "type": "movie",
+      "name": "Ghostbusters II",
+      "poster": "https://images.metahub.space/poster/medium/tt0097428/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0104029",
+      "type": "movie",
+      "name": "Cronos",
+      "poster": "https://images.metahub.space/poster/medium/tt0104029/img",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "tt0146675",
+      "type": "movie",
+      "name": "End of Days",
+      "poster": "https://images.metahub.space/poster/medium/tt0146675/img",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tt1172571",
+      "type": "movie",
+      "name": "The Children",
+      "poster": "https://images.metahub.space/poster/medium/tt1172571/img",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt2772092",
+      "type": "movie",
+      "name": "Antisocial",
+      "poster": "https://images.metahub.space/poster/medium/tt2772092/img",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt4419364",
+      "type": "movie",
+      "name": "Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "The Substance",
+      "poster": "https://images.metahub.space/poster/medium/tt17526714/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt27218960",
+      "type": "movie",
+      "name": "Y2K",
+      "poster": "https://images.metahub.space/poster/medium/tt27218960/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt0092676",
+      "type": "movie",
+      "name": "Bloody New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt0092676/img",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "tt4338252",
+      "type": "movie",
+      "name": "Groundhog",
+      "poster": "https://images.metahub.space/poster/medium/tt4338252/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt0069341",
+      "type": "movie",
+      "name": "Tales from the Crypt",
+      "poster": "https://images.metahub.space/poster/medium/tt0069341/img",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "tt0082782",
+      "type": "movie",
+      "name": "My Bloody Valentine",
+      "poster": "https://images.metahub.space/poster/medium/tt0082782/img",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "tt0187251",
+      "type": "movie",
+      "name": "Lovers Lane",
+      "poster": "https://images.metahub.space/poster/medium/tt0187251/img",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "tt0242998",
+      "type": "movie",
+      "name": "Valentine",
+      "poster": "https://images.metahub.space/poster/medium/tt0242998/img",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "tt1226681",
+      "type": "movie",
+      "name": "Pontypool",
+      "poster": "https://images.metahub.space/poster/medium/tt1226681/img",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt1179891",
+      "type": "movie",
+      "name": "My Bloody Valentine",
+      "poster": "https://images.metahub.space/poster/medium/tt1179891/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt7841536",
+      "type": "movie",
+      "name": "Holiday Hell",
+      "poster": "https://images.metahub.space/poster/medium/tt7841536/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt32558992",
+      "type": "movie",
+      "name": "Heart Eyes",
+      "poster": "https://images.metahub.space/poster/medium/tt32558992/img",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt5903870",
+      "type": "movie",
+      "name": "Presidents Day",
+      "poster": "https://images.metahub.space/poster/medium/tt5903870/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt0077912",
+      "type": "movie",
+      "name": "Mardi Gras Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt0077912/img",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "tt0075930",
+      "type": "movie",
+      "name": "God Told Me To",
+      "poster": "https://images.metahub.space/poster/medium/tt0075930/img",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "tt0095583",
+      "type": "movie",
+      "name": "Maniac Cop",
+      "poster": "https://images.metahub.space/poster/medium/tt0095583/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0110329",
+      "type": "movie",
+      "name": "Leprechaun 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0110329/img",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "tt1876454",
+      "type": "movie",
+      "name": "Red Clover",
+      "poster": "https://images.metahub.space/poster/medium/tt1876454/img",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt2207484",
+      "type": "movie",
+      "name": "Muck",
+      "poster": "https://images.metahub.space/poster/medium/tt2207484/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt11436686",
+      "type": "movie",
+      "name": "St. Patrick's Day",
+      "poster": "https://images.metahub.space/poster/medium/tt11436686/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt0090655",
+      "type": "movie",
+      "name": "April Fool's Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0090655/img",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "tt0091338",
+      "type": "movie",
+      "name": "Killer Party",
+      "poster": "https://images.metahub.space/poster/medium/tt0091338/img",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "tt0091969",
+      "type": "movie",
+      "name": "Slaughter High",
+      "poster": "https://images.metahub.space/poster/medium/tt0091969/img",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "tt0059440",
+      "type": "movie",
+      "name": "At Midnight I'll Take Your Soul",
+      "poster": "https://images.metahub.space/poster/medium/tt0059440/img",
+      "releaseInfo": "1964"
+    },
+    {
+      "id": "tt0094919",
+      "type": "movie",
+      "name": "Critters 2: The Main Course",
+      "poster": "https://images.metahub.space/poster/medium/tt0094919/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0095740",
+      "type": "movie",
+      "name": "Nightmare Beach",
+      "poster": "https://images.metahub.space/poster/medium/tt0095740/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0142804",
+      "type": "movie",
+      "name": "Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt0142804/img",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tt0780506",
+      "type": "movie",
+      "name": "Easter Bunny, Kill! Kill!",
+      "poster": "https://images.metahub.space/poster/medium/tt0780506/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt1278340",
+      "type": "movie",
+      "name": "Dead Snow",
+      "poster": "https://images.metahub.space/poster/medium/tt1278340/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt1734067",
+      "type": "movie",
+      "name": "Atrocious",
+      "poster": "https://images.metahub.space/poster/medium/tt1734067/img",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt1753750",
+      "type": "movie",
+      "name": "Easter Bunny Bloodbath",
+      "poster": "https://images.metahub.space/poster/medium/tt1753750/img",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt4065066",
+      "type": "movie",
+      "name": "Beaster Day: Here Comes Peter Cottonhell",
+      "poster": "https://images.metahub.space/poster/medium/tt4065066/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt6236780",
+      "type": "movie",
+      "name": "Rottentail",
+      "poster": "https://images.metahub.space/poster/medium/tt6236780/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt27367467",
+      "type": "movie",
+      "name": "Easter Evil",
+      "poster": "https://images.metahub.space/poster/medium/tt27367467/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt29372176",
+      "type": "movie",
+      "name": "Easter Bloody Easter",
+      "poster": "https://images.metahub.space/poster/medium/tt29372176/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt1468715",
+      "type": "movie",
+      "name": "Earth Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1468715/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt4375268",
+      "type": "movie",
+      "name": "Arbor Demon",
+      "poster": "https://images.metahub.space/poster/medium/tt4375268/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt0013257",
+      "type": "movie",
+      "name": "Häxan",
+      "poster": "https://images.metahub.space/poster/medium/tt0013257/img",
+      "releaseInfo": "1922"
+    },
+    {
+      "id": "tt0021814",
+      "type": "movie",
+      "name": "Dracula",
+      "poster": "https://images.metahub.space/poster/medium/tt0021814/img",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "tt0070917",
+      "type": "movie",
+      "name": "The Wicker Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0070917/img",
+      "releaseInfo": "1973"
+    },
+    {
+      "id": "tt0365960",
+      "type": "movie",
+      "name": "Zero Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0365960/img",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt0450345",
+      "type": "movie",
+      "name": "The Wicker Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0450345/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0323808",
+      "type": "movie",
+      "name": "The Wicker Tree",
+      "poster": "https://images.metahub.space/poster/medium/tt0323808/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt2586394",
+      "type": "movie",
+      "name": "Cinco De Mayo",
+      "poster": "https://images.metahub.space/poster/medium/tt2586394/img",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt0168068",
+      "type": "movie",
+      "name": "Memorial Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0168068/img",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "tt0083767",
+      "type": "movie",
+      "name": "Creepshow",
+      "poster": "https://images.metahub.space/poster/medium/tt0083767/img",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tt1727261",
+      "type": "movie",
+      "name": "Father's Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1727261/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt3605418",
+      "type": "movie",
+      "name": "Knock Knock",
+      "poster": "https://images.metahub.space/poster/medium/tt3605418/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt11703244",
+      "type": "movie",
+      "name": "The Blackening",
+      "poster": "https://images.metahub.space/poster/medium/tt11703244/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt0339385",
+      "type": "movie",
+      "name": "Midsommer",
+      "poster": "https://images.metahub.space/poster/medium/tt0339385/img",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "tt0473267",
+      "type": "movie",
+      "name": "Solstice",
+      "poster": "https://images.metahub.space/poster/medium/tt0473267/img",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt1905005",
+      "type": "movie",
+      "name": "Rage: Midsummer's Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt1905005/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt8772262",
+      "type": "movie",
+      "name": "Midsommar",
+      "poster": "https://images.metahub.space/poster/medium/tt8772262/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt0068615",
+      "type": "movie",
+      "name": "Frogs",
+      "poster": "https://images.metahub.space/poster/medium/tt0068615/img",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "tt0073195",
+      "type": "movie",
+      "name": "Jaws",
+      "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "tt0089907",
+      "type": "movie",
+      "name": "The Return of the Living Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt0089907/img",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "tt0090021",
+      "type": "movie",
+      "name": "Silver Bullet",
+      "poster": "https://images.metahub.space/poster/medium/tt0090021/img",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "tt0099697",
+      "type": "movie",
+      "name": "Graveyard Shift",
+      "poster": "https://images.metahub.space/poster/medium/tt0099697/img",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "tt0119345",
+      "type": "movie",
+      "name": "I Know What You Did Last Summer",
+      "poster": "https://images.metahub.space/poster/medium/tt0119345/img",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "tt3602128",
+      "type": "movie",
+      "name": "Night of the Living Deb",
+      "poster": "https://images.metahub.space/poster/medium/tt3602128/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt1396484",
+      "type": "movie",
+      "name": "It",
+      "poster": "https://images.metahub.space/poster/medium/tt1396484/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt10342730",
+      "type": "movie",
+      "name": "Spiral",
+      "poster": "https://images.metahub.space/poster/medium/tt10342730/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt0082537",
+      "type": "movie",
+      "name": "Humongous",
+      "poster": "https://images.metahub.space/poster/medium/tt0082537/img",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tt5669936",
+      "type": "movie",
+      "name": "The Recall",
+      "poster": "https://images.metahub.space/poster/medium/tt5669936/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt0080761",
+      "type": "movie",
+      "name": "Friday the 13th",
+      "poster": "https://images.metahub.space/poster/medium/tt0080761/img",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "tt0082418",
+      "type": "movie",
+      "name": "Friday the 13th: Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0082418/img",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "tt0087298",
+      "type": "movie",
+      "name": "Friday the 13th: The Final Chapter",
+      "poster": "https://images.metahub.space/poster/medium/tt0087298/img",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tt0089173",
+      "type": "movie",
+      "name": "Friday the 13th: A New Beginning",
+      "poster": "https://images.metahub.space/poster/medium/tt0089173/img",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "tt0091080",
+      "type": "movie",
+      "name": "Friday the 13th Part VI: Jason Lives",
+      "poster": "https://images.metahub.space/poster/medium/tt0091080/img",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "tt0097388",
+      "type": "movie",
+      "name": "Friday the 13th Part VIII: Jason Takes Manhattan",
+      "poster": "https://images.metahub.space/poster/medium/tt0097388/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0107254",
+      "type": "movie",
+      "name": "Jason Goes to Hell: The Final Friday",
+      "poster": "https://images.metahub.space/poster/medium/tt0107254/img",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "tt0211443",
+      "type": "movie",
+      "name": "Jason X",
+      "poster": "https://images.metahub.space/poster/medium/tt0211443/img",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "tt0329101",
+      "type": "movie",
+      "name": "Freddy vs. Jason",
+      "poster": "https://images.metahub.space/poster/medium/tt0329101/img",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "tt0758746",
+      "type": "movie",
+      "name": "Friday the 13th",
+      "poster": "https://images.metahub.space/poster/medium/tt0758746/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt0083972",
+      "type": "movie",
+      "name": "Friday the 13th: Part 3",
+      "poster": "https://images.metahub.space/poster/medium/tt0083972/img",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tt0095179",
+      "type": "movie",
+      "name": "Friday the 13th: The New Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt0095179/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0013223",
+      "type": "movie",
+      "name": "The Headless Horseman",
+      "poster": "https://images.metahub.space/poster/medium/tt0013223/img",
+      "releaseInfo": "1922"
+    },
+    {
+      "id": "tt0054042",
+      "type": "movie",
+      "name": "Macario",
+      "poster": "https://images.metahub.space/poster/medium/tt0054042/img",
+      "releaseInfo": "1960"
+    },
+    {
+      "id": "tt0057993",
+      "type": "movie",
+      "name": "Castle of Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt0057993/img",
+      "releaseInfo": "1964"
+    },
+    {
+      "id": "tt0066132",
+      "type": "movie",
+      "name": "Web of the Spider",
+      "poster": "https://images.metahub.space/poster/medium/tt0066132/img",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "tt0072792",
+      "type": "movie",
+      "name": "The Clown Murders",
+      "poster": "https://images.metahub.space/poster/medium/tt0072792/img",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "tt0075334",
+      "type": "movie",
+      "name": "To the Devil a Daughter",
+      "poster": "https://images.metahub.space/poster/medium/tt0075334/img",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "tt0075838",
+      "type": "movie",
+      "name": "The Child",
+      "poster": "https://images.metahub.space/poster/medium/tt0075838/img",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "tt0077651",
+      "type": "movie",
+      "name": "Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0077651/img",
+      "releaseInfo": "1978"
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "metas": [
+    {
+      "id": "tt0013223",
+      "type": "movie",
+      "name": "The Headless Horseman",
+      "poster": "https://images.metahub.space/poster/medium/tt0013223/img",
+      "releaseInfo": "1922"
+    },
+    {
+      "id": "tt0054042",
+      "type": "movie",
+      "name": "Macario",
+      "poster": "https://images.metahub.space/poster/medium/tt0054042/img",
+      "releaseInfo": "1960"
+    },
+    {
+      "id": "tt0057993",
+      "type": "movie",
+      "name": "Castle of Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt0057993/img",
+      "releaseInfo": "1964"
+    },
+    {
+      "id": "tt0066132",
+      "type": "movie",
+      "name": "Web of the Spider",
+      "poster": "https://images.metahub.space/poster/medium/tt0066132/img",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "tt0072792",
+      "type": "movie",
+      "name": "The Clown Murders",
+      "poster": "https://images.metahub.space/poster/medium/tt0072792/img",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "tt0075334",
+      "type": "movie",
+      "name": "To the Devil a Daughter",
+      "poster": "https://images.metahub.space/poster/medium/tt0075334/img",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "tt0075838",
+      "type": "movie",
+      "name": "The Child",
+      "poster": "https://images.metahub.space/poster/medium/tt0075838/img",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "tt0077651",
+      "type": "movie",
+      "name": "Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0077651/img",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "tt0082776",
+      "type": "movie",
+      "name": "Ms .45",
+      "poster": "https://images.metahub.space/poster/medium/tt0082776/img",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "tt0082495",
+      "type": "movie",
+      "name": "Halloween II",
+      "poster": "https://images.metahub.space/poster/medium/tt0082495/img",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "tt0083767",
+      "type": "movie",
+      "name": "Creepshow",
+      "poster": "https://images.metahub.space/poster/medium/tt0083767/img",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tt0085636",
+      "type": "movie",
+      "name": "Halloween III: Season of the Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt0085636/img",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tt0084825",
+      "type": "movie",
+      "name": "Trick or Treats",
+      "poster": "https://images.metahub.space/poster/medium/tt0084825/img",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tt0083310",
+      "type": "movie",
+      "name": "Wacko",
+      "poster": "https://images.metahub.space/poster/medium/tt0083310/img",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tt0089593",
+      "type": "movie",
+      "name": "The Midnight Hour",
+      "poster": "https://images.metahub.space/poster/medium/tt0089593/img",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "tt0218088",
+      "type": "movie",
+      "name": "Cemetery of Terror",
+      "poster": "https://images.metahub.space/poster/medium/tt0218088/img",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "tt0092112",
+      "type": "movie",
+      "name": "Trick or Treat",
+      "poster": "https://images.metahub.space/poster/medium/tt0092112/img",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "tt0090917",
+      "type": "movie",
+      "name": "Deadly Friend",
+      "poster": "https://images.metahub.space/poster/medium/tt0090917/img",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "tt0095484",
+      "type": "movie",
+      "name": "Lady in White",
+      "poster": "https://images.metahub.space/poster/medium/tt0095484/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0093624",
+      "type": "movie",
+      "name": "Night of the Demons",
+      "poster": "https://images.metahub.space/poster/medium/tt0093624/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0095271",
+      "type": "movie",
+      "name": "Halloween 4: The Return of Michael Myers",
+      "poster": "https://images.metahub.space/poster/medium/tt0095271/img",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0097474",
+      "type": "movie",
+      "name": "Halloween 5: The Revenge of Michael Myers",
+      "poster": "https://images.metahub.space/poster/medium/tt0097474/img",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0107688",
+      "type": "movie",
+      "name": "The Nightmare Before Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "tt0110667",
+      "type": "movie",
+      "name": "Night of the Demons 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0110667/img",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "tt0113253",
+      "type": "movie",
+      "name": "Halloween: The Curse of Michael Myers",
+      "poster": "https://images.metahub.space/poster/medium/tt0113253/img",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "tt0113449",
+      "type": "movie",
+      "name": "Jack-O",
+      "poster": "https://images.metahub.space/poster/medium/tt0113449/img",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "tt0120694",
+      "type": "movie",
+      "name": "Halloween H20: 20 Years Later",
+      "poster": "https://images.metahub.space/poster/medium/tt0120694/img",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "tt0210070",
+      "type": "movie",
+      "name": "Ginger Snaps",
+      "poster": "https://images.metahub.space/poster/medium/tt0210070/img",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "tt0220506",
+      "type": "movie",
+      "name": "Halloween: Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt0220506/img",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt0251736",
+      "type": "movie",
+      "name": "House of 1000 Corpses",
+      "poster": "https://images.metahub.space/poster/medium/tt0251736/img",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "tt0356159",
+      "type": "movie",
+      "name": "Hellbent",
+      "poster": "https://images.metahub.space/poster/medium/tt0356159/img",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tt0380687",
+      "type": "movie",
+      "name": "Satan's Little Helper",
+      "poster": "https://images.metahub.space/poster/medium/tt0380687/img",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tt0428212",
+      "type": "movie",
+      "name": "All Souls Day: Dia de los Muertos",
+      "poster": "https://images.metahub.space/poster/medium/tt0428212/img",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "tt0373883",
+      "type": "movie",
+      "name": "Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt0373883/img",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt0862856",
+      "type": "movie",
+      "name": "Trick 'r Treat",
+      "poster": "https://images.metahub.space/poster/medium/tt0862856/img",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt1311067",
+      "type": "movie",
+      "name": "Halloween II",
+      "poster": "https://images.metahub.space/poster/medium/tt1311067/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt1727516",
+      "type": "movie",
+      "name": "Livid",
+      "poster": "https://images.metahub.space/poster/medium/tt1727516/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt2900624",
+      "type": "movie",
+      "name": "All Hallows' Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt2900624/img",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt2473750",
+      "type": "movie",
+      "name": "Among the Living",
+      "poster": "https://images.metahub.space/poster/medium/tt2473750/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt5022680",
+      "type": "movie",
+      "name": "All Hallows' Eve 2",
+      "poster": "https://images.metahub.space/poster/medium/tt5022680/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt4163020",
+      "type": "movie",
+      "name": "Tales of Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt4163020/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt3161254",
+      "type": "movie",
+      "name": "Bloody Bobby",
+      "poster": "https://images.metahub.space/poster/medium/tt3161254/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt4419364",
+      "type": "movie",
+      "name": "Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt3835080",
+      "type": "movie",
+      "name": "31",
+      "poster": "https://images.metahub.space/poster/medium/tt3835080/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt4281724",
+      "type": "movie",
+      "name": "Terrifier",
+      "poster": "https://images.metahub.space/poster/medium/tt4281724/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt1502407",
+      "type": "movie",
+      "name": "Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1502407/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt3387520",
+      "type": "movie",
+      "name": "Scary Stories to Tell in the Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt3387520/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt9177040",
+      "type": "movie",
+      "name": "Trick",
+      "poster": "https://images.metahub.space/poster/medium/tt9177040/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt6473542",
+      "type": "movie",
+      "name": "Ring Ring",
+      "poster": "https://images.metahub.space/poster/medium/tt6473542/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt10682266",
+      "type": "movie",
+      "name": "Hubie Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt10682266/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt4844150",
+      "type": "movie",
+      "name": "A Babysitter's Guide to Monster Hunting",
+      "poster": "https://images.metahub.space/poster/medium/tt4844150/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt4935782",
+      "type": "movie",
+      "name": "Blood Pi",
+      "poster": "https://images.metahub.space/poster/medium/tt4935782/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt10665338",
+      "type": "movie",
+      "name": "Halloween Kills",
+      "poster": "https://images.metahub.space/poster/medium/tt10665338/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt10403420",
+      "type": "movie",
+      "name": "Terrifier 2",
+      "poster": "https://images.metahub.space/poster/medium/tt10403420/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt10665342",
+      "type": "movie",
+      "name": "Halloween Ends",
+      "poster": "https://images.metahub.space/poster/medium/tt10665342/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt17663992",
+      "type": "movie",
+      "name": "Scream VI",
+      "poster": "https://images.metahub.space/poster/medium/tt17663992/img",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt9204328",
+      "type": "movie",
+      "name": "Dark Harvest",
+      "poster": "https://images.metahub.space/poster/medium/tt9204328/img",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt29607860",
+      "type": "movie",
+      "name": "All Hallows' Eve: Trickster",
+      "poster": "https://images.metahub.space/poster/medium/tt29607860/img",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt11426232",
+      "type": "movie",
+      "name": "Totally Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt11426232/img",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt14966898",
+      "type": "movie",
+      "name": "Late Night with the Devil",
+      "poster": "https://images.metahub.space/poster/medium/tt14966898/img",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt24071398",
+      "type": "movie",
+      "name": "Haunt Season",
+      "poster": "https://images.metahub.space/poster/medium/tt24071398/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt33560584",
+      "type": "movie",
+      "name": "All Hallows' Eve: Inferno",
+      "poster": "https://images.metahub.space/poster/medium/tt33560584/img",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt2105044",
+      "type": "movie",
+      "name": "V/H/S",
+      "poster": "https://images.metahub.space/poster/medium/tt2105044/img",
+      "releaseInfo": "2012"
+    }
+  ]
+}

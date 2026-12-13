@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-cheers",
+    "type": "series",
+    "name": "Cheers · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+    "background": "https://images.metahub.space/background/medium/tt0083399/img",
+    "description": "1 Valentines Day episodes from Cheers.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0083399:9:17",
+        "title": "S9E17 · Sam Time Next Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/9/17/w780.jpg",
+        "released": "1991-02-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

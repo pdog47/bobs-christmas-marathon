@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-valentines-friends",
+    "type": "series",
+    "name": "Friends · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
+    "background": "https://images.metahub.space/background/medium/tt0108778/img",
+    "description": "4 Valentines Day episodes from Friends.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0108778:1:14",
+        "title": "S1E14 · The One With The Candy Hearts",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/1/14/w780.jpg",
+        "released": "1995-02-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:6:17",
+        "title": "S6E17 · The One With Unagi (a.k.a. The One With The Mix Tape)",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/6/17/w780.jpg",
+        "released": "2000-02-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:8:15",
+        "title": "S8E15 · The One With The Birthing Video",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/8/15/w780.jpg",
+        "released": "2002-02-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:10:12",
+        "title": "S10E12 · The One With Phoebe's Wedding",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/10/12/w780.jpg",
+        "released": "2004-02-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

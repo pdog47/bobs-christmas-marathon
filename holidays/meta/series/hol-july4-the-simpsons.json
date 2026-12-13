@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-july4-the-simpsons",
+    "type": "series",
+    "name": "The Simpsons · Fourth of July",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "description": "3 Fourth of July episodes from The Simpsons.",
+    "genres": [
+      "Fourth of July"
+    ],
+    "videos": [
+      {
+        "id": "tt0096697:7:25",
+        "title": "S7E25 · Summer of 4 Ft. 2",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/7/25/w780.jpg",
+        "released": "1996-05-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:20:5",
+        "title": "S20E5 · Dangerous Curves",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/20/5/w780.jpg",
+        "released": "2008-11-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:25:22",
+        "title": "S25E22 · The Yellow Badge of Cowardge",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/25/22/w780.jpg",
+        "released": "2014-05-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

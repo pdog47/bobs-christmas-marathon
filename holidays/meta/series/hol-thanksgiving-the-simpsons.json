@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-the-simpsons",
+    "type": "series",
+    "name": "The Simpsons · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "description": "6 Thanksgiving episodes from The Simpsons.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0096697:2:7",
+        "title": "S2E7 · Bart vs. Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/2/7/w780.jpg",
+        "released": "1990-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:12:5",
+        "title": "S12E5 · Homer vs. Dignity",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/12/5/w780.jpg",
+        "released": "2000-11-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:13:3",
+        "title": "S13E3 · Homer the Moe",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/13/3/w780.jpg",
+        "released": "2001-11-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:17:18",
+        "title": "S17E18 · The Wettest Stories Ever Told",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/17/18/w780.jpg",
+        "released": "2006-04-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:31:8",
+        "title": "S31E8 · Thanksgiving of Horror",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/31/8/w780.jpg",
+        "released": "2019-11-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:35:7",
+        "title": "S35E7 · It's a Blunderful Life",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/35/7/w780.jpg",
+        "released": "2023-11-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

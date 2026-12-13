@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-south-park",
+    "type": "series",
+    "name": "South Park · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+    "background": "https://images.metahub.space/background/medium/tt0121955/img",
+    "description": "5 Thanksgiving episodes from South Park.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0121955:1:8",
+        "title": "S1E8 · Starvin' Marvin",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/1/8/w780.jpg",
+        "released": "1997-11-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:4:13",
+        "title": "S4E13 · Helen Keller! The Musical",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/4/13/w780.jpg",
+        "released": "2000-11-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:15:13",
+        "title": "S15E13 · A History Channel Thanksgiving",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/15/13/w780.jpg",
+        "released": "2011-11-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:17:7",
+        "title": "S17E7 · Black Friday",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/17/7/w780.jpg",
+        "released": "2013-11-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:28:4",
+        "title": "S28E4 · Turkey Trot",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/28/4/w780.jpg",
+        "released": "2025-11-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

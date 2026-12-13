@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-american-dad",
+    "type": "series",
+    "name": "American Dad! · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
+    "background": "https://images.metahub.space/background/medium/tt0397306/img",
+    "description": "2 Thanksgiving episodes from American Dad!.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0397306:7:6",
+        "title": "S7E6 · There Will Be Bad Blood",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/7/6/w780.jpg",
+        "released": "2010-11-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0397306:10:5",
+        "title": "S10E5 · Kung Pao Turkey",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/10/5/w780.jpg",
+        "released": "2013-11-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "hol-christmas-south-park",
+    "type": "series",
+    "name": "South Park · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+    "background": "https://images.metahub.space/background/medium/tt0121955/img",
+    "description": "10 Christmas episodes from South Park.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0121955:1:9",
+        "title": "S1E9 · Mr. Hankey, the Christmas Poo",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/1/9/w780.jpg",
+        "released": "1997-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:2:16",
+        "title": "S2E16 · Merry Christmas Charlie Manson",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/2/16/w780.jpg",
+        "released": "1998-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:3:15",
+        "title": "S3E15 · Mr. Hankey's Christmas Classics",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/3/15/w780.jpg",
+        "released": "1999-12-02T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:4:17",
+        "title": "S4E17 · A Very Crappy Christmas",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/4/17/w780.jpg",
+        "released": "2000-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:6:17",
+        "title": "S6E17 · Red Sleigh Down",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/6/17/w780.jpg",
+        "released": "2002-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:7:15",
+        "title": "S7E15 · It's Christmas in Canada",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/7/15/w780.jpg",
+        "released": "2003-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:8:14",
+        "title": "S8E14 · Woodland Critter Christmas",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/8/14/w780.jpg",
+        "released": "2004-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:18:10",
+        "title": "S18E10 · #HappyHolograms",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/18/10/w780.jpg",
+        "released": "2014-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:22:10",
+        "title": "S22E10 · Bike Parade",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/22/10/w780.jpg",
+        "released": "2018-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:23:10",
+        "title": "S23E10 · Christmas Snow",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/23/10/w780.jpg",
+        "released": "2019-12-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

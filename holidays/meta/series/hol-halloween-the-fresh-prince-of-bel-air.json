@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-the-fresh-prince-of-bel-air",
+    "type": "series",
+    "name": "The Fresh Prince of Bel-Air · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0098800/img",
+    "background": "https://images.metahub.space/background/medium/tt0098800/img",
+    "description": "2 Halloween episodes from The Fresh Prince of Bel-Air.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0098800:1:9",
+        "title": "S1E9 · Someday Your Prince Will Be in Effect (2)",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0098800/1/9/w780.jpg",
+        "released": "1990-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098800:4:7",
+        "title": "S4E7 · Hex and the Single Guy",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0098800/4/7/w780.jpg",
+        "released": "1993-10-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

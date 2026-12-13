@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-halloween-parks-and-recreation",
+    "type": "series",
+    "name": "Parks and Recreation · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
+    "background": "https://images.metahub.space/background/medium/tt1266020/img",
+    "description": "4 Halloween episodes from Parks and Recreation.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1266020:2:7",
+        "title": "S2E7 · Greg Pikitis",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1266020/2/7/w780.jpg",
+        "released": "2009-10-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt1266020:4:5",
+        "title": "S4E5 · Meet 'n' Greet",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1266020/4/5/w780.jpg",
+        "released": "2011-10-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt1266020:5:5",
+        "title": "S5E5 · Halloween Surprise",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1266020/5/5/w780.jpg",
+        "released": "2012-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt1266020:6:7",
+        "title": "S6E7 · Recall Vote",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1266020/6/7/w780.jpg",
+        "released": "2013-11-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

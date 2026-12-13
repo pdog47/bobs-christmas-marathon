@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-cheers",
+    "type": "series",
+    "name": "Cheers · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+    "background": "https://images.metahub.space/background/medium/tt0083399/img",
+    "description": "2 Halloween episodes from Cheers.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0083399:3:4",
+        "title": "S3E4 · Fairy Tales Can Come True",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/3/4/w780.jpg",
+        "released": "1984-10-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:10:7",
+        "title": "S10E7 · Bar Wars V: The Final Judgement",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/10/7/w780.jpg",
+        "released": "1991-10-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

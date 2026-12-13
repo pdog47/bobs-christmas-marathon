@@ -1,0 +1,109 @@
+{
+  "id": "community.preston.holiday-marathons",
+  "version": "1.0.0",
+  "name": "Holiday Marathons",
+  "description": "Rotating holiday rows with horror for every holiday.",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "series"
+      ],
+      "idPrefixes": [
+        "hol-"
+      ]
+    }
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "hol-"
+  ],
+  "behaviorHints": {
+    "configurable": false
+  },
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "hol-now-episodes",
+      "name": "Holiday Now: Episodes"
+    },
+    {
+      "type": "movie",
+      "id": "hol-now-horror",
+      "name": "Holiday Now: Horror"
+    },
+    {
+      "type": "movie",
+      "id": "hol-next-horror",
+      "name": "Coming Up: Horror"
+    },
+    {
+      "type": "movie",
+      "id": "hol-all-movies",
+      "name": "Holiday Horror: All",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "New Years",
+            "Groundhog Day",
+            "Valentines Day",
+            "Presidents Day",
+            "Mardi Gras",
+            "St Patricks Day",
+            "April Fools",
+            "Easter",
+            "420",
+            "Earth Day",
+            "Arbor Day",
+            "Walpurgis and May Day",
+            "Cinco de Mayo",
+            "Mothers Day",
+            "Memorial Day",
+            "Fathers Day",
+            "Juneteenth",
+            "Midsummer",
+            "Fourth of July",
+            "Labor Day",
+            "Friday the 13th",
+            "Halloween",
+            "Election Day",
+            "Thanksgiving",
+            "Hanukkah",
+            "Christmas",
+            "Christmas Classics",
+            "Christmas True Crime"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "hol-all-episodes",
+      "name": "Holiday Episodes: All",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Valentines Day",
+            "St Patricks Day",
+            "Easter",
+            "Fourth of July",
+            "Halloween",
+            "Thanksgiving",
+            "Christmas"
+          ],
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

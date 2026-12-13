@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "id": "hol-valentines-bob-s-burgers",
+    "type": "series",
+    "name": "Bob's Burgers · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+    "background": "https://images.metahub.space/background/medium/tt1561755/img",
+    "description": "7 Valentines Day episodes from Bob's Burgers.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt1561755:3:13",
+        "title": "S3E13 · My Fuzzy Valentine",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/3/13/w780.jpg",
+        "released": "2013-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:5:11",
+        "title": "S5E11 · Can't Buy Me Math",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/5/11/w780.jpg",
+        "released": "2015-02-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:6:7",
+        "title": "S6E7 · The Gene and Courtney Show",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/6/7/w780.jpg",
+        "released": "2016-02-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:7:9",
+        "title": "S7E9 · Bob Actually",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/7/9/w780.jpg",
+        "released": "2017-02-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:8:8",
+        "title": "S8E8 · V for Valentine-detta",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/8/8/w780.jpg",
+        "released": "2018-01-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:9:13",
+        "title": "S9E13 · Bed, Bob & Beyond",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/9/13/w780.jpg",
+        "released": "2019-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt1561755:11:11",
+        "title": "S11E11 · Romancing the Beef",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/11/11/w780.jpg",
+        "released": "2021-02-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

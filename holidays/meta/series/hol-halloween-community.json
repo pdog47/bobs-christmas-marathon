@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-halloween-community",
+    "type": "series",
+    "name": "Community · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
+    "background": "https://images.metahub.space/background/medium/tt1439629/img",
+    "description": "4 Halloween episodes from Community.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt1439629:1:7",
+        "title": "S1E7 · Introduction to Statistics",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/1/7/w780.jpg",
+        "released": "2009-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt1439629:2:6",
+        "title": "S2E6 · Epidemiology",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/2/6/w780.jpg",
+        "released": "2010-10-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt1439629:3:5",
+        "title": "S3E5 · Horror Fiction in Seven Spooky Steps",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/3/5/w780.jpg",
+        "released": "2011-10-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt1439629:4:2",
+        "title": "S4E2 · Paranormal Parentage",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/4/2/w780.jpg",
+        "released": "2013-02-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

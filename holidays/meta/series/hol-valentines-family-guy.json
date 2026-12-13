@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-family-guy",
+    "type": "series",
+    "name": "Family Guy · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+    "background": "https://images.metahub.space/background/medium/tt0182576/img",
+    "description": "2 Valentines Day episodes from Family Guy.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0182576:11:12",
+        "title": "S11E12 · Valentine's Day in Quahog",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/11/12/w780.jpg",
+        "released": "2013-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:16:10",
+        "title": "S16E10 · Boy (Dog) Meets Girl (Dog)",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/16/10/w780.jpg",
+        "released": "2018-01-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

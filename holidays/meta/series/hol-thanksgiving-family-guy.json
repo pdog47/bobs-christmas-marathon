@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-family-guy",
+    "type": "series",
+    "name": "Family Guy · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+    "background": "https://images.metahub.space/background/medium/tt0182576/img",
+    "description": "5 Thanksgiving episodes from Family Guy.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0182576:10:6",
+        "title": "S10E6 · Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/10/6/w780.jpg",
+        "released": "2011-11-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:12:7",
+        "title": "S12E7 · Into Harmony's Way",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/12/7/w780.jpg",
+        "released": "2013-12-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:13:5",
+        "title": "S13E5 · Turkey Guys",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/13/5/w780.jpg",
+        "released": "2014-11-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:14:6",
+        "title": "S14E6 · Peter's Sister",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/14/6/w780.jpg",
+        "released": "2015-11-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0182576:18:8",
+        "title": "S18E8 · Shanksgiving",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0182576/18/8/w780.jpg",
+        "released": "2019-11-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

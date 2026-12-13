@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-30-rock",
+    "type": "series",
+    "name": "30 Rock · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+    "background": "https://images.metahub.space/background/medium/tt0496424/img",
+    "description": "2 St Patricks Day episodes from 30 Rock.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0496424:3:14",
+        "title": "S3E14 · The Funcooker",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/3/14/w780.jpg",
+        "released": "2009-03-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0496424:6:12",
+        "title": "S6E12 · St. Patrick's Day",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/6/12/w780.jpg",
+        "released": "2012-03-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

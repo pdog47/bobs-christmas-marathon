@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-easter-bob-s-burgers",
+    "type": "series",
+    "name": "Bob's Burgers · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
+    "background": "https://images.metahub.space/background/medium/tt1561755/img",
+    "description": "1 Easter episodes from Bob's Burgers.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt1561755:7:16",
+        "title": "S7E16 · Eggs for Days",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1561755/7/16/w780.jpg",
+        "released": "2017-04-03T00:00:00.000Z"
+      }
+    ]
+  }
+}

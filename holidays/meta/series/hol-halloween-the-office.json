@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-halloween-the-office",
+    "type": "series",
+    "name": "The Office · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
+    "background": "https://images.metahub.space/background/medium/tt0386676/img",
+    "description": "6 Halloween episodes from The Office.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0386676:2:5",
+        "title": "S2E5 · Halloween",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/2/5/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:5:5",
+        "title": "S5E5 · Employee Transfer",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/5/5/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:6:8",
+        "title": "S6E8 · Koi Pond",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/6/8/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:7:6",
+        "title": "S7E6 · Costume Contest",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/7/6/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:8:5",
+        "title": "S8E5 · Spooked",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/8/5/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:9:5",
+        "title": "S9E5 · Here Comes Treble",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/9/5/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

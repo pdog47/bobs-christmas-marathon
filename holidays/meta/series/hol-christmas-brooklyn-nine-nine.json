@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-brooklyn-nine-nine",
+    "type": "series",
+    "name": "Brooklyn Nine-Nine · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+    "background": "https://images.metahub.space/background/medium/tt2467372/img",
+    "description": "4 Christmas episodes from Brooklyn Nine-Nine.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt2467372:1:11",
+        "title": "S1E11 · Christmas",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/1/11/w780.jpg",
+        "released": "2013-12-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt2467372:2:10",
+        "title": "S2E10 · The Pontiac Bandit Returns",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/2/10/w780.jpg",
+        "released": "2014-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt2467372:3:10",
+        "title": "S3E10 · Yippie Kayak",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/3/10/w780.jpg",
+        "released": "2015-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt2467372:4:10",
+        "title": "S4E10 · Captain Latvia",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt2467372/4/10/w780.jpg",
+        "released": "2016-12-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

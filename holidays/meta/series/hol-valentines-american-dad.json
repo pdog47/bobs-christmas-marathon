@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-american-dad",
+    "type": "series",
+    "name": "American Dad! · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0397306/img",
+    "background": "https://images.metahub.space/background/medium/tt0397306/img",
+    "description": "1 Valentines Day episodes from American Dad!.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0397306:6:12",
+        "title": "S6E12 · May the Best Stan Win",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0397306/6/12/w780.jpg",
+        "released": "2010-02-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

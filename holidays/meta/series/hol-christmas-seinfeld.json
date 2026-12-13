@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-christmas-seinfeld",
+    "type": "series",
+    "name": "Seinfeld · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0098904/img",
+    "background": "https://images.metahub.space/background/medium/tt0098904/img",
+    "description": "6 Christmas episodes from Seinfeld.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0098904:3:12",
+        "title": "S3E12 · The Red Dot",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/3/12/w780.jpg",
+        "released": "1991-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098904:4:13",
+        "title": "S4E13 · The Pick",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/4/13/w780.jpg",
+        "released": "1992-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098904:6:10",
+        "title": "S6E10 · The Race",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/6/10/w780.jpg",
+        "released": "1994-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098904:7:10",
+        "title": "S7E10 · The Gum",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/7/10/w780.jpg",
+        "released": "1995-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098904:8:10",
+        "title": "S8E10 · The Andrea Doria",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/8/10/w780.jpg",
+        "released": "1996-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098904:9:10",
+        "title": "S9E10 · The Strike",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/9/10/w780.jpg",
+        "released": "1997-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

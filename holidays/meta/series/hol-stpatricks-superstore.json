@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-superstore",
+    "type": "series",
+    "name": "Superstore · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+    "background": "https://images.metahub.space/background/medium/tt4477976/img",
+    "description": "1 St Patricks Day episodes from Superstore.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt4477976:5:18",
+        "title": "S5E18 · Playdate",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/5/18/w780.jpg",
+        "released": "2020-03-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

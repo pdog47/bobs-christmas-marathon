@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-solar-opposites",
+    "type": "series",
+    "name": "Solar Opposites · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt8910922/img",
+    "background": "https://images.metahub.space/background/medium/tt8910922/img",
+    "description": "1 Christmas episodes from Solar Opposites.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt8910922:0:4",
+        "title": "S0E4 · A Very Solar Holiday Opposites Special",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt8910922/0/4/w780.jpg",
+        "released": "2021-11-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

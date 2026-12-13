@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-cheers",
+    "type": "series",
+    "name": "Cheers · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
+    "background": "https://images.metahub.space/background/medium/tt0083399/img",
+    "description": "2 St Patricks Day episodes from Cheers.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0083399:8:21",
+        "title": "S8E21 · Bar Wars III: The Return of Tecumseh",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/8/21/w780.jpg",
+        "released": "1990-03-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:11:19",
+        "title": "S11E19 · Bar Wars VII: The Naked Prey",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/11/19/w780.jpg",
+        "released": "1993-03-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

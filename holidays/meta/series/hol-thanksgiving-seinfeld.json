@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-seinfeld",
+    "type": "series",
+    "name": "Seinfeld · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0098904/img",
+    "background": "https://images.metahub.space/background/medium/tt0098904/img",
+    "description": "1 Thanksgiving episodes from Seinfeld.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0098904:6:8",
+        "title": "S6E8 · The Mom & Pop Store",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/6/8/w780.jpg",
+        "released": "1994-11-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

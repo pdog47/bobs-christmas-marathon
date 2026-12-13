@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-30-rock",
+    "type": "series",
+    "name": "30 Rock · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+    "background": "https://images.metahub.space/background/medium/tt0496424/img",
+    "description": "1 Halloween episodes from 30 Rock.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0496424:4:3",
+        "title": "S4E3 · Stone Mountain",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/4/3/w780.jpg",
+        "released": "2009-10-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-bojack-horseman",
+    "type": "series",
+    "name": "BoJack Horseman · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+    "background": "https://images.metahub.space/background/medium/tt3398228/img",
+    "description": "1 Christmas episodes from BoJack Horseman.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt3398228:0:1",
+        "title": "S0E1 · Sabrina's Christmas Wish",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt3398228/0/1/w780.jpg",
+        "released": "2014-12-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

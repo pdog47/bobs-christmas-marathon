@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-king-of-the-hill",
+    "type": "series",
+    "name": "King of the Hill · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
+    "background": "https://images.metahub.space/background/medium/tt0118375/img",
+    "description": "4 Thanksgiving episodes from King of the Hill.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0118375:3:7",
+        "title": "S3E7 · Nine Pretty Darn Angry Men",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/3/7/w780.jpg",
+        "released": "1998-11-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:4:7",
+        "title": "S4E7 · Happy Hank's Giving",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/4/7/w780.jpg",
+        "released": "1999-11-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:5:4",
+        "title": "S5E4 · Spin the Choice",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/5/4/w780.jpg",
+        "released": "2000-11-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:7:4",
+        "title": "S7E4 · Goodbye Normal Jeans",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/7/4/w780.jpg",
+        "released": "2002-11-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

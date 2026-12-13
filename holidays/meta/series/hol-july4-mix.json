@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "id": "hol-july4-mix",
+    "type": "series",
+    "name": "Fourth of July Episodes: All Shows",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "description": "6 Fourth of July episodes from 4 shows.",
+    "genres": [
+      "Fourth of July"
+    ],
+    "videos": [
+      {
+        "id": "tt0096697:7:25",
+        "title": "The Simpsons · S7E25 · Summer of 4 Ft. 2",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/7/25/w780.jpg",
+        "released": "1996-05-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:2:8",
+        "title": "South Park · S2E8 · Summer Sucks",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/2/8/w780.jpg",
+        "released": "1998-06-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0149460:5:4",
+        "title": "Futurama · S5E4 · None",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0149460/5/4/w780.jpg",
+        "released": "2002-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:20:5",
+        "title": "The Simpsons · S20E5 · Dangerous Curves",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/20/5/w780.jpg",
+        "released": "2008-11-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:13:14",
+        "title": "King of the Hill · S13E14 · Born Again on the Fourth of July",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/13/14/w780.jpg",
+        "released": "2009-04-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:25:22",
+        "title": "The Simpsons · S25E22 · The Yellow Badge of Cowardge",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/25/22/w780.jpg",
+        "released": "2014-05-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

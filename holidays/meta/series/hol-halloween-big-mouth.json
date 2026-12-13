@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-halloween-big-mouth",
+    "type": "series",
+    "name": "Big Mouth · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
+    "background": "https://images.metahub.space/background/medium/tt6524350/img",
+    "description": "1 Halloween episodes from Big Mouth.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt6524350:4:9",
+        "title": "S4E9 · Horrority House",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt6524350/4/9/w780.jpg",
+        "released": "2020-12-04T00:00:00.000Z"
+      }
+    ]
+  }
+}

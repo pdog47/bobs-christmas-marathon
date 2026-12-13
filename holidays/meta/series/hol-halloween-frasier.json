@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-halloween-frasier",
+    "type": "series",
+    "name": "Frasier · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+    "background": "https://images.metahub.space/background/medium/tt0106004/img",
+    "description": "3 Halloween episodes from Frasier.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0106004:5:3",
+        "title": "S5E3 · Halloween",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/5/3/w780.jpg",
+        "released": "1997-11-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:9:6",
+        "title": "S9E6 · Room Full of Heroes",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/9/6/w780.jpg",
+        "released": "2001-10-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:10:5",
+        "title": "S10E5 · Tales From the Crypt",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/10/5/w780.jpg",
+        "released": "2002-10-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

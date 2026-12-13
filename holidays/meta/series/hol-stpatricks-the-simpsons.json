@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-stpatricks-the-simpsons",
+    "type": "series",
+    "name": "The Simpsons · St Patricks Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "description": "2 St Patricks Day episodes from The Simpsons.",
+    "genres": [
+      "St Patricks Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0096697:4:20",
+        "title": "S4E20 · Whacking Day",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/4/20/w780.jpg",
+        "released": "1993-04-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:20:1",
+        "title": "S20E1 · Sex, Pies and Idiot Scrapes",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/20/1/w780.jpg",
+        "released": "2008-09-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

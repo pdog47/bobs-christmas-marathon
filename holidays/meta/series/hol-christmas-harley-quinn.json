@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-christmas-harley-quinn",
+    "type": "series",
+    "name": "Harley Quinn · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt7658402/img",
+    "background": "https://images.metahub.space/background/medium/tt7658402/img",
+    "description": "1 Christmas episodes from Harley Quinn.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt7658402:2:10",
+        "title": "S2E10 · Dye Hard",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt7658402/2/10/w780.jpg",
+        "released": "2020-06-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-harley-quinn",
+    "type": "series",
+    "name": "Harley Quinn · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt7658402/img",
+    "background": "https://images.metahub.space/background/medium/tt7658402/img",
+    "description": "1 Valentines Day episodes from Harley Quinn.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt7658402:3:11",
+        "title": "S3E11 · A Very Problematic Valentine's Day Special",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt7658402/3/11/w780.jpg",
+        "released": "2023-02-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

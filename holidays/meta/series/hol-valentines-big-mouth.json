@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-valentines-big-mouth",
+    "type": "series",
+    "name": "Big Mouth · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
+    "background": "https://images.metahub.space/background/medium/tt6524350/img",
+    "description": "1 Valentines Day episodes from Big Mouth.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt6524350:3:1",
+        "title": "S3E1 · My Furry Valentine",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt6524350/3/1/w780.jpg",
+        "released": "2019-02-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

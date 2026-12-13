@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-halloween-king-of-the-hill",
+    "type": "series",
+    "name": "King of the Hill · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
+    "background": "https://images.metahub.space/background/medium/tt0118375/img",
+    "description": "2 Halloween episodes from King of the Hill.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0118375:2:4",
+        "title": "S2E4 · Hilloween",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/2/4/w780.jpg",
+        "released": "1997-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:7:9",
+        "title": "S7E9 · Pigmalion",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/7/9/w780.jpg",
+        "released": "2003-01-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

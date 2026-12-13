@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-valentines-parks-and-recreation",
+    "type": "series",
+    "name": "Parks and Recreation · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt1266020/img",
+    "background": "https://images.metahub.space/background/medium/tt1266020/img",
+    "description": "2 Valentines Day episodes from Parks and Recreation.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt1266020:4:14",
+        "title": "S4E14 · Operation Ann",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1266020/4/14/w780.jpg",
+        "released": "2012-02-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt1266020:6:17",
+        "title": "S6E17 · Galentine's Day",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1266020/6/17/w780.jpg",
+        "released": "2014-03-21T00:00:00.000Z"
+      }
+    ]
+  }
+}

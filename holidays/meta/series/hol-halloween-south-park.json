@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "hol-halloween-south-park",
+    "type": "series",
+    "name": "South Park · Halloween",
+    "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+    "background": "https://images.metahub.space/background/medium/tt0121955/img",
+    "description": "10 Halloween episodes from South Park.",
+    "genres": [
+      "Halloween"
+    ],
+    "videos": [
+      {
+        "id": "tt0121955:1:7",
+        "title": "S1E7 · Pinkeye",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/1/7/w780.jpg",
+        "released": "1997-10-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:2:15",
+        "title": "S2E15 · Spookyfish",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/2/15/w780.jpg",
+        "released": "1998-10-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:3:10",
+        "title": "S3E10 · Korn's Groovy Pirate Ghost Mystery",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/3/10/w780.jpg",
+        "released": "1999-10-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:10:11",
+        "title": "S10E11 · Hell on Earth 2006",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/10/11/w780.jpg",
+        "released": "2006-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:16:12",
+        "title": "S16E12 · A Nightmare on FaceTime",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/16/12/w780.jpg",
+        "released": "2012-10-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:17:4",
+        "title": "S17E4 · Goth Kids 3: Dawn of the Posers",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/17/4/w780.jpg",
+        "released": "2013-10-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:21:6",
+        "title": "S21E6 · Sons A Witches",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/21/6/w780.jpg",
+        "released": "2017-10-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:22:5",
+        "title": "S22E5 · The Scoots",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/22/5/w780.jpg",
+        "released": "2018-11-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:23:5",
+        "title": "S23E5 · Tegridy Farms Halloween Special",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/23/5/w780.jpg",
+        "released": "2019-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:28:2",
+        "title": "S28E2 · The Woman In The Hat",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/28/2/w780.jpg",
+        "released": "2025-11-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-thanksgiving-frasier",
+    "type": "series",
+    "name": "Frasier · Thanksgiving",
+    "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+    "background": "https://images.metahub.space/background/medium/tt0106004/img",
+    "description": "2 Thanksgiving episodes from Frasier.",
+    "genres": [
+      "Thanksgiving"
+    ],
+    "videos": [
+      {
+        "id": "tt0106004:4:7",
+        "title": "S4E7 · A Lilith Thanksgiving",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/4/7/w780.jpg",
+        "released": "1996-11-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:7:9",
+        "title": "S7E9 · The Apparent Trap",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/7/9/w780.jpg",
+        "released": "1999-11-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

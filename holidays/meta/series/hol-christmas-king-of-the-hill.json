@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "id": "hol-christmas-king-of-the-hill",
+    "type": "series",
+    "name": "King of the Hill · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
+    "background": "https://images.metahub.space/background/medium/tt0118375/img",
+    "description": "7 Christmas episodes from King of the Hill.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0118375:2:11",
+        "title": "S2E11 · The Unbearable Blindness of Laying",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/2/11/w780.jpg",
+        "released": "1997-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:3:9",
+        "title": "S3E9 · Pretty, Pretty Dresses",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/3/9/w780.jpg",
+        "released": "1998-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:4:10",
+        "title": "S4E10 · Hillennium",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/4/10/w780.jpg",
+        "released": "1999-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:5:8",
+        "title": "S5E8 · 'Twas the Nut Before Christmas",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/5/8/w780.jpg",
+        "released": "2000-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:6:4",
+        "title": "S6E4 · The Father, the Son, and J.C.",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/6/4/w780.jpg",
+        "released": "2001-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:8:7",
+        "title": "S8E7 · Livin' on Reds, Vitamin C, and Propane",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/8/7/w780.jpg",
+        "released": "2003-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118375:9:2",
+        "title": "S9E2 · Ms. Wakefield",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/9/2/w780.jpg",
+        "released": "2004-12-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

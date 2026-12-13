@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-easter-south-park",
+    "type": "series",
+    "name": "South Park · Easter",
+    "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+    "background": "https://images.metahub.space/background/medium/tt0121955/img",
+    "description": "3 Easter episodes from South Park.",
+    "genres": [
+      "Easter"
+    ],
+    "videos": [
+      {
+        "id": "tt0121955:11:5",
+        "title": "S11E5 · Fantastic Easter Special",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/11/5/w780.jpg",
+        "released": "2007-04-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:13:3",
+        "title": "S13E3 · Margaritaville",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/13/3/w780.jpg",
+        "released": "2009-03-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0121955:16:4",
+        "title": "S16E4 · Jewpacabra",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0121955/16/4/w780.jpg",
+        "released": "2012-04-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

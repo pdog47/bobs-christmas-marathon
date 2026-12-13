@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "id": "hol-christmas-the-office",
+    "type": "series",
+    "name": "The Office · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
+    "background": "https://images.metahub.space/background/medium/tt0386676/img",
+    "description": "7 Christmas episodes from The Office.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt0386676:2:10",
+        "title": "S2E10 · Christmas Party",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/2/10/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:3:10",
+        "title": "S3E10 · A Benihana Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/3/10/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:5:10",
+        "title": "S5E10 · Moroccan Christmas",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/5/10/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:6:13",
+        "title": "S6E13 · Secret Santa",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/6/13/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:7:11",
+        "title": "S7E11 · Classy Christmas (1)",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/7/11/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:8:10",
+        "title": "S8E10 · Christmas Wishes",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/8/10/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:9:9",
+        "title": "S9E9 · Dwight Christmas",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/9/9/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-valentines-30-rock",
+    "type": "series",
+    "name": "30 Rock · Valentines Day",
+    "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+    "background": "https://images.metahub.space/background/medium/tt0496424/img",
+    "description": "4 Valentines Day episodes from 30 Rock.",
+    "genres": [
+      "Valentines Day"
+    ],
+    "videos": [
+      {
+        "id": "tt0496424:1:13",
+        "title": "S1E13 · Up All Night",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/1/13/w780.jpg",
+        "released": "2007-02-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0496424:3:11",
+        "title": "S3E11 · St. Valentine's Day",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/3/11/w780.jpg",
+        "released": "2009-02-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0496424:4:13",
+        "title": "S4E13 · Anna Howard Shaw Day",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/4/13/w780.jpg",
+        "released": "2010-02-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0496424:6:7",
+        "title": "S6E7 · Hey, Baby, What's Wrong? (2)",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/6/7/w780.jpg",
+        "released": "2012-02-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

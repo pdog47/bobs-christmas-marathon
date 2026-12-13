@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "hol-christmas-community",
+    "type": "series",
+    "name": "Community · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
+    "background": "https://images.metahub.space/background/medium/tt1439629/img",
+    "description": "4 Christmas episodes from Community.",
+    "genres": [
+      "Christmas"
+    ],
+    "videos": [
+      {
+        "id": "tt1439629:1:12",
+        "title": "S1E12 · Comparative Religion",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/1/12/w780.jpg",
+        "released": "2009-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt1439629:2:11",
+        "title": "S2E11 · Abed's Uncontrollable Christmas",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/2/11/w780.jpg",
+        "released": "2010-12-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt1439629:3:10",
+        "title": "S3E10 · Regional Holiday Music",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/3/10/w780.jpg",
+        "released": "2011-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt1439629:4:10",
+        "title": "S4E10 · Intro to Knots",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/4/10/w780.jpg",
+        "released": "2013-04-18T00:00:00.000Z"
+      }
+    ]
+  }
+}
