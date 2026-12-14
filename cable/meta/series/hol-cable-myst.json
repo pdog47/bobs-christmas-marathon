@@ -3,107 +3,19 @@
     "id": "hol-cable-myst",
     "type": "series",
     "name": "05 MYST · Mysteries",
-    "poster": "https://images.metahub.space/poster/medium/tt0118401/img",
-    "background": "https://images.metahub.space/background/medium/tt0118401/img",
-    "description": "ON NOW, till 9:00 PM CT: Midsomer Murders · The Christmas Haunting\n9:00 PM: Matlock · Santa Claus\n10:00 PM: Poker Face · One Last Job\n11:00 PM: Monk · Mr. Monk and the Miracle\n05 MYST · Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118363/img",
+    "background": "https://images.metahub.space/background/medium/tt0118363/img",
+    "description": "ON NOW, till 11:00 AM CT: Jonathan Creek · Black Canary\n11:00 AM: Veronica Mars · An Echolls Family Christmas\n12:00 PM: Monk · Mr. Monk Meets His Dad\n1:00 PM: Diagnosis Murder · Murder in the Family\n05 MYST · Mysteries · Christmas",
     "genres": [
       "Christmas",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0118401:16:1",
-        "title": "ON NOW · Midsomer Murders · The Christmas Haunting",
+        "id": "tt0118363:0:1",
+        "title": "ON NOW · Jonathan Creek · Black Canary",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://episodes.metahub.space/tt0118401/16/1/w780.jpg",
-        "released": "2013-12-24T00:00:00.000Z"
-      },
-      {
-        "id": "tt0090481:1:13",
-        "title": "9:00 PM · Matlock · Santa Claus",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt0090481/1/13/w780.jpg",
-        "released": "1986-12-09T00:00:00.000Z"
-      },
-      {
-        "id": "tt14269590:2:7",
-        "title": "10:00 PM · Poker Face · One Last Job",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://episodes.metahub.space/tt14269590/2/7/w780.jpg",
-        "released": "2025-06-05T00:00:00.000Z"
-      },
-      {
-        "id": "tt0312172:7:9",
-        "title": "11:00 PM · Monk · Mr. Monk and the Miracle",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://episodes.metahub.space/tt0312172/7/9/w780.jpg",
-        "released": "2008-11-28T00:00:00.000Z"
-      },
-      {
-        "id": "tt1888075:0:3",
-        "title": "12:00 AM · Death in Paradise · Christmas in Paradise",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://episodes.metahub.space/tt1888075/0/3/w780.jpg",
-        "released": "2021-12-26T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118363:0:2",
-        "title": "1:00 AM · Jonathan Creek · Satan's Chimney",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://episodes.metahub.space/tt0118363/0/2/w780.jpg",
-        "released": "2001-12-26T00:00:00.000Z"
-      },
-      {
-        "id": "tt0412253:2:10",
-        "title": "3:00 AM · Veronica Mars · One Angry Veronica",
-        "season": 1,
-        "episode": 7,
-        "thumbnail": "https://episodes.metahub.space/tt0412253/2/10/w780.jpg",
-        "released": "2005-12-08T00:00:00.000Z"
-      },
-      {
-        "id": "tt2215842:5:1",
-        "title": "4:00 AM · Father Brown · The Star of Jacob",
-        "season": 1,
-        "episode": 8,
-        "thumbnail": "https://episodes.metahub.space/tt2215842/5/1/w780.jpg",
-        "released": "2016-12-23T00:00:00.000Z"
-      },
-      {
-        "id": "tt0412253:1:10",
-        "title": "5:00 AM · Veronica Mars · An Echolls Family Christmas",
-        "season": 1,
-        "episode": 9,
-        "thumbnail": "https://episodes.metahub.space/tt0412253/1/10/w780.jpg",
-        "released": "2004-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0090481:4:13",
-        "title": "6:00 AM · Matlock · The Scrooge",
-        "season": 1,
-        "episode": 10,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316515.jpg",
-        "released": "1989-12-19T00:00:00.000Z"
-      },
-      {
-        "id": "tt0094525:6:1",
-        "title": "7:00 AM · Agatha Christie's Poirot · Hercule Poirot's Christmas",
-        "season": 1,
-        "episode": 11,
-        "thumbnail": "https://episodes.metahub.space/tt0094525/6/1/w780.jpg",
-        "released": "1995-01-01T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118363:0:1",
-        "title": "9:00 AM · Jonathan Creek · Black Canary",
-        "season": 1,
-        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt0118363/0/1/w780.jpg",
         "released": "1998-12-24T00:00:00.000Z"
       },
@@ -111,7 +23,7 @@
         "id": "tt0412253:1:10",
         "title": "11:00 AM · Veronica Mars · An Echolls Family Christmas",
         "season": 1,
-        "episode": 13,
+        "episode": 2,
         "thumbnail": "https://episodes.metahub.space/tt0412253/1/10/w780.jpg",
         "released": "2004-12-15T00:00:00.000Z"
       },
@@ -119,7 +31,7 @@
         "id": "tt0312172:5:9",
         "title": "12:00 PM · Monk · Mr. Monk Meets His Dad",
         "season": 1,
-        "episode": 14,
+        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt0312172/5/9/w780.jpg",
         "released": "2006-11-17T00:00:00.000Z"
       },
@@ -127,7 +39,7 @@
         "id": "tt0105986:4:12",
         "title": "1:00 PM · Diagnosis Murder · Murder in the Family",
         "season": 1,
-        "episode": 15,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0105986/4/12/w780.jpg",
         "released": "1996-12-12T00:00:00.000Z"
       },
@@ -135,7 +47,7 @@
         "id": "tt1219024:7:10",
         "title": "2:00 PM · Castle · Bad Santa",
         "season": 1,
-        "episode": 16,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt1219024/7/10/w780.jpg",
         "released": "2014-12-09T00:00:00.000Z"
       },
@@ -143,7 +55,7 @@
         "id": "tt0491738:3:9",
         "title": "3:00 PM · Psych · Christmas Joy",
         "season": 1,
-        "episode": 17,
+        "episode": 6,
         "thumbnail": "https://episodes.metahub.space/tt0491738/3/9/w780.jpg",
         "released": "2008-11-29T00:00:00.000Z"
       },
@@ -151,7 +63,7 @@
         "id": "tt0118401:16:1",
         "title": "4:00 PM · Midsomer Murders · The Christmas Haunting",
         "season": 1,
-        "episode": 18,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt0118401/16/1/w780.jpg",
         "released": "2013-12-24T00:00:00.000Z"
       },
@@ -159,9 +71,113 @@
         "id": "tt0118363:0:2",
         "title": "6:00 PM · Jonathan Creek · Satan's Chimney",
         "season": 1,
-        "episode": 19,
+        "episode": 8,
         "thumbnail": "https://episodes.metahub.space/tt0118363/0/2/w780.jpg",
         "released": "2001-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt1888075:0:5",
+        "title": "8:00 PM · Death in Paradise · It's Behind You",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/0/5/w780.jpg",
+        "released": "2023-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412253:2:10",
+        "title": "9:00 PM · Veronica Mars · One Angry Veronica",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://episodes.metahub.space/tt0412253/2/10/w780.jpg",
+        "released": "2005-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt1888075:0:4",
+        "title": "10:00 PM · Death in Paradise · The Death Ghost",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/0/4/w780.jpg",
+        "released": "2022-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt2215842:6:1",
+        "title": "11:00 PM · Father Brown · The Tree of Truth",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://episodes.metahub.space/tt2215842/6/1/w780.jpg",
+        "released": "2017-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118363:0:6",
+        "title": "12:00 AM · Jonathan Creek · Daemons' Roost",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/0/6/w780.jpg",
+        "released": "2016-12-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088571:3:8",
+        "title": "2:00 AM · Moonlighting · It's a Wonderful Job",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://episodes.metahub.space/tt0088571/3/8/w780.jpg",
+        "released": "1986-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:17:9",
+        "title": "3:00 AM · Murdoch Mysteries · The Christmas List",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/17/9/w780.jpg",
+        "released": "2023-11-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0078622:3:9",
+        "title": "4:00 AM · Hart to Hart · Hartbreak Kid",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt0078622/3/9/w780.jpg",
+        "released": "1981-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt1196946:3:10",
+        "title": "5:00 AM · The Mentalist · Jolly Red Elf",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://episodes.metahub.space/tt1196946/3/10/w780.jpg",
+        "released": "2010-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:0:146",
+        "title": "6:00 AM · Murdoch Mysteries · Home for the Holidays",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
+        "released": "2017-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412253:1:10",
+        "title": "7:00 AM · Veronica Mars · An Echolls Family Christmas",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://episodes.metahub.space/tt0412253/1/10/w780.jpg",
+        "released": "2004-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0310455:4:3",
+        "title": "8:00 AM · Foyle's War · Bleak Midwinter",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg",
+        "released": "2007-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:17:9",
+        "title": "10:00 AM · Murdoch Mysteries · The Christmas List",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/17/9/w780.jpg",
+        "released": "2023-11-27T00:00:00.000Z"
       }
     ]
   }
