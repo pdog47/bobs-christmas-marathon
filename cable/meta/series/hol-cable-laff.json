@@ -3,347 +3,19 @@
     "id": "hol-cable-laff",
     "type": "series",
     "name": "03 LAFF · Sitcoms",
-    "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
-    "background": "https://images.metahub.space/background/medium/tt0386676/img",
-    "description": "ON NOW, till 10:30 AM CT: The Office · Christmas Party\n10:30 AM: Friends · The One With All The Candy\n11:00 AM: Community · Regional Holiday Music\n11:30 AM: Night Court · Santa Goes Downtown\n03 LAFF · Sitcoms · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+    "background": "https://images.metahub.space/background/medium/tt2467372/img",
+    "description": "ON NOW, till 7:00 AM CT: Brooklyn Nine-Nine · Christmas\n7:00 AM: St. Denis Medical · Santa Would've Been Perfect for This Party\n7:30 AM: My Name Is Earl · Born a Gamblin Man\n8:00 AM: 30 Rock · Ludachristmas\n03 LAFF · Sitcoms · Christmas",
     "genres": [
       "Christmas",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0386676:2:10",
-        "title": "ON NOW · The Office · Christmas Party",
+        "id": "tt2467372:1:11",
+        "title": "ON NOW · Brooklyn Nine-Nine · Christmas",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://episodes.metahub.space/tt0386676/2/10/w780.jpg",
-        "released": "2001-01-31T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108778:7:9",
-        "title": "10:30 AM · Friends · The One With All The Candy",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt0108778/7/9/w780.jpg",
-        "released": "2000-12-07T00:00:00.000Z"
-      },
-      {
-        "id": "tt1439629:3:10",
-        "title": "11:00 AM · Community · Regional Holiday Music",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://episodes.metahub.space/tt1439629/3/10/w780.jpg",
-        "released": "2011-12-08T00:00:00.000Z"
-      },
-      {
-        "id": "tt0086770:1:2",
-        "title": "11:30 AM · Night Court · Santa Goes Downtown",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://episodes.metahub.space/tt0086770/1/2/w780.jpg",
-        "released": "1984-01-11T00:00:00.000Z"
-      },
-      {
-        "id": "tt0106004:5:9",
-        "title": "12:00 PM · Frasier · Perspectives on Christmas",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://episodes.metahub.space/tt0106004/5/9/w780.jpg",
-        "released": "1997-12-16T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118364:6:9",
-        "title": "12:30 PM · Just Shoot Me! · Christmas? Christmas!",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/312/782248.jpg",
-        "released": "2001-12-13T00:00:00.000Z"
-      },
-      {
-        "id": "tt0086770:9:11",
-        "title": "1:00 PM · Night Court · Santa on the Lamb",
-        "season": 1,
-        "episode": 7,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/500/1251955.jpg",
-        "released": "1991-12-11T00:00:00.000Z"
-      },
-      {
-        "id": "tt0460091:3:13",
-        "title": "1:30 PM · My Name Is Earl · Bad Earl",
-        "season": 1,
-        "episode": 8,
-        "thumbnail": "https://episodes.metahub.space/tt0460091/3/13/w780.jpg",
-        "released": "2008-01-10T00:00:00.000Z"
-      },
-      {
-        "id": "tt0496424:3:6",
-        "title": "2:00 PM · 30 Rock · Christmas Special",
-        "season": 1,
-        "episode": 9,
-        "thumbnail": "https://episodes.metahub.space/tt0496424/3/6/w780.jpg",
-        "released": "2008-12-12T00:00:00.000Z"
-      },
-      {
-        "id": "tt0083413:2:9",
-        "title": "2:30 PM · Family Ties · A Keaton Christmas Carol",
-        "season": 1,
-        "episode": 10,
-        "thumbnail": "https://episodes.metahub.space/tt0083413/2/9/w780.jpg",
-        "released": "1983-12-14T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108778:8:11",
-        "title": "3:00 PM · Friends · The One With The Creepy Holiday Card (a.k.a. The One With Ross's Step Forward)",
-        "season": 1,
-        "episode": 11,
-        "thumbnail": "https://episodes.metahub.space/tt0108778/8/11/w780.jpg",
-        "released": "2001-12-13T00:00:00.000Z"
-      },
-      {
-        "id": "tt0083413:1:11",
-        "title": "3:30 PM · Family Ties · A Christmas Story",
-        "season": 1,
-        "episode": 12,
-        "thumbnail": "https://episodes.metahub.space/tt0083413/1/11/w780.jpg",
-        "released": "1982-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0083399:1:12",
-        "title": "4:00 PM · Cheers · The Spy Who Came in for a Cold One",
-        "season": 1,
-        "episode": 13,
-        "thumbnail": "https://episodes.metahub.space/tt0083399/1/12/w780.jpg",
-        "released": "1982-12-16T00:00:00.000Z"
-      },
-      {
-        "id": "tt2788780:3:9",
-        "title": "4:30 PM · Undateable · A Box of Puppies Walks Into a Bar",
-        "season": 1,
-        "episode": 14,
-        "thumbnail": "https://episodes.metahub.space/tt2788780/3/9/w780.jpg",
-        "released": "2015-12-12T00:00:00.000Z"
-      },
-      {
-        "id": "tt0083399:5:25",
-        "title": "5:00 PM · Cheers · A House is Not a Home",
-        "season": 1,
-        "episode": 15,
-        "thumbnail": "https://episodes.metahub.space/tt0083399/5/25/w780.jpg",
-        "released": "1987-04-30T00:00:00.000Z"
-      },
-      {
-        "id": "tt10329046:1:10",
-        "title": "5:30 PM · Perfect Harmony · Merry Jaxmas",
-        "season": 1,
-        "episode": 16,
-        "thumbnail": "https://episodes.metahub.space/tt10329046/1/10/w780.jpg",
-        "released": "2019-12-13T00:00:00.000Z"
-      },
-      {
-        "id": "tt0098948:5:11",
-        "title": "6:00 PM · Wings · Happy Holidays",
-        "season": 1,
-        "episode": 17,
-        "thumbnail": "https://episodes.metahub.space/tt0098948/5/11/w780.jpg",
-        "released": "1993-12-16T00:00:00.000Z"
-      },
-      {
-        "id": "tt0106004:11:11",
-        "title": "6:30 PM · Frasier · High Holidays",
-        "season": 1,
-        "episode": 18,
-        "thumbnail": "https://episodes.metahub.space/tt0106004/11/11/w780.jpg",
-        "released": "2003-12-09T00:00:00.000Z"
-      },
-      {
-        "id": "tt0157246:6:10",
-        "title": "7:00 PM · Will & Grace · Fanilow",
-        "season": 1,
-        "episode": 19,
-        "thumbnail": "https://episodes.metahub.space/tt0157246/6/10/w780.jpg",
-        "released": "2003-12-12T00:00:00.000Z"
-      },
-      {
-        "id": "tt1439629:4:10",
-        "title": "7:30 PM · Community · Intro to Knots",
-        "season": 1,
-        "episode": 20,
-        "thumbnail": "https://episodes.metahub.space/tt1439629/4/10/w780.jpg",
-        "released": "2013-04-18T00:00:00.000Z"
-      },
-      {
-        "id": "tt0098904:9:10",
-        "title": "8:00 PM · Seinfeld · The Strike",
-        "season": 1,
-        "episode": 21,
-        "thumbnail": "https://episodes.metahub.space/tt0098904/9/10/w780.jpg",
-        "released": "1997-12-18T00:00:00.000Z"
-      },
-      {
-        "id": "tt0386676:6:13",
-        "title": "8:30 PM · The Office · Secret Santa",
-        "season": 1,
-        "episode": 22,
-        "thumbnail": "https://episodes.metahub.space/tt0386676/6/13/w780.jpg",
-        "released": "2001-01-31T00:00:00.000Z"
-      },
-      {
-        "id": "tt0098948:4:10",
-        "title": "9:00 PM · Wings · The Customer's Usually Right",
-        "season": 1,
-        "episode": 23,
-        "thumbnail": "https://episodes.metahub.space/tt0098948/4/10/w780.jpg",
-        "released": "1992-12-17T00:00:00.000Z"
-      },
-      {
-        "id": "tt1439629:1:12",
-        "title": "9:30 PM · Community · Comparative Religion",
-        "season": 1,
-        "episode": 24,
-        "thumbnail": "https://episodes.metahub.space/tt1439629/1/12/w780.jpg",
-        "released": "2009-12-10T00:00:00.000Z"
-      },
-      {
-        "id": "tt0386676:5:10",
-        "title": "10:00 PM · The Office · Moroccan Christmas",
-        "season": 1,
-        "episode": 25,
-        "thumbnail": "https://episodes.metahub.space/tt0386676/5/10/w780.jpg",
-        "released": "2001-01-31T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108778:2:9",
-        "title": "10:30 PM · Friends · The One With Phoebe's Dad",
-        "season": 1,
-        "episode": 26,
-        "thumbnail": "https://episodes.metahub.space/tt0108778/2/9/w780.jpg",
-        "released": "1995-12-14T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118364:3:10",
-        "title": "11:00 PM · Just Shoot Me! · How the Finch Stole Christmas",
-        "season": 1,
-        "episode": 27,
-        "thumbnail": "https://episodes.metahub.space/tt0118364/3/10/w780.jpg",
-        "released": "1998-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt4477976:5:10",
-        "title": "11:30 PM · Superstore · Negotiations",
-        "season": 1,
-        "episode": 28,
-        "thumbnail": "https://episodes.metahub.space/tt4477976/5/10/w780.jpg",
-        "released": "2019-12-13T00:00:00.000Z"
-      },
-      {
-        "id": "tt0088526:2:11",
-        "title": "12:00 AM · The Golden Girls · 'Twas the Nightmare Before Christmas",
-        "season": 1,
-        "episode": 29,
-        "thumbnail": "https://episodes.metahub.space/tt0088526/2/11/w780.jpg",
-        "released": "1986-12-20T00:00:00.000Z"
-      },
-      {
-        "id": "tt0115082:2:12",
-        "title": "12:30 AM · 3rd Rock from the Sun · Jolly Old St. Dick",
-        "season": 1,
-        "episode": 30,
-        "thumbnail": "https://episodes.metahub.space/tt0115082/2/12/w780.jpg",
-        "released": "1996-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0086687:1:13",
-        "title": "1:00 AM · The Cosby Show · Father's Day",
-        "season": 1,
-        "episode": 31,
-        "thumbnail": "https://episodes.metahub.space/tt0086687/1/13/w780.jpg",
-        "released": "1984-12-20T00:00:00.000Z"
-      },
-      {
-        "id": "tt0068098:9:5",
-        "title": "1:30 AM · M*A*S*H · Death Takes a Holiday",
-        "season": 1,
-        "episode": 32,
-        "thumbnail": "https://episodes.metahub.space/tt0068098/9/5/w780.jpg",
-        "released": "1980-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt1266020:5:9",
-        "title": "2:00 AM · Parks and Recreation · Ron and Diane",
-        "season": 1,
-        "episode": 33,
-        "thumbnail": "https://episodes.metahub.space/tt1266020/5/9/w780.jpg",
-        "released": "2012-12-07T00:00:00.000Z"
-      },
-      {
-        "id": "tt0103484:1:11",
-        "title": "2:30 AM · Mad About You · Met Someone",
-        "season": 1,
-        "episode": 34,
-        "thumbnail": "https://episodes.metahub.space/tt0103484/1/11/w780.jpg",
-        "released": "1992-12-17T00:00:00.000Z"
-      },
-      {
-        "id": "tt0098800:4:13",
-        "title": "3:00 AM · The Fresh Prince of Bel-Air · 'Twas the Night Before Christening",
-        "season": 1,
-        "episode": 35,
-        "thumbnail": "https://episodes.metahub.space/tt0098800/4/13/w780.jpg",
-        "released": "1993-12-20T00:00:00.000Z"
-      },
-      {
-        "id": "tt4477976:2:8",
-        "title": "3:30 AM · Superstore · Seasonal Help",
-        "season": 1,
-        "episode": 36,
-        "thumbnail": "https://episodes.metahub.space/tt4477976/2/8/w780.jpg",
-        "released": "2016-11-11T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118364:2:9",
-        "title": "4:00 AM · Just Shoot Me! · Jesus, It's Christmas",
-        "season": 1,
-        "episode": 37,
-        "thumbnail": "https://episodes.metahub.space/tt0118364/2/9/w780.jpg",
-        "released": "1997-12-16T00:00:00.000Z"
-      },
-      {
-        "id": "tt2467372:2:10",
-        "title": "4:30 AM · Brooklyn Nine-Nine · The Pontiac Bandit Returns",
-        "season": 1,
-        "episode": 38,
-        "thumbnail": "https://episodes.metahub.space/tt2467372/2/10/w780.jpg",
-        "released": "2014-12-08T00:00:00.000Z"
-      },
-      {
-        "id": "tt0106004:3:9",
-        "title": "5:00 AM · Frasier · Frasier Grinch",
-        "season": 1,
-        "episode": 39,
-        "thumbnail": "https://episodes.metahub.space/tt0106004/3/9/w780.jpg",
-        "released": "1995-12-19T00:00:00.000Z"
-      },
-      {
-        "id": "tt0098904:3:12",
-        "title": "5:30 AM · Seinfeld · The Red Dot",
-        "season": 1,
-        "episode": 40,
-        "thumbnail": "https://episodes.metahub.space/tt0098904/3/12/w780.jpg",
-        "released": "1991-12-11T00:00:00.000Z"
-      },
-      {
-        "id": "tt0068098:1:12",
-        "title": "6:00 AM · M*A*S*H · Dear Dad",
-        "season": 1,
-        "episode": 41,
-        "thumbnail": "https://episodes.metahub.space/tt0068098/1/12/w780.jpg",
-        "released": "1972-12-17T00:00:00.000Z"
-      },
-      {
-        "id": "tt2467372:1:11",
-        "title": "6:30 AM · Brooklyn Nine-Nine · Christmas",
-        "season": 1,
-        "episode": 42,
         "thumbnail": "https://episodes.metahub.space/tt2467372/1/11/w780.jpg",
         "released": "2013-12-04T00:00:00.000Z"
       },
@@ -351,7 +23,7 @@
         "id": "tt21433690:3:7",
         "title": "7:00 AM · St. Denis Medical · Santa Would've Been Perfect for This Party",
         "season": 1,
-        "episode": 43,
+        "episode": 2,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617479.jpg",
         "released": "2026-12-22T00:00:00.000Z"
       },
@@ -359,7 +31,7 @@
         "id": "tt0460091:2:9",
         "title": "7:30 AM · My Name Is Earl · Born a Gamblin Man",
         "season": 1,
-        "episode": 44,
+        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt0460091/2/9/w780.jpg",
         "released": "2006-11-30T00:00:00.000Z"
       },
@@ -367,7 +39,7 @@
         "id": "tt0496424:2:9",
         "title": "8:00 AM · 30 Rock · Ludachristmas",
         "season": 1,
-        "episode": 45,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0496424/2/9/w780.jpg",
         "released": "2007-12-14T00:00:00.000Z"
       },
@@ -375,7 +47,7 @@
         "id": "tt0098800:6:11",
         "title": "8:30 AM · The Fresh Prince of Bel-Air · I, Ooh, Baby, Baby",
         "season": 1,
-        "episode": 46,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt0098800/6/11/w780.jpg",
         "released": "1995-12-11T00:00:00.000Z"
       },
@@ -383,7 +55,7 @@
         "id": "tt0108778:3:10",
         "title": "9:00 AM · Friends · The One Where Rachel Quits",
         "season": 1,
-        "episode": 47,
+        "episode": 6,
         "thumbnail": "https://episodes.metahub.space/tt0108778/3/10/w780.jpg",
         "released": "1996-12-12T00:00:00.000Z"
       },
@@ -391,7 +63,7 @@
         "id": "tt4955480:2:7",
         "title": "9:30 AM · Great News · A Christmas Carol Wendelson",
         "season": 1,
-        "episode": 48,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt4955480/2/7/w780.jpg",
         "released": "2017-12-22T00:00:00.000Z"
       },
@@ -399,9 +71,337 @@
         "id": "tt0088526:2:11",
         "title": "10:00 AM · The Golden Girls · 'Twas the Nightmare Before Christmas",
         "season": 1,
-        "episode": 49,
+        "episode": 8,
         "thumbnail": "https://episodes.metahub.space/tt0088526/2/11/w780.jpg",
         "released": "1986-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt1843323:1:11",
+        "title": "10:30 AM · Up All Night · First Christmas",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://episodes.metahub.space/tt1843323/1/11/w780.jpg",
+        "released": "2011-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086687:6:12",
+        "title": "11:00 AM · The Cosby Show · Getting to Know You",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://episodes.metahub.space/tt0086687/6/12/w780.jpg",
+        "released": "1989-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt1266020:5:9",
+        "title": "11:30 AM · Parks and Recreation · Ron and Diane",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://episodes.metahub.space/tt1266020/5/9/w780.jpg",
+        "released": "2012-12-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:5:11",
+        "title": "12:00 PM · Night Court · Let It Snow",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/499/1249638.jpg",
+        "released": "1987-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118506:2:10",
+        "title": "12:30 PM · Veronica's Closet · Veronica's Secret Santa",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/43/109114.jpg",
+        "released": "1998-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098800:2:13",
+        "title": "1:00 PM · The Fresh Prince of Bel-Air · Christmas Show",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://episodes.metahub.space/tt0098800/2/13/w780.jpg",
+        "released": "1991-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:5:10",
+        "title": "1:30 PM · The Office · Moroccan Christmas",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/5/10/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083413:1:11",
+        "title": "2:00 PM · Family Ties · A Christmas Story",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt0083413/1/11/w780.jpg",
+        "released": "1982-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:7:11",
+        "title": "2:30 PM · The Office · Classy Christmas (1)",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/7/11/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083413:2:9",
+        "title": "3:00 PM · Family Ties · A Keaton Christmas Carol",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://episodes.metahub.space/tt0083413/2/9/w780.jpg",
+        "released": "1983-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:6:9",
+        "title": "3:30 PM · Night Court · The Night Court Before Christmas",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/143/359332.jpg",
+        "released": "1988-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:5:9",
+        "title": "4:00 PM · Frasier · Perspectives on Christmas",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/5/9/w780.jpg",
+        "released": "1997-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088526:5:12",
+        "title": "4:30 PM · The Golden Girls · Have Yourself a Very Little Christmas",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://episodes.metahub.space/tt0088526/5/12/w780.jpg",
+        "released": "1989-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:9:9",
+        "title": "5:00 PM · The Office · Dwight Christmas",
+        "season": 1,
+        "episode": 22,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/9/9/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118364:3:10",
+        "title": "5:30 PM · Just Shoot Me! · How the Finch Stole Christmas",
+        "season": 1,
+        "episode": 23,
+        "thumbnail": "https://episodes.metahub.space/tt0118364/3/10/w780.jpg",
+        "released": "1998-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:6:12",
+        "title": "6:00 PM · Cheers · Christmas Cheers",
+        "season": 1,
+        "episode": 24,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/6/12/w780.jpg",
+        "released": "1987-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:10:10",
+        "title": "6:30 PM · Frasier · We Two Kings",
+        "season": 1,
+        "episode": 25,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/10/10/w780.jpg",
+        "released": "2002-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:7:9",
+        "title": "7:00 PM · Friends · The One With All The Candy",
+        "season": 1,
+        "episode": 26,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/7/9/w780.jpg",
+        "released": "2000-12-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt0496424:7:8",
+        "title": "7:30 PM · 30 Rock · My Whole Life Is Thunder",
+        "season": 1,
+        "episode": 27,
+        "thumbnail": "https://episodes.metahub.space/tt0496424/7/8/w780.jpg",
+        "released": "2012-12-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt1439629:3:10",
+        "title": "8:00 PM · Community · Regional Holiday Music",
+        "season": 1,
+        "episode": 28,
+        "thumbnail": "https://episodes.metahub.space/tt1439629/3/10/w780.jpg",
+        "released": "2011-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:7:10",
+        "title": "8:30 PM · Friends · The One With The Holiday Armadillo",
+        "season": 1,
+        "episode": 29,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/7/10/w780.jpg",
+        "released": "2000-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0083399:5:25",
+        "title": "9:00 PM · Cheers · A House is Not a Home",
+        "season": 1,
+        "episode": 30,
+        "thumbnail": "https://episodes.metahub.space/tt0083399/5/25/w780.jpg",
+        "released": "1987-04-30T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:7:12",
+        "title": "9:30 PM · Will & Grace · Christmas Break",
+        "season": 1,
+        "episode": 31,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/7/12/w780.jpg",
+        "released": "2004-12-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086687:8:12",
+        "title": "10:00 PM · The Cosby Show · Clair's Place",
+        "season": 1,
+        "episode": 32,
+        "thumbnail": "https://episodes.metahub.space/tt0086687/8/12/w780.jpg",
+        "released": "1991-12-19T00:00:00.000Z"
+      },
+      {
+        "id": "tt0068098:10:9",
+        "title": "10:30 PM · M*A*S*H · 'Twas the Day after Christmas",
+        "season": 1,
+        "episode": 33,
+        "thumbnail": "https://episodes.metahub.space/tt0068098/10/9/w780.jpg",
+        "released": "1981-12-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0386676:6:13",
+        "title": "11:00 PM · The Office · Secret Santa",
+        "season": 1,
+        "episode": 34,
+        "thumbnail": "https://episodes.metahub.space/tt0386676/6/13/w780.jpg",
+        "released": "2001-01-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098904:7:10",
+        "title": "11:30 PM · Seinfeld · The Gum",
+        "season": 1,
+        "episode": 35,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/7/10/w780.jpg",
+        "released": "1995-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt4477976:5:10",
+        "title": "12:00 AM · Superstore · Negotiations",
+        "season": 1,
+        "episode": 36,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/5/10/w780.jpg",
+        "released": "2019-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:8:8",
+        "title": "12:30 AM · Frasier · Mary Christmas",
+        "season": 1,
+        "episode": 37,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/8/8/w780.jpg",
+        "released": "2000-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118506:1:10",
+        "title": "1:00 AM · Veronica's Closet · Veronica's Christmas Song",
+        "season": 1,
+        "episode": 38,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/43/109114.jpg",
+        "released": "1997-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106004:11:11",
+        "title": "1:30 AM · Frasier · High Holidays",
+        "season": 1,
+        "episode": 39,
+        "thumbnail": "https://episodes.metahub.space/tt0106004/11/11/w780.jpg",
+        "released": "2003-12-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118364:6:9",
+        "title": "2:00 AM · Just Shoot Me! · Christmas? Christmas!",
+        "season": 1,
+        "episode": 40,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/312/782248.jpg",
+        "released": "2001-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0285403:4:12",
+        "title": "2:30 AM · Scrubs · My Best Moment",
+        "season": 1,
+        "episode": 41,
+        "thumbnail": "https://episodes.metahub.space/tt0285403/4/12/w780.jpg",
+        "released": "2004-12-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt4477976:3:7",
+        "title": "3:00 AM · Superstore · Christmas Eve",
+        "season": 1,
+        "episode": 42,
+        "thumbnail": "https://episodes.metahub.space/tt4477976/3/7/w780.jpg",
+        "released": "2017-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt0090390:1:12",
+        "title": "3:30 AM · ALF · Oh, Tannerbaum",
+        "season": 1,
+        "episode": 43,
+        "thumbnail": "https://episodes.metahub.space/tt0090390/1/12/w780.jpg",
+        "released": "1986-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0103484:1:11",
+        "title": "4:00 AM · Mad About You · Met Someone",
+        "season": 1,
+        "episode": 44,
+        "thumbnail": "https://episodes.metahub.space/tt0103484/1/11/w780.jpg",
+        "released": "1992-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "tt0098904:9:10",
+        "title": "4:30 AM · Seinfeld · The Strike",
+        "season": 1,
+        "episode": 45,
+        "thumbnail": "https://episodes.metahub.space/tt0098904/9/10/w780.jpg",
+        "released": "1997-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:6:10",
+        "title": "5:00 AM · Will & Grace · Fanilow",
+        "season": 1,
+        "episode": 46,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/6/10/w780.jpg",
+        "released": "2003-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt10329046:1:10",
+        "title": "5:30 AM · Perfect Harmony · Merry Jaxmas",
+        "season": 1,
+        "episode": 47,
+        "thumbnail": "https://episodes.metahub.space/tt10329046/1/10/w780.jpg",
+        "released": "2019-12-13T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086770:9:11",
+        "title": "6:00 AM · Night Court · Santa on the Lamb",
+        "season": 1,
+        "episode": 48,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/500/1251955.jpg",
+        "released": "1991-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0157246:7:12",
+        "title": "6:30 AM · Will & Grace · Christmas Break",
+        "season": 1,
+        "episode": 49,
+        "thumbnail": "https://episodes.metahub.space/tt0157246/7/12/w780.jpg",
+        "released": "2004-12-10T00:00:00.000Z"
       }
     ]
   }
