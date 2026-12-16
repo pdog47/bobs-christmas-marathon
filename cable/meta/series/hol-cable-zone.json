@@ -3,123 +3,19 @@
     "id": "hol-cable-zone",
     "type": "series",
     "name": "06 ZONE · Spooky and sci-fi",
-    "poster": "https://images.metahub.space/poster/medium/tt0108968/img",
-    "background": "https://images.metahub.space/background/medium/tt0108968/img",
-    "description": "ON NOW, till 12:30 AM CT: Touched by an Angel · An Angel on My Tree\n12:30 AM: Warehouse 13 · Secret Santa\n1:30 AM: Touched by an Angel · It Came Upon A Midnight Clear\n2:30 AM: Amazing Stories · Santa '85\n06 ZONE · Spooky and sci-fi · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+    "background": "https://images.metahub.space/background/medium/tt0460681/img",
+    "description": "ON NOW, till 11:30 AM CT: Supernatural · A Very Supernatural Christmas\n11:30 AM: The X-Files · Christmas Carol\n12:30 PM: Touched by an Angel · The Christmas Watch\n1:30 PM: Amazing Stories · Santa '85\n06 ZONE · Spooky and sci-fi · Christmas",
     "genres": [
       "Christmas",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0108968:7:10",
-        "title": "ON NOW · Touched by an Angel · An Angel on My Tree",
+        "id": "tt0460681:3:8",
+        "title": "ON NOW · Supernatural · A Very Supernatural Christmas",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
-        "released": "2000-12-17T00:00:00.000Z"
-      },
-      {
-        "id": "tt1132290:2:13",
-        "title": "12:30 AM · Warehouse 13 · Secret Santa",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt1132290/2/13/w780.jpg",
-        "released": "2010-12-08T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108968:4:13",
-        "title": "1:30 AM · Touched by an Angel · It Came Upon A Midnight Clear",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
-        "released": "1997-12-21T00:00:00.000Z"
-      },
-      {
-        "id": "tt0088478:1:11",
-        "title": "2:30 AM · Amazing Stories · Santa '85",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://episodes.metahub.space/tt0088478/1/11/w780.jpg",
-        "released": "1985-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0460644:3:10",
-        "title": "3:00 AM · Ghost Whisperer · Holiday Spirit",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://episodes.metahub.space/tt0460644/3/10/w780.jpg",
-        "released": "2007-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0052520:2:11",
-        "title": "4:00 AM · The Twilight Zone · Night of the Meek",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://episodes.metahub.space/tt0052520/2/11/w780.jpg",
-        "released": "1960-12-23T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108968:5:12",
-        "title": "4:30 AM · Touched by an Angel · An Angel on the Roof",
-        "season": 1,
-        "episode": 7,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
-        "released": "1998-12-13T00:00:00.000Z"
-      },
-      {
-        "id": "tt3487382:1:11",
-        "title": "5:30 AM · Forever · Skinny Dipper",
-        "season": 1,
-        "episode": 8,
-        "thumbnail": "https://episodes.metahub.space/tt3487382/1/11/w780.jpg",
-        "released": "2014-12-10T00:00:00.000Z"
-      },
-      {
-        "id": "tt0106179:6:6",
-        "title": "6:00 AM · The X-Files · How The Ghosts Stole Christmas",
-        "season": 1,
-        "episode": 9,
-        "thumbnail": "https://episodes.metahub.space/tt0106179/6/6/w780.jpg",
-        "released": "1998-12-14T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118276:3:10",
-        "title": "7:00 AM · Buffy the Vampire Slayer · Amends",
-        "season": 1,
-        "episode": 10,
-        "thumbnail": "https://episodes.metahub.space/tt0118276/3/10/w780.jpg",
-        "released": "1998-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0106179:5:7",
-        "title": "8:00 AM · The X-Files · Emily",
-        "season": 1,
-        "episode": 11,
-        "thumbnail": "https://episodes.metahub.space/tt0106179/5/7/w780.jpg",
-        "released": "1997-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0065327:2:38",
-        "title": "9:00 AM · Night Gallery · The Messiah on Mott Street",
-        "season": 1,
-        "episode": 12,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/18/47465.jpg",
-        "released": "1971-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0052520:2:11",
-        "title": "10:00 AM · The Twilight Zone · Night of the Meek",
-        "season": 1,
-        "episode": 13,
-        "thumbnail": "https://episodes.metahub.space/tt0052520/2/11/w780.jpg",
-        "released": "1960-12-23T00:00:00.000Z"
-      },
-      {
-        "id": "tt0460681:3:8",
-        "title": "10:30 AM · Supernatural · A Very Supernatural Christmas",
-        "season": 1,
-        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt0460681/3/8/w780.jpg",
         "released": "2007-12-14T00:00:00.000Z"
       },
@@ -127,7 +23,7 @@
         "id": "tt0106179:5:6",
         "title": "11:30 AM · The X-Files · Christmas Carol",
         "season": 1,
-        "episode": 15,
+        "episode": 2,
         "thumbnail": "https://episodes.metahub.space/tt0106179/5/6/w780.jpg",
         "released": "1997-12-08T00:00:00.000Z"
       },
@@ -135,7 +31,7 @@
         "id": "tt0108968:9:10",
         "title": "12:30 PM · Touched by an Angel · The Christmas Watch",
         "season": 1,
-        "episode": 16,
+        "episode": 3,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
         "released": "2002-12-21T00:00:00.000Z"
       },
@@ -143,7 +39,7 @@
         "id": "tt0088478:1:11",
         "title": "1:30 PM · Amazing Stories · Santa '85",
         "season": 1,
-        "episode": 17,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0088478/1/11/w780.jpg",
         "released": "1985-12-15T00:00:00.000Z"
       },
@@ -151,7 +47,7 @@
         "id": "tt0096708:1:2",
         "title": "2:00 PM · Tales from the Crypt · And All Through the House",
         "season": 1,
-        "episode": 18,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt0096708/1/2/w780.jpg",
         "released": "1989-06-10T00:00:00.000Z"
       },
@@ -159,7 +55,7 @@
         "id": "tt0108968:6:10",
         "title": "2:30 PM · Touched by an Angel · The Christmas Gift",
         "season": 1,
-        "episode": 19,
+        "episode": 6,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
         "released": "1999-12-12T00:00:00.000Z"
       },
@@ -167,7 +63,7 @@
         "id": "tt1132290:3:13",
         "title": "3:30 PM · Warehouse 13 · The Greatest Gift",
         "season": 1,
-        "episode": 20,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt1132290/3/13/w780.jpg",
         "released": "2011-12-07T00:00:00.000Z"
       },
@@ -175,7 +71,7 @@
         "id": "tt0108968:8:11",
         "title": "4:30 PM · Touched by an Angel · A Winter Carol",
         "season": 1,
-        "episode": 21,
+        "episode": 8,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
         "released": "2001-12-16T00:00:00.000Z"
       },
@@ -183,7 +79,7 @@
         "id": "tt1830617:1:7",
         "title": "5:30 PM · Grimm · Let Your Hair Down",
         "season": 1,
-        "episode": 22,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt1830617/1/7/w780.jpg",
         "released": "2011-12-17T00:00:00.000Z"
       },
@@ -191,7 +87,7 @@
         "id": "tt0096684:3:10",
         "title": "6:30 PM · Quantum Leap · A Little Miracle",
         "season": 1,
-        "episode": 23,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt0096684/3/10/w780.jpg",
         "released": "1990-12-21T00:00:00.000Z"
       },
@@ -199,7 +95,7 @@
         "id": "tt3487382:1:11",
         "title": "7:30 PM · Forever · Skinny Dipper",
         "season": 1,
-        "episode": 24,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt3487382/1/11/w780.jpg",
         "released": "2014-12-10T00:00:00.000Z"
       },
@@ -207,7 +103,7 @@
         "id": "tt1830617:3:8",
         "title": "8:30 PM · Grimm · Twelve Days of Krampus",
         "season": 1,
-        "episode": 25,
+        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt1830617/3/8/w780.jpg",
         "released": "2013-12-14T00:00:00.000Z"
       },
@@ -215,7 +111,7 @@
         "id": "tt0108968:7:10",
         "title": "9:30 PM · Touched by an Angel · An Angel on My Tree",
         "season": 1,
-        "episode": 26,
+        "episode": 13,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
         "released": "2000-12-17T00:00:00.000Z"
       },
@@ -223,7 +119,7 @@
         "id": "tt0096684:5:11",
         "title": "10:30 PM · Quantum Leap · Promised Land",
         "season": 1,
-        "episode": 27,
+        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt0096684/5/11/w780.jpg",
         "released": "1992-12-15T00:00:00.000Z"
       },
@@ -231,9 +127,105 @@
         "id": "tt0108968:4:13",
         "title": "11:30 PM · Touched by an Angel · It Came Upon A Midnight Clear",
         "season": 1,
-        "episode": 28,
+        "episode": 15,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/19094.jpg",
         "released": "1997-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460681:14:9",
+        "title": "12:30 AM · Supernatural · The Spear",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt0460681/14/9/w780.jpg",
+        "released": "2018-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108968:3:14",
+        "title": "1:30 AM · Touched by an Angel · The Violin Lesson",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/383/958984.jpg",
+        "released": "1996-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0112111:1:13",
+        "title": "2:30 AM · The Outer Limits · The Conversion",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://episodes.metahub.space/tt0112111/1/13/w780.jpg",
+        "released": "1995-06-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt1830617:4:7",
+        "title": "3:30 AM · Grimm · The Grimm Who Stole Christmas",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://episodes.metahub.space/tt1830617/4/7/w780.jpg",
+        "released": "2014-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt0052520:3:37",
+        "title": "4:30 AM · The Twilight Zone · The Changing of the Guard",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://episodes.metahub.space/tt0052520/3/37/w780.jpg",
+        "released": "1962-06-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108968:2:11",
+        "title": "5:00 AM · Touched by an Angel · The Feather",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/383/958943.jpg",
+        "released": "1995-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1830617:4:7",
+        "title": "6:00 AM · Grimm · The Grimm Who Stole Christmas",
+        "season": 1,
+        "episode": 22,
+        "thumbnail": "https://episodes.metahub.space/tt1830617/4/7/w780.jpg",
+        "released": "2014-12-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt1132290:2:13",
+        "title": "7:00 AM · Warehouse 13 · Secret Santa",
+        "season": 1,
+        "episode": 23,
+        "thumbnail": "https://episodes.metahub.space/tt1132290/2/13/w780.jpg",
+        "released": "2010-12-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460644:3:10",
+        "title": "8:00 AM · Ghost Whisperer · Holiday Spirit",
+        "season": 1,
+        "episode": 24,
+        "thumbnail": "https://episodes.metahub.space/tt0460644/3/10/w780.jpg",
+        "released": "2007-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108968:3:14",
+        "title": "9:00 AM · Touched by an Angel · The Violin Lesson",
+        "season": 1,
+        "episode": 25,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/383/958984.jpg",
+        "released": "1996-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt0052520:2:11",
+        "title": "10:00 AM · The Twilight Zone · Night of the Meek",
+        "season": 1,
+        "episode": 26,
+        "thumbnail": "https://episodes.metahub.space/tt0052520/2/11/w780.jpg",
+        "released": "1960-12-23T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106179:6:6",
+        "title": "10:30 AM · The X-Files · How The Ghosts Stole Christmas",
+        "season": 1,
+        "episode": 27,
+        "thumbnail": "https://episodes.metahub.space/tt0106179/6/6/w780.jpg",
+        "released": "1998-12-14T00:00:00.000Z"
       }
     ]
   }
