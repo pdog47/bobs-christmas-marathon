@@ -3,67 +3,19 @@
     "id": "hol-cable-cops",
     "type": "series",
     "name": "04 COPS · Cops, docs and lawyers",
-    "poster": "https://images.metahub.space/poster/medium/tt0368479/img",
-    "background": "https://images.metahub.space/background/medium/tt0368479/img",
-    "description": "ON NOW, till 6:00 AM CT: Cold Case · The Red and the Blue\n6:00 AM: Grey's Anatomy · Adrift and at Peace\n7:00 AM: Cagney & Lacey · I'll Be Home for Christmas\n8:00 AM: Dexter · Do You See What I See?\n04 COPS · Cops, docs and lawyers · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118254/img",
+    "background": "https://images.metahub.space/background/medium/tt0118254/img",
+    "description": "ON NOW, till 12:00 PM CT: Ally McBeal · 'Tis the Season\n12:00 PM: Bones · The Man in the Fallout Shelter\n1:00 PM: FBI: Most Wanted · Run-Hide-Fight\n2:00 PM: 9-1-1 · Merry Ex-Mas\n04 COPS · Cops, docs and lawyers · Christmas",
     "genres": [
       "Christmas",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0368479:4:11",
-        "title": "ON NOW · Cold Case · The Red and the Blue",
+        "id": "tt0118254:4:6",
+        "title": "ON NOW · Ally McBeal · 'Tis the Season",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://episodes.metahub.space/tt0368479/4/11/w780.jpg",
-        "released": "2006-12-11T00:00:00.000Z"
-      },
-      {
-        "id": "tt0413573:7:10",
-        "title": "6:00 AM · Grey's Anatomy · Adrift and at Peace",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt0413573/7/10/w780.jpg",
-        "released": "2010-12-03T00:00:00.000Z"
-      },
-      {
-        "id": "tt0083395:2:9",
-        "title": "7:00 AM · Cagney & Lacey · I'll Be Home for Christmas",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/42/105430.jpg",
-        "released": "1982-12-20T00:00:00.000Z"
-      },
-      {
-        "id": "tt0773262:7:11",
-        "title": "8:00 AM · Dexter · Do You See What I See?",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://episodes.metahub.space/tt0773262/7/11/w780.jpg",
-        "released": "2012-12-10T00:00:00.000Z"
-      },
-      {
-        "id": "tt7235466:5:10",
-        "title": "9:00 AM · 9-1-1 · Wrapped in Red",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://episodes.metahub.space/tt7235466/5/10/w780.jpg",
-        "released": "2021-12-07T00:00:00.000Z"
-      },
-      {
-        "id": "tt0458253:7:13",
-        "title": "10:00 AM · The Closer · Relative Matters",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://episodes.metahub.space/tt0458253/7/13/w780.jpg",
-        "released": "2011-12-13T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118254:4:6",
-        "title": "11:00 AM · Ally McBeal · 'Tis the Season",
-        "season": 1,
-        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt0118254/4/6/w780.jpg",
         "released": "2000-11-27T00:00:00.000Z"
       },
@@ -71,7 +23,7 @@
         "id": "tt0460627:1:9",
         "title": "12:00 PM · Bones · The Man in the Fallout Shelter",
         "season": 1,
-        "episode": 8,
+        "episode": 2,
         "thumbnail": "https://episodes.metahub.space/tt0460627/1/9/w780.jpg",
         "released": "2005-12-14T00:00:00.000Z"
       },
@@ -79,7 +31,7 @@
         "id": "tt9742936:3:9",
         "title": "1:00 PM · FBI: Most Wanted · Run-Hide-Fight",
         "season": 1,
-        "episode": 9,
+        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt9742936/3/9/w780.jpg",
         "released": "2021-12-15T00:00:00.000Z"
       },
@@ -87,7 +39,7 @@
         "id": "tt7235466:2:10",
         "title": "2:00 PM · 9-1-1 · Merry Ex-Mas",
         "season": 1,
-        "episode": 10,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt7235466/2/10/w780.jpg",
         "released": "2018-11-27T00:00:00.000Z"
       },
@@ -95,7 +47,7 @@
         "id": "tt0112022:7:11",
         "title": "3:00 PM · JAG · Answered Prayers",
         "season": 1,
-        "episode": 11,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt0112022/7/11/w780.jpg",
         "released": "2001-12-11T00:00:00.000Z"
       },
@@ -103,7 +55,7 @@
         "id": "tt0118254:3:8",
         "title": "4:00 PM · Ally McBeal · Blue Christmas",
         "season": 1,
-        "episode": 12,
+        "episode": 6,
         "thumbnail": "https://episodes.metahub.space/tt0118254/3/8/w780.jpg",
         "released": "1999-12-20T00:00:00.000Z"
       },
@@ -111,7 +63,7 @@
         "id": "tt0083395:5:11",
         "title": "5:00 PM · Cagney & Lacey · Play It Again, Santa",
         "season": 1,
-        "episode": 13,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt0083395/5/11/w780.jpg",
         "released": "1985-12-23T00:00:00.000Z"
       },
@@ -119,7 +71,7 @@
         "id": "tt0203259:24:9",
         "title": "6:00 PM · Law & Order: Special Victims Unit · And a Trauma in a Pear Tree",
         "season": 1,
-        "episode": 14,
+        "episode": 8,
         "thumbnail": "https://episodes.metahub.space/tt0203259/24/9/w780.jpg",
         "released": "2022-12-09T00:00:00.000Z"
       },
@@ -127,7 +79,7 @@
         "id": "tt0108757:6:9",
         "title": "7:00 PM · ER · How the Finch Stole Christmas",
         "season": 1,
-        "episode": 15,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt0108757/6/9/w780.jpg",
         "released": "1999-12-16T00:00:00.000Z"
       },
@@ -135,7 +87,7 @@
         "id": "tt0412142:3:10",
         "title": "8:00 PM · House · Merry Little Christmas",
         "season": 1,
-        "episode": 16,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt0412142/3/10/w780.jpg",
         "released": "2006-12-13T00:00:00.000Z"
       },
@@ -143,7 +95,7 @@
         "id": "tt0203259:14:10",
         "title": "9:00 PM · Law & Order: Special Victims Unit · Presumed Guilty",
         "season": 1,
-        "episode": 17,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt0203259/14/10/w780.jpg",
         "released": "2013-01-03T00:00:00.000Z"
       },
@@ -151,7 +103,7 @@
         "id": "tt0112022:5:11",
         "title": "10:00 PM · JAG · Ghosts of Christmas Past",
         "season": 1,
-        "episode": 18,
+        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt0112022/5/11/w780.jpg",
         "released": "1999-12-14T00:00:00.000Z"
       },
@@ -159,7 +111,7 @@
         "id": "tt0773262:1:11",
         "title": "11:00 PM · Dexter · Truth Be Told",
         "season": 1,
-        "episode": 19,
+        "episode": 13,
         "thumbnail": "https://episodes.metahub.space/tt0773262/1/11/w780.jpg",
         "released": "2006-12-11T00:00:00.000Z"
       },
@@ -167,7 +119,7 @@
         "id": "tt0118254:4:8",
         "title": "12:00 AM · Ally McBeal · The Man with the Bag",
         "season": 1,
-        "episode": 20,
+        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt0118254/4/8/w780.jpg",
         "released": "2000-12-11T00:00:00.000Z"
       },
@@ -175,7 +127,7 @@
         "id": "tt0402711:1:8",
         "title": "1:00 AM · Boston Legal · Loose Lips",
         "season": 1,
-        "episode": 21,
+        "episode": 15,
         "thumbnail": "https://episodes.metahub.space/tt0402711/1/8/w780.jpg",
         "released": "2004-11-28T00:00:00.000Z"
       },
@@ -183,7 +135,7 @@
         "id": "tt1235099:2:8",
         "title": "2:00 AM · Lie to Me · Secret Santa",
         "season": 1,
-        "episode": 22,
+        "episode": 16,
         "thumbnail": "https://episodes.metahub.space/tt1235099/2/8/w780.jpg",
         "released": "2009-11-24T00:00:00.000Z"
       },
@@ -191,7 +143,7 @@
         "id": "tt0460627:3:9",
         "title": "3:00 AM · Bones · The Santa in the Slush",
         "season": 1,
-        "episode": 23,
+        "episode": 17,
         "thumbnail": "https://episodes.metahub.space/tt0460627/3/9/w780.jpg",
         "released": "2007-11-28T00:00:00.000Z"
       },
@@ -199,7 +151,7 @@
         "id": "tt0108757:1:10",
         "title": "4:00 AM · ER · Blizzard",
         "season": 1,
-        "episode": 24,
+        "episode": 18,
         "thumbnail": "https://episodes.metahub.space/tt0108757/1/10/w780.jpg",
         "released": "1994-12-08T00:00:00.000Z"
       },
@@ -207,9 +159,57 @@
         "id": "tt0081873:3:12",
         "title": "5:00 AM · Hill Street Blues · Santaclaustraphobia",
         "season": 1,
-        "episode": 25,
+        "episode": 19,
         "thumbnail": "https://episodes.metahub.space/tt0081873/3/12/w780.jpg",
         "released": "1982-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108724:2:11",
+        "title": "6:00 AM · Chicago Hope · Christmas Truce",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://episodes.metahub.space/tt0108724/2/11/w780.jpg",
+        "released": "1995-12-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt0106079:1:11",
+        "title": "7:00 AM · NYPD Blue · From Hare to Eternity",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://episodes.metahub.space/tt0106079/1/11/w780.jpg",
+        "released": "1993-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt0412142:1:5",
+        "title": "8:00 AM · House · Damned If You Do",
+        "season": 1,
+        "episode": 22,
+        "thumbnail": "https://episodes.metahub.space/tt0412142/1/5/w780.jpg",
+        "released": "2004-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt1936532:2:16",
+        "title": "9:00 AM · Major Crimes · Risk Assessment",
+        "season": 1,
+        "episode": 23,
+        "thumbnail": "https://episodes.metahub.space/tt1936532/2/16/w780.jpg",
+        "released": "2013-12-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0460627:3:9",
+        "title": "10:00 AM · Bones · The Santa in the Slush",
+        "season": 1,
+        "episode": 24,
+        "thumbnail": "https://episodes.metahub.space/tt0460627/3/9/w780.jpg",
+        "released": "2007-11-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108757:4:10",
+        "title": "11:00 AM · ER · Do You See What I See?",
+        "season": 1,
+        "episode": 25,
+        "thumbnail": "https://episodes.metahub.space/tt0108757/4/10/w780.jpg",
+        "released": "1997-12-18T00:00:00.000Z"
       }
     ]
   }
