@@ -3,67 +3,19 @@
     "id": "hol-cable-myst",
     "type": "series",
     "name": "05 MYST · Mysteries",
-    "poster": "https://images.metahub.space/poster/medium/tt1091909/img",
-    "background": "https://images.metahub.space/background/medium/tt1091909/img",
-    "description": "ON NOW, till 7:00 PM CT: Murdoch Mysteries · Once Upon a Murdoch Christmas\n7:00 PM: Diagnosis Murder · Santa Claude\n8:00 PM: Magnum, P.I. · Operation: Silent Night\n9:00 PM: Father Dowling Mysteries · The Christmas Mystery\n05 MYST · Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118401/img",
+    "background": "https://images.metahub.space/background/medium/tt0118401/img",
+    "description": "ON NOW, till 2:00 AM CT: Midsomer Murders · The Christmas Haunting\n2:00 AM: Jonathan Creek · Satan's Chimney\n4:00 AM: Foyle's War · Bleak Midwinter\n6:00 AM: Hart to Hart · Trust Your Hart\n05 MYST · Mysteries · Christmas",
     "genres": [
       "Christmas",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt1091909:0:145",
-        "title": "ON NOW · Murdoch Mysteries · Once Upon a Murdoch Christmas",
+        "id": "tt0118401:16:1",
+        "title": "ON NOW · Midsomer Murders · The Christmas Haunting",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
-        "released": "2016-12-12T00:00:00.000Z"
-      },
-      {
-        "id": "tt0105986:7:11",
-        "title": "7:00 PM · Diagnosis Murder · Santa Claude",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt0105986/7/11/w780.jpg",
-        "released": "1999-12-16T00:00:00.000Z"
-      },
-      {
-        "id": "tt0080240:4:10",
-        "title": "8:00 PM · Magnum, P.I. · Operation: Silent Night",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://episodes.metahub.space/tt0080240/4/10/w780.jpg",
-        "released": "1983-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0096582:3:10",
-        "title": "9:00 PM · Father Dowling Mysteries · The Christmas Mystery",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/524/1311363.jpg",
-        "released": "1990-12-13T00:00:00.000Z"
-      },
-      {
-        "id": "tt1219024:7:10",
-        "title": "10:00 PM · Castle · Bad Santa",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://episodes.metahub.space/tt1219024/7/10/w780.jpg",
-        "released": "2014-12-09T00:00:00.000Z"
-      },
-      {
-        "id": "tt1091909:0:144",
-        "title": "11:00 PM · Murdoch Mysteries · A Merry Murdoch Christmas",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
-        "released": "2015-12-21T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118401:16:1",
-        "title": "12:00 AM · Midsomer Murders · The Christmas Haunting",
-        "season": 1,
-        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt0118401/16/1/w780.jpg",
         "released": "2013-12-24T00:00:00.000Z"
       },
@@ -71,7 +23,7 @@
         "id": "tt0118363:0:2",
         "title": "2:00 AM · Jonathan Creek · Satan's Chimney",
         "season": 1,
-        "episode": 8,
+        "episode": 2,
         "thumbnail": "https://episodes.metahub.space/tt0118363/0/2/w780.jpg",
         "released": "2001-12-26T00:00:00.000Z"
       },
@@ -79,7 +31,7 @@
         "id": "tt0310455:4:3",
         "title": "4:00 AM · Foyle's War · Bleak Midwinter",
         "season": 1,
-        "episode": 9,
+        "episode": 3,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg",
         "released": "2007-02-11T00:00:00.000Z"
       },
@@ -87,7 +39,7 @@
         "id": "tt0078622:5:11",
         "title": "6:00 AM · Hart to Hart · Trust Your Hart",
         "season": 1,
-        "episode": 10,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0078622/5/11/w780.jpg",
         "released": "1983-12-20T00:00:00.000Z"
       },
@@ -95,7 +47,7 @@
         "id": "tt1196946:3:10",
         "title": "7:00 AM · The Mentalist · Jolly Red Elf",
         "season": 1,
-        "episode": 11,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt1196946/3/10/w780.jpg",
         "released": "2010-12-10T00:00:00.000Z"
       },
@@ -103,7 +55,7 @@
         "id": "tt0088612:2:10",
         "title": "8:00 AM · Spenser: For Hire · The Hopes and Fears",
         "season": 1,
-        "episode": 12,
+        "episode": 6,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/521/1303521.jpg",
         "released": "1986-12-20T00:00:00.000Z"
       },
@@ -111,7 +63,7 @@
         "id": "tt1475582:3:3",
         "title": "9:00 AM · Sherlock · His Last Vow",
         "season": 1,
-        "episode": 13,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt1475582/3/3/w780.jpg",
         "released": "2014-01-12T00:00:00.000Z"
       },
@@ -119,7 +71,7 @@
         "id": "tt0310455:4:3",
         "title": "11:00 AM · Foyle's War · Bleak Midwinter",
         "season": 1,
-        "episode": 14,
+        "episode": 8,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg",
         "released": "2007-02-11T00:00:00.000Z"
       },
@@ -127,7 +79,7 @@
         "id": "tt0312172:8:16",
         "title": "1:00 PM · Monk · Mr. Monk and the End (2)",
         "season": 1,
-        "episode": 15,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt0312172/8/16/w780.jpg",
         "released": "2009-12-04T00:00:00.000Z"
       },
@@ -135,7 +87,7 @@
         "id": "tt0078622:4:10",
         "title": "2:00 PM · Hart to Hart · A Christmas Hart",
         "season": 1,
-        "episode": 16,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt0078622/4/10/w780.jpg",
         "released": "1982-12-21T00:00:00.000Z"
       },
@@ -143,7 +95,7 @@
         "id": "tt0088571:3:8",
         "title": "3:00 PM · Moonlighting · It's a Wonderful Job",
         "season": 1,
-        "episode": 17,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt0088571/3/8/w780.jpg",
         "released": "1986-12-16T00:00:00.000Z"
       },
@@ -151,7 +103,7 @@
         "id": "tt0118363:0:3",
         "title": "4:00 PM · Jonathan Creek · The Grinning Man",
         "season": 1,
-        "episode": 18,
+        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt0118363/0/3/w780.jpg",
         "released": "2009-01-01T00:00:00.000Z"
       },
@@ -159,9 +111,41 @@
         "id": "tt1091909:15:11",
         "title": "6:00 PM · Murdoch Mysteries · The Night Before Christmas",
         "season": 1,
-        "episode": 19,
+        "episode": 13,
         "thumbnail": "https://episodes.metahub.space/tt1091909/15/11/w780.jpg",
         "released": "2021-11-29T00:00:00.000Z"
+      },
+      {
+        "id": "tt0094525:3:8",
+        "title": "7:00 PM · Agatha Christie's Poirot · The Theft of the Royal Ruby",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://episodes.metahub.space/tt0094525/3/8/w780.jpg",
+        "released": "1991-02-24T00:00:00.000Z"
+      },
+      {
+        "id": "tt0105986:7:11",
+        "title": "9:00 PM · Diagnosis Murder · Santa Claude",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://episodes.metahub.space/tt0105986/7/11/w780.jpg",
+        "released": "1999-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:18:7",
+        "title": "10:00 PM · Murdoch Mysteries · Measure of My Dreams",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/18/7/w780.jpg",
+        "released": "2024-11-25T00:00:00.000Z"
+      },
+      {
+        "id": "tt0094525:6:1",
+        "title": "11:00 PM · Agatha Christie's Poirot · Hercule Poirot's Christmas",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://episodes.metahub.space/tt0094525/6/1/w780.jpg",
+        "released": "1995-01-01T00:00:00.000Z"
       }
     ]
   }
