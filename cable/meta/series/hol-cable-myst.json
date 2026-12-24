@@ -3,67 +3,19 @@
     "id": "hol-cable-myst",
     "type": "series",
     "name": "05 MYST · Mysteries",
-    "poster": "https://images.metahub.space/poster/medium/tt0310455/img",
-    "background": "https://images.metahub.space/background/medium/tt0310455/img",
-    "description": "ON NOW, till 5:00 AM CT: Foyle's War · Bleak Midwinter\n5:00 AM: Monk · Mr. Monk and the Secret Santa\n6:00 AM: Spenser: For Hire · The Hopes and Fears\n7:00 AM: Remington Steele · Santa Claus is Coming to Steele\n05 MYST · Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+    "background": "https://images.metahub.space/background/medium/tt1196946/img",
+    "description": "ON NOW, till 11:00 AM CT: The Mentalist · Jolly Red Elf\n11:00 AM: Monk · Mr. Monk Meets His Dad\n12:00 PM: Doc Martin · Last Christmas in Portwenn\n1:00 PM: Father Dowling Mysteries · The Christmas Mystery\n05 MYST · Mysteries · Christmas",
     "genres": [
       "Christmas",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0310455:4:3",
-        "title": "ON NOW · Foyle's War · Bleak Midwinter",
+        "id": "tt1196946:3:10",
+        "title": "ON NOW · The Mentalist · Jolly Red Elf",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg",
-        "released": "2007-02-11T00:00:00.000Z"
-      },
-      {
-        "id": "tt0312172:4:9",
-        "title": "5:00 AM · Monk · Mr. Monk and the Secret Santa",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt0312172/4/9/w780.jpg",
-        "released": "2005-12-02T00:00:00.000Z"
-      },
-      {
-        "id": "tt0088612:2:10",
-        "title": "6:00 AM · Spenser: For Hire · The Hopes and Fears",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/521/1303521.jpg",
-        "released": "1986-12-20T00:00:00.000Z"
-      },
-      {
-        "id": "tt0083470:4:14",
-        "title": "7:00 AM · Remington Steele · Santa Claus is Coming to Steele",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://episodes.metahub.space/tt0083470/4/14/w780.jpg",
-        "released": "1986-02-18T00:00:00.000Z"
-      },
-      {
-        "id": "tt2215842:6:1",
-        "title": "8:00 AM · Father Brown · The Tree of Truth",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://episodes.metahub.space/tt2215842/6/1/w780.jpg",
-        "released": "2017-12-18T00:00:00.000Z"
-      },
-      {
-        "id": "tt1988386:2:13",
-        "title": "9:00 AM · Miss Fisher's Murder Mysteries · Murder Under the Mistletoe",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://episodes.metahub.space/tt1988386/2/13/w780.jpg",
-        "released": "2013-12-22T00:00:00.000Z"
-      },
-      {
-        "id": "tt1196946:3:10",
-        "title": "10:00 AM · The Mentalist · Jolly Red Elf",
-        "season": 1,
-        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt1196946/3/10/w780.jpg",
         "released": "2010-12-10T00:00:00.000Z"
       },
@@ -71,7 +23,7 @@
         "id": "tt0312172:5:9",
         "title": "11:00 AM · Monk · Mr. Monk Meets His Dad",
         "season": 1,
-        "episode": 8,
+        "episode": 2,
         "thumbnail": "https://episodes.metahub.space/tt0312172/5/9/w780.jpg",
         "released": "2006-11-17T00:00:00.000Z"
       },
@@ -79,7 +31,7 @@
         "id": "tt0408381:0:10",
         "title": "12:00 PM · Doc Martin · Last Christmas in Portwenn",
         "season": 1,
-        "episode": 9,
+        "episode": 3,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/423/1058629.jpg",
         "released": "2022-12-25T00:00:00.000Z"
       },
@@ -87,7 +39,7 @@
         "id": "tt0096582:3:10",
         "title": "1:00 PM · Father Dowling Mysteries · The Christmas Mystery",
         "season": 1,
-        "episode": 10,
+        "episode": 4,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/524/1311363.jpg",
         "released": "1990-12-13T00:00:00.000Z"
       },
@@ -95,7 +47,7 @@
         "id": "tt0491738:5:14",
         "title": "2:00 PM · Psych · The Polarizing Express",
         "season": 1,
-        "episode": 11,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt0491738/5/14/w780.jpg",
         "released": "2010-12-16T00:00:00.000Z"
       },
@@ -103,7 +55,7 @@
         "id": "tt0312172:4:9",
         "title": "3:00 PM · Monk · Mr. Monk and the Secret Santa",
         "season": 1,
-        "episode": 12,
+        "episode": 6,
         "thumbnail": "https://episodes.metahub.space/tt0312172/4/9/w780.jpg",
         "released": "2005-12-02T00:00:00.000Z"
       },
@@ -111,7 +63,7 @@
         "id": "tt1091909:17:9",
         "title": "4:00 PM · Murdoch Mysteries · The Christmas List",
         "season": 1,
-        "episode": 13,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt1091909/17/9/w780.jpg",
         "released": "2023-11-27T00:00:00.000Z"
       },
@@ -119,7 +71,7 @@
         "id": "tt0090481:4:13",
         "title": "5:00 PM · Matlock · The Scrooge",
         "season": 1,
-        "episode": 14,
+        "episode": 8,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316515.jpg",
         "released": "1989-12-19T00:00:00.000Z"
       },
@@ -127,7 +79,7 @@
         "id": "tt0094525:3:8",
         "title": "6:00 PM · Agatha Christie's Poirot · The Theft of the Royal Ruby",
         "season": 1,
-        "episode": 15,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt0094525/3/8/w780.jpg",
         "released": "1991-02-24T00:00:00.000Z"
       },
@@ -135,7 +87,7 @@
         "id": "tt1219024:5:9",
         "title": "8:00 PM · Castle · Secret Santa",
         "season": 1,
-        "episode": 16,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt1219024/5/9/w780.jpg",
         "released": "2012-12-04T00:00:00.000Z"
       },
@@ -143,7 +95,7 @@
         "id": "tt1091909:0:145",
         "title": "9:00 PM · Murdoch Mysteries · Once Upon a Murdoch Christmas",
         "season": 1,
-        "episode": 17,
+        "episode": 11,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
         "released": "2016-12-12T00:00:00.000Z"
       },
@@ -151,7 +103,7 @@
         "id": "tt0312172:8:16",
         "title": "10:00 PM · Monk · Mr. Monk and the End (2)",
         "season": 1,
-        "episode": 18,
+        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt0312172/8/16/w780.jpg",
         "released": "2009-12-04T00:00:00.000Z"
       },
@@ -159,7 +111,7 @@
         "id": "tt0080240:4:10",
         "title": "11:00 PM · Magnum, P.I. · Operation: Silent Night",
         "season": 1,
-        "episode": 19,
+        "episode": 13,
         "thumbnail": "https://episodes.metahub.space/tt0080240/4/10/w780.jpg",
         "released": "1983-12-15T00:00:00.000Z"
       },
@@ -167,7 +119,7 @@
         "id": "tt0118363:0:6",
         "title": "12:00 AM · Jonathan Creek · Daemons' Roost",
         "season": 1,
-        "episode": 20,
+        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt0118363/0/6/w780.jpg",
         "released": "2016-12-28T00:00:00.000Z"
       },
@@ -175,7 +127,7 @@
         "id": "tt0412253:1:10",
         "title": "2:00 AM · Veronica Mars · An Echolls Family Christmas",
         "season": 1,
-        "episode": 21,
+        "episode": 15,
         "thumbnail": "https://episodes.metahub.space/tt0412253/1/10/w780.jpg",
         "released": "2004-12-15T00:00:00.000Z"
       },
@@ -183,9 +135,49 @@
         "id": "tt0310455:4:3",
         "title": "3:00 AM · Foyle's War · Bleak Midwinter",
         "season": 1,
-        "episode": 22,
+        "episode": 16,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg",
         "released": "2007-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "tt14269590:2:7",
+        "title": "5:00 AM · Poker Face · One Last Job",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://episodes.metahub.space/tt14269590/2/7/w780.jpg",
+        "released": "2025-06-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt0078622:2:5",
+        "title": "6:00 AM · Hart to Hart · 'Tis the Season To Be Murdered",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://episodes.metahub.space/tt0078622/2/5/w780.jpg",
+        "released": "1980-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:0:146",
+        "title": "7:00 AM · Murdoch Mysteries · Home for the Holidays",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
+        "released": "2017-12-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118363:0:3",
+        "title": "8:00 AM · Jonathan Creek · The Grinning Man",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/0/3/w780.jpg",
+        "released": "2009-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0086765:9:9",
+        "title": "10:00 AM · Murder, She Wrote · A Christmas Secret",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://episodes.metahub.space/tt0086765/9/9/w780.jpg",
+        "released": "1992-12-13T00:00:00.000Z"
       }
     ]
   }
