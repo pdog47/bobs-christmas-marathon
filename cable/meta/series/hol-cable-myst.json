@@ -3,51 +3,19 @@
     "id": "hol-cable-myst",
     "type": "series",
     "name": "05 MYST · Mysteries",
-    "poster": "https://images.metahub.space/poster/medium/tt0118401/img",
-    "background": "https://images.metahub.space/background/medium/tt0118401/img",
-    "description": "ON NOW, till 9:00 PM CT: Midsomer Murders · The Christmas Haunting\n9:00 PM: Hart to Hart · A Christmas Hart\n10:00 PM: Psych · Christmas Joy\n11:00 PM: Agatha Christie's Poirot · Hercule Poirot's Christmas\n05 MYST · Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0118363/img",
+    "background": "https://images.metahub.space/background/medium/tt0118363/img",
+    "description": "ON NOW, till 3:00 AM CT: Jonathan Creek · Daemons' Roost\n3:00 AM: Murdoch Mysteries · The Christmas List\n4:00 AM: Midsomer Murders · Ghosts of Christmas Past\n6:00 AM: Psych · Gus' Dad May Have Killed An Old Guy!\n05 MYST · Mysteries · Christmas",
     "genres": [
       "Christmas",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0118401:16:1",
-        "title": "ON NOW · Midsomer Murders · The Christmas Haunting",
+        "id": "tt0118363:0:6",
+        "title": "ON NOW · Jonathan Creek · Daemons' Roost",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://episodes.metahub.space/tt0118401/16/1/w780.jpg",
-        "released": "2013-12-24T00:00:00.000Z"
-      },
-      {
-        "id": "tt0078622:4:10",
-        "title": "9:00 PM · Hart to Hart · A Christmas Hart",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt0078622/4/10/w780.jpg",
-        "released": "1982-12-21T00:00:00.000Z"
-      },
-      {
-        "id": "tt0491738:3:9",
-        "title": "10:00 PM · Psych · Christmas Joy",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://episodes.metahub.space/tt0491738/3/9/w780.jpg",
-        "released": "2008-11-29T00:00:00.000Z"
-      },
-      {
-        "id": "tt0094525:6:1",
-        "title": "11:00 PM · Agatha Christie's Poirot · Hercule Poirot's Christmas",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://episodes.metahub.space/tt0094525/6/1/w780.jpg",
-        "released": "1995-01-01T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118363:0:6",
-        "title": "1:00 AM · Jonathan Creek · Daemons' Roost",
-        "season": 1,
-        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt0118363/0/6/w780.jpg",
         "released": "2016-12-28T00:00:00.000Z"
       },
@@ -55,7 +23,7 @@
         "id": "tt1091909:17:9",
         "title": "3:00 AM · Murdoch Mysteries · The Christmas List",
         "season": 1,
-        "episode": 6,
+        "episode": 2,
         "thumbnail": "https://episodes.metahub.space/tt1091909/17/9/w780.jpg",
         "released": "2023-11-27T00:00:00.000Z"
       },
@@ -63,7 +31,7 @@
         "id": "tt0118401:7:7",
         "title": "4:00 AM · Midsomer Murders · Ghosts of Christmas Past",
         "season": 1,
-        "episode": 7,
+        "episode": 3,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/603/1508988.jpg",
         "released": "2004-12-25T00:00:00.000Z"
       },
@@ -71,7 +39,7 @@
         "id": "tt0491738:2:10",
         "title": "6:00 AM · Psych · Gus' Dad May Have Killed An Old Guy!",
         "season": 1,
-        "episode": 8,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0491738/2/10/w780.jpg",
         "released": "2007-12-08T00:00:00.000Z"
       },
@@ -79,7 +47,7 @@
         "id": "tt0086765:9:9",
         "title": "7:00 AM · Murder, She Wrote · A Christmas Secret",
         "season": 1,
-        "episode": 9,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt0086765/9/9/w780.jpg",
         "released": "1992-12-13T00:00:00.000Z"
       },
@@ -87,7 +55,7 @@
         "id": "tt1475582:3:3",
         "title": "8:00 AM · Sherlock · His Last Vow",
         "season": 1,
-        "episode": 10,
+        "episode": 6,
         "thumbnail": "https://episodes.metahub.space/tt1475582/3/3/w780.jpg",
         "released": "2014-01-12T00:00:00.000Z"
       },
@@ -95,7 +63,7 @@
         "id": "tt0283205:1:10",
         "title": "10:00 AM · A Nero Wolfe Mystery · Christmas Party",
         "season": 1,
-        "episode": 11,
+        "episode": 7,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/154/387359.jpg",
         "released": "2001-07-01T00:00:00.000Z"
       },
@@ -103,7 +71,7 @@
         "id": "tt0108967:7:2",
         "title": "11:00 AM · A Touch of Frost · Line of Fire (2)",
         "season": 1,
-        "episode": 12,
+        "episode": 8,
         "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
         "released": "1999-12-31T00:00:00.000Z"
       },
@@ -111,7 +79,7 @@
         "id": "tt0412253:2:10",
         "title": "1:00 PM · Veronica Mars · One Angry Veronica",
         "season": 1,
-        "episode": 13,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt0412253/2/10/w780.jpg",
         "released": "2005-12-08T00:00:00.000Z"
       },
@@ -119,7 +87,7 @@
         "id": "tt0088571:2:10",
         "title": "2:00 PM · Moonlighting · Twas the Episode Before Christmas",
         "season": 1,
-        "episode": 14,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt0088571/2/10/w780.jpg",
         "released": "1985-12-17T00:00:00.000Z"
       },
@@ -127,7 +95,7 @@
         "id": "tt0312172:8:16",
         "title": "3:00 PM · Monk · Mr. Monk and the End (2)",
         "season": 1,
-        "episode": 15,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt0312172/8/16/w780.jpg",
         "released": "2009-12-04T00:00:00.000Z"
       },
@@ -135,7 +103,7 @@
         "id": "tt2215842:5:1",
         "title": "4:00 PM · Father Brown · The Star of Jacob",
         "season": 1,
-        "episode": 16,
+        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt2215842/5/1/w780.jpg",
         "released": "2016-12-23T00:00:00.000Z"
       },
@@ -143,7 +111,7 @@
         "id": "tt1091909:0:145",
         "title": "5:00 PM · Murdoch Mysteries · Once Upon a Murdoch Christmas",
         "season": 1,
-        "episode": 17,
+        "episode": 13,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
         "released": "2016-12-12T00:00:00.000Z"
       },
@@ -151,7 +119,7 @@
         "id": "tt0096582:3:10",
         "title": "6:00 PM · Father Dowling Mysteries · The Christmas Mystery",
         "season": 1,
-        "episode": 18,
+        "episode": 14,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/524/1311363.jpg",
         "released": "1990-12-13T00:00:00.000Z"
       },
@@ -159,9 +127,49 @@
         "id": "tt0088612:2:10",
         "title": "7:00 PM · Spenser: For Hire · The Hopes and Fears",
         "season": 1,
-        "episode": 19,
+        "episode": 15,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/521/1303521.jpg",
         "released": "1986-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tt0118363:0:6",
+        "title": "8:00 PM · Jonathan Creek · Daemons' Roost",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt0118363/0/6/w780.jpg",
+        "released": "2016-12-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0105986:7:11",
+        "title": "10:00 PM · Diagnosis Murder · Santa Claude",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://episodes.metahub.space/tt0105986/7/11/w780.jpg",
+        "released": "1999-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt1988386:2:13",
+        "title": "11:00 PM · Miss Fisher's Murder Mysteries · Murder Under the Mistletoe",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://episodes.metahub.space/tt1988386/2/13/w780.jpg",
+        "released": "2013-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tt1091909:19:9",
+        "title": "12:00 AM · Murdoch Mysteries · Sugar Plum Murdoch",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://episodes.metahub.space/tt1091909/19/9/w780.jpg",
+        "released": "2025-12-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0105986:4:12",
+        "title": "1:00 AM · Diagnosis Murder · Murder in the Family",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://episodes.metahub.space/tt0105986/4/12/w780.jpg",
+        "released": "1996-12-12T00:00:00.000Z"
       }
     ]
   }
