@@ -3,35 +3,19 @@
     "id": "hol-cable-myst",
     "type": "series",
     "name": "05 MYST · Mysteries",
-    "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
-    "background": "https://images.metahub.space/background/medium/tt1475582/img",
-    "description": "ON NOW, till 10:00 AM CT: Sherlock · His Last Vow\n10:00 AM: A Nero Wolfe Mystery · Christmas Party\n11:00 AM: A Touch of Frost · Line of Fire (2)\n1:00 PM: Veronica Mars · One Angry Veronica\n05 MYST · Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0108967/img",
+    "background": "https://images.metahub.space/background/medium/tt0108967/img",
+    "description": "ON NOW, till 1:00 PM CT: A Touch of Frost · Line of Fire (2)\n1:00 PM: Veronica Mars · One Angry Veronica\n2:00 PM: Moonlighting · Twas the Episode Before Christmas\n3:00 PM: Monk · Mr. Monk and the End (2)\n05 MYST · Mysteries · Christmas",
     "genres": [
       "Christmas",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt1475582:3:3",
-        "title": "ON NOW · Sherlock · His Last Vow",
+        "id": "tt0108967:7:2",
+        "title": "ON NOW · A Touch of Frost · Line of Fire (2)",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://episodes.metahub.space/tt1475582/3/3/w780.jpg",
-        "released": "2014-01-12T00:00:00.000Z"
-      },
-      {
-        "id": "tt0283205:1:10",
-        "title": "10:00 AM · A Nero Wolfe Mystery · Christmas Party",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/154/387359.jpg",
-        "released": "2001-07-01T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108967:7:2",
-        "title": "11:00 AM · A Touch of Frost · Line of Fire (2)",
-        "season": 1,
-        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
         "released": "1999-12-31T00:00:00.000Z"
       },
@@ -39,7 +23,7 @@
         "id": "tt0412253:2:10",
         "title": "1:00 PM · Veronica Mars · One Angry Veronica",
         "season": 1,
-        "episode": 4,
+        "episode": 2,
         "thumbnail": "https://episodes.metahub.space/tt0412253/2/10/w780.jpg",
         "released": "2005-12-08T00:00:00.000Z"
       },
@@ -47,7 +31,7 @@
         "id": "tt0088571:2:10",
         "title": "2:00 PM · Moonlighting · Twas the Episode Before Christmas",
         "season": 1,
-        "episode": 5,
+        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt0088571/2/10/w780.jpg",
         "released": "1985-12-17T00:00:00.000Z"
       },
@@ -55,7 +39,7 @@
         "id": "tt0312172:8:16",
         "title": "3:00 PM · Monk · Mr. Monk and the End (2)",
         "season": 1,
-        "episode": 6,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0312172/8/16/w780.jpg",
         "released": "2009-12-04T00:00:00.000Z"
       },
@@ -63,7 +47,7 @@
         "id": "tt2215842:5:1",
         "title": "4:00 PM · Father Brown · The Star of Jacob",
         "season": 1,
-        "episode": 7,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt2215842/5/1/w780.jpg",
         "released": "2016-12-23T00:00:00.000Z"
       },
@@ -71,7 +55,7 @@
         "id": "tt1091909:0:145",
         "title": "5:00 PM · Murdoch Mysteries · Once Upon a Murdoch Christmas",
         "season": 1,
-        "episode": 8,
+        "episode": 6,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
         "released": "2016-12-12T00:00:00.000Z"
       },
@@ -79,7 +63,7 @@
         "id": "tt0096582:3:10",
         "title": "6:00 PM · Father Dowling Mysteries · The Christmas Mystery",
         "season": 1,
-        "episode": 9,
+        "episode": 7,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/524/1311363.jpg",
         "released": "1990-12-13T00:00:00.000Z"
       },
@@ -87,7 +71,7 @@
         "id": "tt0088612:2:10",
         "title": "7:00 PM · Spenser: For Hire · The Hopes and Fears",
         "season": 1,
-        "episode": 10,
+        "episode": 8,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/521/1303521.jpg",
         "released": "1986-12-20T00:00:00.000Z"
       },
@@ -95,7 +79,7 @@
         "id": "tt0118363:0:6",
         "title": "8:00 PM · Jonathan Creek · Daemons' Roost",
         "season": 1,
-        "episode": 11,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt0118363/0/6/w780.jpg",
         "released": "2016-12-28T00:00:00.000Z"
       },
@@ -103,7 +87,7 @@
         "id": "tt0105986:7:11",
         "title": "10:00 PM · Diagnosis Murder · Santa Claude",
         "season": 1,
-        "episode": 12,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt0105986/7/11/w780.jpg",
         "released": "1999-12-16T00:00:00.000Z"
       },
@@ -111,7 +95,7 @@
         "id": "tt1988386:2:13",
         "title": "11:00 PM · Miss Fisher's Murder Mysteries · Murder Under the Mistletoe",
         "season": 1,
-        "episode": 13,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt1988386/2/13/w780.jpg",
         "released": "2013-12-22T00:00:00.000Z"
       },
@@ -119,7 +103,7 @@
         "id": "tt1091909:19:9",
         "title": "12:00 AM · Murdoch Mysteries · Sugar Plum Murdoch",
         "season": 1,
-        "episode": 14,
+        "episode": 12,
         "thumbnail": "https://episodes.metahub.space/tt1091909/19/9/w780.jpg",
         "released": "2025-12-01T00:00:00.000Z"
       },
@@ -127,7 +111,7 @@
         "id": "tt0105986:4:12",
         "title": "1:00 AM · Diagnosis Murder · Murder in the Family",
         "season": 1,
-        "episode": 15,
+        "episode": 13,
         "thumbnail": "https://episodes.metahub.space/tt0105986/4/12/w780.jpg",
         "released": "1996-12-12T00:00:00.000Z"
       },
@@ -135,7 +119,7 @@
         "id": "tt0312172:5:9",
         "title": "2:00 AM · Monk · Mr. Monk Meets His Dad",
         "season": 1,
-        "episode": 16,
+        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt0312172/5/9/w780.jpg",
         "released": "2006-11-17T00:00:00.000Z"
       },
@@ -143,7 +127,7 @@
         "id": "tt0078622:4:10",
         "title": "3:00 AM · Hart to Hart · A Christmas Hart",
         "season": 1,
-        "episode": 17,
+        "episode": 15,
         "thumbnail": "https://episodes.metahub.space/tt0078622/4/10/w780.jpg",
         "released": "1982-12-21T00:00:00.000Z"
       },
@@ -151,7 +135,7 @@
         "id": "tt0412253:1:10",
         "title": "4:00 AM · Veronica Mars · An Echolls Family Christmas",
         "season": 1,
-        "episode": 18,
+        "episode": 16,
         "thumbnail": "https://episodes.metahub.space/tt0412253/1/10/w780.jpg",
         "released": "2004-12-15T00:00:00.000Z"
       },
@@ -159,7 +143,7 @@
         "id": "tt0090481:2:11",
         "title": "5:00 AM · Matlock · The Gift",
         "season": 1,
-        "episode": 19,
+        "episode": 17,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/504/1261917.jpg",
         "released": "1987-12-22T00:00:00.000Z"
       },
@@ -167,7 +151,7 @@
         "id": "tt0310455:4:3",
         "title": "6:00 AM · Foyle's War · Bleak Midwinter",
         "season": 1,
-        "episode": 20,
+        "episode": 18,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg",
         "released": "2007-02-11T00:00:00.000Z"
       },
@@ -175,9 +159,25 @@
         "id": "tt0118363:0:2",
         "title": "8:00 AM · Jonathan Creek · Satan's Chimney",
         "season": 1,
-        "episode": 21,
+        "episode": 19,
         "thumbnail": "https://episodes.metahub.space/tt0118363/0/2/w780.jpg",
         "released": "2001-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt1475582:3:3",
+        "title": "10:00 AM · Sherlock · His Last Vow",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://episodes.metahub.space/tt1475582/3/3/w780.jpg",
+        "released": "2014-01-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt2215842:6:1",
+        "title": "12:00 PM · Father Brown · The Tree of Truth",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://episodes.metahub.space/tt2215842/6/1/w780.jpg",
+        "released": "2017-12-18T00:00:00.000Z"
       }
     ]
   }
