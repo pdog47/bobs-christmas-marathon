@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T09:36-06:00",
-  "holiday": "Christmas",
+  "generated": "2026-12-27T14:08-06:00",
+  "holiday": "New Years",
   "timezone": "America/Chicago",
   "channels": [
     {
@@ -1071,115 +1071,103 @@
       "number": 5,
       "call": "MYST",
       "name": "Mysteries",
-      "holiday": "Christmas",
+      "holiday": "New Years",
       "slots": [
         {
           "start": "2026-12-27T06:00-06:00",
-          "end": "2026-12-27T08:00-06:00",
-          "id": "tt0310455:4:3",
-          "title": "Foyle's War · Bleak Midwinter"
+          "end": "2026-12-27T07:00-06:00",
+          "id": "tt1888075:9:1",
+          "title": "Death in Paradise · La Murder Le Diable"
         },
         {
-          "start": "2026-12-27T08:00-06:00",
+          "start": "2026-12-27T07:00-06:00",
+          "end": "2026-12-27T09:00-06:00",
+          "id": "tt2701582:7:1",
+          "title": "Endeavour · Oracle"
+        },
+        {
+          "start": "2026-12-27T09:00-06:00",
           "end": "2026-12-27T10:00-06:00",
-          "id": "tt0118363:0:2",
-          "title": "Jonathan Creek · Satan's Chimney"
+          "id": "tt2215842:9:10",
+          "title": "Father Brown · The Red Death"
         },
         {
           "start": "2026-12-27T10:00-06:00",
           "end": "2026-12-27T12:00-06:00",
-          "id": "tt1475582:3:3",
-          "title": "Sherlock · His Last Vow"
+          "id": "tt0108967:7:2",
+          "title": "A Touch of Frost · Line of Fire (2)"
         },
         {
           "start": "2026-12-27T12:00-06:00",
           "end": "2026-12-27T13:00-06:00",
-          "id": "tt2215842:6:1",
-          "title": "Father Brown · The Tree of Truth"
+          "id": "tt2215842:9:10",
+          "title": "Father Brown · The Red Death"
         },
         {
           "start": "2026-12-27T13:00-06:00",
-          "end": "2026-12-27T14:00-06:00",
-          "id": "tt1091909:0:146",
-          "title": "Murdoch Mysteries · Home for the Holidays"
-        },
-        {
-          "start": "2026-12-27T14:00-06:00",
           "end": "2026-12-27T15:00-06:00",
-          "id": "tt1219024:5:9",
-          "title": "Castle · Secret Santa"
+          "id": "tt0108967:7:2",
+          "title": "A Touch of Frost · Line of Fire (2)"
         },
         {
           "start": "2026-12-27T15:00-06:00",
           "end": "2026-12-27T16:00-06:00",
-          "id": "tt1091909:18:7",
-          "title": "Murdoch Mysteries · Measure of My Dreams"
+          "id": "tt1888075:9:1",
+          "title": "Death in Paradise · La Murder Le Diable"
         },
         {
           "start": "2026-12-27T16:00-06:00",
           "end": "2026-12-27T18:00-06:00",
-          "id": "tt0118363:0:3",
-          "title": "Jonathan Creek · The Grinning Man"
+          "id": "tt2701582:7:1",
+          "title": "Endeavour · Oracle"
         },
         {
           "start": "2026-12-27T18:00-06:00",
-          "end": "2026-12-27T19:00-06:00",
-          "id": "tt0078622:4:10",
-          "title": "Hart to Hart · A Christmas Hart"
+          "end": "2026-12-27T20:00-06:00",
+          "id": "tt0108967:7:2",
+          "title": "A Touch of Frost · Line of Fire (2)"
         },
         {
-          "start": "2026-12-27T19:00-06:00",
+          "start": "2026-12-27T20:00-06:00",
           "end": "2026-12-27T21:00-06:00",
-          "id": "tt0118401:7:7",
-          "title": "Midsomer Murders · Ghosts of Christmas Past"
+          "id": "tt2215842:9:10",
+          "title": "Father Brown · The Red Death"
         },
         {
           "start": "2026-12-27T21:00-06:00",
           "end": "2026-12-27T22:00-06:00",
-          "id": "tt1888075:0:3",
-          "title": "Death in Paradise · Christmas in Paradise"
+          "id": "tt1888075:9:1",
+          "title": "Death in Paradise · La Murder Le Diable"
         },
         {
           "start": "2026-12-27T22:00-06:00",
-          "end": "2026-12-27T23:00-06:00",
-          "id": "tt0088571:2:10",
-          "title": "Moonlighting · Twas the Episode Before Christmas"
-        },
-        {
-          "start": "2026-12-27T23:00-06:00",
           "end": "2026-12-28T00:00-06:00",
-          "id": "tt0096582:3:10",
-          "title": "Father Dowling Mysteries · The Christmas Mystery"
+          "id": "tt2701582:7:1",
+          "title": "Endeavour · Oracle"
         },
         {
           "start": "2026-12-28T00:00-06:00",
           "end": "2026-12-28T01:00-06:00",
-          "id": "tt1091909:0:144",
-          "title": "Murdoch Mysteries · A Merry Murdoch Christmas"
+          "id": "tt2215842:9:10",
+          "title": "Father Brown · The Red Death"
         },
         {
           "start": "2026-12-28T01:00-06:00",
-          "end": "2026-12-28T02:00-06:00",
-          "id": "tt0491738:3:9",
-          "title": "Psych · Christmas Joy"
+          "end": "2026-12-28T03:00-06:00",
+          "id": "tt2701582:7:1",
+          "title": "Endeavour · Oracle"
         },
         {
-          "start": "2026-12-28T02:00-06:00",
-          "end": "2026-12-28T04:00-06:00",
-          "id": "tt0094525:3:8",
-          "title": "Agatha Christie's Poirot · The Theft of the Royal Ruby"
-        },
-        {
-          "start": "2026-12-28T04:00-06:00",
+          "start": "2026-12-28T03:00-06:00",
           "end": "2026-12-28T05:00-06:00",
-          "id": "tt0412253:1:10",
-          "title": "Veronica Mars · An Echolls Family Christmas"
+          "id": "tt0108967:7:2",
+          "title": "A Touch of Frost · Line of Fire (2)"
         },
         {
           "start": "2026-12-28T05:00-06:00",
           "end": "2026-12-28T06:00-06:00",
-          "id": "tt0312172:6:10",
-          "title": "Monk · Mr. Monk and the Man Who Shot Santa"
+          "id": "tt1888075:9:1",
+          "title": "Death in Paradise · La Murder Le Diable"
         }
       ]
     },
@@ -1357,79 +1345,79 @@
       "number": 7,
       "call": "SLAY",
       "name": "Holiday horror movies",
-      "holiday": "Christmas",
+      "holiday": "New Years",
       "slots": [
         {
           "start": "2026-12-27T06:00-06:00",
           "end": "2026-12-27T08:00-06:00",
-          "id": "tt6172696",
-          "title": "Once Upon a Time at Christmas (2017)"
+          "id": "tt2603308",
+          "title": "Countdown (2012)"
         },
         {
           "start": "2026-12-27T08:00-06:00",
           "end": "2026-12-27T10:00-06:00",
-          "id": "tt1603257",
-          "title": "ATM (2012)"
+          "id": "tt3079568",
+          "title": "Minutes to Midnight (2018)"
         },
         {
           "start": "2026-12-27T10:00-06:00",
           "end": "2026-12-27T12:00-06:00",
-          "id": "tt4443658",
-          "title": "Better Watch Out (2016)"
+          "id": "tt0092676",
+          "title": "Bloody New Year (1987)"
         },
         {
           "start": "2026-12-27T12:00-06:00",
           "end": "2026-12-27T14:00-06:00",
-          "id": "tt0093974",
-          "title": "Silent Night, Deadly Night Part 2 (1987)"
+          "id": "tt0092842",
+          "title": "Dead of Winter (1987)"
         },
         {
           "start": "2026-12-27T14:00-06:00",
           "end": "2026-12-27T16:00-06:00",
-          "id": "tt0073582",
-          "title": "Deep Red (1975)"
+          "id": "tt0067134",
+          "title": "The Fifth Cord (1971)"
         },
         {
           "start": "2026-12-27T16:00-06:00",
           "end": "2026-12-27T18:00-06:00",
-          "id": "tt23060796",
-          "title": "There's Something in the Barn (2023)"
+          "id": "tt11569658",
+          "title": "Snow Falls (2023)"
         },
         {
           "start": "2026-12-27T18:00-06:00",
           "end": "2026-12-27T20:00-06:00",
-          "id": "tt22494914",
-          "title": "The Apology (2022)"
+          "id": "tt13723064",
+          "title": "All My Friends Are Dead (2020)"
         },
         {
           "start": "2026-12-27T20:00-06:00",
           "end": "2026-12-27T22:00-06:00",
-          "id": "tt0027521",
-          "title": "The Devil-Doll (1936)"
+          "id": "tt0012364",
+          "title": "The Phantom Carriage (1921)"
         },
         {
           "start": "2026-12-27T22:00-06:00",
           "end": "2026-12-28T00:00-06:00",
-          "id": "tt10481868",
-          "title": "Black Christmas (2019)"
+          "id": "tt4082644",
+          "title": "Canaries (2017)"
         },
         {
           "start": "2026-12-28T00:00-06:00",
           "end": "2026-12-28T02:00-06:00",
-          "id": "tt8708304",
-          "title": "I Trapped the Devil (2019)"
+          "id": "tt27166743",
+          "title": "Amityville Ripper (2023)"
         },
         {
           "start": "2026-12-28T02:00-06:00",
           "end": "2026-12-28T04:00-06:00",
-          "id": "tt0076590",
-          "title": "Rabid (1977)"
+          "id": "tt0081617",
+          "title": "Terror Train (1980)"
         },
         {
           "start": "2026-12-28T04:00-06:00",
           "end": "2026-12-28T06:00-06:00",
-          "id": "tt5565200",
-          "title": "Let's Kill Grandpa This Christmas (2017)"
+          "id": "tt0489842",
+          "title": "Sickness House (2006)"
         }
       ]
     },
@@ -1437,79 +1425,79 @@
       "number": 8,
       "call": "FLIX",
       "name": "Holiday movies",
-      "holiday": "Christmas",
+      "holiday": "New Years",
       "slots": [
         {
           "start": "2026-12-27T06:00-06:00",
           "end": "2026-12-27T08:00-06:00",
-          "id": "tt0058756",
-          "title": "The World of Henry Orient (1964)"
+          "id": "tt0109830",
+          "title": "Forrest Gump (1994)"
         },
         {
           "start": "2026-12-27T08:00-06:00",
           "end": "2026-12-27T10:00-06:00",
-          "id": "tt0029992",
-          "title": "A Christmas Carol (1938)"
+          "id": "tt0108160",
+          "title": "Sleepless in Seattle (1993)"
         },
         {
           "start": "2026-12-27T10:00-06:00",
           "end": "2026-12-27T12:00-06:00",
-          "id": "tt0041263",
-          "title": "Cover Up (1949)"
+          "id": "tt0244970",
+          "title": "Someone Like You (2001)"
         },
         {
           "start": "2026-12-27T12:00-06:00",
           "end": "2026-12-27T14:00-06:00",
-          "id": "tt0036872",
-          "title": "Going My Way (1944)"
+          "id": "tt0243155",
+          "title": "Bridget Jones's Diary (2001)"
         },
         {
           "start": "2026-12-27T14:00-06:00",
           "end": "2026-12-27T16:00-06:00",
-          "id": "tt0045102",
-          "title": "Room for One More (1952)"
+          "id": "tt2402927",
+          "title": "Carol (2015)"
         },
         {
           "start": "2026-12-27T16:00-06:00",
           "end": "2026-12-27T18:00-06:00",
-          "id": "tt0033045",
-          "title": "The Shop Around the Corner (1940)"
+          "id": "tt0071562",
+          "title": "The Godfather Part II (1974)"
         },
         {
           "start": "2026-12-27T18:00-06:00",
           "end": "2026-12-27T20:00-06:00",
-          "id": "tt0024264",
-          "title": "Little Women (1933)"
+          "id": "tt0113101",
+          "title": "Four Rooms (1995)"
         },
         {
           "start": "2026-12-27T20:00-06:00",
           "end": "2026-12-27T22:00-06:00",
-          "id": "tt0042382",
-          "title": "The Daughter of Rosie O'Grady (1950)"
+          "id": "tt0030241",
+          "title": "Holiday (1938)"
         },
         {
           "start": "2026-12-27T22:00-06:00",
           "end": "2026-12-28T00:00-06:00",
-          "id": "tt0027845",
-          "title": "Kind Lady (1935)"
+          "id": "tt0043014",
+          "title": "Sunset Boulevard (1950)"
         },
         {
           "start": "2026-12-28T00:00-06:00",
           "end": "2026-12-28T02:00-06:00",
-          "id": "tt0037595",
-          "title": "Christmas in Connecticut (1945)"
+          "id": "tt0113845",
+          "title": "Money Train (1995)"
         },
         {
           "start": "2026-12-28T02:00-06:00",
           "end": "2026-12-28T04:00-06:00",
-          "id": "tt0048801",
-          "title": "We're No Angels (1955)"
+          "id": "tt8122018",
+          "title": "Happy New Year, Colin Burstead (2018)"
         },
         {
           "start": "2026-12-28T04:00-06:00",
           "end": "2026-12-28T06:00-06:00",
-          "id": "tt0025878",
-          "title": "The Thin Man (1934)"
+          "id": "tt0114558",
+          "title": "Strange Days (1995)"
         }
       ]
     }

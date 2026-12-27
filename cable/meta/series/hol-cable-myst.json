@@ -3,181 +3,149 @@
     "id": "hol-cable-myst",
     "type": "series",
     "name": "05 MYST · Mysteries",
-    "poster": "https://images.metahub.space/poster/medium/tt0118363/img",
-    "background": "https://images.metahub.space/background/medium/tt0118363/img",
-    "description": "ON NOW, till 10:00 AM CT: Jonathan Creek · Satan's Chimney\n10:00 AM: Sherlock · His Last Vow\n12:00 PM: Father Brown · The Tree of Truth\n1:00 PM: Murdoch Mysteries · Home for the Holidays\n05 MYST · Mysteries · Christmas",
+    "poster": "https://images.metahub.space/poster/medium/tt0108967/img",
+    "background": "https://images.metahub.space/background/medium/tt0108967/img",
+    "description": "ON NOW, till 3:00 PM CT: A Touch of Frost · Line of Fire (2)\n3:00 PM: Death in Paradise · La Murder Le Diable\n4:00 PM: Endeavour · Oracle\n6:00 PM: A Touch of Frost · Line of Fire (2)\n05 MYST · Mysteries · New Years",
     "genres": [
-      "Christmas",
+      "New Years",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0118363:0:2",
-        "title": "ON NOW · Jonathan Creek · Satan's Chimney",
+        "id": "tt0108967:7:2",
+        "title": "ON NOW · A Touch of Frost · Line of Fire (2)",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://episodes.metahub.space/tt0118363/0/2/w780.jpg",
-        "released": "2001-12-26T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
+        "released": "1999-12-31T00:00:00.000Z"
       },
       {
-        "id": "tt1475582:3:3",
-        "title": "10:00 AM · Sherlock · His Last Vow",
+        "id": "tt1888075:9:1",
+        "title": "3:00 PM · Death in Paradise · La Murder Le Diable",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt1475582/3/3/w780.jpg",
-        "released": "2014-01-12T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
       },
       {
-        "id": "tt2215842:6:1",
-        "title": "12:00 PM · Father Brown · The Tree of Truth",
+        "id": "tt2701582:7:1",
+        "title": "4:00 PM · Endeavour · Oracle",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://episodes.metahub.space/tt2215842/6/1/w780.jpg",
-        "released": "2017-12-18T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
+        "released": "2020-02-09T00:00:00.000Z"
       },
       {
-        "id": "tt1091909:0:146",
-        "title": "1:00 PM · Murdoch Mysteries · Home for the Holidays",
+        "id": "tt0108967:7:2",
+        "title": "6:00 PM · A Touch of Frost · Line of Fire (2)",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
-        "released": "2017-12-18T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
+        "released": "1999-12-31T00:00:00.000Z"
       },
       {
-        "id": "tt1219024:5:9",
-        "title": "2:00 PM · Castle · Secret Santa",
+        "id": "tt2215842:9:10",
+        "title": "8:00 PM · Father Brown · The Red Death",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://episodes.metahub.space/tt1219024/5/9/w780.jpg",
-        "released": "2012-12-04T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
+        "released": "2022-01-14T00:00:00.000Z"
       },
       {
-        "id": "tt1091909:18:7",
-        "title": "3:00 PM · Murdoch Mysteries · Measure of My Dreams",
+        "id": "tt1888075:9:1",
+        "title": "9:00 PM · Death in Paradise · La Murder Le Diable",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://episodes.metahub.space/tt1091909/18/7/w780.jpg",
-        "released": "2024-11-25T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
       },
       {
-        "id": "tt0118363:0:3",
-        "title": "4:00 PM · Jonathan Creek · The Grinning Man",
+        "id": "tt2701582:7:1",
+        "title": "10:00 PM · Endeavour · Oracle",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://episodes.metahub.space/tt0118363/0/3/w780.jpg",
-        "released": "2009-01-01T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
+        "released": "2020-02-09T00:00:00.000Z"
       },
       {
-        "id": "tt0078622:4:10",
-        "title": "6:00 PM · Hart to Hart · A Christmas Hart",
+        "id": "tt2215842:9:10",
+        "title": "12:00 AM · Father Brown · The Red Death",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://episodes.metahub.space/tt0078622/4/10/w780.jpg",
-        "released": "1982-12-21T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
+        "released": "2022-01-14T00:00:00.000Z"
       },
       {
-        "id": "tt0118401:7:7",
-        "title": "7:00 PM · Midsomer Murders · Ghosts of Christmas Past",
+        "id": "tt2701582:7:1",
+        "title": "1:00 AM · Endeavour · Oracle",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/603/1508988.jpg",
-        "released": "2004-12-25T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
+        "released": "2020-02-09T00:00:00.000Z"
       },
       {
-        "id": "tt1888075:0:3",
-        "title": "9:00 PM · Death in Paradise · Christmas in Paradise",
+        "id": "tt0108967:7:2",
+        "title": "3:00 AM · A Touch of Frost · Line of Fire (2)",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://episodes.metahub.space/tt1888075/0/3/w780.jpg",
-        "released": "2021-12-26T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
+        "released": "1999-12-31T00:00:00.000Z"
       },
       {
-        "id": "tt0088571:2:10",
-        "title": "10:00 PM · Moonlighting · Twas the Episode Before Christmas",
+        "id": "tt1888075:9:1",
+        "title": "5:00 AM · Death in Paradise · La Murder Le Diable",
         "season": 1,
         "episode": 11,
-        "thumbnail": "https://episodes.metahub.space/tt0088571/2/10/w780.jpg",
-        "released": "1985-12-17T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
       },
       {
-        "id": "tt0096582:3:10",
-        "title": "11:00 PM · Father Dowling Mysteries · The Christmas Mystery",
+        "id": "tt1888075:9:1",
+        "title": "6:00 AM · Death in Paradise · La Murder Le Diable",
         "season": 1,
         "episode": 12,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/524/1311363.jpg",
-        "released": "1990-12-13T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
       },
       {
-        "id": "tt1091909:0:144",
-        "title": "12:00 AM · Murdoch Mysteries · A Merry Murdoch Christmas",
+        "id": "tt2215842:9:10",
+        "title": "7:00 AM · Father Brown · The Red Death",
         "season": 1,
         "episode": 13,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
-        "released": "2015-12-21T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
+        "released": "2022-01-14T00:00:00.000Z"
       },
       {
-        "id": "tt0491738:3:9",
-        "title": "1:00 AM · Psych · Christmas Joy",
+        "id": "tt0108967:7:2",
+        "title": "8:00 AM · A Touch of Frost · Line of Fire (2)",
         "season": 1,
         "episode": 14,
-        "thumbnail": "https://episodes.metahub.space/tt0491738/3/9/w780.jpg",
-        "released": "2008-11-29T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
+        "released": "1999-12-31T00:00:00.000Z"
       },
       {
-        "id": "tt0094525:3:8",
-        "title": "2:00 AM · Agatha Christie's Poirot · The Theft of the Royal Ruby",
+        "id": "tt2701582:7:1",
+        "title": "10:00 AM · Endeavour · Oracle",
         "season": 1,
         "episode": 15,
-        "thumbnail": "https://episodes.metahub.space/tt0094525/3/8/w780.jpg",
-        "released": "1991-02-24T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
+        "released": "2020-02-09T00:00:00.000Z"
       },
       {
-        "id": "tt0412253:1:10",
-        "title": "4:00 AM · Veronica Mars · An Echolls Family Christmas",
+        "id": "tt0108967:7:2",
+        "title": "12:00 PM · A Touch of Frost · Line of Fire (2)",
         "season": 1,
         "episode": 16,
-        "thumbnail": "https://episodes.metahub.space/tt0412253/1/10/w780.jpg",
-        "released": "2004-12-15T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
+        "released": "1999-12-31T00:00:00.000Z"
       },
       {
-        "id": "tt0312172:6:10",
-        "title": "5:00 AM · Monk · Mr. Monk and the Man Who Shot Santa",
+        "id": "tt1888075:9:1",
+        "title": "2:00 PM · Death in Paradise · La Murder Le Diable",
         "season": 1,
         "episode": 17,
-        "thumbnail": "https://episodes.metahub.space/tt0312172/6/10/w780.jpg",
-        "released": "2007-12-07T00:00:00.000Z"
-      },
-      {
-        "id": "tt1196946:3:10",
-        "title": "6:00 AM · The Mentalist · Jolly Red Elf",
-        "season": 1,
-        "episode": 18,
-        "thumbnail": "https://episodes.metahub.space/tt1196946/3/10/w780.jpg",
-        "released": "2010-12-10T00:00:00.000Z"
-      },
-      {
-        "id": "tt0105986:4:12",
-        "title": "7:00 AM · Diagnosis Murder · Murder in the Family",
-        "season": 1,
-        "episode": 19,
-        "thumbnail": "https://episodes.metahub.space/tt0105986/4/12/w780.jpg",
-        "released": "1996-12-12T00:00:00.000Z"
-      },
-      {
-        "id": "tt1219024:5:9",
-        "title": "8:00 AM · Castle · Secret Santa",
-        "season": 1,
-        "episode": 20,
-        "thumbnail": "https://episodes.metahub.space/tt1219024/5/9/w780.jpg",
-        "released": "2012-12-04T00:00:00.000Z"
-      },
-      {
-        "id": "tt0412253:2:10",
-        "title": "9:00 AM · Veronica Mars · One Angry Veronica",
-        "season": 1,
-        "episode": 21,
-        "thumbnail": "https://episodes.metahub.space/tt0412253/2/10/w780.jpg",
-        "released": "2005-12-08T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
       }
     ]
   }
