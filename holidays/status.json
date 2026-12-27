@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "now": {
-    "key": "christmas",
-    "name": "Christmas",
+    "key": "newyear",
+    "name": "New Years",
     "label": "Now"
   },
   "next": {
-    "key": "newyear",
-    "name": "New Years"
+    "key": "groundhog",
+    "name": "Groundhog Day"
   }
 }

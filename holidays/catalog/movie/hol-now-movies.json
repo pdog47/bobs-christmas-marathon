@@ -1,6 +1,423 @@
 {
   "metas": [
     {
+      "id": "tt9866072",
+      "type": "movie",
+      "name": "Holidate",
+      "poster": "https://images.metahub.space/poster/medium/tt9866072/img",
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt9866072/img",
+      "cast": [
+        "Emma Roberts",
+        "Luke Bracey",
+        "Kristin Chenoweth"
+      ],
+      "description": "Fed up with being single on holidays, two strangers agree to be each other's platonic plus-ones all year long, only to catch real feelings along the way.",
+      "director": [
+        "John Whitesell"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt9866072/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt8122018",
+      "type": "movie",
+      "name": "Happy New Year, Colin Burstead",
+      "poster": "https://images.metahub.space/poster/medium/tt8122018/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8122018/img",
+      "cast": [
+        "Neil Maskell",
+        "Sura Dohnke",
+        "Marvin Maskell"
+      ],
+      "description": "Colin hires a lavish country manor for his extended family to celebrate New Year. Unfortunately for Colin his position of power in the family is under serious threat from the arrival of his estranged brother David.",
+      "director": [
+        "Ben Wheatley"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt8122018/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt2402927",
+      "type": "movie",
+      "name": "Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt2402927/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2402927/img",
+      "cast": [
+        "Cate Blanchett",
+        "Rooney Mara",
+        "Sarah Paulson"
+      ],
+      "description": "An aspiring photographer develops an intimate relationship with an older woman in 1950s New York.",
+      "director": [
+        "Todd Haynes"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt2402927/img",
+      "runtime": "118 min"
+    },
+    {
+      "id": "tt1598822",
+      "type": "movie",
+      "name": "New Year's Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt1598822/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1598822/img",
+      "cast": [
+        "Sarah Jessica Parker",
+        "Jessica Biel",
+        "Ashton Kutcher"
+      ],
+      "description": "The lives of several couples and singles in New York City intertwine over the course of New Year's Eve.",
+      "director": [
+        "Garry Marshall"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1598822/img",
+      "runtime": "118 min"
+    },
+    {
+      "id": "tt0294870",
+      "type": "movie",
+      "name": "Rent",
+      "poster": "https://images.metahub.space/poster/medium/tt0294870/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0294870/img",
+      "cast": [
+        "Taye Diggs",
+        "Wilson Jermaine Heredia",
+        "Rosario Dawson"
+      ],
+      "description": "In New York City's gritty East Village, a group of bohemians strive for success and acceptance while enduring the obstacles of poverty, illness and the AIDS epidemic.",
+      "director": [
+        "Chris Columbus"
+      ],
+      "genres": [
+        "Drama",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0294870/img",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt0240772",
+      "type": "movie",
+      "name": "Ocean's Eleven",
+      "poster": "https://images.metahub.space/poster/medium/tt0240772/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0240772/img",
+      "cast": [
+        "George Clooney",
+        "Brad Pitt",
+        "Julia Roberts"
+      ],
+      "description": "A thief and his team of associates plan a sophisticated heist to rob three Las Vegas casinos at the same time.",
+      "director": [
+        "Steven Soderbergh"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0240772/img",
+      "runtime": "116 min"
+    },
+    {
+      "id": "tt0243155",
+      "type": "movie",
+      "name": "Bridget Jones's Diary",
+      "poster": "https://images.metahub.space/poster/medium/tt0243155/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0243155/img",
+      "cast": [
+        "Renée Zellweger",
+        "Colin Firth",
+        "Hugh Grant"
+      ],
+      "description": "Bridget Jones is determined to improve herself while she looks for love in a year in which she keeps a personal diary.",
+      "director": [
+        "Sharon Maguire"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0243155/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt0244970",
+      "type": "movie",
+      "name": "Someone Like You",
+      "poster": "https://images.metahub.space/poster/medium/tt0244970/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0244970/img",
+      "cast": [
+        "Ashley Judd",
+        "Greg Kinnear",
+        "Hugh Jackman"
+      ],
+      "description": "After being jilted by her boyfriend, a talk show talent scout writes a column on the relationship habits of men which gains her national fame.",
+      "director": [
+        "Tony Goldwyn"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0244970/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt0113101",
+      "type": "movie",
+      "name": "Four Rooms",
+      "poster": "https://images.metahub.space/poster/medium/tt0113101/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113101/img",
+      "cast": [
+        "Tim Roth",
+        "Antonio Banderas",
+        "Sammi Davis"
+      ],
+      "description": "Four interlocking tales that take place in a fading hotel on New Year's Eve.",
+      "director": [
+        "Allison Anders",
+        "Alexandre Rockwell",
+        "Robert Rodriguez"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0113101/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0113845",
+      "type": "movie",
+      "name": "Money Train",
+      "poster": "https://images.metahub.space/poster/medium/tt0113845/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113845/img",
+      "cast": [
+        "Wesley Snipes",
+        "Woody Harrelson",
+        "Jennifer Lopez"
+      ],
+      "description": "A vengeful New York City transit cop decides to steal a trainload of subway fares. His foster brother, a fellow cop, tries to protect him.",
+      "director": [
+        "Joseph Ruben"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0113845/img",
+      "runtime": "110 min"
+    },
+    {
+      "id": "tt0114558",
+      "type": "movie",
+      "name": "Strange Days",
+      "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0114558/img",
+      "cast": [
+        "Ralph Fiennes",
+        "Angela Bassett",
+        "Juliette Lewis"
+      ],
+      "description": "During the last days of 1999 in a gritty, futuristic Los Angeles, an ex-cop turned street hustler finds himself thrown into a conspiracy of murder and blackmail.",
+      "director": [
+        "Kathryn Bigelow"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0114558/img",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt0114885",
+      "type": "movie",
+      "name": "Waiting to Exhale",
+      "poster": "https://images.metahub.space/poster/medium/tt0114885/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0114885/img",
+      "cast": [
+        "Whitney Houston",
+        "Angela Bassett",
+        "Loretta Devine"
+      ],
+      "description": "Follows four very different African-American women and their relationships with men.",
+      "director": [
+        "Forest Whitaker"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0114885/img",
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt0114924",
+      "type": "movie",
+      "name": "While You Were Sleeping",
+      "poster": "https://images.metahub.space/poster/medium/tt0114924/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0114924/img",
+      "cast": [
+        "Sandra Bullock",
+        "Bill Pullman",
+        "Peter Gallagher"
+      ],
+      "description": "A subway clerk falls for a comatose man's brother.",
+      "director": [
+        "Jon Turteltaub"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0114924/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt0109830",
+      "type": "movie",
+      "name": "Forrest Gump",
+      "poster": "https://images.metahub.space/poster/medium/tt0109830/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0109830/img",
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise"
+      ],
+      "description": "The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "8.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0109830/img",
+      "runtime": "142 min"
+    },
+    {
+      "id": "tt0108160",
+      "type": "movie",
+      "name": "Sleepless in Seattle",
+      "poster": "https://images.metahub.space/poster/medium/tt0108160/img",
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0108160/img",
+      "cast": [
+        "Tom Hanks",
+        "Meg Ryan",
+        "Ross Malinger"
+      ],
+      "description": "A recently widowed man's son calls a radio talk-show in an attempt to find his father a partner.",
+      "director": [
+        "Nora Ephron"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0108160/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0105130",
+      "type": "movie",
+      "name": "Peter's Friends",
+      "poster": "https://images.metahub.space/poster/medium/tt0105130/img",
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0105130/img",
+      "cast": [
+        "Hugh Laurie",
+        "Stephen Fry",
+        "Emma Thompson"
+      ],
+      "description": "Six former college friends, with two new friends, gather for a New Year's Eve weekend reunion at a large English countryside manor after ten years to reminisce about the good times now long gone.",
+      "director": [
+        "Kenneth Branagh"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0105130/img",
+      "runtime": "101 min"
+    },
+    {
+      "id": "tt0100140",
+      "type": "movie",
+      "name": "Mermaids",
+      "poster": "https://images.metahub.space/poster/medium/tt0100140/img",
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100140/img",
+      "cast": [
+        "Cher",
+        "Bob Hoskins",
+        "Winona Ryder"
+      ],
+      "description": "An unconventional single mother relocates with her two daughters to a small Massachusetts town in 1963, where a number of events and relationships both challenge and strengthen their familial bonds.",
+      "director": [
+        "Richard Benjamin"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0100140/img",
+      "runtime": "110 min"
+    },
+    {
       "id": "tt0100142",
       "type": "movie",
       "name": "Metropolitan",
@@ -26,1596 +443,165 @@
       "runtime": "99 min"
     },
     {
-      "id": "tt0098115",
+      "id": "tt0098635",
       "type": "movie",
-      "name": "Prancer",
-      "poster": "https://images.metahub.space/poster/medium/tt0098115/img",
+      "name": "When Harry Met Sally...",
+      "poster": "https://images.metahub.space/poster/medium/tt0098635/img",
       "releaseInfo": "1989",
-      "background": "https://images.metahub.space/background/medium/tt0098115/img",
+      "background": "https://images.metahub.space/background/medium/tt0098635/img",
       "cast": [
-        "Sam Elliott",
-        "Cloris Leachman",
-        "Rutanya Alda"
+        "Billy Crystal",
+        "Meg Ryan",
+        "Carrie Fisher"
       ],
-      "description": "A farm girl nurses a wounded reindeer she believes is one of Santa's, hoping to bring it back to health in time for Christmas. Her holiday spirit inspires those around her, something her disheartened father is having trouble under...",
+      "description": "Harry and Sally have known each other for years, and are very good friends, but they fear sex would ruin the friendship.",
       "director": [
-        "John D. Hancock"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0098115/img",
-      "runtime": "99 min"
-    },
-    {
-      "id": "tt0067439",
-      "type": "movie",
-      "name": "My Uncle Antoine",
-      "poster": "https://images.metahub.space/poster/medium/tt0067439/img",
-      "releaseInfo": "1971",
-      "background": "https://images.metahub.space/background/medium/tt0067439/img",
-      "cast": [
-        "Jacques Gagnon",
-        "Lyne Champagne",
-        "Jean Duceppe"
-      ],
-      "description": "Set in cold rural Quebec at Christmas time, we follow the coming of age of a young boy and the life of his family which owns the town's general store and undertaking business.",
-      "director": [
-        "Claude Jutra"
-      ],
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0067439/img",
-      "runtime": "105 min"
-    },
-    {
-      "id": "tt0061669",
-      "type": "movie",
-      "name": "Fitzwilly",
-      "poster": "https://images.metahub.space/poster/medium/tt0061669/img",
-      "releaseInfo": "1967",
-      "background": "https://images.metahub.space/background/medium/tt0061669/img",
-      "cast": [
-        "Dick Van Dyke",
-        "Barbara Feldon",
-        "John McGiver"
-      ],
-      "description": "A butler and the staff of an eccentric aged philanthropist whose family wealth is exhausted engage in larceny and crimes to maintain her lifestyle and provide funds for her charitable activities.",
-      "director": [
-        "Delbert Mann"
+        "Rob Reiner"
       ],
       "genres": [
         "Comedy",
+        "Drama",
         "Romance"
       ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0061669/img",
-      "runtime": "102 min"
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0098635/img",
+      "runtime": "96 min"
     },
     {
-      "id": "tt0061122",
+      "id": "tt0071562",
       "type": "movie",
-      "name": "The Trouble with Angels",
-      "poster": "https://images.metahub.space/poster/medium/tt0061122/img",
-      "releaseInfo": "1966",
-      "background": "https://images.metahub.space/background/medium/tt0061122/img",
+      "name": "The Godfather Part II",
+      "poster": "https://images.metahub.space/poster/medium/tt0071562/img",
+      "releaseInfo": "1974",
+      "background": "https://images.metahub.space/background/medium/tt0071562/img",
       "cast": [
-        "Rosalind Russell",
-        "Hayley Mills",
-        "Binnie Barnes"
+        "Al Pacino",
+        "Robert De Niro",
+        "Robert Duvall"
       ],
-      "description": "Two high-spirited young students at St. Francis Academy keep things hopping for the challenged Mother Superior and her staff of bewildered Sisters.",
+      "description": "The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate.",
       "director": [
-        "Ida Lupino"
+        "Francis Ford Coppola"
       ],
       "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0061122/img",
-      "runtime": "112 min"
-    },
-    {
-      "id": "tt0057916",
-      "type": "movie",
-      "name": "Carol for Another Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0057916/img",
-      "releaseInfo": "1964",
-      "background": "https://images.metahub.space/background/medium/tt0057916/img",
-      "cast": [
-        "Percy Rodrigues",
-        "Sterling Hayden",
-        "Ben Gazzara"
-      ],
-      "description": "Daniel Grudge, a wealthy industrialist and fierce isolationist long embittered by the loss of his son in World War II, is visited by three ghosts on Christmas Eve who lead him to reconsider his attitude toward his fellow man.",
-      "director": [
-        "Joseph L. Mankiewicz"
-      ],
-      "genres": [
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0057916/img",
-      "runtime": "84 min"
-    },
-    {
-      "id": "tt0058756",
-      "type": "movie",
-      "name": "The World of Henry Orient",
-      "poster": "https://images.metahub.space/poster/medium/tt0058756/img",
-      "releaseInfo": "1964",
-      "background": "https://images.metahub.space/background/medium/tt0058756/img",
-      "cast": [
-        "Peter Sellers",
-        "Tippy Walker",
-        "Merrie Spaeth"
-      ],
-      "description": "A mischievous, adventuresome fourteen-year-old girl and her best friend begin following an eccentric concert pianist around New York City after she develops a crush on him.",
-      "director": [
-        "George Roy Hill"
-      ],
-      "genres": [
-        "Comedy",
+        "Crime",
         "Drama"
       ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0058756/img",
-      "runtime": "106 min"
+      "imdbRating": "9.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0071562/img",
+      "runtime": "202 min"
     },
     {
-      "id": "tt0056341",
+      "id": "tt0069113",
       "type": "movie",
-      "name": "Period of Adjustment",
-      "poster": "https://images.metahub.space/poster/medium/tt0056341/img",
-      "releaseInfo": "1962",
-      "background": "https://images.metahub.space/background/medium/tt0056341/img",
+      "name": "The Poseidon Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt0069113/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0069113/img",
       "cast": [
-        "Anthony Franciosa",
-        "Jane Fonda",
-        "Jim Hutton"
+        "Gene Hackman",
+        "Ernest Borgnine",
+        "Shelley Winters"
       ],
-      "description": "A newlywed couple's honeymoon is disrupted by their friends' marital problems.",
+      "description": "A group of passengers must embark on a harrowing struggle for survival after a rogue wave capsizes their cruise ship at sea.",
       "director": [
-        "George Roy Hill"
+        "Ronald Neame"
       ],
       "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0056341/img",
-      "runtime": "112 min"
-    },
-    {
-      "id": "tt0055312",
-      "type": "movie",
-      "name": "Pocketful of Miracles",
-      "poster": "https://images.metahub.space/poster/medium/tt0055312/img",
-      "releaseInfo": "1961",
-      "background": "https://images.metahub.space/background/medium/tt0055312/img",
-      "cast": [
-        "Glenn Ford",
-        "Bette Davis",
-        "Hope Lange"
-      ],
-      "description": "New York bootlegger Dave the Dude and his girlfriend Elizabeth \"Queenie\" Martin try to turn boozy street beggar Apple Annie into a society lady when Annie learns that her daughter Louise is marrying the son of a Spanish count.",
-      "director": [
-        "Frank Capra"
-      ],
-      "genres": [
-        "Comedy",
+        "Action",
+        "Adventure",
         "Drama"
       ],
       "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0055312/img",
-      "runtime": "136 min"
+      "logo": "https://images.metahub.space/logo/medium/tt0069113/img",
+      "runtime": "117 min"
     },
     {
-      "id": "tt0053604",
+      "id": "tt0043014",
       "type": "movie",
-      "name": "The Apartment",
-      "poster": "https://images.metahub.space/poster/medium/tt0053604/img",
-      "releaseInfo": "1960",
-      "background": "https://images.metahub.space/background/medium/tt0053604/img",
+      "name": "Sunset Boulevard",
+      "poster": "https://images.metahub.space/poster/medium/tt0043014/img",
+      "releaseInfo": "1950",
+      "background": "https://images.metahub.space/background/medium/tt0043014/img",
       "cast": [
-        "Jack Lemmon",
-        "Shirley MacLaine",
-        "Fred MacMurray"
+        "William Holden",
+        "Gloria Swanson",
+        "Erich von Stroheim"
       ],
-      "description": "A Manhattan insurance clerk tries to rise in his company by letting its executives use his apartment for trysts, but office politics and his own romantic hopes complicate matters.",
+      "description": "A failed screenwriter falls into a mercenary romance with a faded silent-film star.",
       "director": [
         "Billy Wilder"
       ],
       "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "8.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0053604/img",
-      "runtime": "126 min"
-    },
-    {
-      "id": "tt0051383",
-      "type": "movie",
-      "name": "Auntie Mame",
-      "poster": "https://images.metahub.space/poster/medium/tt0051383/img",
-      "releaseInfo": "1958",
-      "background": "https://images.metahub.space/background/medium/tt0051383/img",
-      "cast": [
-        "Rosalind Russell",
-        "Forrest Tucker",
-        "Coral Browne"
-      ],
-      "description": "An orphan goes to live with his free-spirited aunt. Conflict ensues when the executor of his father's estate objects to the aunt's lifestyle.",
-      "director": [
-        "Morton DaCosta"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0051383/img",
-      "runtime": "143 min"
-    },
-    {
-      "id": "tt0051406",
-      "type": "movie",
-      "name": "Bell, Book and Candle",
-      "poster": "https://images.metahub.space/poster/medium/tt0051406/img",
-      "releaseInfo": "1958",
-      "background": "https://images.metahub.space/background/medium/tt0051406/img",
-      "cast": [
-        "James Stewart",
-        "Kim Novak",
-        "Jack Lemmon"
-      ],
-      "description": "A modern-day witch likes her neighbor but despises his fiancée, so she enchants him to love her instead.",
-      "director": [
-        "Richard Quine"
-      ],
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance"
-      ],
-      "imdbRating": "6.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0051406/img",
-      "runtime": "106 min"
-    },
-    {
-      "id": "tt0050105",
-      "type": "movie",
-      "name": "An Affair to Remember",
-      "poster": "https://images.metahub.space/poster/medium/tt0050105/img",
-      "releaseInfo": "1957",
-      "background": "https://images.metahub.space/background/medium/tt0050105/img",
-      "cast": [
-        "Cary Grant",
-        "Deborah Kerr",
-        "Richard Denning"
-      ],
-      "description": "A couple falls in love and agrees to meet in six months at the Empire State Building - but will it happen?",
-      "director": [
-        "Leo McCarey"
-      ],
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0050105/img",
-      "runtime": "111 min"
-    },
-    {
-      "id": "tt0050112",
-      "type": "movie",
-      "name": "All Mine to Give",
-      "poster": "https://images.metahub.space/poster/medium/tt0050112/img",
-      "releaseInfo": "1957",
-      "background": "https://images.metahub.space/background/medium/tt0050112/img",
-      "cast": [
-        "Glynis Johns",
-        "Cameron Mitchell",
-        "Rex Thompson"
-      ],
-      "description": "An immigrant family in 1850's Wisconsin prospers until tragedy strikes.",
-      "director": [
-        "Allen Reisner"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0050112/img",
-      "runtime": "103 min"
-    },
-    {
-      "id": "tt0050307",
-      "type": "movie",
-      "name": "Desk Set",
-      "poster": "https://images.metahub.space/poster/medium/tt0050307/img",
-      "releaseInfo": "1957",
-      "background": "https://images.metahub.space/background/medium/tt0050307/img",
-      "cast": [
-        "Spencer Tracy",
-        "Katharine Hepburn",
-        "Gig Young"
-      ],
-      "description": "Two extremely strong personalities clash over the computerization of a television network's research department.",
-      "director": [
-        "Walter Lang"
-      ],
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0050307/img",
-      "runtime": "103 min"
-    },
-    {
-      "id": "tt0049034",
-      "type": "movie",
-      "name": "Bundle of Joy",
-      "poster": "https://images.metahub.space/poster/medium/tt0049034/img",
-      "releaseInfo": "1956",
-      "background": "https://images.metahub.space/background/medium/tt0049034/img",
-      "cast": [
-        "Eddie Fisher",
-        "Debbie Reynolds",
-        "Adolphe Menjou"
-      ],
-      "description": "After finding a baby outside an orphanage, a salesgirl receives sympathy from those around her, including her boss' son, as they all assume the baby is hers.",
-      "director": [
-        "Norman Taurog"
-      ],
-      "genres": [
-        "Comedy",
-        "Musical",
-        "Romance"
-      ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0049034/img",
-      "runtime": "98 min"
-    },
-    {
-      "id": "tt0048801",
-      "type": "movie",
-      "name": "We're No Angels",
-      "poster": "https://images.metahub.space/poster/medium/tt0048801/img",
-      "releaseInfo": "1955",
-      "background": "https://images.metahub.space/background/medium/tt0048801/img",
-      "cast": [
-        "Humphrey Bogart",
-        "Peter Ustinov",
-        "Aldo Ray"
-      ],
-      "description": "Three Devil's Island escapees hide out in the house of a kindly merchant and repay his kindness by helping him and his family out of several crises.",
-      "director": [
-        "Michael Curtiz"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Romance"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0048801/img",
-      "runtime": "106 min"
-    },
-    {
-      "id": "tt0047550",
-      "type": "movie",
-      "name": "Susan Slept Here",
-      "poster": "https://images.metahub.space/poster/medium/tt0047550/img",
-      "releaseInfo": "1954",
-      "background": "https://images.metahub.space/background/medium/tt0047550/img",
-      "cast": [
-        "Dick Powell",
-        "Debbie Reynolds",
-        "Anne Francis"
-      ],
-      "description": "A Hollywood screenwriter takes in a runaway girl who's more woman than he can handle.",
-      "director": [
-        "Frank Tashlin"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "6.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0047550/img",
-      "runtime": "98 min"
-    },
-    {
-      "id": "tt0044981",
-      "type": "movie",
-      "name": "O. Henry's Full House",
-      "poster": "https://images.metahub.space/poster/medium/tt0044981/img",
-      "releaseInfo": "1952",
-      "background": "https://images.metahub.space/background/medium/tt0044981/img",
-      "cast": [
-        "Fred Allen",
-        "Anne Baxter",
-        "Jeanne Crain"
-      ],
-      "description": "John Steinbeck introduces a quintet of five of O. Henry's most celebrated stories from his New York Period (1902-1910) in this anthology film.",
-      "director": [
-        "Henry Hathaway",
-        "Howard Hawks",
-        "Henry King"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0044981/img",
-      "runtime": "117 min"
-    },
-    {
-      "id": "tt0045102",
-      "type": "movie",
-      "name": "Room for One More",
-      "poster": "https://images.metahub.space/poster/medium/tt0045102/img",
-      "releaseInfo": "1952",
-      "background": "https://live.metahub.space/background/medium/tt0045102/img",
-      "cast": [
-        "Cary Grant",
-        "Betsy Drake",
-        "Lurene Tuttle"
-      ],
-      "description": "Anne and \"Poppy\" Rose have three quirky kids. Anne has a generous heart and the belief in the innocence of children. To the unhappy surprise of her husband she takes in the orphan Jane, a problem child who already tried to kill herself once.",
-      "director": [
-        "Norman Taurog"
-      ],
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://live.metahub.space/logo/medium/tt0045102/img",
-      "runtime": "98 min"
-    },
-    {
-      "id": "tt0043880",
-      "type": "movie",
-      "name": "On Moonlight Bay",
-      "poster": "https://images.metahub.space/poster/medium/tt0043880/img",
-      "releaseInfo": "1951",
-      "background": "https://images.metahub.space/background/medium/tt0043880/img",
-      "cast": [
-        "Doris Day",
-        "Gordon MacRae",
-        "Jack Smith"
-      ],
-      "description": "During World War I, a teenage girl begins a romance with a college student, but his unconventional attitudes cause friction with her father.",
-      "director": [
-        "Roy Del Ruth"
-      ],
-      "genres": [
-        "Comedy",
-        "Family",
-        "Musical"
-      ],
-      "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0043880/img",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt0043973",
-      "type": "movie",
-      "name": "Roadblock",
-      "poster": "https://images.metahub.space/poster/medium/tt0043973/img",
-      "releaseInfo": "1951",
-      "background": "https://live.metahub.space/background/medium/tt0043973/img",
-      "cast": [
-        "Charles McGraw",
-        "Joan Dixon",
-        "Lowell Gilmore"
-      ],
-      "description": "An insurance agent's greedy girlfriend with a taste for mink leads him to a life of crime.",
-      "director": [
-        "Harold Daniels"
-      ],
-      "genres": [
-        "Crime"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://live.metahub.space/logo/medium/tt0043973/img",
-      "runtime": "73 min"
-    },
-    {
-      "id": "tt0042219",
-      "type": "movie",
-      "name": "Backfire",
-      "poster": "https://images.metahub.space/poster/medium/tt0042219/img",
-      "releaseInfo": "1950",
-      "background": "https://live.metahub.space/background/medium/tt0042219/img",
-      "cast": [
-        "Viveca Lindfors",
-        "Dane Clark",
-        "Virginia Mayo"
-      ],
-      "description": "When he's discharged from a military hospital, ex-GI Bob Corey goes on a search for his army buddy Steve Connolly. A reformed crook, Connolly is on the lam from a trumped-up murder rap, and Corey hopes to clear his pal. Tagging along is Army nurse Julie Benson, who has fallen for Corey.",
-      "director": [
-        "Vincent Sherman"
-      ],
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://live.metahub.space/logo/medium/tt0042219/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0042382",
-      "type": "movie",
-      "name": "The Daughter of Rosie O'Grady",
-      "poster": "https://images.metahub.space/poster/medium/tt0042382/img",
-      "releaseInfo": "1950",
-      "background": "https://live.metahub.space/background/medium/tt0042382/img",
-      "cast": [
-        "June Haver",
-        "Gordon MacRae",
-        "James Barton"
-      ],
-      "description": "An Irish horsecar driver's daughter meets New York showman Tony Pastor and goes into vaudeville.",
-      "director": [
-        "David Butler"
-      ],
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://live.metahub.space/logo/medium/tt0042382/img",
-      "runtime": "104 min"
-    },
-    {
-      "id": "tt0042524",
-      "type": "movie",
-      "name": "The Great Rupert",
-      "poster": "https://images.metahub.space/poster/medium/tt0042524/img",
-      "releaseInfo": "1950",
-      "background": "https://images.metahub.space/background/medium/tt0042524/img",
-      "cast": [
-        "Jimmy Durante",
-        "Terry Moore",
-        "Tom Drake"
-      ],
-      "description": "A little squirrel with lots of charm accidentally helps two poor, down-but-NOT-out families overcome their obstacles.",
-      "director": [
-        "Irving Pichel"
-      ],
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "6.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0042524/img",
-      "runtime": "88 min"
-    },
-    {
-      "id": "tt0041263",
-      "type": "movie",
-      "name": "Cover Up",
-      "poster": "https://images.metahub.space/poster/medium/tt0041263/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041263/img",
-      "cast": [
-        "William Bendix",
-        "Dennis O'Keefe",
-        "Barbara Britton"
-      ],
-      "description": "An insurance company investigator goes to a small town to probe into a case of supposed suicide. The natives are not very cooperative and some turn hostile, leading to suspicion of foul play.",
-      "director": [
-        "Alfred E. Green"
-      ],
-      "genres": [
-        "Film-Noir",
-        "Mystery"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0041263/img",
-      "runtime": "82 min"
-    },
-    {
-      "id": "tt0041473",
-      "type": "movie",
-      "name": "Holiday Affair",
-      "poster": "https://images.metahub.space/poster/medium/tt0041473/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041473/img",
-      "cast": [
-        "Robert Mitchum",
-        "Janet Leigh",
-        "Wendell Corey"
-      ],
-      "description": "A young widow is torn between a boring attorney and a romantic ne'er-do-well.",
-      "director": [
-        "Don Hartman"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0041473/img",
-      "runtime": "87 min"
-    },
-    {
-      "id": "tt0041507",
-      "type": "movie",
-      "name": "In the Good Old Summertime",
-      "poster": "https://images.metahub.space/poster/medium/tt0041507/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041507/img",
-      "cast": [
-        "Judy Garland",
-        "Van Johnson",
-        "S.Z. Sakall"
-      ],
-      "description": "In turn-of-the century America, Andrew and Veronica are co-workers in a music shop who dislike one another during business hours but unwittingly carry on an anonymous romance through the mail.",
-      "director": [
-        "Robert Z. Leonard"
-      ],
-      "genres": [
-        "Comedy",
-        "Musical",
-        "Romance"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0041507/img",
-      "runtime": "102 min"
-    },
-    {
-      "id": "tt0041594",
-      "type": "movie",
-      "name": "Little Women",
-      "poster": "https://images.metahub.space/poster/medium/tt0041594/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041594/img",
-      "cast": [
-        "June Allyson",
-        "Peter Lawford",
-        "Margaret O'Brien"
-      ],
-      "description": "The four daughters of a New England family fight for happiness during and after the Civil War.",
-      "director": [
-        "Mervyn LeRoy"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0041594/img",
-      "runtime": "121 min"
-    },
-    {
-      "id": "tt0041663",
-      "type": "movie",
-      "name": "Mr. Soft Touch",
-      "poster": "https://images.metahub.space/poster/medium/tt0041663/img",
-      "releaseInfo": "1949",
-      "background": "https://live.metahub.space/background/medium/tt0041663/img",
-      "cast": [
-        "Glenn Ford",
-        "Evelyn Keyes",
-        "John Ireland"
-      ],
-      "description": "When he learns that a gangster has taken over his nightclub and murdered his partner, returning WWII hero Joe Miracle steals the money from the club's safe and hides in a settlement home, while the mob is on his tail.",
-      "director": [
-        "Gordon Douglas",
-        "Henry Levin"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://live.metahub.space/logo/medium/tt0041663/img",
-      "runtime": "93 min"
-    },
-    {
-      "id": "tt0040064",
-      "type": "movie",
-      "name": "3 Godfathers",
-      "poster": "https://images.metahub.space/poster/medium/tt0040064/img",
-      "releaseInfo": "1948",
-      "background": "https://images.metahub.space/background/medium/tt0040064/img",
-      "cast": [
-        "John Wayne",
-        "Pedro Armendáriz",
-        "Harry Carey Jr."
-      ],
-      "description": "Three outlaws on the run risk their freedom and their lives to return a newborn to civilization.",
-      "director": [
-        "John Ford"
-      ],
-      "genres": [
-        "Drama",
-        "Western"
-      ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0040064/img",
-      "runtime": "102 min"
-    },
-    {
-      "id": "tt0040865",
-      "type": "movie",
-      "name": "Tenth Avenue Angel",
-      "poster": "https://images.metahub.space/poster/medium/tt0040865/img",
-      "releaseInfo": "1948",
-      "background": "https://live.metahub.space/background/medium/tt0040865/img",
-      "cast": [
-        "Margaret O'Brien",
-        "Angela Lansbury",
-        "George Murphy"
-      ],
-      "description": "Flavia's been told that her Aunt Susan's fiancé, Steve, has been on a trip around the world, but in truth he's finished his prison term. Steve wonders how he can make some money and is approached by his old associates. When Flavia discovers the truth about Steve, she loses all faith in her family and in God, and it will take a miracle to restore Flavia's belief and keep Steve out of trouble.",
-      "director": [
-        "Roy Rowland"
-      ],
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "6.7",
-      "logo": "https://live.metahub.space/logo/medium/tt0040865/img",
-      "runtime": "74 min"
-    },
-    {
-      "id": "tt0039190",
-      "type": "movie",
-      "name": "The Bishop's Wife",
-      "poster": "https://images.metahub.space/poster/medium/tt0039190/img",
-      "releaseInfo": "1947",
-      "background": "https://images.metahub.space/background/medium/tt0039190/img",
-      "cast": [
-        "Cary Grant",
-        "Loretta Young",
-        "David Niven"
-      ],
-      "description": "A debonair angel comes to Earth to help an Episcopalian bishop and his wife in their quest to raise money for the new church.",
-      "director": [
-        "Henry Koster"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0039190/img",
-      "runtime": "109 min"
-    },
-    {
-      "id": "tt0039502",
-      "type": "movie",
-      "name": "It Happened on Fifth Avenue",
-      "poster": "https://images.metahub.space/poster/medium/tt0039502/img",
-      "releaseInfo": "1947",
-      "background": "https://images.metahub.space/background/medium/tt0039502/img",
-      "cast": [
-        "Don DeFore",
-        "Ann Harding",
-        "Charles Ruggles"
-      ],
-      "description": "Two homeless men move into a mansion while its owners are wintering in the South.",
-      "director": [
-        "Roy Del Ruth"
-      ],
-      "genres": [
-        "Comedy",
-        "Music",
-        "Romance"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0039502/img",
-      "runtime": "115 min"
-    },
-    {
-      "id": "tt0039628",
-      "type": "movie",
-      "name": "Miracle on 34th Street",
-      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
-      "releaseInfo": "1947",
-      "background": "https://images.metahub.space/background/medium/tt0039628/img",
-      "cast": [
-        "Edmund Gwenn",
-        "Maureen O&apos;Hara",
-        "John Payne"
-      ],
-      "description": "After a divorced New York mother hires a nice old man to play Santa Claus at Macy's, she is startled by his claim to be the genuine article. When his sanity is questioned, a lawyer defends him in court by arguing that he's not mis...",
-      "director": [
-        "George Seaton"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0039628/img",
-      "runtime": "96 min"
-    },
-    {
-      "id": "tt0038650",
-      "type": "movie",
-      "name": "It's a Wonderful Life",
-      "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
-      "releaseInfo": "1946",
-      "background": "https://images.metahub.space/background/medium/tt0038650/img",
-      "cast": [
-        "James Stewart",
-        "Donna Reed",
-        "Lionel Barrymore"
-      ],
-      "description": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
-      "director": [
-        "Frank Capra"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "8.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0038650/img",
-      "runtime": "131 min"
-    },
-    {
-      "id": "tt0038721",
-      "type": "movie",
-      "name": "The Man I Love",
-      "poster": "https://images.metahub.space/poster/medium/tt0038721/img",
-      "releaseInfo": "1946",
-      "background": "https://images.metahub.space/background/medium/tt0038721/img",
-      "cast": [
-        "Ida Lupino",
-        "Robert Alda",
-        "Andrea King",
-        "Martha Vickers"
-      ],
-      "description": "Visiting her two sisters and brother, singer Petey Brown lands a job at small-time-hood Nicky Toresca's nightclub. While evading the sleazy Toresca's heavy-handed passes at her, she falls in love with down-and-out ex-jazz pianist Sand Thomas, who has never quite recovered from an old divorce. While solving the problems of her sisters, brother and their next-door neighbor, the no-nonsense Petey must wait as Sand decides whether to start a new life with her or sign on with a merchant steamer.",
-      "director": [
-        "Raoul Walsh"
-      ],
-      "genres": [
-        "Crime",
         "Drama",
         "Film-Noir"
       ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0038721/img",
-      "runtime": "96 min"
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0043014/img",
+      "runtime": "110 min"
     },
     {
-      "id": "tt0038765",
+      "id": "tt0039761",
       "type": "movie",
-      "name": "My Reputation",
-      "poster": "https://images.metahub.space/poster/medium/tt0038765/img",
-      "releaseInfo": "1946",
-      "background": "https://images.metahub.space/background/medium/tt0038765/img",
+      "name": "Repeat Performance",
+      "poster": "https://images.metahub.space/poster/medium/tt0039761/img",
+      "releaseInfo": "1947",
+      "background": "https://live.metahub.space/background/medium/tt0039761/img",
       "cast": [
-        "Barbara Stanwyck",
-        "George Brent",
-        "Warner Anderson"
+        "Louis Hayward",
+        "Joan Leslie",
+        "Virginia Field"
       ],
-      "description": "A recent widow meets an army major while skiing and becomes romantically involved with him despite pressures from friends and family.",
+      "description": "On New Year's Eve 1946, Sheila Page kills her husband Barney. She wishes that she could relive 1946 and avoid the mistakes that she made throughout the year. Her wish comes true but cheating fate proves more difficult than she anticipated.",
       "director": [
-        "Curtis Bernhardt"
-      ],
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0038765/img",
-      "runtime": "94 min"
-    },
-    {
-      "id": "tt0038773",
-      "type": "movie",
-      "name": "Never Say Goodbye",
-      "poster": "https://images.metahub.space/poster/medium/tt0038773/img",
-      "releaseInfo": "1946",
-      "background": "https://images.metahub.space/background/medium/tt0038773/img",
-      "cast": [
-        "Errol Flynn",
-        "Eleanor Parker",
-        "Lucile Watson",
-        "S.Z. Sakall"
-      ],
-      "description": "Phil and Ellen Gayley have been divorced for a year, and their 8-year old daughter, Flip, is very unhappy that her parents are not together. Flip starts a correspondence with a marine, sending a picture of her beautiful mother as the author of Flip's flirtatious letters. When the marine shows up to meet his pen pal, Ellen takes the opportunity to make her ex-husband jealous.",
-      "director": [
-        "James V. Kern"
-      ],
-      "genres": [
-        "Comedy"
-      ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0038773/img",
-      "runtime": "97 min"
-    },
-    {
-      "id": "tt0039372",
-      "type": "movie",
-      "name": "Fear in the Night",
-      "poster": "https://images.metahub.space/poster/medium/tt0039372/img",
-      "releaseInfo": "1946",
-      "background": "https://live.metahub.space/background/medium/tt0039372/img",
-      "cast": [
-        "Paul Kelly",
-        "DeForest Kelley",
-        "Ann Doran"
-      ],
-      "description": "The dream is unusually vivid: Bank employee Vince Grayson finds himself murdering a man in a sinister octagonal-shaped room lined with mirrors while a mysterious woman breaks into a safe. It is so vivid that Vince suspects it may have really happened. To get the dream off his mind, he goes on a picnic with some relatives. When a thunderstorm forces his party into a nearby mansion, Vince discovers that the bizarre room does exist, and it means nothing but trouble.",
-      "director": [
-        "Maxwell Shane"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://live.metahub.space/logo/medium/tt0039372/img",
-      "runtime": "72 min"
-    },
-    {
-      "id": "tt0039545",
-      "type": "movie",
-      "name": "Lady in the Lake",
-      "poster": "https://images.metahub.space/poster/medium/tt0039545/img",
-      "releaseInfo": "1946",
-      "background": "https://images.metahub.space/background/medium/tt0039545/img",
-      "cast": [
-        "Robert Montgomery",
-        "Audrey Totter",
-        "Lloyd Nolan"
-      ],
-      "description": "The female editor of a crime magazine hires Phillip Marlowe to find the wife of her boss. The private detective soon finds himself involved in murder.",
-      "director": [
-        "Robert Montgomery"
-      ],
-      "genres": [
-        "Crime",
-        "Film-Noir",
-        "Mystery"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0039545/img",
-      "runtime": "105 min"
-    },
-    {
-      "id": "tt0037536",
-      "type": "movie",
-      "name": "The Bells of St. Mary's",
-      "poster": "https://images.metahub.space/poster/medium/tt0037536/img",
-      "releaseInfo": "1945",
-      "background": "https://images.metahub.space/background/medium/tt0037536/img",
-      "cast": [
-        "Bing Crosby",
-        "Ingrid Bergman",
-        "Henry Travers"
-      ],
-      "description": "At a big city Catholic school, Father O'Malley and Sister Benedict indulge in friendly rivalry, and succeed in extending the school through the gift of a building.",
-      "director": [
-        "Leo McCarey"
-      ],
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0037536/img",
-      "runtime": "126 min"
-    },
-    {
-      "id": "tt0037595",
-      "type": "movie",
-      "name": "Christmas in Connecticut",
-      "poster": "https://images.metahub.space/poster/medium/tt0037595/img",
-      "releaseInfo": "1945",
-      "background": "https://images.metahub.space/background/medium/tt0037595/img",
-      "cast": [
-        "Barbara Stanwyck",
-        "Dennis Morgan",
-        "Sydney Greenstreet"
-      ],
-      "description": "A food writer who has lied about being the perfect housewife must try to cover her deception when her boss and a returning war hero invite themselves to her home for a traditional family Christmas.",
-      "director": [
-        "Peter Godfrey"
-      ],
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0037595/img",
-      "runtime": "102 min"
-    },
-    {
-      "id": "tt0037859",
-      "type": "movie",
-      "name": "Lady on a Train",
-      "poster": "https://images.metahub.space/poster/medium/tt0037859/img",
-      "releaseInfo": "1945",
-      "background": "https://images.metahub.space/background/medium/tt0037859/img",
-      "cast": [
-        "Deanna Durbin",
-        "Ralph Bellamy",
-        "Edward Everett Horton",
-        "Allen Jenkins"
-      ],
-      "description": "While waiting at a train station, Nikki Collins witnesses a murder from a nearby building. When she brings the police to the scene of the crime, they think she's crazy since there's no body. She then enlists a popular mystery writer to help with her sleuthing.",
-      "director": [
-        "Charles David"
-      ],
-      "genres": [
-        "Crime",
-        "Film-Noir",
-        "Mystery"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0037859/img",
-      "runtime": "94 min"
-    },
-    {
-      "id": "tt0037963",
-      "type": "movie",
-      "name": "Our Vines Have Tender Grapes",
-      "poster": "https://images.metahub.space/poster/medium/tt0037963/img",
-      "releaseInfo": "1945",
-      "background": "https://live.metahub.space/background/medium/tt0037963/img",
-      "cast": [
-        "Edward G. Robinson",
-        "Margaret O'Brien",
-        "James Craig"
-      ],
-      "description": "Welcome to Fuller Junction, Wisconsin, a friendly small town settled by Norwegian farmers.  Here we see the exploits of two young cousins, Selma and Arnold, who learn about their world and experience the ups and downs of life as the season pass.",
-      "director": [
-        "Roy Rowland"
-      ],
-      "genres": [
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://live.metahub.space/logo/medium/tt0037963/img",
-      "runtime": "105 min"
-    },
-    {
-      "id": "tt0036733",
-      "type": "movie",
-      "name": "The Curse of the Cat People",
-      "poster": "https://images.metahub.space/poster/medium/tt0036733/img",
-      "releaseInfo": "1944",
-      "background": "https://images.metahub.space/background/medium/tt0036733/img",
-      "cast": [
-        "Simone Simon",
-        "Kent Smith",
-        "Jane Randolph"
-      ],
-      "description": "A young, lonely girl lives in a dreamworld with her father's dead first wife as a playmate.",
-      "director": [
-        "Gunther von Fritsch",
-        "Robert Wise"
+        "Alfred L. Werker"
       ],
       "genres": [
         "Drama",
         "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0036733/img",
-      "runtime": "70 min"
-    },
-    {
-      "id": "tt0036872",
-      "type": "movie",
-      "name": "Going My Way",
-      "poster": "https://images.metahub.space/poster/medium/tt0036872/img",
-      "releaseInfo": "1944",
-      "background": "https://images.metahub.space/background/medium/tt0036872/img",
-      "cast": [
-        "Bing Crosby",
-        "Barry Fitzgerald",
-        "Frank McHugh"
-      ],
-      "description": "When young Father O'Malley arrives at St. Dominic's, old Father Fitzgibbon doesn't think much of his new assistant.",
-      "director": [
-        "Leo McCarey"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
-      ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0036872/img",
-      "runtime": "126 min"
-    },
-    {
-      "id": "tt0037059",
-      "type": "movie",
-      "name": "Meet Me in St. Louis",
-      "poster": "https://images.metahub.space/poster/medium/tt0037059/img",
-      "releaseInfo": "1944",
-      "background": "https://images.metahub.space/background/medium/tt0037059/img",
-      "cast": [
-        "Judy Garland",
-        "Margaret O&apos;Brien",
-        "Mary Astor"
-      ],
-      "description": "Young love and childish fears highlight a year in the life of a turn-of-the-century family in St. Louis, and their pending move to New York.",
-      "director": [
-        "Vincente Minnelli"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0037059/img",
-      "runtime": "114 min"
-    },
-    {
-      "id": "tt0034445",
-      "type": "movie",
-      "name": "Alias Boston Blackie",
-      "poster": "https://images.metahub.space/poster/medium/tt0034445/img",
-      "releaseInfo": "1942",
-      "background": "https://images.metahub.space/background/medium/tt0034445/img",
-      "cast": [
-        "Chester Morris",
-        "Adele Mara",
-        "Richard Lane",
-        "George E. Stone"
-      ],
-      "description": "Blackie tracks down a wrongly convicted prisoner who escapes during a Christmas magic show.",
-      "director": [
-        "Lew Landers"
-      ],
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "6.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0034445/img",
-      "runtime": "67 min"
-    },
-    {
-      "id": "tt0034862",
-      "type": "movie",
-      "name": "Holiday Inn",
-      "poster": "https://images.metahub.space/poster/medium/tt0034862/img",
-      "releaseInfo": "1942",
-      "background": "https://images.metahub.space/background/medium/tt0034862/img",
-      "cast": [
-        "Bing Crosby",
-        "Fred Astaire",
-        "Marjorie Reynolds"
-      ],
-      "description": "At an inn which is open only on holidays, a crooner and a hoofer vie for the affections of a beautiful up-and-coming performer.",
-      "director": [
-        "Mark Sandrich",
-        "Robert Allen"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0034862/img",
-      "runtime": "101 min"
-    },
-    {
-      "id": "tt0034965",
-      "type": "movie",
-      "name": "Larceny, Inc",
-      "poster": "https://images.metahub.space/poster/medium/tt0034965/img",
-      "releaseInfo": "1942",
-      "background": "https://images.metahub.space/background/medium/tt0034965/img",
-      "cast": [
-        "Edward G. Robinson",
-        "Jane Wyman",
-        "Broderick Crawford",
-        "Jack Carson"
-      ],
-      "description": "Three bumbling crooks buy a store so that they can rob the bank next door. When they soon discover the money they can make as legitimate businessmen, they abandon their plan. Trouble is, one of their cohorts, who's escaped from jail, won't let them.",
-      "director": [
-        "Lloyd Bacon"
-      ],
-      "genres": [
-        "Comedy",
         "Crime"
       ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0034965/img",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt0033407",
-      "type": "movie",
-      "name": "Blossoms in the Dust",
-      "poster": "https://images.metahub.space/poster/medium/tt0033407/img",
-      "releaseInfo": "1941",
-      "background": "https://images.metahub.space/background/medium/tt0033407/img",
-      "cast": [
-        "Greer Garson",
-        "Walter Pidgeon",
-        "Felix Bressart"
-      ],
-      "description": "After losing her young son, Edna Gladney opposes the unfair laws discriminating against children whose parents are unknown, and opens an orphanage for those children.",
-      "director": [
-        "Mervyn LeRoy"
-      ],
-      "genres": [
-        "Biography",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0033407/img",
-      "runtime": "99 min"
-    },
-    {
-      "id": "tt0033874",
-      "type": "movie",
-      "name": "The Man Who Came to Dinner",
-      "poster": "https://images.metahub.space/poster/medium/tt0033874/img",
-      "releaseInfo": "1941",
-      "background": "https://images.metahub.space/background/medium/tt0033874/img",
-      "cast": [
-        "Bette Davis",
-        "Ann Sheridan",
-        "Monty Woolley"
-      ],
-      "description": "An acerbic critic wreaks havoc when a hip injury forces him to move in with a Midwestern family.",
-      "director": [
-        "William Keighley"
-      ],
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0033874/img",
-      "runtime": "112 min"
-    },
-    {
-      "id": "tt0033891",
-      "type": "movie",
-      "name": "Meet John Doe",
-      "poster": "https://images.metahub.space/poster/medium/tt0033891/img",
-      "releaseInfo": "1941",
-      "background": "https://images.metahub.space/background/medium/tt0033891/img",
-      "cast": [
-        "Gary Cooper",
-        "Barbara Stanwyck",
-        "Edward Arnold"
-      ],
-      "description": "A penniless drifter is recruited by an ambitious columnist to impersonate a non-existent person who said he'd be committing suicide as a protest, and a social movement begins.",
-      "director": [
-        "Frank Capra"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0033891/img",
-      "runtime": "123 min"
-    },
-    {
-      "id": "tt0032247",
-      "type": "movie",
-      "name": "Beyond Tomorrow",
-      "poster": "https://images.metahub.space/poster/medium/tt0032247/img",
-      "releaseInfo": "1940",
-      "background": "https://images.metahub.space/background/medium/tt0032247/img",
-      "cast": [
-        "Harry Carey",
-        "C. Aubrey Smith",
-        "Charles Winninger"
-      ],
-      "description": "The ghosts of three elderly industrialists killed in an airplane crash return to Earth to help reunite a young couple they initially brought together.",
-      "director": [
-        "A. Edward Sutherland"
-      ],
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0032247/img",
-      "runtime": "84 min"
-    },
-    {
-      "id": "tt0033045",
-      "type": "movie",
-      "name": "The Shop Around the Corner",
-      "poster": "https://images.metahub.space/poster/medium/tt0033045/img",
-      "releaseInfo": "1940",
-      "background": "https://images.metahub.space/background/medium/tt0033045/img",
-      "cast": [
-        "Margaret Sullavan",
-        "James Stewart",
-        "Frank Morgan"
-      ],
-      "description": "Two employees at a gift shop can barely stand each other, without realizing that they are falling in love through the post as each other's anonymous pen pal.",
-      "director": [
-        "Ernst Lubitsch"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "8.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0033045/img",
-      "runtime": "99 min"
-    },
-    {
-      "id": "tt0031067",
-      "type": "movie",
-      "name": "Bachelor Mother",
-      "poster": "https://images.metahub.space/poster/medium/tt0031067/img",
-      "releaseInfo": "1939",
-      "background": "https://images.metahub.space/background/medium/tt0031067/img",
-      "cast": [
-        "Ginger Rogers",
-        "David Niven",
-        "Charles Coburn"
-      ],
-      "description": "An unemployed woman discovers an abandoned baby on the steps of an orphanage, and accepts an offer to take responsibility for the child in return for a job.",
-      "director": [
-        "Garson Kanin"
-      ],
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0031067/img",
-      "runtime": "82 min"
-    },
-    {
-      "id": "tt0031656",
-      "type": "movie",
-      "name": "Miracle on Main Street",
-      "poster": "https://images.metahub.space/poster/medium/tt0031656/img",
-      "releaseInfo": "1939",
-      "background": "https://images.metahub.space/background/medium/tt0031656/img",
-      "cast": [
-        "Margo",
-        "Walter Abel",
-        "William Collier Sr.",
-        "Jane Darwell"
-      ],
-      "description": "On Christmas Eve in the Spanish quarter of L.A. police try to arrest a couple running a shady floor show. Hiding in a church, the girl finds an abandoned baby and uses it as cover to escape capture. Thus she finds herself with a baby she is becoming ever more fond of, a helpful doctor himself too fond of the bottle, and a husband who has disappeared. Dare she try and change her ways and keep the child?",
-      "director": [
-        "Steve Sekely"
-      ],
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0031656/img",
-      "runtime": "78 min"
-    },
-    {
-      "id": "tt0032981",
-      "type": "movie",
-      "name": "Remember the Night",
-      "poster": "https://images.metahub.space/poster/medium/tt0032981/img",
-      "releaseInfo": "1939",
-      "background": "https://images.metahub.space/background/medium/tt0032981/img",
-      "cast": [
-        "Barbara Stanwyck",
-        "Fred MacMurray",
-        "Beulah Bondi"
-      ],
-      "description": "Love blooms between a sympathetic attorney and the comely shoplifter he has taken home for the Christmas holiday.",
-      "director": [
-        "Mitchell Leisen"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0032981/img",
-      "runtime": "94 min"
-    },
-    {
-      "id": "tt0029942",
-      "type": "movie",
-      "name": "Boys Town",
-      "poster": "https://images.metahub.space/poster/medium/tt0029942/img",
-      "releaseInfo": "1938",
-      "background": "https://images.metahub.space/background/medium/tt0029942/img",
-      "cast": [
-        "Spencer Tracy",
-        "Mickey Rooney",
-        "Henry Hull"
-      ],
-      "description": "When a death row prisoner tells him he wouldn't have led a life of crime if only he had had one friend as a child, Father Edward Flanagan decides to start a home for young boys.",
-      "director": [
-        "Norman Taurog"
-      ],
-      "genres": [
-        "Biography",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0029942/img",
-      "runtime": "96 min"
-    },
-    {
-      "id": "tt0029992",
-      "type": "movie",
-      "name": "A Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0029992/img",
-      "releaseInfo": "1938",
-      "background": "https://images.metahub.space/background/medium/tt0029992/img",
-      "cast": [
-        "Reginald Owen",
-        "Gene Lockhart",
-        "Kathleen Lockhart"
-      ],
-      "description": "An elderly miser learns the error of his ways on Christmas Eve.",
-      "director": [
-        "Edwin L. Marin"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0029992/img",
-      "runtime": "69 min"
-    },
-    {
-      "id": "tt0030386",
-      "type": "movie",
-      "name": "Love Finds Andy Hardy",
-      "poster": "https://images.metahub.space/poster/medium/tt0030386/img",
-      "releaseInfo": "1938",
-      "background": "https://images.metahub.space/background/medium/tt0030386/img",
-      "cast": [
-        "Mickey Rooney",
-        "Lewis Stone",
-        "Fay Holden",
-        "Cecilia Parker"
-      ],
-      "description": "Andy's girlfriend Polly is planning to spend Christmas at her grandmother's, which puts a kink in his plans to take her to the country club Christmas party. He agrees (for a fee) to pretend to be the boyfriend of his buddy Beezy's girl Cynthia to discourage other suitors (Beezy is also leaving for the holidays), but Andy soon finds her too infatuated with him. Meanwhile, Andy's next door neighbor Betsy begins to fall in love with Andy even though she's younger than him. Everything comes to a head at the country club party.",
-      "director": [
-        "George B. Seitz"
-      ],
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
       "imdbRating": "6.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0030386/img",
+      "logo": "https://live.metahub.space/logo/medium/tt0039761/img",
       "runtime": "91 min"
     },
     {
-      "id": "tt0027293",
+      "id": "tt0030241",
       "type": "movie",
-      "name": "And So They Were Married",
-      "poster": "https://images.metahub.space/poster/medium/tt0027293/img",
-      "releaseInfo": "1936",
-      "background": "https://images.metahub.space/background/medium/tt0027293/img",
+      "name": "Holiday",
+      "poster": "https://images.metahub.space/poster/medium/tt0030241/img",
+      "releaseInfo": "1938",
+      "background": "https://images.metahub.space/background/medium/tt0030241/img",
       "cast": [
-        "Melvyn Douglas",
-        "Mary Astor",
-        "Edith Fellows",
-        "Jackie Moran"
+        "Katharine Hepburn",
+        "Cary Grant",
+        "Doris Nolan"
       ],
-      "description": "A bitter divorc�e and a grumpy widower find themselves stuck in a hotel that is cut off from the outside by a snowstorm. Although both have no intention of getting married again, they begin to fall for each other. Their children, however, are determined to see that the \"romance\" never gets off the ground and do everything they can to see that they are kept apart.",
+      "description": "A young man in love with a girl from a rich family finds his unorthodox plan to go on holiday for the early years of his life met with skepticism by everyone except for his fiancée's eccentric sister and long-suffering brother.",
       "director": [
-        "Elliott Nugent"
+        "George Cukor"
       ],
       "genres": [
         "Comedy",
         "Romance"
       ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0027293/img",
-      "runtime": "74 min"
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0030241/img",
+      "runtime": "97 min"
     },
     {
-      "id": "tt0028367",
+      "id": "tt0027260",
       "type": "movie",
-      "name": "Three Godfathers",
-      "poster": "https://images.metahub.space/poster/medium/tt0028367/img",
+      "name": "After the Thin Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0027260/img",
       "releaseInfo": "1936",
-      "background": "https://images.metahub.space/background/medium/tt0028367/img",
-      "cast": [
-        "Chester Morris",
-        "Lewis Stone",
-        "Walter Brennan",
-        "Irene Hervey"
-      ],
-      "description": "Four outlaws come to New Jerusalem, a town full of courteous and religious people, to rob the bank. After shooting the president of the bank, only three make it out of town followed by the posse. By the time they get to the second desert water hole, they find it dry and also find a wagon with a dying mother and baby. When the horses are dead the next morning, the three outlaws have no choice but to try to walk back to New Jerusalem and only two want to take the baby.",
-      "director": [
-        "Richard Boleslawski"
-      ],
-      "genres": [
-        "Western"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0028367/img",
-      "runtime": "81 min"
-    },
-    {
-      "id": "tt0027845",
-      "type": "movie",
-      "name": "Kind Lady",
-      "poster": "https://images.metahub.space/poster/medium/tt0027845/img",
-      "releaseInfo": "1935",
-      "background": "https://images.metahub.space/background/medium/tt0027845/img",
-      "cast": [
-        "Aline MacMahon",
-        "Basil Rathbone",
-        "Mary Carlisle"
-      ],
-      "description": "Henry, a homeless artist, is invited in from the cold by Mary. Her kindness is exploited as Henry, his family and friends manipulate their way into living in her home. Mary tries to get rid of them, but they have their own scheme ...",
-      "director": [
-        "George B. Seitz"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0027845/img",
-      "runtime": "76 min"
-    },
-    {
-      "id": "tt0025878",
-      "type": "movie",
-      "name": "The Thin Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0025878/img",
-      "releaseInfo": "1934",
-      "background": "https://images.metahub.space/background/medium/tt0025878/img",
+      "background": "https://images.metahub.space/background/medium/tt0027260/img",
       "cast": [
         "William Powell",
         "Myrna Loy",
-        "Maureen O&apos;Sullivan"
+        "James Stewart"
       ],
-      "description": "Former detective Nick Charles and his wealthy wife Nora investigate a murder case, mostly for the fun of it.",
+      "description": "Private detective Nick Charles and his wealthy wife Nora are back home at last and hoping for a quiet New Year when there is a murder. The obvious suspect is his wife, Nora's cousin, Selma.",
       "director": [
         "W.S. Van Dyke"
       ],
@@ -1624,57 +610,9 @@
         "Crime",
         "Mystery"
       ],
-      "imdbRating": "7.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0025878/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0024264",
-      "type": "movie",
-      "name": "Little Women",
-      "poster": "https://images.metahub.space/poster/medium/tt0024264/img",
-      "releaseInfo": "1933",
-      "background": "https://images.metahub.space/background/medium/tt0024264/img",
-      "cast": [
-        "Katharine Hepburn",
-        "Joan Bennett",
-        "Paul Lukas"
-      ],
-      "description": "A chronicle of the lives of sisters growing up in 19th-century New England. Four sisters fight to keep their family together and find love while their father is off fighting in the Civil War.",
-      "director": [
-        "George Cukor"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0024264/img",
-      "runtime": "115 min"
-    },
-    {
-      "id": "tt0019976",
-      "type": "movie",
-      "name": "Hell's Heroes",
-      "poster": "https://images.metahub.space/poster/medium/tt0019976/img",
-      "releaseInfo": "1929",
-      "background": "https://images.metahub.space/background/medium/tt0019976/img",
-      "cast": [
-        "Charles Bickford",
-        "Raymond Hatton",
-        "Fred Kohler"
-      ],
-      "description": "Three bank robbers on the run happen across a woman about to give birth in an abandoned covered wagon. Before she dies, she names the three bandits as her newborn son's godfathers.",
-      "director": [
-        "William Wyler"
-      ],
-      "genres": [
-        "Western"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0019976/img",
-      "runtime": "68 min"
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0027260/img",
+      "runtime": "112 min"
     }
   ]
 }
