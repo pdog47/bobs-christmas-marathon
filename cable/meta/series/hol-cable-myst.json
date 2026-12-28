@@ -3,75 +3,19 @@
     "id": "hol-cable-myst",
     "type": "series",
     "name": "05 MYST · Mysteries",
-    "poster": "https://images.metahub.space/poster/medium/tt2701582/img",
-    "background": "https://images.metahub.space/background/medium/tt2701582/img",
-    "description": "ON NOW, till 12:00 AM CT: Endeavour · Oracle\n12:00 AM: Father Brown · The Red Death\n1:00 AM: Endeavour · Oracle\n3:00 AM: A Touch of Frost · Line of Fire (2)\n05 MYST · Mysteries · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0108967/img",
+    "background": "https://images.metahub.space/background/medium/tt0108967/img",
+    "description": "ON NOW, till 10:00 AM CT: A Touch of Frost · Line of Fire (2)\n10:00 AM: Endeavour · Oracle\n12:00 PM: A Touch of Frost · Line of Fire (2)\n2:00 PM: Death in Paradise · La Murder Le Diable\n05 MYST · Mysteries · New Years",
     "genres": [
       "New Years",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt2701582:7:1",
-        "title": "ON NOW · Endeavour · Oracle",
+        "id": "tt0108967:7:2",
+        "title": "ON NOW · A Touch of Frost · Line of Fire (2)",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
-        "released": "2020-02-09T00:00:00.000Z"
-      },
-      {
-        "id": "tt2215842:9:10",
-        "title": "12:00 AM · Father Brown · The Red Death",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
-        "released": "2022-01-14T00:00:00.000Z"
-      },
-      {
-        "id": "tt2701582:7:1",
-        "title": "1:00 AM · Endeavour · Oracle",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
-        "released": "2020-02-09T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108967:7:2",
-        "title": "3:00 AM · A Touch of Frost · Line of Fire (2)",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
-        "released": "1999-12-31T00:00:00.000Z"
-      },
-      {
-        "id": "tt1888075:9:1",
-        "title": "5:00 AM · Death in Paradise · La Murder Le Diable",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
-        "released": "2020-01-09T00:00:00.000Z"
-      },
-      {
-        "id": "tt1888075:9:1",
-        "title": "6:00 AM · Death in Paradise · La Murder Le Diable",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
-        "released": "2020-01-09T00:00:00.000Z"
-      },
-      {
-        "id": "tt2215842:9:10",
-        "title": "7:00 AM · Father Brown · The Red Death",
-        "season": 1,
-        "episode": 7,
-        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
-        "released": "2022-01-14T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108967:7:2",
-        "title": "8:00 AM · A Touch of Frost · Line of Fire (2)",
-        "season": 1,
-        "episode": 8,
         "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
         "released": "1999-12-31T00:00:00.000Z"
       },
@@ -79,7 +23,7 @@
         "id": "tt2701582:7:1",
         "title": "10:00 AM · Endeavour · Oracle",
         "season": 1,
-        "episode": 9,
+        "episode": 2,
         "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
         "released": "2020-02-09T00:00:00.000Z"
       },
@@ -87,7 +31,7 @@
         "id": "tt0108967:7:2",
         "title": "12:00 PM · A Touch of Frost · Line of Fire (2)",
         "season": 1,
-        "episode": 10,
+        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
         "released": "1999-12-31T00:00:00.000Z"
       },
@@ -95,7 +39,7 @@
         "id": "tt1888075:9:1",
         "title": "2:00 PM · Death in Paradise · La Murder Le Diable",
         "season": 1,
-        "episode": 11,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
         "released": "2020-01-09T00:00:00.000Z"
       },
@@ -103,7 +47,7 @@
         "id": "tt2701582:7:1",
         "title": "3:00 PM · Endeavour · Oracle",
         "season": 1,
-        "episode": 12,
+        "episode": 5,
         "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
         "released": "2020-02-09T00:00:00.000Z"
       },
@@ -111,7 +55,7 @@
         "id": "tt2215842:9:10",
         "title": "5:00 PM · Father Brown · The Red Death",
         "season": 1,
-        "episode": 13,
+        "episode": 6,
         "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
         "released": "2022-01-14T00:00:00.000Z"
       },
@@ -119,7 +63,7 @@
         "id": "tt1888075:9:1",
         "title": "6:00 PM · Death in Paradise · La Murder Le Diable",
         "season": 1,
-        "episode": 14,
+        "episode": 7,
         "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
         "released": "2020-01-09T00:00:00.000Z"
       },
@@ -127,7 +71,7 @@
         "id": "tt2701582:7:1",
         "title": "7:00 PM · Endeavour · Oracle",
         "season": 1,
-        "episode": 15,
+        "episode": 8,
         "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
         "released": "2020-02-09T00:00:00.000Z"
       },
@@ -135,7 +79,7 @@
         "id": "tt0108967:7:2",
         "title": "9:00 PM · A Touch of Frost · Line of Fire (2)",
         "season": 1,
-        "episode": 16,
+        "episode": 9,
         "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
         "released": "1999-12-31T00:00:00.000Z"
       },
@@ -143,9 +87,57 @@
         "id": "tt2215842:9:10",
         "title": "11:00 PM · Father Brown · The Red Death",
         "season": 1,
-        "episode": 17,
+        "episode": 10,
         "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
         "released": "2022-01-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt1888075:9:1",
+        "title": "12:00 AM · Death in Paradise · La Murder Le Diable",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt2215842:9:10",
+        "title": "1:00 AM · Father Brown · The Red Death",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
+        "released": "2022-01-14T00:00:00.000Z"
+      },
+      {
+        "id": "tt2701582:7:1",
+        "title": "2:00 AM · Endeavour · Oracle",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
+        "released": "2020-02-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108967:7:2",
+        "title": "4:00 AM · A Touch of Frost · Line of Fire (2)",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
+        "released": "1999-12-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt1888075:9:1",
+        "title": "6:00 AM · Death in Paradise · La Murder Le Diable",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
+        "released": "2020-01-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt2701582:7:1",
+        "title": "7:00 AM · Endeavour · Oracle",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
+        "released": "2020-02-09T00:00:00.000Z"
       }
     ]
   }
