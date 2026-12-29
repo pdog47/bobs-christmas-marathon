@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:03-06:00",
+  "generated": "2026-12-29T07:30-06:00",
   "holiday": "New Years",
   "timezone": "America/Chicago",
   "channels": [
@@ -10,292 +10,292 @@
       "holiday": "Christmas",
       "slots": [
         {
-          "start": "2026-12-28T06:00-06:00",
-          "end": "2026-12-28T06:30-06:00",
-          "id": "tt1561755:15:9",
-          "title": "Bob's Burgers · Dog Christmas Day After Afternoon"
-        },
-        {
-          "start": "2026-12-28T06:30-06:00",
-          "end": "2026-12-28T07:00-06:00",
-          "id": "tt1561755:16:9",
-          "title": "Bob's Burgers · It's a Stunterful Life"
-        },
-        {
-          "start": "2026-12-28T07:00-06:00",
-          "end": "2026-12-28T07:30-06:00",
-          "id": "tt1561755:7:7",
-          "title": "Bob's Burgers · The Last Gingerbread House on the Left"
-        },
-        {
-          "start": "2026-12-28T07:30-06:00",
-          "end": "2026-12-28T08:00-06:00",
-          "id": "tt1561755:3:9",
-          "title": "Bob's Burgers · Bob Rest Ye Merry Gentle-Mannequins"
-        },
-        {
-          "start": "2026-12-28T08:00-06:00",
-          "end": "2026-12-28T08:30-06:00",
-          "id": "tt1561755:13:10",
-          "title": "Bob's Burgers · The Plight Before Christmas"
-        },
-        {
-          "start": "2026-12-28T08:30-06:00",
-          "end": "2026-12-28T09:00-06:00",
-          "id": "tt1561755:4:8",
-          "title": "Bob's Burgers · Christmas in the Car"
-        },
-        {
-          "start": "2026-12-28T09:00-06:00",
-          "end": "2026-12-28T09:30-06:00",
-          "id": "tt1561755:8:6",
-          "title": "Bob's Burgers · The Bleakening (1)"
-        },
-        {
-          "start": "2026-12-28T09:30-06:00",
-          "end": "2026-12-28T10:00-06:00",
-          "id": "tt1561755:0:11",
-          "title": "Bob's Burgers · On the Fort Day of Christmas"
-        },
-        {
-          "start": "2026-12-28T10:00-06:00",
-          "end": "2026-12-28T10:30-06:00",
+          "start": "2026-12-29T06:00-06:00",
+          "end": "2026-12-29T06:30-06:00",
           "id": "tt1561755:9:10",
           "title": "Bob's Burgers · Better Off Sled"
         },
         {
-          "start": "2026-12-28T10:30-06:00",
-          "end": "2026-12-28T11:00-06:00",
-          "id": "tt1561755:6:5",
-          "title": "Bob's Burgers · Nice-Capades"
-        },
-        {
-          "start": "2026-12-28T11:00-06:00",
-          "end": "2026-12-28T11:30-06:00",
-          "id": "tt1561755:11:10",
-          "title": "Bob's Burgers · Yachty or Nice"
-        },
-        {
-          "start": "2026-12-28T11:30-06:00",
-          "end": "2026-12-28T12:00-06:00",
-          "id": "tt1561755:10:10",
-          "title": "Bob's Burgers · Have Yourself a Maily Linda Christmas"
-        },
-        {
-          "start": "2026-12-28T12:00-06:00",
-          "end": "2026-12-28T12:30-06:00",
-          "id": "tt1561755:14:10",
-          "title": "Bob's Burgers · The Nightmare 2 Days Before Christmas"
-        },
-        {
-          "start": "2026-12-28T12:30-06:00",
-          "end": "2026-12-28T13:00-06:00",
-          "id": "tt1561755:12:10",
-          "title": "Bob's Burgers · Gene's Christmas Break"
-        },
-        {
-          "start": "2026-12-28T13:00-06:00",
-          "end": "2026-12-28T13:30-06:00",
-          "id": "tt1561755:5:6",
-          "title": "Bob's Burgers · Father of the Bob"
-        },
-        {
-          "start": "2026-12-28T13:30-06:00",
-          "end": "2026-12-28T14:00-06:00",
-          "id": "tt1561755:8:7",
-          "title": "Bob's Burgers · The Bleakening (2)"
-        },
-        {
-          "start": "2026-12-28T14:00-06:00",
-          "end": "2026-12-28T14:30-06:00",
-          "id": "tt1561755:3:9",
-          "title": "Bob's Burgers · Bob Rest Ye Merry Gentle-Mannequins"
-        },
-        {
-          "start": "2026-12-28T14:30-06:00",
-          "end": "2026-12-28T15:00-06:00",
-          "id": "tt1561755:9:10",
-          "title": "Bob's Burgers · Better Off Sled"
-        },
-        {
-          "start": "2026-12-28T15:00-06:00",
-          "end": "2026-12-28T15:30-06:00",
-          "id": "tt1561755:12:10",
-          "title": "Bob's Burgers · Gene's Christmas Break"
-        },
-        {
-          "start": "2026-12-28T15:30-06:00",
-          "end": "2026-12-28T16:00-06:00",
-          "id": "tt1561755:16:9",
-          "title": "Bob's Burgers · It's a Stunterful Life"
-        },
-        {
-          "start": "2026-12-28T16:00-06:00",
-          "end": "2026-12-28T16:30-06:00",
-          "id": "tt1561755:15:9",
-          "title": "Bob's Burgers · Dog Christmas Day After Afternoon"
-        },
-        {
-          "start": "2026-12-28T16:30-06:00",
-          "end": "2026-12-28T17:00-06:00",
-          "id": "tt1561755:11:10",
-          "title": "Bob's Burgers · Yachty or Nice"
-        },
-        {
-          "start": "2026-12-28T17:00-06:00",
-          "end": "2026-12-28T17:30-06:00",
-          "id": "tt1561755:10:10",
-          "title": "Bob's Burgers · Have Yourself a Maily Linda Christmas"
-        },
-        {
-          "start": "2026-12-28T17:30-06:00",
-          "end": "2026-12-28T18:00-06:00",
-          "id": "tt1561755:6:5",
-          "title": "Bob's Burgers · Nice-Capades"
-        },
-        {
-          "start": "2026-12-28T18:00-06:00",
-          "end": "2026-12-28T18:30-06:00",
+          "start": "2026-12-29T06:30-06:00",
+          "end": "2026-12-29T07:00-06:00",
           "id": "tt1561755:7:7",
           "title": "Bob's Burgers · The Last Gingerbread House on the Left"
         },
         {
-          "start": "2026-12-28T18:30-06:00",
-          "end": "2026-12-28T19:00-06:00",
+          "start": "2026-12-29T07:00-06:00",
+          "end": "2026-12-29T07:30-06:00",
           "id": "tt1561755:4:8",
           "title": "Bob's Burgers · Christmas in the Car"
         },
         {
-          "start": "2026-12-28T19:00-06:00",
-          "end": "2026-12-28T19:30-06:00",
-          "id": "tt1561755:0:11",
-          "title": "Bob's Burgers · On the Fort Day of Christmas"
-        },
-        {
-          "start": "2026-12-28T19:30-06:00",
-          "end": "2026-12-28T20:00-06:00",
-          "id": "tt1561755:8:7",
-          "title": "Bob's Burgers · The Bleakening (2)"
-        },
-        {
-          "start": "2026-12-28T20:00-06:00",
-          "end": "2026-12-28T20:30-06:00",
-          "id": "tt1561755:8:6",
-          "title": "Bob's Burgers · The Bleakening (1)"
-        },
-        {
-          "start": "2026-12-28T20:30-06:00",
-          "end": "2026-12-28T21:00-06:00",
-          "id": "tt1561755:5:6",
-          "title": "Bob's Burgers · Father of the Bob"
-        },
-        {
-          "start": "2026-12-28T21:00-06:00",
-          "end": "2026-12-28T21:30-06:00",
+          "start": "2026-12-29T07:30-06:00",
+          "end": "2026-12-29T08:00-06:00",
           "id": "tt1561755:13:10",
           "title": "Bob's Burgers · The Plight Before Christmas"
         },
         {
-          "start": "2026-12-28T21:30-06:00",
-          "end": "2026-12-28T22:00-06:00",
-          "id": "tt1561755:14:10",
-          "title": "Bob's Burgers · The Nightmare 2 Days Before Christmas"
-        },
-        {
-          "start": "2026-12-28T22:00-06:00",
-          "end": "2026-12-28T22:30-06:00",
-          "id": "tt1561755:16:9",
-          "title": "Bob's Burgers · It's a Stunterful Life"
-        },
-        {
-          "start": "2026-12-28T22:30-06:00",
-          "end": "2026-12-28T23:00-06:00",
-          "id": "tt1561755:7:7",
-          "title": "Bob's Burgers · The Last Gingerbread House on the Left"
-        },
-        {
-          "start": "2026-12-28T23:00-06:00",
-          "end": "2026-12-28T23:30-06:00",
-          "id": "tt1561755:11:10",
-          "title": "Bob's Burgers · Yachty or Nice"
-        },
-        {
-          "start": "2026-12-28T23:30-06:00",
-          "end": "2026-12-29T00:00-06:00",
-          "id": "tt1561755:13:10",
-          "title": "Bob's Burgers · The Plight Before Christmas"
-        },
-        {
-          "start": "2026-12-29T00:00-06:00",
-          "end": "2026-12-29T00:30-06:00",
-          "id": "tt1561755:15:9",
-          "title": "Bob's Burgers · Dog Christmas Day After Afternoon"
-        },
-        {
-          "start": "2026-12-29T00:30-06:00",
-          "end": "2026-12-29T01:00-06:00",
-          "id": "tt1561755:6:5",
-          "title": "Bob's Burgers · Nice-Capades"
-        },
-        {
-          "start": "2026-12-29T01:00-06:00",
-          "end": "2026-12-29T01:30-06:00",
-          "id": "tt1561755:12:10",
-          "title": "Bob's Burgers · Gene's Christmas Break"
-        },
-        {
-          "start": "2026-12-29T01:30-06:00",
-          "end": "2026-12-29T02:00-06:00",
-          "id": "tt1561755:0:11",
-          "title": "Bob's Burgers · On the Fort Day of Christmas"
-        },
-        {
-          "start": "2026-12-29T02:00-06:00",
-          "end": "2026-12-29T02:30-06:00",
-          "id": "tt1561755:4:8",
-          "title": "Bob's Burgers · Christmas in the Car"
-        },
-        {
-          "start": "2026-12-29T02:30-06:00",
-          "end": "2026-12-29T03:00-06:00",
-          "id": "tt1561755:8:6",
-          "title": "Bob's Burgers · The Bleakening (1)"
-        },
-        {
-          "start": "2026-12-29T03:00-06:00",
-          "end": "2026-12-29T03:30-06:00",
-          "id": "tt1561755:5:6",
-          "title": "Bob's Burgers · Father of the Bob"
-        },
-        {
-          "start": "2026-12-29T03:30-06:00",
-          "end": "2026-12-29T04:00-06:00",
+          "start": "2026-12-29T08:00-06:00",
+          "end": "2026-12-29T08:30-06:00",
           "id": "tt1561755:3:9",
           "title": "Bob's Burgers · Bob Rest Ye Merry Gentle-Mannequins"
         },
         {
-          "start": "2026-12-29T04:00-06:00",
-          "end": "2026-12-29T04:30-06:00",
-          "id": "tt1561755:8:7",
-          "title": "Bob's Burgers · The Bleakening (2)"
+          "start": "2026-12-29T08:30-06:00",
+          "end": "2026-12-29T09:00-06:00",
+          "id": "tt1561755:0:11",
+          "title": "Bob's Burgers · On the Fort Day of Christmas"
         },
         {
-          "start": "2026-12-29T04:30-06:00",
-          "end": "2026-12-29T05:00-06:00",
+          "start": "2026-12-29T09:00-06:00",
+          "end": "2026-12-29T09:30-06:00",
           "id": "tt1561755:14:10",
           "title": "Bob's Burgers · The Nightmare 2 Days Before Christmas"
         },
         {
-          "start": "2026-12-29T05:00-06:00",
-          "end": "2026-12-29T05:30-06:00",
+          "start": "2026-12-29T09:30-06:00",
+          "end": "2026-12-29T10:00-06:00",
+          "id": "tt1561755:11:10",
+          "title": "Bob's Burgers · Yachty or Nice"
+        },
+        {
+          "start": "2026-12-29T10:00-06:00",
+          "end": "2026-12-29T10:30-06:00",
+          "id": "tt1561755:8:6",
+          "title": "Bob's Burgers · The Bleakening (1)"
+        },
+        {
+          "start": "2026-12-29T10:30-06:00",
+          "end": "2026-12-29T11:00-06:00",
+          "id": "tt1561755:8:7",
+          "title": "Bob's Burgers · The Bleakening (2)"
+        },
+        {
+          "start": "2026-12-29T11:00-06:00",
+          "end": "2026-12-29T11:30-06:00",
+          "id": "tt1561755:5:6",
+          "title": "Bob's Burgers · Father of the Bob"
+        },
+        {
+          "start": "2026-12-29T11:30-06:00",
+          "end": "2026-12-29T12:00-06:00",
           "id": "tt1561755:10:10",
           "title": "Bob's Burgers · Have Yourself a Maily Linda Christmas"
         },
         {
-          "start": "2026-12-29T05:30-06:00",
-          "end": "2026-12-29T06:00-06:00",
+          "start": "2026-12-29T12:00-06:00",
+          "end": "2026-12-29T12:30-06:00",
+          "id": "tt1561755:16:9",
+          "title": "Bob's Burgers · It's a Stunterful Life"
+        },
+        {
+          "start": "2026-12-29T12:30-06:00",
+          "end": "2026-12-29T13:00-06:00",
+          "id": "tt1561755:15:9",
+          "title": "Bob's Burgers · Dog Christmas Day After Afternoon"
+        },
+        {
+          "start": "2026-12-29T13:00-06:00",
+          "end": "2026-12-29T13:30-06:00",
+          "id": "tt1561755:6:5",
+          "title": "Bob's Burgers · Nice-Capades"
+        },
+        {
+          "start": "2026-12-29T13:30-06:00",
+          "end": "2026-12-29T14:00-06:00",
+          "id": "tt1561755:12:10",
+          "title": "Bob's Burgers · Gene's Christmas Break"
+        },
+        {
+          "start": "2026-12-29T14:00-06:00",
+          "end": "2026-12-29T14:30-06:00",
+          "id": "tt1561755:0:11",
+          "title": "Bob's Burgers · On the Fort Day of Christmas"
+        },
+        {
+          "start": "2026-12-29T14:30-06:00",
+          "end": "2026-12-29T15:00-06:00",
+          "id": "tt1561755:4:8",
+          "title": "Bob's Burgers · Christmas in the Car"
+        },
+        {
+          "start": "2026-12-29T15:00-06:00",
+          "end": "2026-12-29T15:30-06:00",
+          "id": "tt1561755:14:10",
+          "title": "Bob's Burgers · The Nightmare 2 Days Before Christmas"
+        },
+        {
+          "start": "2026-12-29T15:30-06:00",
+          "end": "2026-12-29T16:00-06:00",
+          "id": "tt1561755:8:6",
+          "title": "Bob's Burgers · The Bleakening (1)"
+        },
+        {
+          "start": "2026-12-29T16:00-06:00",
+          "end": "2026-12-29T16:30-06:00",
+          "id": "tt1561755:7:7",
+          "title": "Bob's Burgers · The Last Gingerbread House on the Left"
+        },
+        {
+          "start": "2026-12-29T16:30-06:00",
+          "end": "2026-12-29T17:00-06:00",
           "id": "tt1561755:9:10",
           "title": "Bob's Burgers · Better Off Sled"
+        },
+        {
+          "start": "2026-12-29T17:00-06:00",
+          "end": "2026-12-29T17:30-06:00",
+          "id": "tt1561755:3:9",
+          "title": "Bob's Burgers · Bob Rest Ye Merry Gentle-Mannequins"
+        },
+        {
+          "start": "2026-12-29T17:30-06:00",
+          "end": "2026-12-29T18:00-06:00",
+          "id": "tt1561755:15:9",
+          "title": "Bob's Burgers · Dog Christmas Day After Afternoon"
+        },
+        {
+          "start": "2026-12-29T18:00-06:00",
+          "end": "2026-12-29T18:30-06:00",
+          "id": "tt1561755:11:10",
+          "title": "Bob's Burgers · Yachty or Nice"
+        },
+        {
+          "start": "2026-12-29T18:30-06:00",
+          "end": "2026-12-29T19:00-06:00",
+          "id": "tt1561755:13:10",
+          "title": "Bob's Burgers · The Plight Before Christmas"
+        },
+        {
+          "start": "2026-12-29T19:00-06:00",
+          "end": "2026-12-29T19:30-06:00",
+          "id": "tt1561755:5:6",
+          "title": "Bob's Burgers · Father of the Bob"
+        },
+        {
+          "start": "2026-12-29T19:30-06:00",
+          "end": "2026-12-29T20:00-06:00",
+          "id": "tt1561755:10:10",
+          "title": "Bob's Burgers · Have Yourself a Maily Linda Christmas"
+        },
+        {
+          "start": "2026-12-29T20:00-06:00",
+          "end": "2026-12-29T20:30-06:00",
+          "id": "tt1561755:16:9",
+          "title": "Bob's Burgers · It's a Stunterful Life"
+        },
+        {
+          "start": "2026-12-29T20:30-06:00",
+          "end": "2026-12-29T21:00-06:00",
+          "id": "tt1561755:8:7",
+          "title": "Bob's Burgers · The Bleakening (2)"
+        },
+        {
+          "start": "2026-12-29T21:00-06:00",
+          "end": "2026-12-29T21:30-06:00",
+          "id": "tt1561755:6:5",
+          "title": "Bob's Burgers · Nice-Capades"
+        },
+        {
+          "start": "2026-12-29T21:30-06:00",
+          "end": "2026-12-29T22:00-06:00",
+          "id": "tt1561755:12:10",
+          "title": "Bob's Burgers · Gene's Christmas Break"
+        },
+        {
+          "start": "2026-12-29T22:00-06:00",
+          "end": "2026-12-29T22:30-06:00",
+          "id": "tt1561755:8:6",
+          "title": "Bob's Burgers · The Bleakening (1)"
+        },
+        {
+          "start": "2026-12-29T22:30-06:00",
+          "end": "2026-12-29T23:00-06:00",
+          "id": "tt1561755:16:9",
+          "title": "Bob's Burgers · It's a Stunterful Life"
+        },
+        {
+          "start": "2026-12-29T23:00-06:00",
+          "end": "2026-12-29T23:30-06:00",
+          "id": "tt1561755:3:9",
+          "title": "Bob's Burgers · Bob Rest Ye Merry Gentle-Mannequins"
+        },
+        {
+          "start": "2026-12-29T23:30-06:00",
+          "end": "2026-12-30T00:00-06:00",
+          "id": "tt1561755:0:11",
+          "title": "Bob's Burgers · On the Fort Day of Christmas"
+        },
+        {
+          "start": "2026-12-30T00:00-06:00",
+          "end": "2026-12-30T00:30-06:00",
+          "id": "tt1561755:9:10",
+          "title": "Bob's Burgers · Better Off Sled"
+        },
+        {
+          "start": "2026-12-30T00:30-06:00",
+          "end": "2026-12-30T01:00-06:00",
+          "id": "tt1561755:12:10",
+          "title": "Bob's Burgers · Gene's Christmas Break"
+        },
+        {
+          "start": "2026-12-30T01:00-06:00",
+          "end": "2026-12-30T01:30-06:00",
+          "id": "tt1561755:13:10",
+          "title": "Bob's Burgers · The Plight Before Christmas"
+        },
+        {
+          "start": "2026-12-30T01:30-06:00",
+          "end": "2026-12-30T02:00-06:00",
+          "id": "tt1561755:10:10",
+          "title": "Bob's Burgers · Have Yourself a Maily Linda Christmas"
+        },
+        {
+          "start": "2026-12-30T02:00-06:00",
+          "end": "2026-12-30T02:30-06:00",
+          "id": "tt1561755:4:8",
+          "title": "Bob's Burgers · Christmas in the Car"
+        },
+        {
+          "start": "2026-12-30T02:30-06:00",
+          "end": "2026-12-30T03:00-06:00",
+          "id": "tt1561755:6:5",
+          "title": "Bob's Burgers · Nice-Capades"
+        },
+        {
+          "start": "2026-12-30T03:00-06:00",
+          "end": "2026-12-30T03:30-06:00",
+          "id": "tt1561755:5:6",
+          "title": "Bob's Burgers · Father of the Bob"
+        },
+        {
+          "start": "2026-12-30T03:30-06:00",
+          "end": "2026-12-30T04:00-06:00",
+          "id": "tt1561755:11:10",
+          "title": "Bob's Burgers · Yachty or Nice"
+        },
+        {
+          "start": "2026-12-30T04:00-06:00",
+          "end": "2026-12-30T04:30-06:00",
+          "id": "tt1561755:7:7",
+          "title": "Bob's Burgers · The Last Gingerbread House on the Left"
+        },
+        {
+          "start": "2026-12-30T04:30-06:00",
+          "end": "2026-12-30T05:00-06:00",
+          "id": "tt1561755:8:7",
+          "title": "Bob's Burgers · The Bleakening (2)"
+        },
+        {
+          "start": "2026-12-30T05:00-06:00",
+          "end": "2026-12-30T05:30-06:00",
+          "id": "tt1561755:15:9",
+          "title": "Bob's Burgers · Dog Christmas Day After Afternoon"
+        },
+        {
+          "start": "2026-12-30T05:30-06:00",
+          "end": "2026-12-30T06:00-06:00",
+          "id": "tt1561755:14:10",
+          "title": "Bob's Burgers · The Nightmare 2 Days Before Christmas"
         }
       ]
     },
@@ -306,316 +306,322 @@
       "holiday": "Christmas",
       "slots": [
         {
-          "start": "2026-12-28T06:00-06:00",
-          "end": "2026-12-28T06:30-06:00",
-          "id": "tt0149460:2:8",
-          "title": "Futurama · Xmas Story"
+          "start": "2026-12-29T06:00-06:00",
+          "end": "2026-12-29T06:30-06:00",
+          "id": "tt0096697:22:8",
+          "title": "The Simpsons · The Fight Before Christmas"
         },
         {
-          "start": "2026-12-28T06:30-06:00",
-          "end": "2026-12-28T07:00-06:00",
-          "id": "tt0118375:9:2",
-          "title": "King of the Hill · Ms. Wakefield"
+          "start": "2026-12-29T06:30-06:00",
+          "end": "2026-12-29T06:45-06:00",
+          "id": "tt0476922:1:1",
+          "title": "Moral Orel · The Best Christmas Ever"
         },
         {
-          "start": "2026-12-28T07:00-06:00",
-          "end": "2026-12-28T07:30-06:00",
-          "id": "tt3398228:0:1",
-          "title": "BoJack Horseman · Sabrina's Christmas Wish"
-        },
-        {
-          "start": "2026-12-28T07:30-06:00",
-          "end": "2026-12-28T08:00-06:00",
-          "id": "tt0121955:22:10",
-          "title": "South Park · Bike Parade"
-        },
-        {
-          "start": "2026-12-28T08:00-06:00",
-          "end": "2026-12-28T08:30-06:00",
-          "id": "tt8910922:0:4",
-          "title": "Solar Opposites · A Very Solar Holiday Opposites Special"
-        },
-        {
-          "start": "2026-12-28T08:30-06:00",
-          "end": "2026-12-28T08:45-06:00",
-          "id": "tt0278877:2:11",
-          "title": "Sealab 2021 · Feast of Alvis"
-        },
-        {
-          "start": "2026-12-28T08:45-06:00",
-          "end": "2026-12-28T09:15-06:00",
-          "id": "tt0118375:4:10",
-          "title": "King of the Hill · Hillennium"
-        },
-        {
-          "start": "2026-12-28T09:15-06:00",
-          "end": "2026-12-28T09:45-06:00",
+          "start": "2026-12-29T06:45-06:00",
+          "end": "2026-12-29T07:15-06:00",
           "id": "tt0182576:9:7",
           "title": "Family Guy · Road to the North Pole"
         },
         {
-          "start": "2026-12-28T09:45-06:00",
-          "end": "2026-12-28T10:15-06:00",
-          "id": "tt0118298:4:2",
-          "title": "Daria · Antisocial Climbers"
+          "start": "2026-12-29T07:15-06:00",
+          "end": "2026-12-29T07:30-06:00",
+          "id": "tt0437745:10:11",
+          "title": "Robot Chicken · Robot Chicken's Santa's Dead (Spoiler Alert) Holiday Murder Thing Special"
         },
         {
-          "start": "2026-12-28T10:15-06:00",
-          "end": "2026-12-28T10:45-06:00",
-          "id": "tt0096697:31:22",
-          "title": "The Simpsons · The Way of the Dog"
+          "start": "2026-12-29T07:30-06:00",
+          "end": "2026-12-29T08:00-06:00",
+          "id": "tt0118375:4:10",
+          "title": "King of the Hill · Hillennium"
         },
         {
-          "start": "2026-12-28T10:45-06:00",
-          "end": "2026-12-28T11:15-06:00",
-          "id": "tt0182576:20:10",
-          "title": "Family Guy · Christmas Crime"
-        },
-        {
-          "start": "2026-12-28T11:15-06:00",
-          "end": "2026-12-28T11:45-06:00",
-          "id": "tt4215734:2:2",
-          "title": "Be Cool, Scooby-Doo! · Scroogie-Doo"
-        },
-        {
-          "start": "2026-12-28T11:45-06:00",
-          "end": "2026-12-28T12:15-06:00",
-          "id": "tt9610166:2:1",
-          "title": "HouseBroken · Who's Found Themselves in One of Those Magical Christmas Life Swap Switcheroos?"
-        },
-        {
-          "start": "2026-12-28T12:15-06:00",
-          "end": "2026-12-28T12:30-06:00",
-          "id": "tt0420939:1:10",
-          "title": "Stroker & Hoop · I Saw Stroker Killing Santa (a.k.a. A Cold, Dead, White Christmas)"
-        },
-        {
-          "start": "2026-12-28T12:30-06:00",
-          "end": "2026-12-28T12:45-06:00",
-          "id": "tt0297494:3:11",
-          "title": "Aqua Teen Hunger Force · T-Shirt of the Living Dead"
-        },
-        {
-          "start": "2026-12-28T12:45-06:00",
-          "end": "2026-12-28T13:15-06:00",
-          "id": "tt0121955:4:17",
-          "title": "South Park · A Very Crappy Christmas"
-        },
-        {
-          "start": "2026-12-28T13:15-06:00",
-          "end": "2026-12-28T13:45-06:00",
-          "id": "tt0096697:0:70",
-          "title": "The Simpsons · The Simpsons Meet The Bocellis In Feliz Navidad"
-        },
-        {
-          "start": "2026-12-28T13:45-06:00",
-          "end": "2026-12-28T14:15-06:00",
-          "id": "tt0118375:8:7",
-          "title": "King of the Hill · Livin' on Reds, Vitamin C, and Propane"
-        },
-        {
-          "start": "2026-12-28T14:15-06:00",
-          "end": "2026-12-28T14:45-06:00",
-          "id": "tt0111942:2:4",
-          "title": "Dr. Katz, Professional Therapist · Office Management"
-        },
-        {
-          "start": "2026-12-28T14:45-06:00",
-          "end": "2026-12-28T15:15-06:00",
-          "id": "tt23469464:3:12",
-          "title": "Universal Basic Guys · Mother Christmas"
-        },
-        {
-          "start": "2026-12-28T15:15-06:00",
-          "end": "2026-12-28T15:45-06:00",
-          "id": "tt7658402:2:10",
-          "title": "Harley Quinn · Dye Hard"
-        },
-        {
-          "start": "2026-12-28T15:45-06:00",
-          "end": "2026-12-28T16:15-06:00",
-          "id": "tt0121955:7:15",
-          "title": "South Park · It's Christmas in Canada"
-        },
-        {
-          "start": "2026-12-28T16:15-06:00",
-          "end": "2026-12-28T16:45-06:00",
+          "start": "2026-12-29T08:00-06:00",
+          "end": "2026-12-29T08:30-06:00",
           "id": "tt1195935:3:7",
           "title": "The Cleveland Show · Die Semi-Hard"
         },
         {
-          "start": "2026-12-28T16:45-06:00",
-          "end": "2026-12-28T17:15-06:00",
-          "id": "tt0149460:7:13",
-          "title": "Futurama · The Futurama Holiday Spectacular"
+          "start": "2026-12-29T08:30-06:00",
+          "end": "2026-12-29T09:00-06:00",
+          "id": "tt0118375:2:11",
+          "title": "King of the Hill · The Unbearable Blindness of Laying"
         },
         {
-          "start": "2026-12-28T17:15-06:00",
-          "end": "2026-12-28T17:45-06:00",
-          "id": "tt0118375:3:9",
-          "title": "King of the Hill · Pretty, Pretty Dresses"
+          "start": "2026-12-29T09:00-06:00",
+          "end": "2026-12-29T09:15-06:00",
+          "id": "tt12074628:2:8",
+          "title": "Smiling Friends · Pim Finally Turns Green"
         },
         {
-          "start": "2026-12-28T17:45-06:00",
-          "end": "2026-12-28T18:15-06:00",
-          "id": "tt9140632:2:10",
-          "title": "The Great North · Dip the Halls Adventure"
+          "start": "2026-12-29T09:15-06:00",
+          "end": "2026-12-29T09:45-06:00",
+          "id": "tt2861424:6:10",
+          "title": "Rick and Morty · Ricktional Mortpoon's Rickmas Mortcation"
         },
         {
-          "start": "2026-12-28T18:15-06:00",
-          "end": "2026-12-28T18:30-06:00",
-          "id": "tt0457146:11:9",
-          "title": "Squidbillies · The War on The War on Christmas"
+          "start": "2026-12-29T09:45-06:00",
+          "end": "2026-12-29T10:15-06:00",
+          "id": "tt0118298:4:2",
+          "title": "Daria · Antisocial Climbers"
         },
         {
-          "start": "2026-12-28T18:30-06:00",
-          "end": "2026-12-28T19:00-06:00",
-          "id": "tt0397306:17:24",
-          "title": "American Dad! · Yule. Tide. Repeat."
+          "start": "2026-12-29T10:15-06:00",
+          "end": "2026-12-29T10:45-06:00",
+          "id": "tt7658402:2:10",
+          "title": "Harley Quinn · Dye Hard"
         },
         {
-          "start": "2026-12-28T19:00-06:00",
-          "end": "2026-12-28T19:30-06:00",
-          "id": "tt9610166:2:2",
-          "title": "HouseBroken · Who's Having a Merry Trashmas?"
+          "start": "2026-12-29T10:45-06:00",
+          "end": "2026-12-29T11:15-06:00",
+          "id": "tt0149460:8:6",
+          "title": "Futurama · I Know What You Did Next Xmas"
         },
         {
-          "start": "2026-12-28T19:30-06:00",
-          "end": "2026-12-28T20:00-06:00",
-          "id": "tt0118375:5:8",
-          "title": "King of the Hill · 'Twas the Nut Before Christmas"
+          "start": "2026-12-29T11:15-06:00",
+          "end": "2026-12-29T11:45-06:00",
+          "id": "tt0096697:31:10",
+          "title": "The Simpsons · Bobby: It's Cold Outside"
         },
         {
-          "start": "2026-12-28T20:00-06:00",
-          "end": "2026-12-28T20:30-06:00",
-          "id": "tt0121955:8:14",
-          "title": "South Park · Woodland Critter Christmas"
-        },
-        {
-          "start": "2026-12-28T20:30-06:00",
-          "end": "2026-12-28T21:00-06:00",
-          "id": "tt4326894:5:7",
-          "title": "F Is for Family · A Very Merry F***ing Christmas"
-        },
-        {
-          "start": "2026-12-28T21:00-06:00",
-          "end": "2026-12-28T21:30-06:00",
-          "id": "tt9140632:3:10",
-          "title": "The Great North · Xmas With The Skanks Adventure"
-        },
-        {
-          "start": "2026-12-28T21:30-06:00",
-          "end": "2026-12-28T22:00-06:00",
-          "id": "tt0182576:11:8",
-          "title": "Family Guy · Jesus, Mary and Joseph"
-        },
-        {
-          "start": "2026-12-28T22:00-06:00",
-          "end": "2026-12-28T22:15-06:00",
-          "id": "tt0297494:1:18",
-          "title": "Aqua Teen Hunger Force · Cybernetic Ghost of Christmas Past from the Future"
-        },
-        {
-          "start": "2026-12-28T22:15-06:00",
-          "end": "2026-12-28T22:45-06:00",
-          "id": "tt0118298:3:4",
-          "title": "Daria · Depth Takes a Holiday"
-        },
-        {
-          "start": "2026-12-28T22:45-06:00",
-          "end": "2026-12-28T23:15-06:00",
-          "id": "tt0397306:10:8",
-          "title": "American Dad! · Minstrel Krampus"
-        },
-        {
-          "start": "2026-12-28T23:15-06:00",
-          "end": "2026-12-28T23:45-06:00",
-          "id": "tt4326894:1:6",
-          "title": "F Is for Family · O Holy Moly Night"
-        },
-        {
-          "start": "2026-12-28T23:45-06:00",
-          "end": "2026-12-29T00:15-06:00",
-          "id": "tt1195935:2:8",
-          "title": "The Cleveland Show · Murray Christmas"
-        },
-        {
-          "start": "2026-12-29T00:15-06:00",
-          "end": "2026-12-29T00:45-06:00",
+          "start": "2026-12-29T11:45-06:00",
+          "end": "2026-12-29T12:15-06:00",
           "id": "tt0397306:13:20",
           "title": "American Dad! · Gifted Me Liberty"
         },
         {
-          "start": "2026-12-29T00:45-06:00",
-          "end": "2026-12-29T01:15-06:00",
-          "id": "tt0096697:14:18",
-          "title": "The Simpsons · Dude, Where's My Ranch?"
+          "start": "2026-12-29T12:15-06:00",
+          "end": "2026-12-29T12:45-06:00",
+          "id": "tt1195935:4:6",
+          "title": "The Cleveland Show · 'Tis the Cleveland to Be Sorry"
         },
         {
-          "start": "2026-12-29T01:15-06:00",
-          "end": "2026-12-29T01:45-06:00",
-          "id": "tt0397306:12:6",
-          "title": "American Dad! · Dreaming of a White Porsche Christmas"
+          "start": "2026-12-29T12:45-06:00",
+          "end": "2026-12-29T13:15-06:00",
+          "id": "tt9068332:1:9",
+          "title": "Bless the Harts · Miracle on Culpepper Slims Boulevard"
         },
         {
-          "start": "2026-12-29T01:45-06:00",
-          "end": "2026-12-29T02:00-06:00",
-          "id": "tt1031283:1:7",
-          "title": "Superjail! · Mr. Grumpy-Pants"
+          "start": "2026-12-29T13:15-06:00",
+          "end": "2026-12-29T13:30-06:00",
+          "id": "tt0420939:1:10",
+          "title": "Stroker & Hoop · I Saw Stroker Killing Santa (a.k.a. A Cold, Dead, White Christmas)"
         },
         {
-          "start": "2026-12-29T02:00-06:00",
-          "end": "2026-12-29T02:30-06:00",
-          "id": "tt0121955:18:10",
-          "title": "South Park · #HappyHolograms"
+          "start": "2026-12-29T13:30-06:00",
+          "end": "2026-12-29T14:00-06:00",
+          "id": "tt0096697:29:9",
+          "title": "The Simpsons · Gone Boy"
         },
         {
-          "start": "2026-12-29T02:30-06:00",
-          "end": "2026-12-29T02:45-06:00",
-          "id": "tt12074628:1:8",
-          "title": "Smiling Friends · Charlie Dies and Doesn't Come Back"
+          "start": "2026-12-29T14:00-06:00",
+          "end": "2026-12-29T14:30-06:00",
+          "id": "tt0118375:6:4",
+          "title": "King of the Hill · The Father, the Son, and J.C."
         },
         {
-          "start": "2026-12-29T02:45-06:00",
-          "end": "2026-12-29T03:15-06:00",
-          "id": "tt0182576:0:63",
-          "title": "Family Guy · Disney's Hulu's Family Guy's Hallmark Channel's Lifetime's Unoriginal Holiday Movie"
+          "start": "2026-12-29T14:30-06:00",
+          "end": "2026-12-29T15:00-06:00",
+          "id": "tt0397306:8:7",
+          "title": "American Dad! · Season's Beatings"
         },
         {
-          "start": "2026-12-29T03:15-06:00",
-          "end": "2026-12-29T03:45-06:00",
-          "id": "tt0305011:1:11",
-          "title": "Clone High · Snowflake Day: A Very Special Holiday Episode"
-        },
-        {
-          "start": "2026-12-29T03:45-06:00",
-          "end": "2026-12-29T04:15-06:00",
+          "start": "2026-12-29T15:00-06:00",
+          "end": "2026-12-29T15:30-06:00",
           "id": "tt23469464:3:11",
           "title": "Universal Basic Guys · Father Christmas"
         },
         {
-          "start": "2026-12-29T04:15-06:00",
-          "end": "2026-12-29T04:45-06:00",
-          "id": "tt0096697:1:1",
-          "title": "The Simpsons · Simpsons Roasting on an Open Fire"
+          "start": "2026-12-29T15:30-06:00",
+          "end": "2026-12-29T16:00-06:00",
+          "id": "tt0182576:15:9",
+          "title": "Family Guy · How the Griffin Stole Christmas"
         },
         {
-          "start": "2026-12-29T04:45-06:00",
-          "end": "2026-12-29T05:15-06:00",
-          "id": "tt6524350:5:8",
-          "title": "Big Mouth · A Very Big Mouth Christmas"
-        },
-        {
-          "start": "2026-12-29T05:15-06:00",
-          "end": "2026-12-29T05:45-06:00",
+          "start": "2026-12-29T16:00-06:00",
+          "end": "2026-12-29T16:30-06:00",
           "id": "tt0096697:15:7",
           "title": "The Simpsons · 'Tis the Fifteenth Season"
         },
         {
-          "start": "2026-12-29T05:45-06:00",
-          "end": "2026-12-29T06:00-06:00",
-          "id": "tt0457146:2:14",
-          "title": "Squidbillies · Rebel With a Claus"
+          "start": "2026-12-29T16:30-06:00",
+          "end": "2026-12-29T17:00-06:00",
+          "id": "tt0397306:15:1",
+          "title": "American Dad! · Santa, Schmanta"
+        },
+        {
+          "start": "2026-12-29T17:00-06:00",
+          "end": "2026-12-29T17:30-06:00",
+          "id": "tt0121955:8:14",
+          "title": "South Park · Woodland Critter Christmas"
+        },
+        {
+          "start": "2026-12-29T17:30-06:00",
+          "end": "2026-12-29T18:00-06:00",
+          "id": "tt0397306:10:8",
+          "title": "American Dad! · Minstrel Krampus"
+        },
+        {
+          "start": "2026-12-29T18:00-06:00",
+          "end": "2026-12-29T18:30-06:00",
+          "id": "tt0182576:11:8",
+          "title": "Family Guy · Jesus, Mary and Joseph"
+        },
+        {
+          "start": "2026-12-29T18:30-06:00",
+          "end": "2026-12-29T19:00-06:00",
+          "id": "tt0397306:6:9",
+          "title": "American Dad! · Rapture's Delight"
+        },
+        {
+          "start": "2026-12-29T19:00-06:00",
+          "end": "2026-12-29T19:30-06:00",
+          "id": "tt0096697:1:1",
+          "title": "The Simpsons · Simpsons Roasting on an Open Fire"
+        },
+        {
+          "start": "2026-12-29T19:30-06:00",
+          "end": "2026-12-29T20:00-06:00",
+          "id": "tt8235236:1:10",
+          "title": "Paradise PD · Christmas in Paradise"
+        },
+        {
+          "start": "2026-12-29T20:00-06:00",
+          "end": "2026-12-29T20:30-06:00",
+          "id": "tt0118375:9:2",
+          "title": "King of the Hill · Ms. Wakefield"
+        },
+        {
+          "start": "2026-12-29T20:30-06:00",
+          "end": "2026-12-29T20:45-06:00",
+          "id": "tt0297494:1:18",
+          "title": "Aqua Teen Hunger Force · Cybernetic Ghost of Christmas Past from the Future"
+        },
+        {
+          "start": "2026-12-29T20:45-06:00",
+          "end": "2026-12-29T21:15-06:00",
+          "id": "tt9610166:2:1",
+          "title": "HouseBroken · Who's Found Themselves in One of Those Magical Christmas Life Swap Switcheroos?"
+        },
+        {
+          "start": "2026-12-29T21:15-06:00",
+          "end": "2026-12-29T21:45-06:00",
+          "id": "tt0121955:23:10",
+          "title": "South Park · Christmas Snow"
+        },
+        {
+          "start": "2026-12-29T21:45-06:00",
+          "end": "2026-12-29T22:15-06:00",
+          "id": "tt0397306:7:8",
+          "title": "American Dad! · For Whom the Sleigh Bell Tolls"
+        },
+        {
+          "start": "2026-12-29T22:15-06:00",
+          "end": "2026-12-29T22:45-06:00",
+          "id": "tt0111942:2:4",
+          "title": "Dr. Katz, Professional Therapist · Office Management"
+        },
+        {
+          "start": "2026-12-29T22:45-06:00",
+          "end": "2026-12-29T23:00-06:00",
+          "id": "tt0278877:2:11",
+          "title": "Sealab 2021 · Feast of Alvis"
+        },
+        {
+          "start": "2026-12-29T23:00-06:00",
+          "end": "2026-12-29T23:30-06:00",
+          "id": "tt0121955:1:9",
+          "title": "South Park · Mr. Hankey, the Christmas Poo"
+        },
+        {
+          "start": "2026-12-29T23:30-06:00",
+          "end": "2026-12-29T23:45-06:00",
+          "id": "tt0839188:3:4",
+          "title": "Metalocalypse · Dethmas"
+        },
+        {
+          "start": "2026-12-29T23:45-06:00",
+          "end": "2026-12-30T00:15-06:00",
+          "id": "tt0182576:0:63",
+          "title": "Family Guy · Disney's Hulu's Family Guy's Hallmark Channel's Lifetime's Unoriginal Holiday Movie"
+        },
+        {
+          "start": "2026-12-30T00:15-06:00",
+          "end": "2026-12-30T00:45-06:00",
+          "id": "tt4326894:5:7",
+          "title": "F Is for Family · A Very Merry F***ing Christmas"
+        },
+        {
+          "start": "2026-12-30T00:45-06:00",
+          "end": "2026-12-30T01:00-06:00",
+          "id": "tt0297494:7:1",
+          "title": "Aqua Teen Hunger Force · A PE Christmas"
+        },
+        {
+          "start": "2026-12-30T01:00-06:00",
+          "end": "2026-12-30T01:30-06:00",
+          "id": "tt0182576:19:9",
+          "title": "Family Guy · The First No L"
+        },
+        {
+          "start": "2026-12-30T01:30-06:00",
+          "end": "2026-12-30T02:00-06:00",
+          "id": "tt0121955:6:17",
+          "title": "South Park · Red Sleigh Down"
+        },
+        {
+          "start": "2026-12-30T02:00-06:00",
+          "end": "2026-12-30T02:30-06:00",
+          "id": "tt0096697:9:10",
+          "title": "The Simpsons · Miracle on Evergreen Terrace"
+        },
+        {
+          "start": "2026-12-30T02:30-06:00",
+          "end": "2026-12-30T03:00-06:00",
+          "id": "tt1195935:2:8",
+          "title": "The Cleveland Show · Murray Christmas"
+        },
+        {
+          "start": "2026-12-30T03:00-06:00",
+          "end": "2026-12-30T03:30-06:00",
+          "id": "tt0118298:3:4",
+          "title": "Daria · Depth Takes a Holiday"
+        },
+        {
+          "start": "2026-12-30T03:30-06:00",
+          "end": "2026-12-30T04:00-06:00",
+          "id": "tt0121955:3:15",
+          "title": "South Park · Mr. Hankey's Christmas Classics"
+        },
+        {
+          "start": "2026-12-30T04:00-06:00",
+          "end": "2026-12-30T04:30-06:00",
+          "id": "tt0182576:16:9",
+          "title": "Family Guy · Don't Be a Dickens at Christmas"
+        },
+        {
+          "start": "2026-12-30T04:30-06:00",
+          "end": "2026-12-30T05:00-06:00",
+          "id": "tt0149460:4:2",
+          "title": "Futurama · A Tale of Two Santas"
+        },
+        {
+          "start": "2026-12-30T05:00-06:00",
+          "end": "2026-12-30T05:15-06:00",
+          "id": "tt1031283:1:7",
+          "title": "Superjail! · Mr. Grumpy-Pants"
+        },
+        {
+          "start": "2026-12-30T05:15-06:00",
+          "end": "2026-12-30T05:45-06:00",
+          "id": "tt4326894:5:8",
+          "title": "F Is for Family · Bye Bye, Frankie"
+        },
+        {
+          "start": "2026-12-30T05:45-06:00",
+          "end": "2026-12-30T06:00-06:00",
+          "id": "tt12074628:3:8",
+          "title": "Smiling Friends · The Glep Ep"
         }
       ]
     },
@@ -626,292 +632,292 @@
       "holiday": "Christmas",
       "slots": [
         {
-          "start": "2026-12-28T06:00-06:00",
-          "end": "2026-12-28T06:30-06:00",
-          "id": "tt0098904:6:10",
-          "title": "Seinfeld · The Race"
-        },
-        {
-          "start": "2026-12-28T06:30-06:00",
-          "end": "2026-12-28T07:00-06:00",
-          "id": "tt0496424:7:8",
-          "title": "30 Rock · My Whole Life Is Thunder"
-        },
-        {
-          "start": "2026-12-28T07:00-06:00",
-          "end": "2026-12-28T07:30-06:00",
-          "id": "tt0106004:3:9",
-          "title": "Frasier · Frasier Grinch"
-        },
-        {
-          "start": "2026-12-28T07:30-06:00",
-          "end": "2026-12-28T08:00-06:00",
-          "id": "tt4477976:3:7",
-          "title": "Superstore · Christmas Eve"
-        },
-        {
-          "start": "2026-12-28T08:00-06:00",
-          "end": "2026-12-28T08:30-06:00",
+          "start": "2026-12-29T06:00-06:00",
+          "end": "2026-12-29T06:30-06:00",
           "id": "tt0083399:6:12",
           "title": "Cheers · Christmas Cheers"
         },
         {
-          "start": "2026-12-28T08:30-06:00",
-          "end": "2026-12-28T09:00-06:00",
-          "id": "tt0068098:9:5",
-          "title": "M*A*S*H · Death Takes a Holiday"
+          "start": "2026-12-29T06:30-06:00",
+          "end": "2026-12-29T07:00-06:00",
+          "id": "tt4477976:5:10",
+          "title": "Superstore · Negotiations"
         },
         {
-          "start": "2026-12-28T09:00-06:00",
-          "end": "2026-12-28T09:30-06:00",
-          "id": "tt0088526:2:11",
-          "title": "The Golden Girls · 'Twas the Nightmare Before Christmas"
+          "start": "2026-12-29T07:00-06:00",
+          "end": "2026-12-29T07:30-06:00",
+          "id": "tt0086770:5:11",
+          "title": "Night Court · Let It Snow"
         },
         {
-          "start": "2026-12-28T09:30-06:00",
-          "end": "2026-12-28T10:00-06:00",
-          "id": "tt0090390:1:12",
-          "title": "ALF · Oh, Tannerbaum"
+          "start": "2026-12-29T07:30-06:00",
+          "end": "2026-12-29T08:00-06:00",
+          "id": "tt0083399:5:25",
+          "title": "Cheers · A House is Not a Home"
         },
         {
-          "start": "2026-12-28T10:00-06:00",
-          "end": "2026-12-28T10:30-06:00",
-          "id": "tt0115082:2:12",
-          "title": "3rd Rock from the Sun · Jolly Old St. Dick"
-        },
-        {
-          "start": "2026-12-28T10:30-06:00",
-          "end": "2026-12-28T11:00-06:00",
+          "start": "2026-12-29T08:00-06:00",
+          "end": "2026-12-29T08:30-06:00",
           "id": "tt1843323:1:11",
           "title": "Up All Night · First Christmas"
         },
         {
-          "start": "2026-12-28T11:00-06:00",
-          "end": "2026-12-28T11:30-06:00",
-          "id": "tt0108778:4:10",
-          "title": "Friends · The One With The Girl From Poughkeepsie"
-        },
-        {
-          "start": "2026-12-28T11:30-06:00",
-          "end": "2026-12-28T12:00-06:00",
-          "id": "tt0386676:2:10",
-          "title": "The Office · Christmas Party"
-        },
-        {
-          "start": "2026-12-28T12:00-06:00",
-          "end": "2026-12-28T12:30-06:00",
-          "id": "tt0068098:10:9",
-          "title": "M*A*S*H · 'Twas the Day after Christmas"
-        },
-        {
-          "start": "2026-12-28T12:30-06:00",
-          "end": "2026-12-28T13:00-06:00",
-          "id": "tt0157246:7:12",
-          "title": "Will & Grace · Christmas Break"
-        },
-        {
-          "start": "2026-12-28T13:00-06:00",
-          "end": "2026-12-28T13:30-06:00",
-          "id": "tt0086770:1:2",
-          "title": "Night Court · Santa Goes Downtown"
-        },
-        {
-          "start": "2026-12-28T13:30-06:00",
-          "end": "2026-12-28T14:00-06:00",
-          "id": "tt0285403:4:12",
-          "title": "Scrubs · My Best Moment"
-        },
-        {
-          "start": "2026-12-28T14:00-06:00",
-          "end": "2026-12-28T14:30-06:00",
+          "start": "2026-12-29T08:30-06:00",
+          "end": "2026-12-29T09:00-06:00",
           "id": "tt0098948:6:11",
           "title": "Wings · Insanity Claus"
         },
         {
-          "start": "2026-12-28T14:30-06:00",
-          "end": "2026-12-28T15:00-06:00",
-          "id": "tt2788780:3:9",
-          "title": "Undateable · A Box of Puppies Walks Into a Bar"
+          "start": "2026-12-29T09:00-06:00",
+          "end": "2026-12-29T09:30-06:00",
+          "id": "tt0285403:1:11",
+          "title": "Scrubs · My Own Personal Jesus"
         },
         {
-          "start": "2026-12-28T15:00-06:00",
-          "end": "2026-12-28T15:30-06:00",
-          "id": "tt10329046:1:10",
-          "title": "Perfect Harmony · Merry Jaxmas"
+          "start": "2026-12-29T09:30-06:00",
+          "end": "2026-12-29T10:00-06:00",
+          "id": "tt1266020:2:12",
+          "title": "Parks and Recreation · Christmas Scandal"
         },
         {
-          "start": "2026-12-28T15:30-06:00",
-          "end": "2026-12-28T16:00-06:00",
-          "id": "tt21433690:3:7",
-          "title": "St. Denis Medical · Santa Would've Been Perfect for This Party"
+          "start": "2026-12-29T10:00-06:00",
+          "end": "2026-12-29T10:30-06:00",
+          "id": "tt0118364:2:9",
+          "title": "Just Shoot Me! · Jesus, It's Christmas"
         },
         {
-          "start": "2026-12-28T16:00-06:00",
-          "end": "2026-12-28T16:30-06:00",
-          "id": "tt0098948:2:11",
-          "title": "Wings · A Terminal Christmas"
-        },
-        {
-          "start": "2026-12-28T16:30-06:00",
-          "end": "2026-12-28T17:00-06:00",
-          "id": "tt0496424:3:6",
-          "title": "30 Rock · Christmas Special"
-        },
-        {
-          "start": "2026-12-28T17:00-06:00",
-          "end": "2026-12-28T17:30-06:00",
-          "id": "tt0106004:11:11",
-          "title": "Frasier · High Holidays"
-        },
-        {
-          "start": "2026-12-28T17:30-06:00",
-          "end": "2026-12-28T18:00-06:00",
-          "id": "tt0118506:2:10",
-          "title": "Veronica's Closet · Veronica's Secret Santa"
-        },
-        {
-          "start": "2026-12-28T18:00-06:00",
-          "end": "2026-12-28T18:30-06:00",
-          "id": "tt0112095:3:10",
-          "title": "NewsRadio · Christmas"
-        },
-        {
-          "start": "2026-12-28T18:30-06:00",
-          "end": "2026-12-28T19:00-06:00",
-          "id": "tt0460091:3:13",
-          "title": "My Name Is Earl · Bad Earl"
-        },
-        {
-          "start": "2026-12-28T19:00-06:00",
-          "end": "2026-12-28T19:30-06:00",
-          "id": "tt0386676:8:10",
-          "title": "The Office · Christmas Wishes"
-        },
-        {
-          "start": "2026-12-28T19:30-06:00",
-          "end": "2026-12-28T20:00-06:00",
-          "id": "tt0118506:1:10",
-          "title": "Veronica's Closet · Veronica's Christmas Song"
-        },
-        {
-          "start": "2026-12-28T20:00-06:00",
-          "end": "2026-12-28T20:30-06:00",
-          "id": "tt0098904:8:10",
-          "title": "Seinfeld · The Andrea Doria"
-        },
-        {
-          "start": "2026-12-28T20:30-06:00",
-          "end": "2026-12-28T21:00-06:00",
-          "id": "tt0106004:7:11",
-          "title": "Frasier · The Fight Before Christmas (2)"
-        },
-        {
-          "start": "2026-12-28T21:00-06:00",
-          "end": "2026-12-28T21:30-06:00",
-          "id": "tt4955480:2:7",
-          "title": "Great News · A Christmas Carol Wendelson"
-        },
-        {
-          "start": "2026-12-28T21:30-06:00",
-          "end": "2026-12-28T22:00-06:00",
-          "id": "tt0098904:4:13",
-          "title": "Seinfeld · The Pick"
-        },
-        {
-          "start": "2026-12-28T22:00-06:00",
-          "end": "2026-12-28T22:30-06:00",
-          "id": "tt0090390:2:13",
-          "title": "ALF · ALF's Special Christmas (2)"
-        },
-        {
-          "start": "2026-12-28T22:30-06:00",
-          "end": "2026-12-28T23:00-06:00",
-          "id": "tt0106004:1:12",
-          "title": "Frasier · Miracle on Third or Fourth Street"
-        },
-        {
-          "start": "2026-12-28T23:00-06:00",
-          "end": "2026-12-28T23:30-06:00",
-          "id": "tt2467372:2:10",
-          "title": "Brooklyn Nine-Nine · The Pontiac Bandit Returns"
-        },
-        {
-          "start": "2026-12-28T23:30-06:00",
-          "end": "2026-12-29T00:00-06:00",
+          "start": "2026-12-29T10:30-06:00",
+          "end": "2026-12-29T11:00-06:00",
           "id": "tt0086770:6:9",
           "title": "Night Court · The Night Court Before Christmas"
         },
         {
-          "start": "2026-12-29T00:00-06:00",
-          "end": "2026-12-29T00:30-06:00",
-          "id": "tt0106004:6:10",
-          "title": "Frasier · Merry Christmas, Mrs. Moskowitz"
+          "start": "2026-12-29T11:00-06:00",
+          "end": "2026-12-29T11:30-06:00",
+          "id": "tt1439629:4:10",
+          "title": "Community · Intro to Knots"
         },
         {
-          "start": "2026-12-29T00:30-06:00",
-          "end": "2026-12-29T01:00-06:00",
+          "start": "2026-12-29T11:30-06:00",
+          "end": "2026-12-29T12:00-06:00",
+          "id": "tt0157246:5:11",
+          "title": "Will & Grace · All About Christmas Eve"
+        },
+        {
+          "start": "2026-12-29T12:00-06:00",
+          "end": "2026-12-29T12:30-06:00",
+          "id": "tt0108778:7:10",
+          "title": "Friends · The One With The Holiday Armadillo"
+        },
+        {
+          "start": "2026-12-29T12:30-06:00",
+          "end": "2026-12-29T13:00-06:00",
+          "id": "tt0285403:4:12",
+          "title": "Scrubs · My Best Moment"
+        },
+        {
+          "start": "2026-12-29T13:00-06:00",
+          "end": "2026-12-29T13:30-06:00",
+          "id": "tt0386676:3:10",
+          "title": "The Office · A Benihana Christmas"
+        },
+        {
+          "start": "2026-12-29T13:30-06:00",
+          "end": "2026-12-29T14:00-06:00",
+          "id": "tt4477976:3:7",
+          "title": "Superstore · Christmas Eve"
+        },
+        {
+          "start": "2026-12-29T14:00-06:00",
+          "end": "2026-12-29T14:30-06:00",
+          "id": "tt0386676:9:9",
+          "title": "The Office · Dwight Christmas"
+        },
+        {
+          "start": "2026-12-29T14:30-06:00",
+          "end": "2026-12-29T15:00-06:00",
           "id": "tt0083413:2:9",
           "title": "Family Ties · A Keaton Christmas Carol"
         },
         {
-          "start": "2026-12-29T01:00-06:00",
-          "end": "2026-12-29T01:30-06:00",
-          "id": "tt0108778:8:11",
-          "title": "Friends · The One With The Creepy Holiday Card (a.k.a. The One With Ross's Step Forward)"
+          "start": "2026-12-29T15:00-06:00",
+          "end": "2026-12-29T15:30-06:00",
+          "id": "tt0098948:7:10",
+          "title": "Wings · 'Twas the Heist Before Christmas"
         },
         {
-          "start": "2026-12-29T01:30-06:00",
-          "end": "2026-12-29T02:00-06:00",
-          "id": "tt0083399:11:11",
-          "title": "Cheers · Love Me, Love My Car"
+          "start": "2026-12-29T15:30-06:00",
+          "end": "2026-12-29T16:00-06:00",
+          "id": "tt0112095:4:8",
+          "title": "NewsRadio · Stupid Holiday Charity Talent Show"
         },
         {
-          "start": "2026-12-29T02:00-06:00",
-          "end": "2026-12-29T02:30-06:00",
-          "id": "tt0496424:4:8",
-          "title": "30 Rock · Secret Santa"
-        },
-        {
-          "start": "2026-12-29T02:30-06:00",
-          "end": "2026-12-29T03:00-06:00",
-          "id": "tt0112095:2:10",
-          "title": "NewsRadio · Xmas Story"
-        },
-        {
-          "start": "2026-12-29T03:00-06:00",
-          "end": "2026-12-29T03:30-06:00",
-          "id": "tt0460091:2:9",
-          "title": "My Name Is Earl · Born a Gamblin Man"
-        },
-        {
-          "start": "2026-12-29T03:30-06:00",
-          "end": "2026-12-29T04:00-06:00",
-          "id": "tt0086770:9:11",
-          "title": "Night Court · Santa on the Lamb"
-        },
-        {
-          "start": "2026-12-29T04:00-06:00",
-          "end": "2026-12-29T04:30-06:00",
-          "id": "tt0098800:1:15",
-          "title": "The Fresh Prince of Bel-Air · Deck the Halls"
-        },
-        {
-          "start": "2026-12-29T04:30-06:00",
-          "end": "2026-12-29T05:00-06:00",
-          "id": "tt0086687:1:13",
-          "title": "The Cosby Show · Father's Day"
-        },
-        {
-          "start": "2026-12-29T05:00-06:00",
-          "end": "2026-12-29T05:30-06:00",
+          "start": "2026-12-29T16:00-06:00",
+          "end": "2026-12-29T16:30-06:00",
           "id": "tt0108778:3:10",
           "title": "Friends · The One Where Rachel Quits"
         },
         {
-          "start": "2026-12-29T05:30-06:00",
-          "end": "2026-12-29T06:00-06:00",
-          "id": "tt0088526:5:12",
-          "title": "The Golden Girls · Have Yourself a Very Little Christmas"
+          "start": "2026-12-29T16:30-06:00",
+          "end": "2026-12-29T17:00-06:00",
+          "id": "tt4955480:2:7",
+          "title": "Great News · A Christmas Carol Wendelson"
+        },
+        {
+          "start": "2026-12-29T17:00-06:00",
+          "end": "2026-12-29T17:30-06:00",
+          "id": "tt0106004:11:11",
+          "title": "Frasier · High Holidays"
+        },
+        {
+          "start": "2026-12-29T17:30-06:00",
+          "end": "2026-12-29T18:00-06:00",
+          "id": "tt0386676:7:11",
+          "title": "The Office · Classy Christmas (1)"
+        },
+        {
+          "start": "2026-12-29T18:00-06:00",
+          "end": "2026-12-29T18:30-06:00",
+          "id": "tt10329046:1:10",
+          "title": "Perfect Harmony · Merry Jaxmas"
+        },
+        {
+          "start": "2026-12-29T18:30-06:00",
+          "end": "2026-12-29T19:00-06:00",
+          "id": "tt0460091:1:10",
+          "title": "My Name Is Earl · White Lie Christmas"
+        },
+        {
+          "start": "2026-12-29T19:00-06:00",
+          "end": "2026-12-29T19:30-06:00",
+          "id": "tt0496424:7:8",
+          "title": "30 Rock · My Whole Life Is Thunder"
+        },
+        {
+          "start": "2026-12-29T19:30-06:00",
+          "end": "2026-12-29T20:00-06:00",
+          "id": "tt0106004:10:10",
+          "title": "Frasier · We Two Kings"
+        },
+        {
+          "start": "2026-12-29T20:00-06:00",
+          "end": "2026-12-29T20:30-06:00",
+          "id": "tt0098904:7:10",
+          "title": "Seinfeld · The Gum"
+        },
+        {
+          "start": "2026-12-29T20:30-06:00",
+          "end": "2026-12-29T21:00-06:00",
+          "id": "tt0108778:8:11",
+          "title": "Friends · The One With The Creepy Holiday Card (a.k.a. The One With Ross's Step Forward)"
+        },
+        {
+          "start": "2026-12-29T21:00-06:00",
+          "end": "2026-12-29T21:30-06:00",
+          "id": "tt0496424:3:6",
+          "title": "30 Rock · Christmas Special"
+        },
+        {
+          "start": "2026-12-29T21:30-06:00",
+          "end": "2026-12-29T22:00-06:00",
+          "id": "tt0285403:2:10",
+          "title": "Scrubs · My Monster"
+        },
+        {
+          "start": "2026-12-29T22:00-06:00",
+          "end": "2026-12-29T22:30-06:00",
+          "id": "tt0108778:2:9",
+          "title": "Friends · The One With Phoebe's Dad"
+        },
+        {
+          "start": "2026-12-29T22:30-06:00",
+          "end": "2026-12-29T23:00-06:00",
+          "id": "tt0112095:2:10",
+          "title": "NewsRadio · Xmas Story"
+        },
+        {
+          "start": "2026-12-29T23:00-06:00",
+          "end": "2026-12-29T23:30-06:00",
+          "id": "tt0083399:11:11",
+          "title": "Cheers · Love Me, Love My Car"
+        },
+        {
+          "start": "2026-12-29T23:30-06:00",
+          "end": "2026-12-30T00:00-06:00",
+          "id": "tt1266020:4:10",
+          "title": "Parks and Recreation · Citizen Knope"
+        },
+        {
+          "start": "2026-12-30T00:00-06:00",
+          "end": "2026-12-30T00:30-06:00",
+          "id": "tt4477976:2:8",
+          "title": "Superstore · Seasonal Help"
+        },
+        {
+          "start": "2026-12-30T00:30-06:00",
+          "end": "2026-12-30T01:00-06:00",
+          "id": "tt0118506:1:10",
+          "title": "Veronica's Closet · Veronica's Christmas Song"
+        },
+        {
+          "start": "2026-12-30T01:00-06:00",
+          "end": "2026-12-30T01:30-06:00",
+          "id": "tt0157246:9:7",
+          "title": "Will & Grace · A Gay Olde Christmas"
+        },
+        {
+          "start": "2026-12-30T01:30-06:00",
+          "end": "2026-12-30T02:00-06:00",
+          "id": "tt0108778:9:10",
+          "title": "Friends · The One With Christmas In Tulsa"
+        },
+        {
+          "start": "2026-12-30T02:00-06:00",
+          "end": "2026-12-30T02:30-06:00",
+          "id": "tt0118506:2:10",
+          "title": "Veronica's Closet · Veronica's Secret Santa"
+        },
+        {
+          "start": "2026-12-30T02:30-06:00",
+          "end": "2026-12-30T03:00-06:00",
+          "id": "tt1439629:3:10",
+          "title": "Community · Regional Holiday Music"
+        },
+        {
+          "start": "2026-12-30T03:00-06:00",
+          "end": "2026-12-30T03:30-06:00",
+          "id": "tt0098904:6:10",
+          "title": "Seinfeld · The Race"
+        },
+        {
+          "start": "2026-12-30T03:30-06:00",
+          "end": "2026-12-30T04:00-06:00",
+          "id": "tt0118364:6:9",
+          "title": "Just Shoot Me! · Christmas? Christmas!"
+        },
+        {
+          "start": "2026-12-30T04:00-06:00",
+          "end": "2026-12-30T04:30-06:00",
+          "id": "tt2467372:4:10",
+          "title": "Brooklyn Nine-Nine · Captain Latvia"
+        },
+        {
+          "start": "2026-12-30T04:30-06:00",
+          "end": "2026-12-30T05:00-06:00",
+          "id": "tt1843323:2:10",
+          "title": "Up All Night · First Snow"
+        },
+        {
+          "start": "2026-12-30T05:00-06:00",
+          "end": "2026-12-30T05:30-06:00",
+          "id": "tt0115082:2:12",
+          "title": "3rd Rock from the Sun · Jolly Old St. Dick"
+        },
+        {
+          "start": "2026-12-30T05:30-06:00",
+          "end": "2026-12-30T06:00-06:00",
+          "id": "tt21433690:1:6",
+          "title": "St. Denis Medical · Ho-Ho-Hollo"
         }
       ]
     },
@@ -922,148 +928,148 @@
       "holiday": "Christmas",
       "slots": [
         {
-          "start": "2026-12-28T06:00-06:00",
-          "end": "2026-12-28T07:00-06:00",
-          "id": "tt0112022:4:11",
-          "title": "JAG · Jaggle Bells"
+          "start": "2026-12-29T06:00-06:00",
+          "end": "2026-12-29T07:00-06:00",
+          "id": "tt1600194:5:9",
+          "title": "Hawaii Five-0 · Ke Koho Mamao Aku"
         },
         {
-          "start": "2026-12-28T07:00-06:00",
-          "end": "2026-12-28T08:00-06:00",
-          "id": "tt0118254:3:8",
-          "title": "Ally McBeal · Blue Christmas"
+          "start": "2026-12-29T07:00-06:00",
+          "end": "2026-12-29T08:00-06:00",
+          "id": "tt0108724:4:11",
+          "title": "Chicago Hope · On Golden Pons"
         },
         {
-          "start": "2026-12-28T08:00-06:00",
-          "end": "2026-12-28T09:00-06:00",
-          "id": "tt0321021:3:10",
-          "title": "Without a Trace · Malone v. Malone"
-        },
-        {
-          "start": "2026-12-28T09:00-06:00",
-          "end": "2026-12-28T10:00-06:00",
-          "id": "tt0112022:9:11",
-          "title": "JAG · A Merry Little Christmas"
-        },
-        {
-          "start": "2026-12-28T10:00-06:00",
-          "end": "2026-12-28T11:00-06:00",
-          "id": "tt0402711:4:10",
-          "title": "Boston Legal · Green Christmas"
-        },
-        {
-          "start": "2026-12-28T11:00-06:00",
-          "end": "2026-12-28T12:00-06:00",
-          "id": "tt1442462:5:10",
-          "title": "The Good Wife · The Decision Tree"
-        },
-        {
-          "start": "2026-12-28T12:00-06:00",
-          "end": "2026-12-28T13:00-06:00",
-          "id": "tt0368479:4:11",
-          "title": "Cold Case · The Red and the Blue"
-        },
-        {
-          "start": "2026-12-28T13:00-06:00",
-          "end": "2026-12-28T14:00-06:00",
-          "id": "tt0402711:1:8",
-          "title": "Boston Legal · Loose Lips"
-        },
-        {
-          "start": "2026-12-28T14:00-06:00",
-          "end": "2026-12-28T15:00-06:00",
-          "id": "tt0321021:6:10",
-          "title": "Without a Trace · Claus and Effect"
-        },
-        {
-          "start": "2026-12-28T15:00-06:00",
-          "end": "2026-12-28T16:00-06:00",
+          "start": "2026-12-29T08:00-06:00",
+          "end": "2026-12-29T09:00-06:00",
           "id": "tt0081873:3:12",
           "title": "Hill Street Blues · Santaclaustraphobia"
         },
         {
-          "start": "2026-12-28T16:00-06:00",
-          "end": "2026-12-28T17:00-06:00",
-          "id": "tt0460627:3:9",
-          "title": "Bones · The Santa in the Slush"
+          "start": "2026-12-29T09:00-06:00",
+          "end": "2026-12-29T10:00-06:00",
+          "id": "tt1936532:3:15",
+          "title": "Major Crimes · Chain Reaction"
         },
         {
-          "start": "2026-12-28T17:00-06:00",
-          "end": "2026-12-28T18:00-06:00",
-          "id": "tt0118254:4:8",
-          "title": "Ally McBeal · The Man with the Bag"
+          "start": "2026-12-29T10:00-06:00",
+          "end": "2026-12-29T11:00-06:00",
+          "id": "tt0108757:7:10",
+          "title": "ER · Piece of Mind"
         },
         {
-          "start": "2026-12-28T18:00-06:00",
-          "end": "2026-12-28T19:00-06:00",
-          "id": "tt1600194:1:12",
-          "title": "Hawaii Five-0 · Hana 'a'a Makehewa"
+          "start": "2026-12-29T11:00-06:00",
+          "end": "2026-12-29T12:00-06:00",
+          "id": "tt0321021:3:10",
+          "title": "Without a Trace · Malone v. Malone"
         },
         {
-          "start": "2026-12-28T19:00-06:00",
-          "end": "2026-12-28T20:00-06:00",
-          "id": "tt0092381:3:11",
-          "title": "Jake and the Fatman · What Child is This?"
+          "start": "2026-12-29T12:00-06:00",
+          "end": "2026-12-29T13:00-06:00",
+          "id": "tt0106168:8:12",
+          "title": "Walker, Texas Ranger · A Matter of Faith"
         },
         {
-          "start": "2026-12-28T20:00-06:00",
-          "end": "2026-12-28T21:00-06:00",
-          "id": "tt0773262:1:11",
-          "title": "Dexter · Truth Be Told"
+          "start": "2026-12-29T13:00-06:00",
+          "end": "2026-12-29T14:00-06:00",
+          "id": "tt0412142:3:10",
+          "title": "House · Merry Little Christmas"
         },
         {
-          "start": "2026-12-28T21:00-06:00",
-          "end": "2026-12-28T22:00-06:00",
-          "id": "tt0108757:1:11",
-          "title": "ER · The Gift"
+          "start": "2026-12-29T14:00-06:00",
+          "end": "2026-12-29T15:00-06:00",
+          "id": "tt5827228:5:4",
+          "title": "Bull · The Ex Factor"
         },
         {
-          "start": "2026-12-28T22:00-06:00",
-          "end": "2026-12-28T23:00-06:00",
-          "id": "tt1235099:2:8",
-          "title": "Lie to Me · Secret Santa"
+          "start": "2026-12-29T15:00-06:00",
+          "end": "2026-12-29T16:00-06:00",
+          "id": "tt0412142:2:9",
+          "title": "House · Deception"
         },
         {
-          "start": "2026-12-28T23:00-06:00",
-          "end": "2026-12-29T00:00-06:00",
-          "id": "tt0069599:3:15",
-          "title": "Kojak · How Cruel the Frost, How Bright the Stars"
+          "start": "2026-12-29T16:00-06:00",
+          "end": "2026-12-29T17:00-06:00",
+          "id": "tt1936532:4:18",
+          "title": "Major Crimes · Penalty Phase"
         },
         {
-          "start": "2026-12-29T00:00-06:00",
-          "end": "2026-12-29T01:00-06:00",
+          "start": "2026-12-29T17:00-06:00",
+          "end": "2026-12-29T18:00-06:00",
+          "id": "tt0092381:1:12",
+          "title": "Jake and the Fatman · Have Yourself a Merry Little Christmas"
+        },
+        {
+          "start": "2026-12-29T18:00-06:00",
+          "end": "2026-12-29T19:00-06:00",
+          "id": "tt0118254:2:10",
+          "title": "Ally McBeal · Making Spirits Bright"
+        },
+        {
+          "start": "2026-12-29T19:00-06:00",
+          "end": "2026-12-29T20:00-06:00",
+          "id": "tt0458253:7:13",
+          "title": "The Closer · Relative Matters"
+        },
+        {
+          "start": "2026-12-29T20:00-06:00",
+          "end": "2026-12-29T21:00-06:00",
+          "id": "tt0412142:5:11",
+          "title": "House · Joy to the World"
+        },
+        {
+          "start": "2026-12-29T21:00-06:00",
+          "end": "2026-12-29T22:00-06:00",
+          "id": "tt0108757:9:10",
+          "title": "ER · Hindsight"
+        },
+        {
+          "start": "2026-12-29T22:00-06:00",
+          "end": "2026-12-29T23:00-06:00",
+          "id": "tt0368479:4:11",
+          "title": "Cold Case · The Red and the Blue"
+        },
+        {
+          "start": "2026-12-29T23:00-06:00",
+          "end": "2026-12-30T00:00-06:00",
+          "id": "tt0108757:1:10",
+          "title": "ER · Blizzard"
+        },
+        {
+          "start": "2026-12-30T00:00-06:00",
+          "end": "2026-12-30T01:00-06:00",
           "id": "tt0402711:3:10",
           "title": "Boston Legal · The Nutcrackers"
         },
         {
-          "start": "2026-12-29T01:00-06:00",
-          "end": "2026-12-29T02:00-06:00",
-          "id": "tt1600194:3:11",
-          "title": "Hawaii Five-0 · Kahu (1)"
+          "start": "2026-12-30T01:00-06:00",
+          "end": "2026-12-30T02:00-06:00",
+          "id": "tt0203259:23:10",
+          "title": "Law & Order: Special Victims Unit · Silent Night, Hateful Night"
         },
         {
-          "start": "2026-12-29T02:00-06:00",
-          "end": "2026-12-29T03:00-06:00",
-          "id": "tt0108757:2:10",
-          "title": "ER · A Miracle Happens Here"
+          "start": "2026-12-30T02:00-06:00",
+          "end": "2026-12-30T03:00-06:00",
+          "id": "tt0458253:7:12",
+          "title": "The Closer · You Have the Right to Remain Jolly"
         },
         {
-          "start": "2026-12-29T03:00-06:00",
-          "end": "2026-12-29T04:00-06:00",
-          "id": "tt0118254:4:6",
-          "title": "Ally McBeal · 'Tis the Season"
+          "start": "2026-12-30T03:00-06:00",
+          "end": "2026-12-30T04:00-06:00",
+          "id": "tt0412142:1:5",
+          "title": "House · Damned If You Do"
         },
         {
-          "start": "2026-12-29T04:00-06:00",
-          "end": "2026-12-29T05:00-06:00",
-          "id": "tt0108757:15:10",
-          "title": "ER · The High Holiday"
+          "start": "2026-12-30T04:00-06:00",
+          "end": "2026-12-30T05:00-06:00",
+          "id": "tt0108757:11:9",
+          "title": "ER · Twas the Night"
         },
         {
-          "start": "2026-12-29T05:00-06:00",
-          "end": "2026-12-29T06:00-06:00",
-          "id": "tt0112022:10:10",
-          "title": "JAG · The Four Percent Solution"
+          "start": "2026-12-30T05:00-06:00",
+          "end": "2026-12-30T06:00-06:00",
+          "id": "tt0413573:18:8",
+          "title": "Grey's Anatomy · It Came Upon a Midnight Clear"
         }
       ]
     },
@@ -1074,98 +1080,98 @@
       "holiday": "New Years",
       "slots": [
         {
-          "start": "2026-12-28T06:00-06:00",
-          "end": "2026-12-28T07:00-06:00",
+          "start": "2026-12-29T06:00-06:00",
+          "end": "2026-12-29T07:00-06:00",
           "id": "tt1888075:9:1",
           "title": "Death in Paradise · La Murder Le Diable"
         },
         {
-          "start": "2026-12-28T07:00-06:00",
-          "end": "2026-12-28T08:00-06:00",
+          "start": "2026-12-29T07:00-06:00",
+          "end": "2026-12-29T09:00-06:00",
+          "id": "tt2701582:7:1",
+          "title": "Endeavour · Oracle"
+        },
+        {
+          "start": "2026-12-29T09:00-06:00",
+          "end": "2026-12-29T10:00-06:00",
           "id": "tt2215842:9:10",
           "title": "Father Brown · The Red Death"
         },
         {
-          "start": "2026-12-28T08:00-06:00",
-          "end": "2026-12-28T10:00-06:00",
+          "start": "2026-12-29T10:00-06:00",
+          "end": "2026-12-29T12:00-06:00",
           "id": "tt0108967:7:2",
           "title": "A Touch of Frost · Line of Fire (2)"
         },
         {
-          "start": "2026-12-28T10:00-06:00",
-          "end": "2026-12-28T12:00-06:00",
-          "id": "tt2701582:7:1",
-          "title": "Endeavour · Oracle"
+          "start": "2026-12-29T12:00-06:00",
+          "end": "2026-12-29T13:00-06:00",
+          "id": "tt1888075:9:1",
+          "title": "Death in Paradise · La Murder Le Diable"
         },
         {
-          "start": "2026-12-28T12:00-06:00",
-          "end": "2026-12-28T14:00-06:00",
+          "start": "2026-12-29T13:00-06:00",
+          "end": "2026-12-29T15:00-06:00",
           "id": "tt0108967:7:2",
           "title": "A Touch of Frost · Line of Fire (2)"
         },
         {
-          "start": "2026-12-28T14:00-06:00",
-          "end": "2026-12-28T15:00-06:00",
-          "id": "tt1888075:9:1",
-          "title": "Death in Paradise · La Murder Le Diable"
-        },
-        {
-          "start": "2026-12-28T15:00-06:00",
-          "end": "2026-12-28T17:00-06:00",
-          "id": "tt2701582:7:1",
-          "title": "Endeavour · Oracle"
-        },
-        {
-          "start": "2026-12-28T17:00-06:00",
-          "end": "2026-12-28T18:00-06:00",
+          "start": "2026-12-29T15:00-06:00",
+          "end": "2026-12-29T16:00-06:00",
           "id": "tt2215842:9:10",
           "title": "Father Brown · The Red Death"
         },
         {
-          "start": "2026-12-28T18:00-06:00",
-          "end": "2026-12-28T19:00-06:00",
-          "id": "tt1888075:9:1",
-          "title": "Death in Paradise · La Murder Le Diable"
-        },
-        {
-          "start": "2026-12-28T19:00-06:00",
-          "end": "2026-12-28T21:00-06:00",
+          "start": "2026-12-29T16:00-06:00",
+          "end": "2026-12-29T18:00-06:00",
           "id": "tt2701582:7:1",
           "title": "Endeavour · Oracle"
         },
         {
-          "start": "2026-12-28T21:00-06:00",
-          "end": "2026-12-28T23:00-06:00",
+          "start": "2026-12-29T18:00-06:00",
+          "end": "2026-12-29T20:00-06:00",
           "id": "tt0108967:7:2",
           "title": "A Touch of Frost · Line of Fire (2)"
         },
         {
-          "start": "2026-12-28T23:00-06:00",
-          "end": "2026-12-29T00:00-06:00",
+          "start": "2026-12-29T20:00-06:00",
+          "end": "2026-12-29T21:00-06:00",
           "id": "tt2215842:9:10",
           "title": "Father Brown · The Red Death"
         },
         {
-          "start": "2026-12-29T00:00-06:00",
-          "end": "2026-12-29T01:00-06:00",
+          "start": "2026-12-29T21:00-06:00",
+          "end": "2026-12-29T22:00-06:00",
           "id": "tt1888075:9:1",
           "title": "Death in Paradise · La Murder Le Diable"
         },
         {
-          "start": "2026-12-29T01:00-06:00",
-          "end": "2026-12-29T02:00-06:00",
-          "id": "tt2215842:9:10",
-          "title": "Father Brown · The Red Death"
-        },
-        {
-          "start": "2026-12-29T02:00-06:00",
-          "end": "2026-12-29T04:00-06:00",
+          "start": "2026-12-29T22:00-06:00",
+          "end": "2026-12-30T00:00-06:00",
           "id": "tt2701582:7:1",
           "title": "Endeavour · Oracle"
         },
         {
-          "start": "2026-12-29T04:00-06:00",
-          "end": "2026-12-29T06:00-06:00",
+          "start": "2026-12-30T00:00-06:00",
+          "end": "2026-12-30T01:00-06:00",
+          "id": "tt2215842:9:10",
+          "title": "Father Brown · The Red Death"
+        },
+        {
+          "start": "2026-12-30T01:00-06:00",
+          "end": "2026-12-30T02:00-06:00",
+          "id": "tt1888075:9:1",
+          "title": "Death in Paradise · La Murder Le Diable"
+        },
+        {
+          "start": "2026-12-30T02:00-06:00",
+          "end": "2026-12-30T04:00-06:00",
+          "id": "tt2701582:7:1",
+          "title": "Endeavour · Oracle"
+        },
+        {
+          "start": "2026-12-30T04:00-06:00",
+          "end": "2026-12-30T06:00-06:00",
           "id": "tt0108967:7:2",
           "title": "A Touch of Frost · Line of Fire (2)"
         }
@@ -1178,166 +1184,172 @@
       "holiday": "Christmas",
       "slots": [
         {
-          "start": "2026-12-28T06:00-06:00",
-          "end": "2026-12-28T07:00-06:00",
-          "id": "tt0460644:3:10",
-          "title": "Ghost Whisperer · Holiday Spirit"
-        },
-        {
-          "start": "2026-12-28T07:00-06:00",
-          "end": "2026-12-28T08:00-06:00",
-          "id": "tt0118276:3:10",
-          "title": "Buffy the Vampire Slayer · Amends"
-        },
-        {
-          "start": "2026-12-28T08:00-06:00",
-          "end": "2026-12-28T09:00-06:00",
-          "id": "tt1132290:2:13",
-          "title": "Warehouse 13 · Secret Santa"
-        },
-        {
-          "start": "2026-12-28T09:00-06:00",
-          "end": "2026-12-28T10:00-06:00",
-          "id": "tt1830617:1:7",
-          "title": "Grimm · Let Your Hair Down"
-        },
-        {
-          "start": "2026-12-28T10:00-06:00",
-          "end": "2026-12-28T11:00-06:00",
-          "id": "tt0108968:3:14",
-          "title": "Touched by an Angel · The Violin Lesson"
-        },
-        {
-          "start": "2026-12-28T11:00-06:00",
-          "end": "2026-12-28T11:30-06:00",
-          "id": "tt0052520:3:14",
-          "title": "The Twilight Zone · Five Characters in Search of an Exit"
-        },
-        {
-          "start": "2026-12-28T11:30-06:00",
-          "end": "2026-12-28T12:30-06:00",
-          "id": "tt0096684:5:11",
-          "title": "Quantum Leap · Promised Land"
-        },
-        {
-          "start": "2026-12-28T12:30-06:00",
-          "end": "2026-12-28T13:30-06:00",
-          "id": "tt0460681:14:9",
-          "title": "Supernatural · The Spear"
-        },
-        {
-          "start": "2026-12-28T13:30-06:00",
-          "end": "2026-12-28T14:30-06:00",
-          "id": "tt0108968:2:11",
-          "title": "Touched by an Angel · The Feather"
-        },
-        {
-          "start": "2026-12-28T14:30-06:00",
-          "end": "2026-12-28T15:30-06:00",
-          "id": "tt0106179:5:7",
-          "title": "The X-Files · Emily"
-        },
-        {
-          "start": "2026-12-28T15:30-06:00",
-          "end": "2026-12-28T16:00-06:00",
-          "id": "tt0052520:2:11",
-          "title": "The Twilight Zone · Night of the Meek"
-        },
-        {
-          "start": "2026-12-28T16:00-06:00",
-          "end": "2026-12-28T17:00-06:00",
-          "id": "tt1132290:3:13",
-          "title": "Warehouse 13 · The Greatest Gift"
-        },
-        {
-          "start": "2026-12-28T17:00-06:00",
-          "end": "2026-12-28T18:00-06:00",
-          "id": "tt0108968:7:10",
-          "title": "Touched by an Angel · An Angel on My Tree"
-        },
-        {
-          "start": "2026-12-28T18:00-06:00",
-          "end": "2026-12-28T18:30-06:00",
-          "id": "tt0086814:3:11",
-          "title": "Tales from the Darkside · Seasons of Belief"
-        },
-        {
-          "start": "2026-12-28T18:30-06:00",
-          "end": "2026-12-28T19:30-06:00",
-          "id": "tt0108968:9:10",
-          "title": "Touched by an Angel · The Christmas Watch"
-        },
-        {
-          "start": "2026-12-28T19:30-06:00",
-          "end": "2026-12-28T20:30-06:00",
-          "id": "tt1830617:4:7",
-          "title": "Grimm · The Grimm Who Stole Christmas"
-        },
-        {
-          "start": "2026-12-28T20:30-06:00",
-          "end": "2026-12-28T21:00-06:00",
-          "id": "tt0052520:3:37",
-          "title": "The Twilight Zone · The Changing of the Guard"
-        },
-        {
-          "start": "2026-12-28T21:00-06:00",
-          "end": "2026-12-28T22:00-06:00",
-          "id": "tt3487382:1:11",
-          "title": "Forever · Skinny Dipper"
-        },
-        {
-          "start": "2026-12-28T22:00-06:00",
-          "end": "2026-12-28T23:00-06:00",
-          "id": "tt0108968:6:10",
-          "title": "Touched by an Angel · The Christmas Gift"
-        },
-        {
-          "start": "2026-12-28T23:00-06:00",
-          "end": "2026-12-29T00:00-06:00",
-          "id": "tt1830617:3:8",
-          "title": "Grimm · Twelve Days of Krampus"
-        },
-        {
-          "start": "2026-12-29T00:00-06:00",
-          "end": "2026-12-29T01:00-06:00",
-          "id": "tt0460681:3:8",
-          "title": "Supernatural · A Very Supernatural Christmas"
-        },
-        {
-          "start": "2026-12-29T01:00-06:00",
-          "end": "2026-12-29T02:00-06:00",
-          "id": "tt0108968:8:11",
-          "title": "Touched by an Angel · A Winter Carol"
-        },
-        {
-          "start": "2026-12-29T02:00-06:00",
-          "end": "2026-12-29T02:30-06:00",
-          "id": "tt0096708:1:2",
-          "title": "Tales from the Crypt · And All Through the House"
-        },
-        {
-          "start": "2026-12-29T02:30-06:00",
-          "end": "2026-12-29T03:30-06:00",
+          "start": "2026-12-29T06:00-06:00",
+          "end": "2026-12-29T07:00-06:00",
           "id": "tt0106179:6:6",
           "title": "The X-Files · How The Ghosts Stole Christmas"
         },
         {
-          "start": "2026-12-29T03:30-06:00",
-          "end": "2026-12-29T04:30-06:00",
+          "start": "2026-12-29T07:00-06:00",
+          "end": "2026-12-29T07:30-06:00",
+          "id": "tt0086814:4:7",
+          "title": "Tales from the Darkside · The Yattering and Jack"
+        },
+        {
+          "start": "2026-12-29T07:30-06:00",
+          "end": "2026-12-29T08:30-06:00",
+          "id": "tt0108968:8:11",
+          "title": "Touched by an Angel · A Winter Carol"
+        },
+        {
+          "start": "2026-12-29T08:30-06:00",
+          "end": "2026-12-29T09:30-06:00",
+          "id": "tt0460644:3:10",
+          "title": "Ghost Whisperer · Holiday Spirit"
+        },
+        {
+          "start": "2026-12-29T09:30-06:00",
+          "end": "2026-12-29T10:00-06:00",
+          "id": "tt0052520:3:14",
+          "title": "The Twilight Zone · Five Characters in Search of an Exit"
+        },
+        {
+          "start": "2026-12-29T10:00-06:00",
+          "end": "2026-12-29T10:30-06:00",
+          "id": "tt0088478:1:11",
+          "title": "Amazing Stories · Santa '85"
+        },
+        {
+          "start": "2026-12-29T10:30-06:00",
+          "end": "2026-12-29T11:30-06:00",
+          "id": "tt0106179:5:7",
+          "title": "The X-Files · Emily"
+        },
+        {
+          "start": "2026-12-29T11:30-06:00",
+          "end": "2026-12-29T12:30-06:00",
+          "id": "tt1830617:1:7",
+          "title": "Grimm · Let Your Hair Down"
+        },
+        {
+          "start": "2026-12-29T12:30-06:00",
+          "end": "2026-12-29T13:00-06:00",
+          "id": "tt0096708:1:2",
+          "title": "Tales from the Crypt · And All Through the House"
+        },
+        {
+          "start": "2026-12-29T13:00-06:00",
+          "end": "2026-12-29T13:30-06:00",
+          "id": "tt0086814:3:11",
+          "title": "Tales from the Darkside · Seasons of Belief"
+        },
+        {
+          "start": "2026-12-29T13:30-06:00",
+          "end": "2026-12-29T14:30-06:00",
+          "id": "tt0108968:6:10",
+          "title": "Touched by an Angel · The Christmas Gift"
+        },
+        {
+          "start": "2026-12-29T14:30-06:00",
+          "end": "2026-12-29T15:30-06:00",
+          "id": "tt0460681:14:9",
+          "title": "Supernatural · The Spear"
+        },
+        {
+          "start": "2026-12-29T15:30-06:00",
+          "end": "2026-12-29T16:30-06:00",
+          "id": "tt0108968:1:9",
+          "title": "Touched by an Angel · Fear Not!"
+        },
+        {
+          "start": "2026-12-29T16:30-06:00",
+          "end": "2026-12-29T17:00-06:00",
+          "id": "tt0052520:3:37",
+          "title": "The Twilight Zone · The Changing of the Guard"
+        },
+        {
+          "start": "2026-12-29T17:00-06:00",
+          "end": "2026-12-29T18:00-06:00",
+          "id": "tt0108968:7:10",
+          "title": "Touched by an Angel · An Angel on My Tree"
+        },
+        {
+          "start": "2026-12-29T18:00-06:00",
+          "end": "2026-12-29T19:00-06:00",
+          "id": "tt1830617:3:8",
+          "title": "Grimm · Twelve Days of Krampus"
+        },
+        {
+          "start": "2026-12-29T19:00-06:00",
+          "end": "2026-12-29T19:30-06:00",
+          "id": "tt0052520:2:11",
+          "title": "The Twilight Zone · Night of the Meek"
+        },
+        {
+          "start": "2026-12-29T19:30-06:00",
+          "end": "2026-12-29T20:30-06:00",
           "id": "tt0096684:3:10",
           "title": "Quantum Leap · A Little Miracle"
         },
         {
-          "start": "2026-12-29T04:30-06:00",
-          "end": "2026-12-29T05:30-06:00",
+          "start": "2026-12-29T20:30-06:00",
+          "end": "2026-12-29T21:30-06:00",
+          "id": "tt1132290:3:13",
+          "title": "Warehouse 13 · The Greatest Gift"
+        },
+        {
+          "start": "2026-12-29T21:30-06:00",
+          "end": "2026-12-29T22:30-06:00",
           "id": "tt0108968:5:12",
           "title": "Touched by an Angel · An Angel on the Roof"
         },
         {
-          "start": "2026-12-29T05:30-06:00",
-          "end": "2026-12-29T06:00-06:00",
-          "id": "tt0088478:1:11",
-          "title": "Amazing Stories · Santa '85"
+          "start": "2026-12-29T22:30-06:00",
+          "end": "2026-12-29T23:30-06:00",
+          "id": "tt1132290:2:13",
+          "title": "Warehouse 13 · Secret Santa"
+        },
+        {
+          "start": "2026-12-29T23:30-06:00",
+          "end": "2026-12-30T00:30-06:00",
+          "id": "tt0065327:2:38",
+          "title": "Night Gallery · The Messiah on Mott Street"
+        },
+        {
+          "start": "2026-12-30T00:30-06:00",
+          "end": "2026-12-30T01:30-06:00",
+          "id": "tt0108968:4:13",
+          "title": "Touched by an Angel · It Came Upon A Midnight Clear"
+        },
+        {
+          "start": "2026-12-30T01:30-06:00",
+          "end": "2026-12-30T02:30-06:00",
+          "id": "tt0460681:3:8",
+          "title": "Supernatural · A Very Supernatural Christmas"
+        },
+        {
+          "start": "2026-12-30T02:30-06:00",
+          "end": "2026-12-30T03:30-06:00",
+          "id": "tt3487382:1:11",
+          "title": "Forever · Skinny Dipper"
+        },
+        {
+          "start": "2026-12-30T03:30-06:00",
+          "end": "2026-12-30T04:30-06:00",
+          "id": "tt0106179:5:6",
+          "title": "The X-Files · Christmas Carol"
+        },
+        {
+          "start": "2026-12-30T04:30-06:00",
+          "end": "2026-12-30T05:30-06:00",
+          "id": "tt0118276:3:10",
+          "title": "Buffy the Vampire Slayer · Amends"
+        },
+        {
+          "start": "2026-12-30T05:30-06:00",
+          "end": "2026-12-30T06:00-06:00",
+          "id": "tt0108968:9:10",
+          "title": "Touched by an Angel · The Christmas Watch"
         }
       ]
     },
@@ -1348,76 +1360,76 @@
       "holiday": "New Years",
       "slots": [
         {
-          "start": "2026-12-28T06:00-06:00",
-          "end": "2026-12-28T08:00-06:00",
-          "id": "tt5737582",
-          "title": "Midnighters (2017)"
+          "start": "2026-12-29T06:00-06:00",
+          "end": "2026-12-29T08:00-06:00",
+          "id": "tt0024368",
+          "title": "Mystery of the Wax Museum (1933)"
         },
         {
-          "start": "2026-12-28T08:00-06:00",
-          "end": "2026-12-28T10:00-06:00",
-          "id": "tt1172571",
-          "title": "The Children (2008)"
+          "start": "2026-12-29T08:00-06:00",
+          "end": "2026-12-29T10:00-06:00",
+          "id": "tt2049554",
+          "title": "The Exhibitionists (2012)"
         },
         {
-          "start": "2026-12-28T10:00-06:00",
-          "end": "2026-12-28T12:00-06:00",
-          "id": "tt0128232",
-          "title": "Ghost Keeper (1981)"
+          "start": "2026-12-29T10:00-06:00",
+          "end": "2026-12-29T12:00-06:00",
+          "id": "tt3390170",
+          "title": "You Better Watch Out! (2013)"
         },
         {
-          "start": "2026-12-28T12:00-06:00",
-          "end": "2026-12-28T14:00-06:00",
-          "id": "tt3079568",
-          "title": "Minutes to Midnight (2018)"
+          "start": "2026-12-29T12:00-06:00",
+          "end": "2026-12-29T14:00-06:00",
+          "id": "tt6304610",
+          "title": "Long Night in a Dead City (2017)"
         },
         {
-          "start": "2026-12-28T14:00-06:00",
-          "end": "2026-12-28T16:00-06:00",
-          "id": "tt9805504",
-          "title": "Break (2019)"
-        },
-        {
-          "start": "2026-12-28T16:00-06:00",
-          "end": "2026-12-28T18:00-06:00",
-          "id": "tt0097428",
-          "title": "Ghostbusters II (1989)"
-        },
-        {
-          "start": "2026-12-28T18:00-06:00",
-          "end": "2026-12-28T20:00-06:00",
+          "start": "2026-12-29T14:00-06:00",
+          "end": "2026-12-29T16:00-06:00",
           "id": "tt4082644",
           "title": "Canaries (2017)"
         },
         {
-          "start": "2026-12-28T20:00-06:00",
-          "end": "2026-12-28T22:00-06:00",
-          "id": "tt0095350",
-          "title": "Iced (1989)"
+          "start": "2026-12-29T16:00-06:00",
+          "end": "2026-12-29T18:00-06:00",
+          "id": "tt0298127",
+          "title": "Resolution (2001)"
         },
         {
-          "start": "2026-12-28T22:00-06:00",
-          "end": "2026-12-29T00:00-06:00",
-          "id": "tt4982166",
-          "title": "The Night of the Virgin (2016)"
+          "start": "2026-12-29T18:00-06:00",
+          "end": "2026-12-29T20:00-06:00",
+          "id": "tt27218960",
+          "title": "Y2K (2024)"
         },
         {
-          "start": "2026-12-29T00:00-06:00",
-          "end": "2026-12-29T02:00-06:00",
-          "id": "tt8456656",
-          "title": "Happy Horror Days (2020)"
+          "start": "2026-12-29T20:00-06:00",
+          "end": "2026-12-29T22:00-06:00",
+          "id": "tt5737582",
+          "title": "Midnighters (2017)"
         },
         {
-          "start": "2026-12-29T02:00-06:00",
-          "end": "2026-12-29T04:00-06:00",
-          "id": "tt17526714",
-          "title": "The Substance (2024)"
+          "start": "2026-12-29T22:00-06:00",
+          "end": "2026-12-30T00:00-06:00",
+          "id": "tt0092676",
+          "title": "Bloody New Year (1987)"
         },
         {
-          "start": "2026-12-29T04:00-06:00",
-          "end": "2026-12-29T06:00-06:00",
-          "id": "tt0104029",
-          "title": "Cronos (1992)"
+          "start": "2026-12-30T00:00-06:00",
+          "end": "2026-12-30T02:00-06:00",
+          "id": "tt0067134",
+          "title": "The Fifth Cord (1971)"
+        },
+        {
+          "start": "2026-12-30T02:00-06:00",
+          "end": "2026-12-30T04:00-06:00",
+          "id": "tt0146675",
+          "title": "End of Days (1999)"
+        },
+        {
+          "start": "2026-12-30T04:00-06:00",
+          "end": "2026-12-30T06:00-06:00",
+          "id": "tt0489842",
+          "title": "Sickness House (2006)"
         }
       ]
     },
@@ -1428,76 +1440,76 @@
       "holiday": "New Years",
       "slots": [
         {
-          "start": "2026-12-28T06:00-06:00",
-          "end": "2026-12-28T08:00-06:00",
+          "start": "2026-12-29T06:00-06:00",
+          "end": "2026-12-29T08:00-06:00",
           "id": "tt0043014",
           "title": "Sunset Boulevard (1950)"
         },
         {
-          "start": "2026-12-28T08:00-06:00",
-          "end": "2026-12-28T10:00-06:00",
-          "id": "tt0108160",
-          "title": "Sleepless in Seattle (1993)"
-        },
-        {
-          "start": "2026-12-28T10:00-06:00",
-          "end": "2026-12-28T12:00-06:00",
-          "id": "tt0113845",
-          "title": "Money Train (1995)"
-        },
-        {
-          "start": "2026-12-28T12:00-06:00",
-          "end": "2026-12-28T14:00-06:00",
-          "id": "tt0098635",
-          "title": "When Harry Met Sally... (1989)"
-        },
-        {
-          "start": "2026-12-28T14:00-06:00",
-          "end": "2026-12-28T16:00-06:00",
-          "id": "tt1598822",
-          "title": "New Year's Eve (2011)"
-        },
-        {
-          "start": "2026-12-28T16:00-06:00",
-          "end": "2026-12-28T18:00-06:00",
-          "id": "tt0244970",
-          "title": "Someone Like You (2001)"
-        },
-        {
-          "start": "2026-12-28T18:00-06:00",
-          "end": "2026-12-28T20:00-06:00",
-          "id": "tt2402927",
-          "title": "Carol (2015)"
-        },
-        {
-          "start": "2026-12-28T20:00-06:00",
-          "end": "2026-12-28T22:00-06:00",
+          "start": "2026-12-29T08:00-06:00",
+          "end": "2026-12-29T10:00-06:00",
           "id": "tt9866072",
           "title": "Holidate (2020)"
         },
         {
-          "start": "2026-12-28T22:00-06:00",
-          "end": "2026-12-29T00:00-06:00",
+          "start": "2026-12-29T10:00-06:00",
+          "end": "2026-12-29T12:00-06:00",
+          "id": "tt0294870",
+          "title": "Rent (2005)"
+        },
+        {
+          "start": "2026-12-29T12:00-06:00",
+          "end": "2026-12-29T14:00-06:00",
+          "id": "tt0240772",
+          "title": "Ocean's Eleven (2001)"
+        },
+        {
+          "start": "2026-12-29T14:00-06:00",
+          "end": "2026-12-29T16:00-06:00",
           "id": "tt0100142",
           "title": "Metropolitan (1990)"
         },
         {
-          "start": "2026-12-29T00:00-06:00",
-          "end": "2026-12-29T02:00-06:00",
-          "id": "tt8122018",
-          "title": "Happy New Year, Colin Burstead (2018)"
+          "start": "2026-12-29T16:00-06:00",
+          "end": "2026-12-29T18:00-06:00",
+          "id": "tt0114885",
+          "title": "Waiting to Exhale (1995)"
         },
         {
-          "start": "2026-12-29T02:00-06:00",
-          "end": "2026-12-29T04:00-06:00",
+          "start": "2026-12-29T18:00-06:00",
+          "end": "2026-12-29T20:00-06:00",
+          "id": "tt0039761",
+          "title": "Repeat Performance (1947)"
+        },
+        {
+          "start": "2026-12-29T20:00-06:00",
+          "end": "2026-12-29T22:00-06:00",
           "id": "tt0109830",
           "title": "Forrest Gump (1994)"
         },
         {
-          "start": "2026-12-29T04:00-06:00",
-          "end": "2026-12-29T06:00-06:00",
-          "id": "tt0114885",
-          "title": "Waiting to Exhale (1995)"
+          "start": "2026-12-29T22:00-06:00",
+          "end": "2026-12-30T00:00-06:00",
+          "id": "tt0244970",
+          "title": "Someone Like You (2001)"
+        },
+        {
+          "start": "2026-12-30T00:00-06:00",
+          "end": "2026-12-30T02:00-06:00",
+          "id": "tt0105130",
+          "title": "Peter's Friends (1992)"
+        },
+        {
+          "start": "2026-12-30T02:00-06:00",
+          "end": "2026-12-30T04:00-06:00",
+          "id": "tt0069113",
+          "title": "The Poseidon Adventure (1972)"
+        },
+        {
+          "start": "2026-12-30T04:00-06:00",
+          "end": "2026-12-30T06:00-06:00",
+          "id": "tt8122018",
+          "title": "Happy New Year, Colin Burstead (2018)"
         }
       ]
     }
