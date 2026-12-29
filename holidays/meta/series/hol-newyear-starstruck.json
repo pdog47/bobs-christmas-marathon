@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-starstruck",
+    "type": "series",
+    "name": "Starstruck · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt10801368/img",
+    "background": "https://images.metahub.space/background/medium/tt10801368/img",
+    "description": "1 New Years episodes from Starstruck.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt10801368:1:1",
+        "title": "S1E1 · NYE",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/312/781660.jpg",
+        "released": "2021-04-25T00:00:00.000Z"
+      }
+    ]
+  }
+}

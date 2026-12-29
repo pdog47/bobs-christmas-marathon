@@ -176,7 +176,79 @@
   "Doc Martin": "tt0408381",
   "Matlock": "tt0090481",
   "Inspector Lewis": "tt0874608",
-  "Endeavour": "tt2701582"
+  "Endeavour": "tt2701582",
+  "Ted Lasso": "tt10986410",
+  "The Last of Us": "tt3581920",
+  "The Four Seasons": "tt30826447",
+  "Louie": "tt1492966",
+  "Star Trek: Voyager": "tt0112178",
+  "The Morning Show": "tt7203552",
+  "How I Met Your Mother": "tt0460649",
+  "Modern Family": "tt1442437",
+  "The Middle": "tt1442464",
+  "Boy Meets World": "tt0105958",
+  "Girl Meets World": "tt2543796",
+  "Full House": "tt0092359",
+  "Fuller House": "tt3986586",
+  "Murphy Brown": "tt0094514",
+  "Designing Women": "tt0090418",
+  "Laverne & Shirley": "tt0074016",
+  "Alice": "tt0073955",
+  "Barney Miller": "tt0072472",
+  "Rhoda": "tt0071040",
+  "One Day at a Time": "tt0072554",
+  "All in the Family": "tt0066626",
+  "Good Times": "tt0070991",
+  "Chico and the Man": "tt0070975",
+  "Mr. Belvedere": "tt0088576",
+  "Kate & Allie": "tt0086742",
+  "The Wonder Years": "tt0094582",
+  "Spin City": "tt0115369",
+  "Everybody Hates Chris": "tt0460637",
+  "That '70s Show": "tt0165598",
+  "The Steve Harvey Show": "tt0115372",
+  "Speechless": "tt5592146",
+  "Eve": "tt0367379",
+  "One on One": "tt0284770",
+  "Two Guys and a Girl": "tt0137330",
+  "The Goldbergs": "tt2712740",
+  "'Til Death": "tt0759475",
+  "The League": "tt1480684",
+  "The Odd Couple": "tt0065329",
+  "The Lucy Show": "tt0055686",
+  "That Girl": "tt0060034",
+  "Liv and Maddie": "tt2794380",
+  "Absolutely Fabulous": "tt0105929",
+  "Peep Show": "tt0387764",
+  "Mr. Bean": "tt0096657",
+  "Starstruck": "tt10801368",
+  "Baskets": "tt3468798",
+  "Joe Pera Talks with You": "tt8199790",
+  "Regular Show": "tt1710308",
+  "Dilbert": "tt0118984",
+  "The PJs": "tt0182621",
+  "Young Justice": "tt1641384",
+  "The Spectacular Spider-Man": "tt0976192",
+  "My So-Called Life": "tt0108872",
+  "The O.C.": "tt0362359",
+  "Gossip Girl": "tt0397442",
+  "90210": "tt1225901",
+  "Roswell": "tt0201391",
+  "Boardwalk Empire": "tt0979432",
+  "Mad Men": "tt0804503",
+  "Atlanta": "tt4288182",
+  "Euphoria": "tt8772296",
+  "Oz": "tt0118421",
+  "Pushing Daisies": "tt0925266",
+  "Thirtysomething": "tt0092492",
+  "Ellery Queen": "tt0072496",
+  "The Man from U.N.C.L.E.": "tt0057765",
+  "The Young Montalbano": "tt2259665",
+  "Into the Dark": "tt8427140",
+  "Fear Itself": "tt1112285",
+  "Ms Fisher's Modern Murder Mysteries": "tt9224216",
+  "Lilyhammer": "tt1958961",
+  "Quantico": "tt4428122"
  },
  "episodes": {
   "halloween": {
@@ -9623,6 +9695,1161 @@
      "released": "1999-12-31",
      "how": "researched",
      "src": "https://en.wikipedia.org/wiki/List_of_A_Touch_of_Frost_episodes"
+    }
+   ],
+   "30 Rock": [
+    {
+     "id": "tt0496424:4:9",
+     "s": 4,
+     "e": 9,
+     "title": "Klaus and Greta",
+     "released": "2010-01-14",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/30_Rock_season_4"
+    }
+   ],
+   "3rd Rock from the Sun": [
+    {
+     "id": "tt0115082:4:9",
+     "s": 4,
+     "e": 9,
+     "title": "Happy New Dick!",
+     "released": "1998-12-16",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/3rd_Rock_from_the_Sun_season_4"
+    }
+   ],
+   "Big Mouth": [
+    {
+     "id": "tt6524350:5:10",
+     "s": 5,
+     "e": 10,
+     "title": "Re-New Year's Eve",
+     "released": "2021-11-05",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Big_Mouth_season_5"
+    }
+   ],
+   "BoJack Horseman": [
+    {
+     "id": "tt3398228:3:8",
+     "s": 3,
+     "e": 8,
+     "title": "Old Acquaintance",
+     "released": "2016-07-22",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/BoJack_Horseman_season_3"
+    }
+   ],
+   "Cold Case": [
+    {
+     "id": "tt0368479:1:18",
+     "s": 1,
+     "e": 18,
+     "title": "Resolutions",
+     "released": "2004-03-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Cold_Case_season_1"
+    }
+   ],
+   "Frasier": [
+    {
+     "id": "tt0106004:7:12",
+     "s": 7,
+     "e": 12,
+     "title": "RDWRER",
+     "released": "2000-01-06",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Frasier_season_7"
+    }
+   ],
+   "Friends": [
+    {
+     "id": "tt0108778:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "The One with the Monkey",
+     "released": "1994-12-15",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Friends_season_1"
+    },
+    {
+     "id": "tt0108778:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "The One with All the Resolutions",
+     "released": "1999-01-07",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Friends_season_5"
+    },
+    {
+     "id": "tt0108778:6:10",
+     "s": 6,
+     "e": 10,
+     "title": "The One with the Routine",
+     "released": "1999-12-16",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Friends_season_6"
+    }
+   ],
+   "Futurama": [
+    {
+     "id": "tt0149460:1:1",
+     "s": 1,
+     "e": 1,
+     "title": "Space Pilot 3000",
+     "released": "1999-03-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Futurama_season_1"
+    }
+   ],
+   "Homicide: Life on the Street": [
+    {
+     "id": "tt0106028:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "The Documentary",
+     "released": "1997-01-03",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Homicide:_Life_on_the_Street_season_5"
+    }
+   ],
+   "Mad About You": [
+    {
+     "id": "tt0103484:4:9",
+     "s": 4,
+     "e": 9,
+     "title": "New Year's Eve",
+     "released": "1995-12-12",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Mad_About_You_episodes"
+    }
+   ],
+   "Night Court": [
+    {
+     "id": "tt0086770:4:11",
+     "s": 4,
+     "e": 11,
+     "title": "New Year's Leave",
+     "released": "1986-12-18",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Night_Court_episodes"
+    }
+   ],
+   "The Office": [
+    {
+     "id": "tt0386676:7:13",
+     "s": 7,
+     "e": 13,
+     "title": "Ultimatum",
+     "released": "2011-01-20",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)_season_7"
+    }
+   ],
+   "Seinfeld": [
+    {
+     "id": "tt0098904:8:20",
+     "s": 8,
+     "e": 20,
+     "title": "The Millennium",
+     "released": "1997-05-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Seinfeld_season_8"
+    }
+   ],
+   "South Park": [
+    {
+     "id": "tt0121955:3:16",
+     "s": 3,
+     "e": 16,
+     "title": "Are You There God? It's Me, Jesus",
+     "released": "1999-12-29",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/South_Park_season_3"
+    }
+   ],
+   "Superstore": [
+    {
+     "id": "tt4477976:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "Lost and Found",
+     "released": "2017-01-05",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Superstore_season_2"
+    }
+   ],
+   "Touched by an Angel": [
+    {
+     "id": "tt0108968:6:11",
+     "s": 6,
+     "e": 11,
+     "title": "Millennium",
+     "released": "2000-01-02",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Touched_by_an_Angel_season_6"
+    }
+   ],
+   "Up All Night": [
+    {
+     "id": "tt1843323:1:12",
+     "s": 1,
+     "e": 12,
+     "title": "New Year's Eve",
+     "released": "2012-01-12",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Up_All_Night_(TV_series)"
+    }
+   ],
+   "Veronica's Closet": [
+    {
+     "id": "tt0118506:3:9",
+     "s": 3,
+     "e": 9,
+     "title": "Veronica's New Year",
+     "released": "1999-12-13",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Veronica's_Closet"
+    }
+   ],
+   "The X-Files": [
+    {
+     "id": "tt0106179:7:4",
+     "s": 7,
+     "e": 4,
+     "title": "Millennium",
+     "released": "1999-11-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_X-Files_season_7"
+    }
+   ],
+   "King of the Hill": [
+    {
+     "id": "tt0118375:4:10",
+     "s": 4,
+     "e": 10,
+     "title": "Hillennium",
+     "released": "1999-12-19",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/King_of_the_Hill_season_4"
+    }
+   ],
+   "M*A*S*H": [
+    {
+     "id": "tt0068098:9:6",
+     "s": 9,
+     "e": 6,
+     "title": "A War for All Seasons",
+     "released": "1980-12-29",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/M*A*S*H_season_9"
+    }
+   ],
+   "How I Met Your Mother": [
+    {
+     "id": "tt0460649:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "The Limo",
+     "released": "2005-12-19",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/How_I_Met_Your_Mother_season_1"
+    }
+   ],
+   "Modern Family": [
+    {
+     "id": "tt1442437:4:11",
+     "s": 4,
+     "e": 11,
+     "title": "New Year's Eve",
+     "released": "2013-01-09",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Modern_Family_season_4"
+    }
+   ],
+   "The Middle": [
+    {
+     "id": "tt1442464:3:12",
+     "s": 3,
+     "e": 12,
+     "title": "Year of the Hecks",
+     "released": "2012-01-04",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Middle_season_3"
+    },
+    {
+     "id": "tt1442464:8:10",
+     "s": 8,
+     "e": 10,
+     "title": "Escape Orson",
+     "released": "2017-01-03",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Middle_season_8"
+    },
+    {
+     "id": "tt1442464:9:11",
+     "s": 9,
+     "e": 11,
+     "title": "New Year's Revelations",
+     "released": "2018-01-02",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Middle_season_9"
+    }
+   ],
+   "Boy Meets World": [
+    {
+     "id": "tt0105958:3:10",
+     "s": 3,
+     "e": 10,
+     "title": "Train of Fools",
+     "released": "1995-12-15",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Boy_Meets_World_season_3"
+    }
+   ],
+   "Girl Meets World": [
+    {
+     "id": "tt2543796:2:25",
+     "s": 2,
+     "e": 25,
+     "title": "Girl Meets the New Year",
+     "released": "2015-12-04",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Girl_Meets_World_episodes"
+    }
+   ],
+   "Full House": [
+    {
+     "id": "tt0092359:4:13",
+     "s": 4,
+     "e": 13,
+     "title": "Happy New Year",
+     "released": "1990-12-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Full_House_season_4"
+    }
+   ],
+   "Fuller House": [
+    {
+     "id": "tt3986586:2:13",
+     "s": 2,
+     "e": 13,
+     "title": "Happy New Year, Baby",
+     "released": "2016-12-09",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Fuller_House_episodes"
+    }
+   ],
+   "Murphy Brown": [
+    {
+     "id": "tt0094514:2:14",
+     "s": 2,
+     "e": 14,
+     "title": "What Are You Doing New Year's Eve?",
+     "released": "1990-01-15",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Murphy_Brown_episodes"
+    }
+   ],
+   "Designing Women": [
+    {
+     "id": "tt0090418:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "New Year's Daze",
+     "released": "1987-01-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Designing_Women_season_1"
+    },
+    {
+     "id": "tt0090418:4:13",
+     "s": 4,
+     "e": 13,
+     "title": "The First Day of the Last Decade of the Entire Twentieth Century",
+     "released": "1990-01-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Designing_Women_season_4"
+    },
+    {
+     "id": "tt0090418:4:14",
+     "s": 4,
+     "e": 14,
+     "title": "The First Day of the Last Decade of the Entire Twentieth Century (2)",
+     "released": "1990-01-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Designing_Women_season_4"
+    }
+   ],
+   "Laverne & Shirley": [
+    {
+     "id": "tt0074016:3:12",
+     "s": 3,
+     "e": 12,
+     "title": "New Year's Eve 1960",
+     "released": "1977-12-27",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Laverne_&_Shirley_season_3"
+    }
+   ],
+   "Alice": [
+    {
+     "id": "tt0073955:3:13",
+     "s": 3,
+     "e": 13,
+     "title": "What're You Doing New Year's Eve?",
+     "released": "1978-12-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Alice_season_3"
+    }
+   ],
+   "Barney Miller": [
+    {
+     "id": "tt0072472:2:15",
+     "s": 2,
+     "e": 15,
+     "title": "Happy New Year",
+     "released": "1976-01-08",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Barney_Miller_season_2"
+    }
+   ],
+   "Rhoda": [
+    {
+     "id": "tt0071040:3:14",
+     "s": 3,
+     "e": 14,
+     "title": "What Are You Doing New Year's Eve?",
+     "released": "1977-01-03",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Rhoda_episodes"
+    }
+   ],
+   "One Day at a Time": [
+    {
+     "id": "tt0072554:2:12",
+     "s": 2,
+     "e": 12,
+     "title": "Happy New Year",
+     "released": "1976-12-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_One_Day_at_a_Time_(1975_TV_series)_episodes"
+    },
+    {
+     "id": "tt0072554:5:12",
+     "s": 5,
+     "e": 12,
+     "title": "Happy New Year II",
+     "released": "1979-12-30",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_One_Day_at_a_Time_(1975_TV_series)_episodes"
+    }
+   ],
+   "All in the Family": [
+    {
+     "id": "tt0066626:6:16",
+     "s": 6,
+     "e": 16,
+     "title": "New Year's Wedding",
+     "released": "1976-01-05",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_All_in_the_Family_episodes"
+    }
+   ],
+   "Good Times": [
+    {
+     "id": "tt0070991:3:16",
+     "s": 3,
+     "e": 16,
+     "title": "A Place to Die",
+     "released": "1975-12-30",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Good_Times_episodes"
+    }
+   ],
+   "Chico and the Man": [
+    {
+     "id": "tt0070975:3:11",
+     "s": 3,
+     "e": 11,
+     "title": "Ready When You Are, CB",
+     "released": "1976-12-24",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Chico_and_the_Man_episodes"
+    }
+   ],
+   "Mr. Belvedere": [
+    {
+     "id": "tt0088576:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "New Year's",
+     "released": "1989-01-06",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Mr._Belvedere_episodes"
+    }
+   ],
+   "Kate & Allie": [
+    {
+     "id": "tt0086742:2:11",
+     "s": 2,
+     "e": 11,
+     "title": "New Year's Eve",
+     "released": "1984-12-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Kate_&_Allie_episodes"
+    }
+   ],
+   "The Wonder Years": [
+    {
+     "id": "tt0094582:6:11",
+     "s": 6,
+     "e": 11,
+     "title": "New Years",
+     "released": "1993-01-06",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Wonder_Years_season_6"
+    }
+   ],
+   "Spin City": [
+    {
+     "id": "tt0115369:2:13",
+     "s": 2,
+     "e": 13,
+     "title": "Same Time Next Year",
+     "released": "1998-01-07",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Spin_City_episodes"
+    }
+   ],
+   "Everybody Hates Chris": [
+    {
+     "id": "tt0460637:4:10",
+     "s": 4,
+     "e": 10,
+     "title": "Everybody Hates New Year's Eve",
+     "released": "2008-12-12",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Everybody_Hates_Chris_episodes"
+    }
+   ],
+   "That '70s Show": [
+    {
+     "id": "tt0165598:8:22",
+     "s": 8,
+     "e": 22,
+     "title": "That '70s Finale",
+     "released": "2006-05-18",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/That_'70s_Show_season_8"
+    }
+   ],
+   "The Steve Harvey Show": [
+    {
+     "id": "tt0115372:4:9",
+     "s": 4,
+     "e": 9,
+     "title": "Y2K",
+     "released": "1999-12-17",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_The_Steve_Harvey_Show_episodes"
+    }
+   ],
+   "Speechless": [
+    {
+     "id": "tt5592146:2:11",
+     "s": 2,
+     "e": 11,
+     "title": "N-e-New Y-Year's E-Eve",
+     "released": "2018-01-03",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Speechless_episodes"
+    }
+   ],
+   "Eve": [
+    {
+     "id": "tt0367379:2:10",
+     "s": 2,
+     "e": 10,
+     "title": "Dateless in Miami",
+     "released": "2004-12-14",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Eve_(American_TV_series)_episodes"
+    }
+   ],
+   "One on One": [
+    {
+     "id": "tt0284770:4:11",
+     "s": 4,
+     "e": 11,
+     "title": "Mojo No Mo",
+     "released": "2004-12-13",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_One_on_One_episodes"
+    }
+   ],
+   "Two Guys and a Girl": [
+    {
+     "id": "tt0137330:3:12",
+     "s": 3,
+     "e": 12,
+     "title": "Out with the Old",
+     "released": "1999-12-15",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Two_Guys_and_a_Girl_episodes"
+    }
+   ],
+   "The Goldbergs": [
+    {
+     "id": "tt2712740:2:9",
+     "s": 2,
+     "e": 9,
+     "title": "The Most Handsome Boy on the Planet",
+     "released": "2014-12-10",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Goldbergs_season_2"
+    }
+   ],
+   "'Til Death": [
+    {
+     "id": "tt0759475:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Daddy's Girl",
+     "released": "2006-12-21",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_'Til_Death_episodes"
+    }
+   ],
+   "The League": [
+    {
+     "id": "tt1480684:4:13",
+     "s": 4,
+     "e": 13,
+     "title": "The Curse of Shiva",
+     "released": "2012-12-20",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_The_League_episodes"
+    }
+   ],
+   "The Odd Couple": [
+    {
+     "id": "tt0065329:2:21",
+     "s": 2,
+     "e": 21,
+     "title": "A Night to Dismember",
+     "released": "1972-02-18",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_The_Odd_Couple_(1970_TV_series)_episodes"
+    }
+   ],
+   "The Lucy Show": [
+    {
+     "id": "tt0055686:1:14",
+     "s": 1,
+     "e": 14,
+     "title": "Chris's New Year's Eve Party",
+     "released": "1962-12-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_The_Lucy_Show_episodes"
+    }
+   ],
+   "That Girl": [
+    {
+     "id": "tt0060034:3:13",
+     "s": 3,
+     "e": 13,
+     "title": "Should All Our Old Acquaintance Be Forgot",
+     "released": "1968-12-26",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_That_Girl_episodes"
+    }
+   ],
+   "Liv and Maddie": [
+    {
+     "id": "tt2794380:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "New Year's Eve-a-Rooney",
+     "released": "2014-12-07",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Liv_and_Maddie_episodes"
+    }
+   ],
+   "Absolutely Fabulous": [
+    {
+     "id": "tt0105929:3:2",
+     "s": 3,
+     "e": 2,
+     "title": "Happy New Year",
+     "released": "1995-04-06",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Absolutely_Fabulous_series_3"
+    }
+   ],
+   "Peep Show": [
+    {
+     "id": "tt0387764:7:6",
+     "s": 7,
+     "e": 6,
+     "title": "New Year's Eve",
+     "released": "2010-12-29",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Peep_Show_episodes"
+    }
+   ],
+   "Mr. Bean": [
+    {
+     "id": "tt0096657:1:9",
+     "s": 1,
+     "e": 9,
+     "title": "Do-It-Yourself Mr. Bean",
+     "released": "1994-01-10",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Mr._Bean_episodes"
+    }
+   ],
+   "Starstruck": [
+    {
+     "id": "tt10801368:1:1",
+     "s": 1,
+     "e": 1,
+     "title": "NYE",
+     "released": "2021-04-25",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Starstruck_(2021_TV_series)"
+    }
+   ],
+   "Baskets": [
+    {
+     "id": "tt3468798:3:10",
+     "s": 3,
+     "e": 10,
+     "title": "New Year's Eve",
+     "released": "2018-03-27",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Baskets_(TV_series)"
+    }
+   ],
+   "Joe Pera Talks with You": [
+    {
+     "id": "tt8199790:1:7",
+     "s": 1,
+     "e": 7,
+     "title": "Joe Pera Lights Up the Night with You",
+     "released": "2018-06-10",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Joe_Pera_Talks_with_You"
+    }
+   ],
+   "Regular Show": [
+    {
+     "id": "tt1710308:5:14",
+     "s": 5,
+     "e": 14,
+     "title": "New Year's Kiss",
+     "released": "2013-12-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Regular_Show_season_5"
+    }
+   ],
+   "Dilbert": [
+    {
+     "id": "tt0118984:1:10",
+     "s": 1,
+     "e": 10,
+     "title": "Y2K",
+     "released": "1999-05-03",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Dilbert_(TV_series)"
+    }
+   ],
+   "The PJs": [
+    {
+     "id": "tt0182621:3:2",
+     "s": 3,
+     "e": 2,
+     "title": "Scarthroat",
+     "released": "2000-12-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_The_PJs_episodes"
+    }
+   ],
+   "Young Justice": [
+    {
+     "id": "tt1641384:2:1",
+     "s": 2,
+     "e": 1,
+     "title": "Happy New Year",
+     "released": "2012-04-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Young_Justice_episodes"
+    }
+   ],
+   "The Spectacular Spider-Man": [
+    {
+     "id": "tt0976192:2:4",
+     "s": 2,
+     "e": 4,
+     "title": "Shear Strength",
+     "released": "2009-07-06",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_The_Spectacular_Spider-Man_episodes"
+    }
+   ],
+   "My So-Called Life": [
+    {
+     "id": "tt0108872:1:16",
+     "s": 1,
+     "e": 16,
+     "title": "Resolutions",
+     "released": "1995-01-05",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/My_So-Called_Life"
+    }
+   ],
+   "The O.C.": [
+    {
+     "id": "tt0362359:1:14",
+     "s": 1,
+     "e": 14,
+     "title": "The Countdown",
+     "released": "2003-12-17",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_O.C._season_1"
+    }
+   ],
+   "Gossip Girl": [
+    {
+     "id": "tt0397442:5:11",
+     "s": 5,
+     "e": 11,
+     "title": "The End of the Affair?",
+     "released": "2012-01-16",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Gossip_Girl_season_5"
+    }
+   ],
+   "90210": [
+    {
+     "id": "tt1225901:4:13",
+     "s": 4,
+     "e": 13,
+     "title": "Should Old Acquaintance Be Forgot?",
+     "released": "2012-01-17",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/90210_season_4"
+    }
+   ],
+   "Roswell": [
+    {
+     "id": "tt0201391:3:10",
+     "s": 3,
+     "e": 10,
+     "title": "A Tale of Two Parties",
+     "released": "2002-01-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Roswell_episodes"
+    }
+   ],
+   "Boardwalk Empire": [
+    {
+     "id": "tt0979432:3:1",
+     "s": 3,
+     "e": 1,
+     "title": "Resolution",
+     "released": "2012-09-16",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Boardwalk_Empire_season_3"
+    }
+   ],
+   "Mad Men": [
+    {
+     "id": "tt0804503:4:3",
+     "s": 4,
+     "e": 3,
+     "title": "The Good News",
+     "released": "2010-08-08",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Mad_Men_season_4"
+    },
+    {
+     "id": "tt0804503:6:1",
+     "s": 6,
+     "e": 1,
+     "title": "The Doorway (1)",
+     "released": "2013-04-07",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Mad_Men_season_6"
+    },
+    {
+     "id": "tt0804503:6:2",
+     "s": 6,
+     "e": 2,
+     "title": "The Doorway (2)",
+     "released": "2013-04-07",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Mad_Men_season_6"
+    }
+   ],
+   "Atlanta": [
+    {
+     "id": "tt4288182:2:7",
+     "s": 2,
+     "e": 7,
+     "title": "Champagne Papi",
+     "released": "2018-04-12",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Atlanta_season_2"
+    }
+   ],
+   "Euphoria": [
+    {
+     "id": "tt8772296:2:1",
+     "s": 2,
+     "e": 1,
+     "title": "Trying to Get to Heaven Before They Close the Door",
+     "released": "2022-01-09",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Euphoria_season_2"
+    }
+   ],
+   "Oz": [
+    {
+     "id": "tt0118421:3:8",
+     "s": 3,
+     "e": 8,
+     "title": "Out o' Time",
+     "released": "1999-09-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Oz_episodes"
+    }
+   ],
+   "Pushing Daisies": [
+    {
+     "id": "tt0925266:1:9",
+     "s": 1,
+     "e": 9,
+     "title": "Corpsicle",
+     "released": "2007-12-12",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Pushing_Daisies_episodes"
+    }
+   ],
+   "Thirtysomething": [
+    {
+     "id": "tt0092492:4:10",
+     "s": 4,
+     "e": 10,
+     "title": "Happy New Year",
+     "released": "1990-12-18",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_Thirtysomething_episodes"
+    }
+   ],
+   "Ellery Queen": [
+    {
+     "id": "tt0072496:1:1",
+     "s": 1,
+     "e": 1,
+     "title": "The Adventure of Auld Lang Syne",
+     "released": "1975-09-11",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Ellery_Queen_(TV_series)"
+    }
+   ],
+   "The Man from U.N.C.L.E.": [
+    {
+     "id": "tt0057765:2:13",
+     "s": 2,
+     "e": 13,
+     "title": "The Adriatic Express Affair",
+     "released": "1965-12-17",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/List_of_The_Man_from_U.N.C.L.E._episodes"
+    }
+   ],
+   "The Young Montalbano": [
+    {
+     "id": "tt2259665:1:2",
+     "s": 1,
+     "e": 2,
+     "title": "Capodanno",
+     "released": "2012-03-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Young_Montalbano"
+    }
+   ],
+   "Into the Dark": [
+    {
+     "id": "tt8427140:1:4",
+     "s": 1,
+     "e": 4,
+     "title": "New Year, New You",
+     "released": "2018-12-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Into_the_Dark_(TV_series)"
+    },
+    {
+     "id": "tt8427140:2:4",
+     "s": 2,
+     "e": 4,
+     "title": "Midnight Kiss",
+     "released": "2019-12-27",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Into_the_Dark_(TV_series)"
+    }
+   ],
+   "Fear Itself": [
+    {
+     "id": "tt1112285:1:6",
+     "s": 1,
+     "e": 6,
+     "title": "New Year's Day",
+     "released": "2008-07-17",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Fear_Itself_(TV_series)"
+    }
+   ],
+   "Ms Fisher's Modern Murder Mysteries": [
+    {
+     "id": "tt9224216:2:8",
+     "s": 2,
+     "e": 8,
+     "title": "New Year's Evil",
+     "released": "2021-07-19",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Ms_Fisher's_Modern_Murder_Mysteries"
+    }
+   ],
+   "Lilyhammer": [
+    {
+     "id": "tt1958961:3:1",
+     "s": 3,
+     "e": 1,
+     "title": "Tiger Boy",
+     "released": "2014-10-29",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Lilyhammer"
+    }
+   ],
+   "Quantico": [
+    {
+     "id": "tt4428122:1:11",
+     "s": 1,
+     "e": 11,
+     "title": "Inside",
+     "released": "2015-12-13",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Quantico_season_1"
+    }
+   ],
+   "Family Guy": [
+    {
+     "id": "tt0182576:2:3",
+     "s": 2,
+     "e": 3,
+     "title": "Da Boom",
+     "released": "1999-12-26",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Family_Guy_season_2"
+    }
+   ],
+   "The Simpsons": [
+    {
+     "id": "tt0096697:22:9",
+     "s": 22,
+     "e": 9,
+     "title": "Donnie Fatso",
+     "released": "2010-12-12",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Donnie_Fatso"
+    },
+    {
+     "id": "tt0096697:11:4",
+     "s": 11,
+     "e": 4,
+     "title": "Treehouse of Horror X",
+     "released": "1999-10-31",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_X"
+    }
+   ],
+   "Dexter": [
+    {
+     "id": "tt0773262:7:12",
+     "s": 7,
+     "e": 12,
+     "title": "Surprise, Motherfucker!",
+     "released": "2012-12-17",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Surprise,_Motherfucker!"
+    }
+   ],
+   "Ted Lasso": [
+    {
+     "id": "tt10986410:4:6",
+     "s": 4,
+     "e": 6,
+     "title": "Don't Jump Around Much Anymore",
+     "released": "2026-09-09",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/Ted_Lasso"
+    }
+   ],
+   "The Last of Us": [
+    {
+     "id": "tt3581920:2:1",
+     "s": 2,
+     "e": 1,
+     "title": "Future Days",
+     "released": "2025-04-13",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Last_of_Us_season_2"
+    }
+   ],
+   "The Four Seasons": [
+    {
+     "id": "tt30826447:1:7",
+     "s": 1,
+     "e": 7,
+     "title": "Ski Trip",
+     "released": "2025-05-01",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/The_Four_Seasons_(TV_series)"
+    }
+   ],
+   "Louie": [
+    {
+     "id": "tt1492966:3:13",
+     "s": 3,
+     "e": 13,
+     "title": "New Year's Eve",
+     "released": "2012-09-28",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/New_Year's_Eve_(Louie)"
+    }
+   ],
+   "Star Trek: Voyager": [
+    {
+     "id": "tt0112178:5:23",
+     "s": 5,
+     "e": 23,
+     "title": "11:59",
+     "released": "1999-05-05",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/11:59_(Star_Trek:_Voyager)"
+    }
+   ],
+   "The Morning Show": [
+    {
+     "id": "tt7203552:2:1",
+     "s": 2,
+     "e": 1,
+     "title": "My Least Favorite Year",
+     "released": "2021-09-17",
+     "how": "researched",
+     "src": "https://en.wikipedia.org/wiki/My_Least_Favorite_Year"
     }
    ]
   },

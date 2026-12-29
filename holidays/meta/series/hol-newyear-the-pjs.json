@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-pjs",
+    "type": "series",
+    "name": "The PJs · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0182621/img",
+    "background": "https://images.metahub.space/background/medium/tt0182621/img",
+    "description": "1 New Years episodes from The PJs.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0182621:3:2",
+        "title": "S3E2 · Scarthroat",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/9/22950.jpg",
+        "released": "2000-12-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

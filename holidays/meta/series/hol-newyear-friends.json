@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-newyear-friends",
+    "type": "series",
+    "name": "Friends · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
+    "background": "https://images.metahub.space/background/medium/tt0108778/img",
+    "description": "3 New Years episodes from Friends.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0108778:1:10",
+        "title": "S1E10 · The One with the Monkey",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/1/10/w780.jpg",
+        "released": "1994-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:5:11",
+        "title": "S5E11 · The One with All the Resolutions",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/46/115064.jpg",
+        "released": "1999-01-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:6:10",
+        "title": "S6E10 · The One with the Routine",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/6/10/w780.jpg",
+        "released": "1999-12-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

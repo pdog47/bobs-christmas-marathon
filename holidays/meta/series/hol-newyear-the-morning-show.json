@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-morning-show",
+    "type": "series",
+    "name": "The Morning Show · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt7203552/img",
+    "background": "https://images.metahub.space/background/medium/tt7203552/img",
+    "description": "1 New Years episodes from The Morning Show.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt7203552:2:1",
+        "title": "S2E1 · My Least Favorite Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/357/894803.jpg",
+        "released": "2021-09-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

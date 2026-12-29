@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-o-c",
+    "type": "series",
+    "name": "The O.C. · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0362359/img",
+    "background": "https://images.metahub.space/background/medium/tt0362359/img",
+    "description": "1 New Years episodes from The O.C..",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0362359:1:14",
+        "title": "S1E14 · The Countdown",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/300/750866.jpg",
+        "released": "2003-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

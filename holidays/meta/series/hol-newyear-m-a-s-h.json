@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-m-a-s-h",
+    "type": "series",
+    "name": "M*A*S*H · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+    "background": "https://images.metahub.space/background/medium/tt0068098/img",
+    "description": "1 New Years episodes from M*A*S*H.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0068098:9:6",
+        "title": "S9E6 · A War for All Seasons",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/307/769632.jpg",
+        "released": "1980-12-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

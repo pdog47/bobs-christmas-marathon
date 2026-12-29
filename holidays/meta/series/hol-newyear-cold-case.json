@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-cold-case",
+    "type": "series",
+    "name": "Cold Case · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0368479/img",
+    "background": "https://images.metahub.space/background/medium/tt0368479/img",
+    "description": "1 New Years episodes from Cold Case.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0368479:1:18",
+        "title": "S1E18 · Resolutions",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/132/330553.jpg",
+        "released": "2004-03-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

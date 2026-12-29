@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-til-death",
+    "type": "series",
+    "name": "'Til Death · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0759475/img",
+    "background": "https://images.metahub.space/background/medium/tt0759475/img",
+    "description": "1 New Years episodes from 'Til Death.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0759475:1:10",
+        "title": "S1E10 · Daddy's Girl",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/238/595086.jpg",
+        "released": "2006-12-21T00:00:00.000Z"
+      }
+    ]
+  }
+}

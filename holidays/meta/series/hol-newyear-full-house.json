@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-full-house",
+    "type": "series",
+    "name": "Full House · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0092359/img",
+    "background": "https://images.metahub.space/background/medium/tt0092359/img",
+    "description": "1 New Years episodes from Full House.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0092359:4:13",
+        "title": "S4E13 · Happy New Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/188/470861.jpg",
+        "released": "1990-12-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

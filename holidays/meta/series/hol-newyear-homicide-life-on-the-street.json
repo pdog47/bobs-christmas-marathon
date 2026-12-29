@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-homicide-life-on-the-street",
+    "type": "series",
+    "name": "Homicide: Life on the Street · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
+    "background": "https://images.metahub.space/background/medium/tt0106028/img",
+    "description": "1 New Years episodes from Homicide: Life on the Street.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0106028:5:11",
+        "title": "S5E11 · The Documentary",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/17/44969.jpg",
+        "released": "1997-01-03T00:00:00.000Z"
+      }
+    ]
+  }
+}

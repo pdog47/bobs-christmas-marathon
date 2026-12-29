@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-all-in-the-family",
+    "type": "series",
+    "name": "All in the Family · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0066626/img",
+    "background": "https://images.metahub.space/background/medium/tt0066626/img",
+    "description": "1 New Years episodes from All in the Family.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0066626:6:16",
+        "title": "S6E16 · New Year's Wedding",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/605/1513713.jpg",
+        "released": "1976-01-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

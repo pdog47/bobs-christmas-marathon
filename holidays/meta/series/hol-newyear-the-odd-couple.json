@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-odd-couple",
+    "type": "series",
+    "name": "The Odd Couple · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0065329/img",
+    "background": "https://images.metahub.space/background/medium/tt0065329/img",
+    "description": "1 New Years episodes from The Odd Couple.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0065329:2:21",
+        "title": "S2E21 · A Night to Dismember",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/22/57193.jpg",
+        "released": "1972-02-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

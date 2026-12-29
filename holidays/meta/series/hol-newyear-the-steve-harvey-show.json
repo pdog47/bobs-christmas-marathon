@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-steve-harvey-show",
+    "type": "series",
+    "name": "The Steve Harvey Show · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0115372/img",
+    "background": "https://images.metahub.space/background/medium/tt0115372/img",
+    "description": "1 New Years episodes from The Steve Harvey Show.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0115372:4:9",
+        "title": "S4E9 · Y2K",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/514/1286983.jpg",
+        "released": "1999-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

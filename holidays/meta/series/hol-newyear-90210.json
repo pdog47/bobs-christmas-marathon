@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-90210",
+    "type": "series",
+    "name": "90210 · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1225901/img",
+    "background": "https://images.metahub.space/background/medium/tt1225901/img",
+    "description": "1 New Years episodes from 90210.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1225901:4:13",
+        "title": "S4E13 · Should Old Acquaintance Be Forgot?",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/358/896035.jpg",
+        "released": "2012-01-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

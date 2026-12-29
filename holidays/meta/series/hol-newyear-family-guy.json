@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-family-guy",
+    "type": "series",
+    "name": "Family Guy · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+    "background": "https://images.metahub.space/background/medium/tt0182576/img",
+    "description": "1 New Years episodes from Family Guy.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0182576:2:3",
+        "title": "S2E3 · Da Boom",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/89/224051.jpg",
+        "released": "1999-12-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

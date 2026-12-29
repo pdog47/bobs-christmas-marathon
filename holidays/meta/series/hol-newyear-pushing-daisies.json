@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-pushing-daisies",
+    "type": "series",
+    "name": "Pushing Daisies · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0925266/img",
+    "background": "https://images.metahub.space/background/medium/tt0925266/img",
+    "description": "1 New Years episodes from Pushing Daisies.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0925266:1:9",
+        "title": "S1E9 · Corpsicle",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/116/291783.jpg",
+        "released": "2007-12-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-that-70s-show",
+    "type": "series",
+    "name": "That '70s Show · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0165598/img",
+    "background": "https://images.metahub.space/background/medium/tt0165598/img",
+    "description": "1 New Years episodes from That '70s Show.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0165598:8:22",
+        "title": "S8E22 · That '70s Finale",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/412/1031244.jpg",
+        "released": "2006-05-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

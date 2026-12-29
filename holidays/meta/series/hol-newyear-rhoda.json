@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-rhoda",
+    "type": "series",
+    "name": "Rhoda · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0071040/img",
+    "background": "https://images.metahub.space/background/medium/tt0071040/img",
+    "description": "1 New Years episodes from Rhoda.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0071040:3:14",
+        "title": "S3E14 · What Are You Doing New Year's Eve?",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/262/655093.jpg",
+        "released": "1977-01-03T00:00:00.000Z"
+      }
+    ]
+  }
+}

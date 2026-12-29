@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-euphoria",
+    "type": "series",
+    "name": "Euphoria · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt8772296/img",
+    "background": "https://images.metahub.space/background/medium/tt8772296/img",
+    "description": "1 New Years episodes from Euphoria.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt8772296:2:1",
+        "title": "S2E1 · Trying to Get to Heaven Before They Close the Door",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/388/972312.jpg",
+        "released": "2022-01-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

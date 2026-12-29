@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-spin-city",
+    "type": "series",
+    "name": "Spin City · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0115369/img",
+    "background": "https://images.metahub.space/background/medium/tt0115369/img",
+    "description": "1 New Years episodes from Spin City.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0115369:2:13",
+        "title": "S2E13 · Same Time Next Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/591/1478922.jpg",
+        "released": "1998-01-07T00:00:00.000Z"
+      }
+    ]
+  }
+}

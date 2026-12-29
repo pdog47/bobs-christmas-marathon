@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-king-of-the-hill",
+    "type": "series",
+    "name": "King of the Hill · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
+    "background": "https://images.metahub.space/background/medium/tt0118375/img",
+    "description": "1 New Years episodes from King of the Hill.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0118375:4:10",
+        "title": "S4E10 · Hillennium",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0118375/4/10/w780.jpg",
+        "released": "1999-12-19T00:00:00.000Z"
+      }
+    ]
+  }
+}

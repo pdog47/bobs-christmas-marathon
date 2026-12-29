@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-south-park",
+    "type": "series",
+    "name": "South Park · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+    "background": "https://images.metahub.space/background/medium/tt0121955/img",
+    "description": "1 New Years episodes from South Park.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0121955:3:16",
+        "title": "S3E16 · Are You There God? It's Me, Jesus",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/75/188916.jpg",
+        "released": "1999-12-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

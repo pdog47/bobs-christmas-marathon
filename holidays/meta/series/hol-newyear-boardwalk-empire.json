@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-boardwalk-empire",
+    "type": "series",
+    "name": "Boardwalk Empire · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0979432/img",
+    "background": "https://images.metahub.space/background/medium/tt0979432/img",
+    "description": "1 New Years episodes from Boardwalk Empire.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0979432:3:1",
+        "title": "S3E1 · Resolution",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/405/1012550.jpg",
+        "released": "2012-09-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

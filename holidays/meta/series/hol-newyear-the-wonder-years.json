@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-wonder-years",
+    "type": "series",
+    "name": "The Wonder Years · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0094582/img",
+    "background": "https://images.metahub.space/background/medium/tt0094582/img",
+    "description": "1 New Years episodes from The Wonder Years.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0094582:6:11",
+        "title": "S6E11 · New Years",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/311/779428.jpg",
+        "released": "1993-01-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

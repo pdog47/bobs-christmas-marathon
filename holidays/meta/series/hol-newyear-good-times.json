@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-good-times",
+    "type": "series",
+    "name": "Good Times · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0070991/img",
+    "background": "https://images.metahub.space/background/medium/tt0070991/img",
+    "description": "1 New Years episodes from Good Times.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0070991:3:16",
+        "title": "S3E16 · A Place to Die",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21104.jpg",
+        "released": "1975-12-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

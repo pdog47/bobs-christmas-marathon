@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-fuller-house",
+    "type": "series",
+    "name": "Fuller House · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt3986586/img",
+    "background": "https://images.metahub.space/background/medium/tt3986586/img",
+    "description": "1 New Years episodes from Fuller House.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt3986586:2:13",
+        "title": "S2E13 · Happy New Year, Baby",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/88/221267.jpg",
+        "released": "2016-12-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

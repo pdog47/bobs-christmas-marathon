@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-quantico",
+    "type": "series",
+    "name": "Quantico · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt4428122/img",
+    "background": "https://images.metahub.space/background/medium/tt4428122/img",
+    "description": "1 New Years episodes from Quantico.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt4428122:1:11",
+        "title": "S1E11 · Inside",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/52/130141.jpg",
+        "released": "2015-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

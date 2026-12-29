@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-atlanta",
+    "type": "series",
+    "name": "Atlanta · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt4288182/img",
+    "background": "https://images.metahub.space/background/medium/tt4288182/img",
+    "description": "1 New Years episodes from Atlanta.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt4288182:2:7",
+        "title": "S2E7 · Champagne Papi",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/401/1004748.jpg",
+        "released": "2018-04-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-newyear-into-the-dark",
+    "type": "series",
+    "name": "Into the Dark · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt8427140/img",
+    "background": "https://images.metahub.space/background/medium/tt8427140/img",
+    "description": "2 New Years episodes from Into the Dark.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt8427140:1:4",
+        "title": "S1E4 · New Year, New You",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/178/447272.jpg",
+        "released": "2018-12-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt8427140:2:4",
+        "title": "S2E4 · Midnight Kiss",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/232/582443.jpg",
+        "released": "2019-12-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

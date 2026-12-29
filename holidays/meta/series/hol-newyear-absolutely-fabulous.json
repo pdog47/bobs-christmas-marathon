@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-absolutely-fabulous",
+    "type": "series",
+    "name": "Absolutely Fabulous · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0105929/img",
+    "background": "https://images.metahub.space/background/medium/tt0105929/img",
+    "description": "1 New Years episodes from Absolutely Fabulous.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0105929:3:2",
+        "title": "S3E2 · Happy New Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/229/573829.jpg",
+        "released": "1995-04-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

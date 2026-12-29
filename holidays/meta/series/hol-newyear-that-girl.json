@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-that-girl",
+    "type": "series",
+    "name": "That Girl · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0060034/img",
+    "background": "https://images.metahub.space/background/medium/tt0060034/img",
+    "description": "1 New Years episodes from That Girl.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0060034:3:13",
+        "title": "S3E13 · Should All Our Old Acquaintance Be Forgot",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21229.jpg",
+        "released": "1968-12-26T00:00:00.000Z"
+      }
+    ]
+  }
+}

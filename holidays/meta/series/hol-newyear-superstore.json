@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-superstore",
+    "type": "series",
+    "name": "Superstore · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+    "background": "https://images.metahub.space/background/medium/tt4477976/img",
+    "description": "1 New Years episodes from Superstore.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt4477976:2:10",
+        "title": "S2E10 · Lost and Found",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/425/1062818.jpg",
+        "released": "2017-01-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

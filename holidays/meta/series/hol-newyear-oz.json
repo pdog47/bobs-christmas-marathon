@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-oz",
+    "type": "series",
+    "name": "Oz · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
+    "background": "https://images.metahub.space/background/medium/tt0118421/img",
+    "description": "1 New Years episodes from Oz.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0118421:3:8",
+        "title": "S3E8 · Out o' Time",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/308/771810.jpg",
+        "released": "1999-09-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

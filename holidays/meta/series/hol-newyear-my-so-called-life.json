@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-my-so-called-life",
+    "type": "series",
+    "name": "My So-Called Life · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0108872/img",
+    "background": "https://images.metahub.space/background/medium/tt0108872/img",
+    "description": "1 New Years episodes from My So-Called Life.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0108872:1:16",
+        "title": "S1E16 · Resolutions",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/298/746377.jpg",
+        "released": "1995-01-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

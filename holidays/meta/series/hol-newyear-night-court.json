@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-night-court",
+    "type": "series",
+    "name": "Night Court · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+    "background": "https://images.metahub.space/background/medium/tt0086770/img",
+    "description": "1 New Years episodes from Night Court.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0086770:4:11",
+        "title": "S4E11 · New Year's Leave",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/499/1249318.jpg",
+        "released": "1986-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

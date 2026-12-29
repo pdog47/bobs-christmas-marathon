@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-star-trek-voyager",
+    "type": "series",
+    "name": "Star Trek: Voyager · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0112178/img",
+    "background": "https://images.metahub.space/background/medium/tt0112178/img",
+    "description": "1 New Years episodes from Star Trek: Voyager.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0112178:5:23",
+        "title": "S5E23 · 11:59",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/154/386777.jpg",
+        "released": "1999-05-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-mad-about-you",
+    "type": "series",
+    "name": "Mad About You · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+    "background": "https://images.metahub.space/background/medium/tt0103484/img",
+    "description": "1 New Years episodes from Mad About You.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0103484:4:9",
+        "title": "S4E9 · New Year's Eve",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/247/619976.jpg",
+        "released": "1995-12-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

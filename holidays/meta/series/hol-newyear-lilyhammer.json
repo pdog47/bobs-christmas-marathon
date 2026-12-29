@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-lilyhammer",
+    "type": "series",
+    "name": "Lilyhammer · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1958961/img",
+    "background": "https://images.metahub.space/background/medium/tt1958961/img",
+    "description": "1 New Years episodes from Lilyhammer.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1958961:3:1",
+        "title": "S3E1 · Tiger Boy",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/174/435294.jpg",
+        "released": "2014-10-29T00:00:00.000Z"
+      }
+    ]
+  }
+}

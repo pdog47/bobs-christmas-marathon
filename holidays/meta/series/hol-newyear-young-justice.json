@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-young-justice",
+    "type": "series",
+    "name": "Young Justice · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+    "background": "https://images.metahub.space/background/medium/tt1641384/img",
+    "description": "1 New Years episodes from Young Justice.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1641384:2:1",
+        "title": "S2E1 · Happy New Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/177/444356.jpg",
+        "released": "2012-04-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

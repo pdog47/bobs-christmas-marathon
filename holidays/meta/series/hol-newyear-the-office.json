@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-office",
+    "type": "series",
+    "name": "The Office · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
+    "background": "https://images.metahub.space/background/medium/tt0386676/img",
+    "description": "1 New Years episodes from The Office.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0386676:7:13",
+        "title": "S7E13 · Ultimatum",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/195/487684.jpg",
+        "released": "2011-01-20T00:00:00.000Z"
+      }
+    ]
+  }
+}

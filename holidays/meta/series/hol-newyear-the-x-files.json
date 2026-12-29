@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-x-files",
+    "type": "series",
+    "name": "The X-Files · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+    "background": "https://images.metahub.space/background/medium/tt0106179/img",
+    "description": "1 New Years episodes from The X-Files.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0106179:7:4",
+        "title": "S7E4 · Millennium",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/63/158282.jpg",
+        "released": "1999-11-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

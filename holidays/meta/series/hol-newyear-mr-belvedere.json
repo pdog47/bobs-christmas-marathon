@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-mr-belvedere",
+    "type": "series",
+    "name": "Mr. Belvedere · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0088576/img",
+    "background": "https://images.metahub.space/background/medium/tt0088576/img",
+    "description": "1 New Years episodes from Mr. Belvedere.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0088576:5:11",
+        "title": "S5E11 · New Year's",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/653/1632571.jpg",
+        "released": "1989-01-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-young-montalbano",
+    "type": "series",
+    "name": "The Young Montalbano · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt2259665/img",
+    "background": "https://images.metahub.space/background/medium/tt2259665/img",
+    "description": "1 New Years episodes from The Young Montalbano.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt2259665:1:2",
+        "title": "S1E2 · Capodanno",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/28/70779.jpg",
+        "released": "2012-03-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

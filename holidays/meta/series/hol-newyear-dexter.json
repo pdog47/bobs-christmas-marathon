@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-dexter",
+    "type": "series",
+    "name": "Dexter · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+    "background": "https://images.metahub.space/background/medium/tt0773262/img",
+    "description": "1 New Years episodes from Dexter.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0773262:7:12",
+        "title": "S7E12 · Surprise, Motherfucker!",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415837.jpg",
+        "released": "2012-12-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

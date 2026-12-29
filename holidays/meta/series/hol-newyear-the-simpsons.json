@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-simpsons",
+    "type": "series",
+    "name": "The Simpsons · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+    "background": "https://images.metahub.space/background/medium/tt0096697/img",
+    "description": "2 New Years episodes from The Simpsons.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0096697:11:4",
+        "title": "S11E4 · Treehouse of Horror X",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://episodes.metahub.space/tt0096697/11/4/w780.jpg",
+        "released": "1999-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096697:22:9",
+        "title": "S22E9 · Donnie Fatso",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/42/106329.jpg",
+        "released": "2010-12-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

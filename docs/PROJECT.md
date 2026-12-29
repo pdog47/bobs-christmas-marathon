@@ -39,6 +39,7 @@ After editing episodes or movies: run the two fetch scripts, then `python build_
 ## rules
 - Every ID must be checked against Cinemeta (`https://v3-cinemeta.strem.io/meta/<type>/<tt>.json`); never guess IMDb IDs. Match episodes by title first; Wikipedia and Cinemeta season numbers often differ.
 - Episodes come from Wikipedia holiday episode lists (Christmas, Halloween, Thanksgiving, Valentine's, St. Patrick's, Easter, Independence Day) plus researched additions with a source. Movies come from Wikipedia "List of holiday horror films", holidayhorrordatabase.com, Rotten Tomatoes, TCM and other roundups.
+- New Year's episodes (111 from 100 shows, added 2026-12-29) come from a search of Wikipedia episode summaries for "New Year" plus its "New Year television episodes" category, each checked against Cinemeta.
 - No accounts, no paid services, no secrets in this repo. It is public.
 - Bulk research goes to research agents; builder changes go to Codex; verify live URLs with curl after every push (Pages takes 1 to 3 minutes).
 

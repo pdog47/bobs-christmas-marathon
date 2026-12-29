@@ -78,6 +78,26 @@ _add("zone", 60, ["American Horror Story", "Angel", "Buffy the Vampire Slayer", 
                   "Ghost Whisperer", "Grimm", "Medium", "Night Gallery", "Quantum Leap", "Stranger Things",
                   "Supernatural", "The Outer Limits", "The X-Files", "Touched by an Angel", "Warehouse 13"])
 
+# New Year's shows
+_add("toon", 30, ["Dilbert", "Regular Show", "The PJs", "The Spectacular Spider-Man", "Young Justice"])
+_add("laff", 30, ["'Til Death", "Absolutely Fabulous", "Alice", "All in the Family", "Atlanta",
+                  "Barney Miller", "Baskets", "Boy Meets World", "Chico and the Man", "Designing Women",
+                  "Eve", "Everybody Hates Chris", "Full House", "Fuller House", "Girl Meets World",
+                  "Good Times", "How I Met Your Mother", "Joe Pera Talks with You", "Kate & Allie",
+                  "Laverne & Shirley", "Liv and Maddie", "Louie", "Modern Family", "Mr. Bean",
+                  "Mr. Belvedere", "Murphy Brown", "One Day at a Time", "One on One", "Peep Show", "Rhoda",
+                  "Speechless", "Spin City", "Starstruck", "That '70s Show", "That Girl",
+                  "The Four Seasons", "The Goldbergs", "The League", "The Lucy Show", "The Middle",
+                  "The Odd Couple", "The Steve Harvey Show", "The Wonder Years", "Two Guys and a Girl"])
+_add("laff", 60, ["Ted Lasso"])
+_add("cops", 60, ["90210", "Boardwalk Empire", "Euphoria", "Gossip Girl", "Lilyhammer", "Mad Men",
+                  "My So-Called Life", "Oz", "Quantico", "The Morning Show", "The O.C.", "Thirtysomething"])
+_add("myst", 60, ["Ellery Queen", "Ms Fisher's Modern Murder Mysteries", "Pushing Daisies",
+                  "The Man from U.N.C.L.E."])
+_add("myst", 120, ["The Young Montalbano"])
+_add("zone", 60, ["Fear Itself", "Roswell", "Star Trek: Voyager", "The Last of Us"])
+_add("zone", 90, ["Into the Dark"])
+
 # number, call sign, id, label, kind
 CHANNELS = [
     (1, "BOBS", "bobs", "Bob's Burgers, all day", "episodes"),

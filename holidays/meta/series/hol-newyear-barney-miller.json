@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-barney-miller",
+    "type": "series",
+    "name": "Barney Miller · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0072472/img",
+    "background": "https://images.metahub.space/background/medium/tt0072472/img",
+    "description": "1 New Years episodes from Barney Miller.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0072472:2:15",
+        "title": "S2E15 · Happy New Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/206/515173.jpg",
+        "released": "1976-01-08T00:00:00.000Z"
+      }
+    ]
+  }
+}

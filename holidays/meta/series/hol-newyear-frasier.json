@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-frasier",
+    "type": "series",
+    "name": "Frasier · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+    "background": "https://images.metahub.space/background/medium/tt0106004/img",
+    "description": "1 New Years episodes from Frasier.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0106004:7:12",
+        "title": "S7E12 · RDWRER",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/495/1239197.jpg",
+        "released": "2000-01-06T00:00:00.000Z"
+      }
+    ]
+  }
+}

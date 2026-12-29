@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-speechless",
+    "type": "series",
+    "name": "Speechless · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt5592146/img",
+    "background": "https://images.metahub.space/background/medium/tt5592146/img",
+    "description": "1 New Years episodes from Speechless.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt5592146:2:11",
+        "title": "S2E11 · N-e-New Y-Year's E-Eve",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/141/352922.jpg",
+        "released": "2018-01-03T00:00:00.000Z"
+      }
+    ]
+  }
+}

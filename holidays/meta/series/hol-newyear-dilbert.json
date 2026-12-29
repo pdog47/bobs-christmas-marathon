@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-dilbert",
+    "type": "series",
+    "name": "Dilbert · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0118984/img",
+    "background": "https://images.metahub.space/background/medium/tt0118984/img",
+    "description": "1 New Years episodes from Dilbert.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0118984:1:10",
+        "title": "S1E10 · Y2K",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013464.jpg",
+        "released": "1999-05-03T00:00:00.000Z"
+      }
+    ]
+  }
+}

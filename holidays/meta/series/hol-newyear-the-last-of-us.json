@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-last-of-us",
+    "type": "series",
+    "name": "The Last of Us · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+    "background": "https://images.metahub.space/background/medium/tt3581920/img",
+    "description": "1 New Years episodes from The Last of Us.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt3581920:2:1",
+        "title": "S2E1 · Future Days",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/563/1409452.jpg",
+        "released": "2025-04-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

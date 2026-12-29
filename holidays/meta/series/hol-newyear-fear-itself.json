@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-fear-itself",
+    "type": "series",
+    "name": "Fear Itself · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1112285/img",
+    "background": "https://images.metahub.space/background/medium/tt1112285/img",
+    "description": "1 New Years episodes from Fear Itself.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1112285:1:6",
+        "title": "S1E6 · New Year's Day",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/118/295407.jpg",
+        "released": "2008-07-17T00:00:00.000Z"
+      }
+    ]
+  }
+}

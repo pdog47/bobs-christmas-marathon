@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-newyear-mad-men",
+    "type": "series",
+    "name": "Mad Men · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0804503/img",
+    "background": "https://images.metahub.space/background/medium/tt0804503/img",
+    "description": "3 New Years episodes from Mad Men.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0804503:4:3",
+        "title": "S4E3 · The Good News",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66707.jpg",
+        "released": "2010-08-08T00:00:00.000Z"
+      },
+      {
+        "id": "tt0804503:6:1",
+        "title": "S6E1 · The Doorway (1)",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66769.jpg",
+        "released": "2013-04-07T00:00:00.000Z"
+      },
+      {
+        "id": "tt0804503:6:2",
+        "title": "S6E2 · The Doorway (2)",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66770.jpg",
+        "released": "2013-04-07T00:00:00.000Z"
+      }
+    ]
+  }
+}

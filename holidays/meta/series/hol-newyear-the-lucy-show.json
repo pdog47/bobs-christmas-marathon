@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-lucy-show",
+    "type": "series",
+    "name": "The Lucy Show · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0055686/img",
+    "background": "https://images.metahub.space/background/medium/tt0055686/img",
+    "description": "1 New Years episodes from The Lucy Show.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0055686:1:14",
+        "title": "S1E14 · Chris's New Year's Eve Party",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/550/1376874.jpg",
+        "released": "1962-12-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

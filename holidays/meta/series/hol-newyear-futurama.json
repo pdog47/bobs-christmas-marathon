@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-futurama",
+    "type": "series",
+    "name": "Futurama · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+    "background": "https://images.metahub.space/background/medium/tt0149460/img",
+    "description": "1 New Years episodes from Futurama.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0149460:1:1",
+        "title": "S1E1 · Space Pilot 3000",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/478/1195016.jpg",
+        "released": "1999-03-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-thirtysomething",
+    "type": "series",
+    "name": "Thirtysomething · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0092492/img",
+    "background": "https://images.metahub.space/background/medium/tt0092492/img",
+    "description": "1 New Years episodes from Thirtysomething.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0092492:4:10",
+        "title": "S4E10 · Happy New Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66487.jpg",
+        "released": "1990-12-18T00:00:00.000Z"
+      }
+    ]
+  }
+}

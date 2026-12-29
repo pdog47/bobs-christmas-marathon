@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-mr-bean",
+    "type": "series",
+    "name": "Mr. Bean · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0096657/img",
+    "background": "https://images.metahub.space/background/medium/tt0096657/img",
+    "description": "1 New Years episodes from Mr. Bean.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0096657:1:9",
+        "title": "S1E9 · Do-It-Yourself Mr. Bean",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/302/756288.jpg",
+        "released": "1994-01-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

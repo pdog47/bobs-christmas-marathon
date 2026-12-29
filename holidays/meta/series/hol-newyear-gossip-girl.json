@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-gossip-girl",
+    "type": "series",
+    "name": "Gossip Girl · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0397442/img",
+    "background": "https://images.metahub.space/background/medium/tt0397442/img",
+    "description": "1 New Years episodes from Gossip Girl.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0397442:5:11",
+        "title": "S5E11 · The End of the Affair?",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/180/452018.jpg",
+        "released": "2012-01-16T00:00:00.000Z"
+      }
+    ]
+  }
+}

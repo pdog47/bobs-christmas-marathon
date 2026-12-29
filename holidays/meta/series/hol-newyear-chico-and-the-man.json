@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-chico-and-the-man",
+    "type": "series",
+    "name": "Chico and the Man · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0070975/img",
+    "background": "https://images.metahub.space/background/medium/tt0070975/img",
+    "description": "1 New Years episodes from Chico and the Man.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0070975:3:11",
+        "title": "S3E11 · Ready When You Are, CB",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/22/55915.jpg",
+        "released": "1976-12-24T00:00:00.000Z"
+      }
+    ]
+  }
+}

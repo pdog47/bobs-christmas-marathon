@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "hol-newyear-one-day-at-a-time",
+    "type": "series",
+    "name": "One Day at a Time · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0072554/img",
+    "background": "https://images.metahub.space/background/medium/tt0072554/img",
+    "description": "2 New Years episodes from One Day at a Time.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0072554:2:12",
+        "title": "S2E12 · Happy New Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21207.jpg",
+        "released": "1976-12-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt0072554:5:12",
+        "title": "S5E12 · Happy New Year II",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21207.jpg",
+        "released": "1979-12-30T00:00:00.000Z"
+      }
+    ]
+  }
+}

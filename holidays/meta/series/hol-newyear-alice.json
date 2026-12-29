@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-alice",
+    "type": "series",
+    "name": "Alice · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0073955/img",
+    "background": "https://images.metahub.space/background/medium/tt0073955/img",
+    "description": "1 New Years episodes from Alice.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0073955:3:13",
+        "title": "S3E13 · What're You Doing New Year's Eve?",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/27/69654.jpg",
+        "released": "1978-12-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

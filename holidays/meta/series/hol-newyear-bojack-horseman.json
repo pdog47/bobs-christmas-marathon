@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-bojack-horseman",
+    "type": "series",
+    "name": "BoJack Horseman · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+    "background": "https://images.metahub.space/background/medium/tt3398228/img",
+    "description": "1 New Years episodes from BoJack Horseman.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt3398228:3:8",
+        "title": "S3E8 · Old Acquaintance",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/284/711547.jpg",
+        "released": "2016-07-22T00:00:00.000Z"
+      }
+    ]
+  }
+}

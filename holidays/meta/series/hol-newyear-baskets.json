@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-baskets",
+    "type": "series",
+    "name": "Baskets · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt3468798/img",
+    "background": "https://images.metahub.space/background/medium/tt3468798/img",
+    "description": "1 New Years episodes from Baskets.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt3468798:3:10",
+        "title": "S3E10 · New Year's Eve",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/151/377661.jpg",
+        "released": "2018-03-27T00:00:00.000Z"
+      }
+    ]
+  }
+}

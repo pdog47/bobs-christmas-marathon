@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-murphy-brown",
+    "type": "series",
+    "name": "Murphy Brown · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0094514/img",
+    "background": "https://images.metahub.space/background/medium/tt0094514/img",
+    "description": "1 New Years episodes from Murphy Brown.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0094514:2:14",
+        "title": "S2E14 · What Are You Doing New Year's Eve?",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/169/423518.jpg",
+        "released": "1990-01-15T00:00:00.000Z"
+      }
+    ]
+  }
+}

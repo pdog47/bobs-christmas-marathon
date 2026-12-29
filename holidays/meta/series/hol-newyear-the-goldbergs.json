@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-goldbergs",
+    "type": "series",
+    "name": "The Goldbergs · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt2712740/img",
+    "background": "https://images.metahub.space/background/medium/tt2712740/img",
+    "description": "1 New Years episodes from The Goldbergs.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt2712740:2:9",
+        "title": "S2E9 · The Most Handsome Boy on the Planet",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/5/14908.jpg",
+        "released": "2014-12-10T00:00:00.000Z"
+      }
+    ]
+  }
+}

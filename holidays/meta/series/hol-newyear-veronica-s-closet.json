@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-veronica-s-closet",
+    "type": "series",
+    "name": "Veronica's Closet · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
+    "background": "https://images.metahub.space/background/medium/tt0118506/img",
+    "description": "1 New Years episodes from Veronica's Closet.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0118506:3:9",
+        "title": "S3E9 · Veronica's New Year",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/43/109114.jpg",
+        "released": "1999-12-13T00:00:00.000Z"
+      }
+    ]
+  }
+}

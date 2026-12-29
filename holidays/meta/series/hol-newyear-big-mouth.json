@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-big-mouth",
+    "type": "series",
+    "name": "Big Mouth · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
+    "background": "https://images.metahub.space/background/medium/tt6524350/img",
+    "description": "1 New Years episodes from Big Mouth.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt6524350:5:10",
+        "title": "S5E10 · Re-New Year's Eve",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/373/932501.jpg",
+        "released": "2021-11-05T00:00:00.000Z"
+      }
+    ]
+  }
+}

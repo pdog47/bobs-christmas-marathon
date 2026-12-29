@@ -4,9 +4,130 @@
       "id": "hol-newyear-mix",
       "type": "series",
       "name": "New Years Episodes: All Shows",
-      "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
+      "poster": "https://images.metahub.space/poster/medium/tt1442464/img",
       "posterShape": "poster",
-      "description": "4 New Years episodes from 4 shows.",
+      "description": "111 New Years episodes from 100 shows.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-designing-women",
+      "type": "series",
+      "name": "Designing Women · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0090418/img",
+      "posterShape": "poster",
+      "description": "3 New Years episodes from Designing Women.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-friends",
+      "type": "series",
+      "name": "Friends · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0108778/img",
+      "posterShape": "poster",
+      "description": "3 New Years episodes from Friends.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-mad-men",
+      "type": "series",
+      "name": "Mad Men · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0804503/img",
+      "posterShape": "poster",
+      "description": "3 New Years episodes from Mad Men.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-middle",
+      "type": "series",
+      "name": "The Middle · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1442464/img",
+      "posterShape": "poster",
+      "description": "3 New Years episodes from The Middle.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-into-the-dark",
+      "type": "series",
+      "name": "Into the Dark · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt8427140/img",
+      "posterShape": "poster",
+      "description": "2 New Years episodes from Into the Dark.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-one-day-at-a-time",
+      "type": "series",
+      "name": "One Day at a Time · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0072554/img",
+      "posterShape": "poster",
+      "description": "2 New Years episodes from One Day at a Time.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-simpsons",
+      "type": "series",
+      "name": "The Simpsons · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+      "posterShape": "poster",
+      "description": "2 New Years episodes from The Simpsons.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-til-death",
+      "type": "series",
+      "name": "'Til Death · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0759475/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from 'Til Death.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-30-rock",
+      "type": "series",
+      "name": "30 Rock · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from 30 Rock.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-3rd-rock-from-the-sun",
+      "type": "series",
+      "name": "3rd Rock from the Sun · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from 3rd Rock from the Sun.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-90210",
+      "type": "series",
+      "name": "90210 · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1225901/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from 90210.",
       "genres": [
         "New Years"
       ]
@@ -23,12 +144,177 @@
       ]
     },
     {
+      "id": "hol-newyear-absolutely-fabulous",
+      "type": "series",
+      "name": "Absolutely Fabulous · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0105929/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Absolutely Fabulous.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-alice",
+      "type": "series",
+      "name": "Alice · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0073955/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Alice.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-all-in-the-family",
+      "type": "series",
+      "name": "All in the Family · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0066626/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from All in the Family.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-atlanta",
+      "type": "series",
+      "name": "Atlanta · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt4288182/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Atlanta.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-barney-miller",
+      "type": "series",
+      "name": "Barney Miller · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0072472/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Barney Miller.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-baskets",
+      "type": "series",
+      "name": "Baskets · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt3468798/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Baskets.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-big-mouth",
+      "type": "series",
+      "name": "Big Mouth · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Big Mouth.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-boardwalk-empire",
+      "type": "series",
+      "name": "Boardwalk Empire · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0979432/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Boardwalk Empire.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-bojack-horseman",
+      "type": "series",
+      "name": "BoJack Horseman · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from BoJack Horseman.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-boy-meets-world",
+      "type": "series",
+      "name": "Boy Meets World · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0105958/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Boy Meets World.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-chico-and-the-man",
+      "type": "series",
+      "name": "Chico and the Man · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0070975/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Chico and the Man.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-cold-case",
+      "type": "series",
+      "name": "Cold Case · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0368479/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Cold Case.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
       "id": "hol-newyear-death-in-paradise",
       "type": "series",
       "name": "Death in Paradise · New Years",
       "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
       "posterShape": "poster",
       "description": "1 New Years episodes from Death in Paradise.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-dexter",
+      "type": "series",
+      "name": "Dexter · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Dexter.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-dilbert",
+      "type": "series",
+      "name": "Dilbert · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0118984/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Dilbert.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-ellery-queen",
+      "type": "series",
+      "name": "Ellery Queen · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0072496/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Ellery Queen.",
       "genres": [
         "New Years"
       ]
@@ -45,12 +331,782 @@
       ]
     },
     {
+      "id": "hol-newyear-euphoria",
+      "type": "series",
+      "name": "Euphoria · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt8772296/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Euphoria.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-eve",
+      "type": "series",
+      "name": "Eve · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0367379/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Eve.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-everybody-hates-chris",
+      "type": "series",
+      "name": "Everybody Hates Chris · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0460637/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Everybody Hates Chris.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-family-guy",
+      "type": "series",
+      "name": "Family Guy · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Family Guy.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
       "id": "hol-newyear-father-brown",
       "type": "series",
       "name": "Father Brown · New Years",
       "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
       "posterShape": "poster",
       "description": "1 New Years episodes from Father Brown.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-fear-itself",
+      "type": "series",
+      "name": "Fear Itself · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1112285/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Fear Itself.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-frasier",
+      "type": "series",
+      "name": "Frasier · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Frasier.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-full-house",
+      "type": "series",
+      "name": "Full House · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0092359/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Full House.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-fuller-house",
+      "type": "series",
+      "name": "Fuller House · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt3986586/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Fuller House.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-futurama",
+      "type": "series",
+      "name": "Futurama · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Futurama.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-girl-meets-world",
+      "type": "series",
+      "name": "Girl Meets World · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt2543796/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Girl Meets World.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-good-times",
+      "type": "series",
+      "name": "Good Times · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0070991/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Good Times.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-gossip-girl",
+      "type": "series",
+      "name": "Gossip Girl · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0397442/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Gossip Girl.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-homicide-life-on-the-street",
+      "type": "series",
+      "name": "Homicide: Life on the Street · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Homicide: Life on the Street.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-how-i-met-your-mother",
+      "type": "series",
+      "name": "How I Met Your Mother · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0460649/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from How I Met Your Mother.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-joe-pera-talks-with-you",
+      "type": "series",
+      "name": "Joe Pera Talks with You · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt8199790/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Joe Pera Talks with You.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-kate-allie",
+      "type": "series",
+      "name": "Kate & Allie · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0086742/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Kate & Allie.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-king-of-the-hill",
+      "type": "series",
+      "name": "King of the Hill · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0118375/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from King of the Hill.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-laverne-shirley",
+      "type": "series",
+      "name": "Laverne & Shirley · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0074016/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Laverne & Shirley.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-lilyhammer",
+      "type": "series",
+      "name": "Lilyhammer · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1958961/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Lilyhammer.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-liv-and-maddie",
+      "type": "series",
+      "name": "Liv and Maddie · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt2794380/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Liv and Maddie.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-louie",
+      "type": "series",
+      "name": "Louie · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1492966/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Louie.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-m-a-s-h",
+      "type": "series",
+      "name": "M*A*S*H · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from M*A*S*H.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-mad-about-you",
+      "type": "series",
+      "name": "Mad About You · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0103484/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Mad About You.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-modern-family",
+      "type": "series",
+      "name": "Modern Family · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1442437/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Modern Family.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-mr-bean",
+      "type": "series",
+      "name": "Mr. Bean · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0096657/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Mr. Bean.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-mr-belvedere",
+      "type": "series",
+      "name": "Mr. Belvedere · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0088576/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Mr. Belvedere.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-ms-fisher-s-modern-murder-mysteries",
+      "type": "series",
+      "name": "Ms Fisher's Modern Murder Mysteries · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt9224216/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Ms Fisher's Modern Murder Mysteries.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-murphy-brown",
+      "type": "series",
+      "name": "Murphy Brown · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0094514/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Murphy Brown.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-my-so-called-life",
+      "type": "series",
+      "name": "My So-Called Life · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0108872/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from My So-Called Life.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-night-court",
+      "type": "series",
+      "name": "Night Court · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0086770/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Night Court.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-one-on-one",
+      "type": "series",
+      "name": "One on One · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0284770/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from One on One.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-oz",
+      "type": "series",
+      "name": "Oz · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Oz.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-peep-show",
+      "type": "series",
+      "name": "Peep Show · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0387764/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Peep Show.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-pushing-daisies",
+      "type": "series",
+      "name": "Pushing Daisies · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0925266/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Pushing Daisies.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-quantico",
+      "type": "series",
+      "name": "Quantico · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt4428122/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Quantico.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-regular-show",
+      "type": "series",
+      "name": "Regular Show · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1710308/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Regular Show.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-rhoda",
+      "type": "series",
+      "name": "Rhoda · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0071040/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Rhoda.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-roswell",
+      "type": "series",
+      "name": "Roswell · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0201391/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Roswell.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-seinfeld",
+      "type": "series",
+      "name": "Seinfeld · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0098904/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Seinfeld.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-south-park",
+      "type": "series",
+      "name": "South Park · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from South Park.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-speechless",
+      "type": "series",
+      "name": "Speechless · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt5592146/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Speechless.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-spin-city",
+      "type": "series",
+      "name": "Spin City · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0115369/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Spin City.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-star-trek-voyager",
+      "type": "series",
+      "name": "Star Trek: Voyager · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0112178/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Star Trek: Voyager.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-starstruck",
+      "type": "series",
+      "name": "Starstruck · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt10801368/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Starstruck.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-superstore",
+      "type": "series",
+      "name": "Superstore · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt4477976/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Superstore.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-ted-lasso",
+      "type": "series",
+      "name": "Ted Lasso · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt10986410/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Ted Lasso.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-that-70s-show",
+      "type": "series",
+      "name": "That '70s Show · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0165598/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from That '70s Show.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-that-girl",
+      "type": "series",
+      "name": "That Girl · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0060034/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from That Girl.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-four-seasons",
+      "type": "series",
+      "name": "The Four Seasons · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt30826447/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Four Seasons.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-goldbergs",
+      "type": "series",
+      "name": "The Goldbergs · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt2712740/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Goldbergs.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-last-of-us",
+      "type": "series",
+      "name": "The Last of Us · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Last of Us.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-league",
+      "type": "series",
+      "name": "The League · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1480684/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The League.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-lucy-show",
+      "type": "series",
+      "name": "The Lucy Show · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0055686/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Lucy Show.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-man-from-u-n-c-l-e",
+      "type": "series",
+      "name": "The Man from U.N.C.L.E. · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0057765/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Man from U.N.C.L.E..",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-morning-show",
+      "type": "series",
+      "name": "The Morning Show · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt7203552/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Morning Show.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-o-c",
+      "type": "series",
+      "name": "The O.C. · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0362359/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The O.C..",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-odd-couple",
+      "type": "series",
+      "name": "The Odd Couple · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0065329/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Odd Couple.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-office",
+      "type": "series",
+      "name": "The Office · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Office.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-pjs",
+      "type": "series",
+      "name": "The PJs · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0182621/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The PJs.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-spectacular-spider-man",
+      "type": "series",
+      "name": "The Spectacular Spider-Man · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0976192/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Spectacular Spider-Man.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-steve-harvey-show",
+      "type": "series",
+      "name": "The Steve Harvey Show · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0115372/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Steve Harvey Show.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-wonder-years",
+      "type": "series",
+      "name": "The Wonder Years · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0094582/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Wonder Years.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-x-files",
+      "type": "series",
+      "name": "The X-Files · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The X-Files.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-the-young-montalbano",
+      "type": "series",
+      "name": "The Young Montalbano · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt2259665/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from The Young Montalbano.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-thirtysomething",
+      "type": "series",
+      "name": "Thirtysomething · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0092492/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Thirtysomething.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-touched-by-an-angel",
+      "type": "series",
+      "name": "Touched by an Angel · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0108968/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Touched by an Angel.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-two-guys-and-a-girl",
+      "type": "series",
+      "name": "Two Guys and a Girl · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0137330/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Two Guys and a Girl.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-up-all-night",
+      "type": "series",
+      "name": "Up All Night · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1843323/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Up All Night.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-veronica-s-closet",
+      "type": "series",
+      "name": "Veronica's Closet · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt0118506/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Veronica's Closet.",
+      "genres": [
+        "New Years"
+      ]
+    },
+    {
+      "id": "hol-newyear-young-justice",
+      "type": "series",
+      "name": "Young Justice · New Years",
+      "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+      "posterShape": "poster",
+      "description": "1 New Years episodes from Young Justice.",
       "genres": [
         "New Years"
       ]

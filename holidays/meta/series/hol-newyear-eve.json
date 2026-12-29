@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-eve",
+    "type": "series",
+    "name": "Eve · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0367379/img",
+    "background": "https://images.metahub.space/background/medium/tt0367379/img",
+    "description": "1 New Years episodes from Eve.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0367379:2:10",
+        "title": "S2E10 · Dateless in Miami",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/324/810588.jpg",
+        "released": "2004-12-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

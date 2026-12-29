@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-roswell",
+    "type": "series",
+    "name": "Roswell · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0201391/img",
+    "background": "https://images.metahub.space/background/medium/tt0201391/img",
+    "description": "1 New Years episodes from Roswell.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0201391:3:10",
+        "title": "S3E10 · A Tale of Two Parties",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/308/770162.jpg",
+        "released": "2002-01-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

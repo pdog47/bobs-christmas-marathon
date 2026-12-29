@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-louie",
+    "type": "series",
+    "name": "Louie · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1492966/img",
+    "background": "https://images.metahub.space/background/medium/tt1492966/img",
+    "description": "1 New Years episodes from Louie.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1492966:3:13",
+        "title": "S3E13 · New Year's Eve",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/304/762235.jpg",
+        "released": "2012-09-28T00:00:00.000Z"
+      }
+    ]
+  }
+}

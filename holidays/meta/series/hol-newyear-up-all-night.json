@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-up-all-night",
+    "type": "series",
+    "name": "Up All Night · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1843323/img",
+    "background": "https://images.metahub.space/background/medium/tt1843323/img",
+    "description": "1 New Years episodes from Up All Night.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1843323:1:12",
+        "title": "S1E12 · New Year's Eve",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/238/595008.jpg",
+        "released": "2012-01-12T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "hol-newyear-designing-women",
+    "type": "series",
+    "name": "Designing Women · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0090418/img",
+    "background": "https://images.metahub.space/background/medium/tt0090418/img",
+    "description": "3 New Years episodes from Designing Women.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0090418:1:11",
+        "title": "S1E11 · New Year's Daze",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/209/524145.jpg",
+        "released": "1987-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0090418:4:13",
+        "title": "S4E13 · The First Day of the Last Decade of the Entire Twentieth Century",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/206/515181.jpg",
+        "released": "1990-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt0090418:4:14",
+        "title": "S4E14 · The First Day of the Last Decade of the Entire Twentieth Century (2)",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/206/515181.jpg",
+        "released": "1990-01-01T00:00:00.000Z"
+      }
+    ]
+  }
+}

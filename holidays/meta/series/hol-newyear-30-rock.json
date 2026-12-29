@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-30-rock",
+    "type": "series",
+    "name": "30 Rock · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
+    "background": "https://images.metahub.space/background/medium/tt0496424/img",
+    "description": "1 New Years episodes from 30 Rock.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt0496424:4:9",
+        "title": "S4E9 · Klaus and Greta",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/203/508584.jpg",
+        "released": "2010-01-14T00:00:00.000Z"
+      }
+    ]
+  }
+}

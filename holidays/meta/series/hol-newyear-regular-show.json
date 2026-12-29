@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-regular-show",
+    "type": "series",
+    "name": "Regular Show · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1710308/img",
+    "background": "https://images.metahub.space/background/medium/tt1710308/img",
+    "description": "1 New Years episodes from Regular Show.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1710308:5:14",
+        "title": "S5E14 · New Year's Kiss",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498208.jpg",
+        "released": "2013-12-31T00:00:00.000Z"
+      }
+    ]
+  }
+}

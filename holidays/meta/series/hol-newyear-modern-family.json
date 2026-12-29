@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-modern-family",
+    "type": "series",
+    "name": "Modern Family · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt1442437/img",
+    "background": "https://images.metahub.space/background/medium/tt1442437/img",
+    "description": "1 New Years episodes from Modern Family.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt1442437:4:11",
+        "title": "S4E11 · New Year's Eve",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/551/1379759.jpg",
+        "released": "2013-01-09T00:00:00.000Z"
+      }
+    ]
+  }
+}

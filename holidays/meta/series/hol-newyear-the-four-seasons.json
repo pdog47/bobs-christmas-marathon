@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "hol-newyear-the-four-seasons",
+    "type": "series",
+    "name": "The Four Seasons · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt30826447/img",
+    "background": "https://images.metahub.space/background/medium/tt30826447/img",
+    "description": "1 New Years episodes from The Four Seasons.",
+    "genres": [
+      "New Years"
+    ],
+    "videos": [
+      {
+        "id": "tt30826447:1:7",
+        "title": "S1E7 · Ski Trip",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/566/1416541.jpg",
+        "released": "2025-05-01T00:00:00.000Z"
+      }
+    ]
+  }
+}
