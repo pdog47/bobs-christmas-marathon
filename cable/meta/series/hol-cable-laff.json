@@ -3,147 +3,19 @@
     "id": "hol-cable-laff",
     "type": "series",
     "name": "03 LAFF · Sitcoms",
-    "poster": "https://images.metahub.space/poster/medium/tt1442464/img",
-    "background": "https://images.metahub.space/background/medium/tt1442464/img",
-    "description": "ON NOW, till 3:30 AM CT: The Middle · New Year's Revelations\n3:30 AM: Designing Women · New Year's Daze\n4:00 AM: One on One · Mojo No Mo\n4:30 AM: The Lucy Show · Chris's New Year's Eve Party\n03 LAFF · Sitcoms · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0115372/img",
+    "background": "https://images.metahub.space/background/medium/tt0115372/img",
+    "description": "ON NOW, till 11:30 AM CT: The Steve Harvey Show · Y2K\n11:30 AM: One on One · Mojo No Mo\n12:00 PM: The Goldbergs · The Most Handsome Boy on the Planet\n12:30 PM: 'Til Death · Daddy's Girl\n03 LAFF · Sitcoms · New Years",
     "genres": [
       "New Years",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt1442464:9:11",
-        "title": "ON NOW · The Middle · New Year's Revelations",
+        "id": "tt0115372:4:9",
+        "title": "ON NOW · The Steve Harvey Show · Y2K",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/141/352857.jpg",
-        "released": "2018-01-02T00:00:00.000Z"
-      },
-      {
-        "id": "tt0090418:1:11",
-        "title": "3:30 AM · Designing Women · New Year's Daze",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/209/524145.jpg",
-        "released": "1987-01-01T00:00:00.000Z"
-      },
-      {
-        "id": "tt0284770:4:11",
-        "title": "4:00 AM · One on One · Mojo No Mo",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/29/72520.jpg",
-        "released": "2004-12-13T00:00:00.000Z"
-      },
-      {
-        "id": "tt0055686:1:14",
-        "title": "4:30 AM · The Lucy Show · Chris's New Year's Eve Party",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/550/1376874.jpg",
-        "released": "1962-12-31T00:00:00.000Z"
-      },
-      {
-        "id": "tt0103484:4:9",
-        "title": "5:00 AM · Mad About You · New Year's Eve",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/247/619976.jpg",
-        "released": "1995-12-12T00:00:00.000Z"
-      },
-      {
-        "id": "tt1480684:4:13",
-        "title": "5:30 AM · The League · The Curse of Shiva",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/196/491115.jpg",
-        "released": "2012-12-20T00:00:00.000Z"
-      },
-      {
-        "id": "tt0108778:1:10",
-        "title": "6:00 AM · Friends · The One with the Monkey",
-        "season": 1,
-        "episode": 7,
-        "thumbnail": "https://episodes.metahub.space/tt0108778/1/10/w780.jpg",
-        "released": "1994-12-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt0094514:2:14",
-        "title": "6:30 AM · Murphy Brown · What Are You Doing New Year's Eve?",
-        "season": 1,
-        "episode": 8,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/169/423518.jpg",
-        "released": "1990-01-15T00:00:00.000Z"
-      },
-      {
-        "id": "tt4288182:2:7",
-        "title": "7:00 AM · Atlanta · Champagne Papi",
-        "season": 1,
-        "episode": 9,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/401/1004748.jpg",
-        "released": "2018-04-12T00:00:00.000Z"
-      },
-      {
-        "id": "tt0073955:3:13",
-        "title": "7:30 AM · Alice · What're You Doing New Year's Eve?",
-        "season": 1,
-        "episode": 10,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/27/69654.jpg",
-        "released": "1978-12-31T00:00:00.000Z"
-      },
-      {
-        "id": "tt0496424:4:9",
-        "title": "8:00 AM · 30 Rock · Klaus and Greta",
-        "season": 1,
-        "episode": 11,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/203/508584.jpg",
-        "released": "2010-01-14T00:00:00.000Z"
-      },
-      {
-        "id": "tt0072472:2:15",
-        "title": "8:30 AM · Barney Miller · Happy New Year",
-        "season": 1,
-        "episode": 12,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/206/515173.jpg",
-        "released": "1976-01-08T00:00:00.000Z"
-      },
-      {
-        "id": "tt8199790:1:7",
-        "title": "9:00 AM · Joe Pera Talks with You · Joe Pera Lights Up the Night with You",
-        "season": 1,
-        "episode": 13,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/377/943303.jpg",
-        "released": "2018-06-10T00:00:00.000Z"
-      },
-      {
-        "id": "tt0090418:4:14",
-        "title": "9:30 AM · Designing Women · The First Day of the Last Decade of the Entire Twentieth Century (2)",
-        "season": 1,
-        "episode": 14,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/206/515181.jpg",
-        "released": "1990-01-01T00:00:00.000Z"
-      },
-      {
-        "id": "tt0086742:2:11",
-        "title": "10:00 AM · Kate & Allie · New Year's Eve",
-        "season": 1,
-        "episode": 15,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/28/70704.jpg",
-        "released": "1984-12-31T00:00:00.000Z"
-      },
-      {
-        "id": "tt0068098:9:6",
-        "title": "10:30 AM · M*A*S*H · A War for All Seasons",
-        "season": 1,
-        "episode": 16,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/307/769632.jpg",
-        "released": "1980-12-29T00:00:00.000Z"
-      },
-      {
-        "id": "tt0115372:4:9",
-        "title": "11:00 AM · The Steve Harvey Show · Y2K",
-        "season": 1,
-        "episode": 17,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/514/1286983.jpg",
         "released": "1999-12-17T00:00:00.000Z"
       },
@@ -151,7 +23,7 @@
         "id": "tt0284770:4:11",
         "title": "11:30 AM · One on One · Mojo No Mo",
         "season": 1,
-        "episode": 18,
+        "episode": 2,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/29/72520.jpg",
         "released": "2004-12-13T00:00:00.000Z"
       },
@@ -159,7 +31,7 @@
         "id": "tt2712740:2:9",
         "title": "12:00 PM · The Goldbergs · The Most Handsome Boy on the Planet",
         "season": 1,
-        "episode": 19,
+        "episode": 3,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/5/14908.jpg",
         "released": "2014-12-10T00:00:00.000Z"
       },
@@ -167,7 +39,7 @@
         "id": "tt0759475:1:10",
         "title": "12:30 PM · 'Til Death · Daddy's Girl",
         "season": 1,
-        "episode": 20,
+        "episode": 4,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/238/595086.jpg",
         "released": "2006-12-21T00:00:00.000Z"
       },
@@ -175,7 +47,7 @@
         "id": "tt0106004:7:12",
         "title": "1:00 PM · Frasier · RDWRER",
         "season": 1,
-        "episode": 21,
+        "episode": 5,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/495/1239197.jpg",
         "released": "2000-01-06T00:00:00.000Z"
       },
@@ -183,7 +55,7 @@
         "id": "tt4477976:2:10",
         "title": "1:30 PM · Superstore · Lost and Found",
         "season": 1,
-        "episode": 22,
+        "episode": 6,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/425/1062818.jpg",
         "released": "2017-01-05T00:00:00.000Z"
       },
@@ -191,7 +63,7 @@
         "id": "tt0115082:4:9",
         "title": "2:00 PM · 3rd Rock from the Sun · Happy New Dick!",
         "season": 1,
-        "episode": 23,
+        "episode": 7,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/588/1470006.jpg",
         "released": "1998-12-16T00:00:00.000Z"
       },
@@ -199,7 +71,7 @@
         "id": "tt0070991:3:16",
         "title": "2:30 PM · Good Times · A Place to Die",
         "season": 1,
-        "episode": 24,
+        "episode": 8,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21104.jpg",
         "released": "1975-12-30T00:00:00.000Z"
       },
@@ -207,7 +79,7 @@
         "id": "tt0387764:7:6",
         "title": "3:00 PM · Peep Show · New Year's Eve",
         "season": 1,
-        "episode": 25,
+        "episode": 9,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/354/887040.jpg",
         "released": "2010-12-29T00:00:00.000Z"
       },
@@ -215,7 +87,7 @@
         "id": "tt5592146:2:11",
         "title": "3:30 PM · Speechless · N-e-New Y-Year's E-Eve",
         "season": 1,
-        "episode": 26,
+        "episode": 10,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/141/352922.jpg",
         "released": "2018-01-03T00:00:00.000Z"
       },
@@ -223,7 +95,7 @@
         "id": "tt0090418:4:13",
         "title": "4:00 PM · Designing Women · The First Day of the Last Decade of the Entire Twentieth Century",
         "season": 1,
-        "episode": 27,
+        "episode": 11,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/206/515181.jpg",
         "released": "1990-01-01T00:00:00.000Z"
       },
@@ -231,7 +103,7 @@
         "id": "tt1492966:3:13",
         "title": "4:30 PM · Louie · New Year's Eve",
         "season": 1,
-        "episode": 28,
+        "episode": 12,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/304/762235.jpg",
         "released": "2012-09-28T00:00:00.000Z"
       },
@@ -239,7 +111,7 @@
         "id": "tt0072554:5:12",
         "title": "5:00 PM · One Day at a Time · Happy New Year II",
         "season": 1,
-        "episode": 29,
+        "episode": 13,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21207.jpg",
         "released": "1979-12-30T00:00:00.000Z"
       },
@@ -247,7 +119,7 @@
         "id": "tt0103484:4:9",
         "title": "5:30 PM · Mad About You · New Year's Eve",
         "season": 1,
-        "episode": 30,
+        "episode": 14,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/247/619976.jpg",
         "released": "1995-12-12T00:00:00.000Z"
       },
@@ -255,7 +127,7 @@
         "id": "tt0086770:4:11",
         "title": "6:00 PM · Night Court · New Year's Leave",
         "season": 1,
-        "episode": 31,
+        "episode": 15,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/499/1249318.jpg",
         "released": "1986-12-18T00:00:00.000Z"
       },
@@ -263,7 +135,7 @@
         "id": "tt0137330:3:12",
         "title": "6:30 PM · Two Guys and a Girl · Out with the Old",
         "season": 1,
-        "episode": 32,
+        "episode": 16,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/465/1162996.jpg",
         "released": "1999-12-15T00:00:00.000Z"
       },
@@ -271,7 +143,7 @@
         "id": "tt0055686:1:14",
         "title": "7:00 PM · The Lucy Show · Chris's New Year's Eve Party",
         "season": 1,
-        "episode": 33,
+        "episode": 17,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/550/1376874.jpg",
         "released": "1962-12-31T00:00:00.000Z"
       },
@@ -279,7 +151,7 @@
         "id": "tt0460637:4:10",
         "title": "7:30 PM · Everybody Hates Chris · Everybody Hates New Year's Eve",
         "season": 1,
-        "episode": 34,
+        "episode": 18,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/308/770982.jpg",
         "released": "2008-12-12T00:00:00.000Z"
       },
@@ -287,7 +159,7 @@
         "id": "tt0072554:2:12",
         "title": "8:00 PM · One Day at a Time · Happy New Year",
         "season": 1,
-        "episode": 35,
+        "episode": 19,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21207.jpg",
         "released": "1976-12-28T00:00:00.000Z"
       },
@@ -295,7 +167,7 @@
         "id": "tt1480684:4:13",
         "title": "8:30 PM · The League · The Curse of Shiva",
         "season": 1,
-        "episode": 36,
+        "episode": 20,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/196/491115.jpg",
         "released": "2012-12-20T00:00:00.000Z"
       },
@@ -303,7 +175,7 @@
         "id": "tt0071040:3:14",
         "title": "9:00 PM · Rhoda · What Are You Doing New Year's Eve?",
         "season": 1,
-        "episode": 37,
+        "episode": 21,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/262/655093.jpg",
         "released": "1977-01-03T00:00:00.000Z"
       },
@@ -311,7 +183,7 @@
         "id": "tt0094582:6:11",
         "title": "9:30 PM · The Wonder Years · New Years",
         "season": 1,
-        "episode": 38,
+        "episode": 22,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/311/779428.jpg",
         "released": "1993-01-06T00:00:00.000Z"
       },
@@ -319,7 +191,7 @@
         "id": "tt0092359:4:13",
         "title": "10:00 PM · Full House · Happy New Year",
         "season": 1,
-        "episode": 39,
+        "episode": 23,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/188/470861.jpg",
         "released": "1990-12-28T00:00:00.000Z"
       },
@@ -327,7 +199,7 @@
         "id": "tt1442464:9:11",
         "title": "10:30 PM · The Middle · New Year's Revelations",
         "season": 1,
-        "episode": 40,
+        "episode": 24,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/141/352857.jpg",
         "released": "2018-01-02T00:00:00.000Z"
       },
@@ -335,7 +207,7 @@
         "id": "tt10986410:4:6",
         "title": "11:00 PM · Ted Lasso · Don't Jump Around Much Anymore",
         "season": 1,
-        "episode": 41,
+        "episode": 25,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/639/1599084.jpg",
         "released": "2026-09-09T00:00:00.000Z"
       },
@@ -343,7 +215,7 @@
         "id": "tt0065329:2:21",
         "title": "12:00 AM · The Odd Couple · A Night to Dismember",
         "season": 1,
-        "episode": 42,
+        "episode": 26,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/22/57193.jpg",
         "released": "1972-02-18T00:00:00.000Z"
       },
@@ -351,7 +223,7 @@
         "id": "tt0096657:1:9",
         "title": "12:30 AM · Mr. Bean · Do-It-Yourself Mr. Bean",
         "season": 1,
-        "episode": 43,
+        "episode": 27,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/302/756288.jpg",
         "released": "1994-01-10T00:00:00.000Z"
       },
@@ -359,7 +231,7 @@
         "id": "tt0074016:3:12",
         "title": "1:00 AM · Laverne & Shirley · New Year's Eve 1960",
         "season": 1,
-        "episode": 44,
+        "episode": 28,
         "thumbnail": "https://images.metahub.space/background/medium/tt0074016/img",
         "released": "1977-12-27T00:00:00.000Z"
       },
@@ -367,7 +239,7 @@
         "id": "tt0165598:8:22",
         "title": "1:30 AM · That '70s Show · That '70s Finale",
         "season": 1,
-        "episode": 45,
+        "episode": 29,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/412/1031244.jpg",
         "released": "2006-05-18T00:00:00.000Z"
       },
@@ -375,7 +247,7 @@
         "id": "tt0088576:5:11",
         "title": "2:00 AM · Mr. Belvedere · New Year's",
         "season": 1,
-        "episode": 46,
+        "episode": 30,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/653/1632571.jpg",
         "released": "1989-01-06T00:00:00.000Z"
       },
@@ -383,7 +255,7 @@
         "id": "tt2794380:2:7",
         "title": "2:30 AM · Liv and Maddie · New Year's Eve-a-Rooney",
         "season": 1,
-        "episode": 47,
+        "episode": 31,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/263/658826.jpg",
         "released": "2014-12-07T00:00:00.000Z"
       },
@@ -391,9 +263,137 @@
         "id": "tt0105929:3:2",
         "title": "3:00 AM · Absolutely Fabulous · Happy New Year",
         "season": 1,
-        "episode": 48,
+        "episode": 32,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/229/573829.jpg",
         "released": "1995-04-06T00:00:00.000Z"
+      },
+      {
+        "id": "tt0066626:6:16",
+        "title": "3:30 AM · All in the Family · New Year's Wedding",
+        "season": 1,
+        "episode": 33,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/605/1513713.jpg",
+        "released": "1976-01-05T00:00:00.000Z"
+      },
+      {
+        "id": "tt1442437:4:11",
+        "title": "4:00 AM · Modern Family · New Year's Eve",
+        "season": 1,
+        "episode": 34,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/551/1379759.jpg",
+        "released": "2013-01-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt3986586:2:13",
+        "title": "4:30 AM · Fuller House · Happy New Year, Baby",
+        "season": 1,
+        "episode": 35,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/88/221267.jpg",
+        "released": "2016-12-09T00:00:00.000Z"
+      },
+      {
+        "id": "tt3468798:3:10",
+        "title": "5:00 AM · Baskets · New Year's Eve",
+        "season": 1,
+        "episode": 36,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/151/377661.jpg",
+        "released": "2018-03-27T00:00:00.000Z"
+      },
+      {
+        "id": "tt0060034:3:13",
+        "title": "5:30 AM · That Girl · Should All Our Old Acquaintance Be Forgot",
+        "season": 1,
+        "episode": 37,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21229.jpg",
+        "released": "1968-12-26T00:00:00.000Z"
+      },
+      {
+        "id": "tt0072554:2:12",
+        "title": "6:00 AM · One Day at a Time · Happy New Year",
+        "season": 1,
+        "episode": 38,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/8/21207.jpg",
+        "released": "1976-12-28T00:00:00.000Z"
+      },
+      {
+        "id": "tt1442464:3:12",
+        "title": "6:30 AM · The Middle · Year of the Hecks",
+        "season": 1,
+        "episode": 39,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/89/222721.jpg",
+        "released": "2012-01-04T00:00:00.000Z"
+      },
+      {
+        "id": "tt0096657:1:9",
+        "title": "7:00 AM · Mr. Bean · Do-It-Yourself Mr. Bean",
+        "season": 1,
+        "episode": 40,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/302/756288.jpg",
+        "released": "1994-01-10T00:00:00.000Z"
+      },
+      {
+        "id": "tt0108778:6:10",
+        "title": "7:30 AM · Friends · The One with the Routine",
+        "season": 1,
+        "episode": 41,
+        "thumbnail": "https://episodes.metahub.space/tt0108778/6/10/w780.jpg",
+        "released": "1999-12-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0065329:2:21",
+        "title": "8:00 AM · The Odd Couple · A Night to Dismember",
+        "season": 1,
+        "episode": 42,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/22/57193.jpg",
+        "released": "1972-02-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt1442464:8:10",
+        "title": "8:30 AM · The Middle · Escape Orson",
+        "season": 1,
+        "episode": 43,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/91/229589.jpg",
+        "released": "2017-01-03T00:00:00.000Z"
+      },
+      {
+        "id": "tt1843323:1:12",
+        "title": "9:00 AM · Up All Night · New Year's Eve",
+        "season": 1,
+        "episode": 44,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/238/595008.jpg",
+        "released": "2012-01-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0165598:8:22",
+        "title": "9:30 AM · That '70s Show · That '70s Finale",
+        "season": 1,
+        "episode": 45,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/412/1031244.jpg",
+        "released": "2006-05-18T00:00:00.000Z"
+      },
+      {
+        "id": "tt0137330:3:12",
+        "title": "10:00 AM · Two Guys and a Girl · Out with the Old",
+        "season": 1,
+        "episode": 46,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/465/1162996.jpg",
+        "released": "1999-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tt0090418:1:11",
+        "title": "10:30 AM · Designing Women · New Year's Daze",
+        "season": 1,
+        "episode": 47,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/209/524145.jpg",
+        "released": "1987-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "tt1442464:9:11",
+        "title": "11:00 AM · The Middle · New Year's Revelations",
+        "season": 1,
+        "episode": 48,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/141/352857.jpg",
+        "released": "2018-01-02T00:00:00.000Z"
       }
     ]
   }
