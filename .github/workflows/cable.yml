@@ -1,12 +1,16 @@
 name: Rebuild Holiday Cable
 
+# GitHub drops most */15 cron runs (gaps of 3 to 9 hours), so each run stays up for
+# about 5.5 hours, refreshes on the clock, then starts its own replacement.
+# The cron is only the safety net. To stop it all, disable this workflow in the Actions tab.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: cable
@@ -15,20 +19,17 @@ concurrency:
 jobs:
   rebuild:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build cable addon
-        run: python build_cable.py
-      - name: Commit if the lineup changed
+      - name: Refresh every 15 minutes
         run: |
-          git add cable
-          if ! git diff --cached --quiet; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898978+github-actions[bot]@users.noreply.github.com"
-            git commit -m "cable: on now"
-            git pull --rebase origin main
-            git push
-          fi
+          cp .github/scripts/cable_loop.sh "$RUNNER_TEMP/cable_loop.sh"
+          bash "$RUNNER_TEMP/cable_loop.sh" 19800
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run cable.yml --ref main --repo "$GITHUB_REPOSITORY"

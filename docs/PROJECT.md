@@ -26,7 +26,7 @@ Install URL: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.
 - Follows the current holiday from `holidays/status.json`. A channel with nothing for that holiday borrows from the next holiday, then Christmas, then Halloween.
 - Each broadcast day (6 AM to 6 AM Central) has a seeded schedule, so any rebuild gives the same grid. Show channel and slot length live in `SHOW_SLOTS`; a new show with no entry lands on COPS with a warning.
 - Movie channel tiles are the real movie (plays directly). Show channel tiles are `hol-cable-*` series whose videos start with what's on now.
-- `.github/workflows/cable.yml` rebuilds every 15 min (5 min lookahead) and commits only when the lineup changes. `cable/guide.json` has the full day grid.
+- `.github/workflows/cable.yml` stays running and rebuilds at :10 :25 :40 :55 (5 min lookahead) through `.github/scripts/cable_loop.sh`, commits only when the lineup changes, then starts its own replacement after about 5.5 hours. GitHub cron alone skipped most 15 min runs. Disable the workflow in the Actions tab to stop it. Main gets bot commits often, so pull right before pushing. `cable/guide.json` has the full day grid.
 - Slot lengths are defaults (15/30/60/120) until `python fetch_runtimes.py` fills `holidays-src/runtimes.json` (Cinemeta for movies, TVmaze for episodes).
 - Preview any time: `python build_cable.py --at 2026-12-24T21:10`, then rebuild with no flag before committing.
 - Channel guide idea from papaserf/now-showing (MIT). No code copied.
