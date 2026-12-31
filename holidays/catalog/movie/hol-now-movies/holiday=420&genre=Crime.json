@@ -1,0 +1,128 @@
+{
+  "metas": [
+    {
+      "id": "tt0118715",
+      "type": "movie",
+      "name": "The Big Lebowski",
+      "poster": "https://images.metahub.space/poster/medium/tt0118715/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0118715/img",
+      "cast": [
+        "Jeff Bridges",
+        "John Goodman",
+        "Julianne Moore"
+      ],
+      "description": "Jeff \"The Dude\" Lebowski, mistaken for a millionaire of the same name, seeks restitution for his ruined rug and enlists his bowling buddies to help get it.",
+      "director": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0118715/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt0247745",
+      "type": "movie",
+      "name": "Super Troopers",
+      "poster": "https://images.metahub.space/poster/medium/tt0247745/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0247745/img",
+      "cast": [
+        "Jay Chandrasekhar",
+        "Kevin Heffernan",
+        "André Vippolis"
+      ],
+      "description": "Five Vermont state troopers, avid pranksters with a knack for screwing up, try to save their jobs and out-do the local police department by solving a crime.",
+      "director": [
+        "Jay Chandrasekhar"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0247745/img",
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0910936",
+      "type": "movie",
+      "name": "Pineapple Express",
+      "poster": "https://images.metahub.space/poster/medium/tt0910936/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0910936/img",
+      "cast": [
+        "Seth Rogen",
+        "James Franco",
+        "Gary Cole"
+      ],
+      "description": "A process server and his marijuana dealer wind up on the run from hitmen and a corrupt police officer after he witnesses his dealer's boss murder a competitor while trying to serve papers on him.",
+      "director": [
+        "David Gordon Green"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0910936/img",
+      "runtime": "112 min"
+    },
+    {
+      "id": "tt1791528",
+      "type": "movie",
+      "name": "Inherent Vice",
+      "poster": "https://images.metahub.space/poster/medium/tt1791528/img",
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt1791528/img",
+      "cast": [
+        "Joaquin Phoenix",
+        "Josh Brolin",
+        "Owen Wilson"
+      ],
+      "description": "In 1970, drug-fueled Los Angeles private investigator Larry \"Doc\" Sportello investigates the disappearance of a former girlfriend.",
+      "director": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1791528/img",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt0120693",
+      "type": "movie",
+      "name": "Half Baked",
+      "poster": "https://images.metahub.space/poster/medium/tt0120693/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120693/img",
+      "cast": [
+        "Dave Chappelle",
+        "Guillermo Diaz",
+        "Jim Breuer"
+      ],
+      "description": "The story of three not so bright men who come up with a series of crazy schemes to get a friend out of jail.",
+      "director": [
+        "Tamra Davis"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120693/img",
+      "runtime": "82 min"
+    }
+  ]
+}

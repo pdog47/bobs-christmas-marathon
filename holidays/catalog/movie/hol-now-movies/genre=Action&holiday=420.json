@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt0910936",
+      "type": "movie",
+      "name": "Pineapple Express",
+      "poster": "https://images.metahub.space/poster/medium/tt0910936/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0910936/img",
+      "cast": [
+        "Seth Rogen",
+        "James Franco",
+        "Gary Cole"
+      ],
+      "description": "A process server and his marijuana dealer wind up on the run from hitmen and a corrupt police officer after he witnesses his dealer's boss murder a competitor while trying to serve papers on him.",
+      "director": [
+        "David Gordon Green"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0910936/img",
+      "runtime": "112 min"
+    },
+    {
+      "id": "tt3316948",
+      "type": "movie",
+      "name": "American Ultra",
+      "poster": "https://images.metahub.space/poster/medium/tt3316948/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3316948/img",
+      "cast": [
+        "Jesse Eisenberg",
+        "Kristen Stewart",
+        "Connie Britton"
+      ],
+      "description": "A stoner - who is in fact a government agent - is marked as a liability and targeted for extermination. But he's too well-trained and too high for them to handle.",
+      "director": [
+        "Nima Nourizadeh"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt3316948/img",
+      "runtime": "96 min"
+    }
+  ]
+}

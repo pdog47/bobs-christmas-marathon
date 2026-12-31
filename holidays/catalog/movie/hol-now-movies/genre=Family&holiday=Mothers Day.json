@@ -1,0 +1,78 @@
+{
+  "metas": [
+    {
+      "id": "tt0110367",
+      "type": "movie",
+      "name": "Little Women",
+      "poster": "https://images.metahub.space/poster/medium/tt0110367/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0110367/img",
+      "cast": [
+        "Susan Sarandon",
+        "Winona Ryder",
+        "Kirsten Dunst"
+      ],
+      "description": "Jo struggles for independence and sometimes clashes with her beloved mother and sisters Meg, Amy and Beth. She also contends with their cranky Aunt March, their impulsive neighbor Laurie and kindly linguistics professor Friedrich ...",
+      "director": [
+        "Gillian Armstrong"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0110367/img",
+      "runtime": "115 min"
+    },
+    {
+      "id": "tt0322330",
+      "type": "movie",
+      "name": "Freaky Friday",
+      "poster": "https://images.metahub.space/poster/medium/tt0322330/img",
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0322330/img",
+      "cast": [
+        "Jamie Lee Curtis",
+        "Lindsay Lohan",
+        "Mark Harmon"
+      ],
+      "description": "Dr. Tess Coleman and her daughter, Anna, do not get along with each other. However, things take a turn when, in a freak accident, they switch bodies and are forced to live each other's lives.",
+      "director": [
+        "Mark Waters"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0322330/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt8521876",
+      "type": "movie",
+      "name": "Yes Day",
+      "poster": "https://images.metahub.space/poster/medium/tt8521876/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt8521876/img",
+      "cast": [
+        "Jennifer Garner",
+        "Edgar Ramírez",
+        "Jenna Ortega"
+      ],
+      "description": "A mom and dad who usually say no decide to say yes to their kids' wildest requests with a few ground rules on a whirlwind day of fun and adventure.",
+      "director": [
+        "Miguel Arteta"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt8521876/img",
+      "runtime": "86 min"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "metas": [
+    {
+      "id": "tt0207093",
+      "type": "movie",
+      "name": "Shallow Grave",
+      "poster": "https://images.metahub.space/poster/medium/tt0207093/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0207093/img",
+      "cast": [
+        "Tony March",
+        "Lisa Stahl",
+        "Tom Law"
+      ],
+      "description": "When four young college girls stumble upon a murder, they find themselves targeted by a killer who will stop at nothing to silence them.",
+      "director": [
+        "Richard Styles"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0207093/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt2101441",
+      "type": "movie",
+      "name": "Spring Breakers",
+      "poster": "https://images.metahub.space/poster/medium/tt2101441/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2101441/img",
+      "cast": [
+        "Vanessa Hudgens",
+        "Selena Gomez",
+        "Ashley Benson"
+      ],
+      "description": "Four college girls hold up a restaurant in order to fund their spring break vacation. While partying, drinking, and taking drugs, they are arrested, only to be bailed out by a drug and arms dealer.",
+      "director": [
+        "Harmony Korine"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt2101441/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0458480",
+      "type": "movie",
+      "name": "Simon Says",
+      "poster": "https://images.metahub.space/poster/medium/tt0458480/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0458480/img",
+      "cast": [
+        "Crispin Glover",
+        "Margo Harshman",
+        "Greg Cipes"
+      ],
+      "description": "Five high school seniors (3 cute girls) in a VW van on their way to camp by a river in the forest hear about a boy, who once killed his identical twin and parents in the area. They ignore the warning.",
+      "director": [
+        "William Dear"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0458480/img",
+      "runtime": "87 min"
+    }
+  ]
+}

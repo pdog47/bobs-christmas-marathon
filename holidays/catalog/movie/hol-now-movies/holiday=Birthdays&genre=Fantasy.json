@@ -1,0 +1,104 @@
+{
+  "metas": [
+    {
+      "id": "tt0100201",
+      "type": "movie",
+      "name": "Mr. Destiny",
+      "poster": "https://images.metahub.space/poster/medium/tt0100201/img",
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100201/img",
+      "cast": [
+        "Jim Belushi",
+        "Linda Hamilton",
+        "Michael Caine"
+      ],
+      "description": "Unhappy Larry Burrows sees what his life could have been like if he had made that winning home run as a teenager.",
+      "director": [
+        "James Orr"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0100201/img",
+      "runtime": "110 min"
+    },
+    {
+      "id": "tt0337563",
+      "type": "movie",
+      "name": "13 Going on 30",
+      "poster": "https://images.metahub.space/poster/medium/tt0337563/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0337563/img",
+      "cast": [
+        "Jennifer Garner",
+        "Mark Ruffalo",
+        "Judy Greer"
+      ],
+      "description": "Unpopular schoolgirl Jenna Rink makes an unusual wish on her birthday. Miraculously, her wish comes true and the 13-year-old Jenna wakes up the next day as a 30-year-old woman.",
+      "director": [
+        "Gary Winick"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0337563/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt1780798",
+      "type": "movie",
+      "name": "Clown",
+      "poster": "https://images.metahub.space/poster/medium/tt1780798/img",
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt1780798/img",
+      "cast": [
+        "Andy Powers",
+        "Laura Allen",
+        "Peter Stormare"
+      ],
+      "description": "A loving father finds a clown suit for his son's birthday party, only to realize that it's cursed.",
+      "director": [
+        "Jon Watts"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1780798/img",
+      "runtime": "99 min"
+    },
+    {
+      "id": "tt2126362",
+      "type": "movie",
+      "name": "Stitches",
+      "poster": "https://images.metahub.space/poster/medium/tt2126362/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2126362/img",
+      "cast": [
+        "Ross Noble",
+        "Tommy Knight",
+        "Eoghan McQuinn"
+      ],
+      "description": "A clown comes back from the dead to haunt those who took his life during a fatal party mishap.",
+      "director": [
+        "Conor McMahon"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2126362/img",
+      "runtime": "86 min"
+    }
+  ]
+}

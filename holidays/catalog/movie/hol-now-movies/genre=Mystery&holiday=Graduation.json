@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt0082951",
+      "type": "movie",
+      "name": "The Prowler",
+      "poster": "https://images.metahub.space/poster/medium/tt0082951/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082951/img",
+      "cast": [
+        "Vicky Dawson",
+        "Christopher Goutman",
+        "Lawrence Tierney"
+      ],
+      "description": "An unknown killer, clad in World War II U.S. Army fatigues, stalks a small California town, bent on reliving a 35 year-old double murder by focusing on a group of college kids holding an annual graduation dance.",
+      "director": [
+        "Joseph Zito"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0082951/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0082467",
+      "type": "movie",
+      "name": "Graduation Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0082467/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082467/img",
+      "cast": [
+        "Christopher George",
+        "Patch Mackenzie",
+        "E. Danny Murphy"
+      ],
+      "description": "A masked killer begins murdering students on the school track team after a track runner dies upon completion of a 30 second 200-meter race.",
+      "director": [
+        "Herb Freed"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0082467/img",
+      "runtime": "96 min"
+    }
+  ]
+}

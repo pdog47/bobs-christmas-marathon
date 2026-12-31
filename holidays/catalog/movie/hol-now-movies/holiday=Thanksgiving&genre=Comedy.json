@@ -1,0 +1,516 @@
+{
+  "metas": [
+    {
+      "id": "tt8946378",
+      "type": "movie",
+      "name": "Knives Out",
+      "poster": "https://images.metahub.space/poster/medium/tt8946378/img",
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8946378/img",
+      "cast": [
+        "Daniel Craig",
+        "Chris Evans",
+        "Ana de Armas"
+      ],
+      "description": "When renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate.",
+      "director": [
+        "Rian Johnson"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt8946378/img",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt0039628",
+      "type": "movie",
+      "name": "Miracle on 34th Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
+      "releaseInfo": "1947",
+      "background": "https://images.metahub.space/background/medium/tt0039628/img",
+      "cast": [
+        "Edmund Gwenn",
+        "Maureen O&apos;Hara",
+        "John Payne"
+      ],
+      "description": "After a divorced New York mother hires a nice old man to play Santa Claus at Macy's, she is startled by his claim to be the genuine article. When his sanity is questioned, a lawyer defends him in court by arguing that he's not mis...",
+      "director": [
+        "George Seaton"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0039628/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt0091167",
+      "type": "movie",
+      "name": "Hannah and Her Sisters",
+      "poster": "https://images.metahub.space/poster/medium/tt0091167/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091167/img",
+      "cast": [
+        "Mia Farrow",
+        "Dianne Wiest",
+        "Michael Caine"
+      ],
+      "description": "Between three Thanksgivings two years apart, Hannah's husband falls in love with her sister Lee, while her hypochondriac ex-husband rekindles his relationship with her sister Holly.",
+      "director": [
+        "Woody Allen"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0091167/img",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt6205888",
+      "type": "movie",
+      "name": "My Apocalyptic Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt6205888/img",
+      "releaseInfo": "2022",
+      "background": "https://live.metahub.space/background/medium/tt6205888/img",
+      "cast": [
+        "Joshua Warren Bush",
+        "Ray Chang",
+        "Chris Wu"
+      ],
+      "description": "A zombie-obsessed, special needs adult who searches for his absent mom while a Korean family and gang compete to be his family. But he teaches everyone forgiveness with the help of his favorite zombie television show.",
+      "director": [
+        "Charles B. Unger"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://live.metahub.space/logo/medium/tt6205888/img"
+    },
+    {
+      "id": "tt0093748",
+      "type": "movie",
+      "name": "Planes, Trains & Automobiles",
+      "poster": "https://images.metahub.space/poster/medium/tt0093748/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093748/img",
+      "cast": [
+        "Steve Martin",
+        "John Candy",
+        "Laila Robins"
+      ],
+      "description": "A Chicago advertising man must struggle to travel home from New York for Thanksgiving, with a lovable oaf of a shower-curtain-ring salesman as his only companion.",
+      "director": [
+        "John Hughes"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0093748/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt0085244",
+      "type": "movie",
+      "name": "The Big Chill",
+      "poster": "https://images.metahub.space/poster/medium/tt0085244/img",
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085244/img",
+      "cast": [
+        "Tom Berenger",
+        "Glenn Close",
+        "Jeff Goldblum"
+      ],
+      "description": "A group of seven former college friends gather for a weekend reunion at a South Carolina vacation home after the funeral of another of their college friends.",
+      "director": [
+        "Lawrence Kasdan"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0085244/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0311648",
+      "type": "movie",
+      "name": "Pieces of April",
+      "poster": "https://images.metahub.space/poster/medium/tt0311648/img",
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0311648/img",
+      "cast": [
+        "Katie Holmes",
+        "Oliver Platt",
+        "Patricia Clarkson"
+      ],
+      "description": "A wayward daughter invites her dying mother and the rest of her estranged family to her apartment for Thanksgiving dinner.",
+      "director": [
+        "Peter Hedges"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0311648/img",
+      "runtime": "81 min"
+    },
+    {
+      "id": "tt5536736",
+      "type": "movie",
+      "name": "The Meyerowitz Stories",
+      "poster": "https://images.metahub.space/poster/medium/tt5536736/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5536736/img",
+      "cast": [
+        "Adam Sandler",
+        "Grace Van Patten",
+        "Dustin Hoffman"
+      ],
+      "description": "An estranged family gathers together in New York City for an event celebrating the artistic work of their father.",
+      "director": [
+        "Noah Baumbach"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt5536736/img",
+      "runtime": "112 min"
+    },
+    {
+      "id": "tt0106220",
+      "type": "movie",
+      "name": "Addams Family Values",
+      "poster": "https://images.metahub.space/poster/medium/tt0106220/img",
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0106220/img",
+      "cast": [
+        "Anjelica Huston",
+        "Raul Julia",
+        "Christopher Lloyd"
+      ],
+      "description": "The Addams Family try to rescue their beloved Uncle Fester from his gold-digging new love, a black widow named Debbie.",
+      "director": [
+        "Barry Sonnenfeld"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0106220/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt2872462",
+      "type": "movie",
+      "name": "Mistress America",
+      "poster": "https://images.metahub.space/poster/medium/tt2872462/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2872462/img",
+      "cast": [
+        "Greta Gerwig",
+        "Lola Kirke",
+        "Matthew Shear",
+        "Jasmine Cephas Jones"
+      ],
+      "description": "A lonely college freshman's life is turned upside-down by her impetuous, adventurous stepsister-to-be.",
+      "director": [
+        "Noah Baumbach"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2872462/img",
+      "runtime": "84 min"
+    },
+    {
+      "id": "tt0119324",
+      "type": "movie",
+      "name": "The House of Yes",
+      "poster": "https://images.metahub.space/poster/medium/tt0119324/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0119324/img",
+      "cast": [
+        "Parker Posey",
+        "Josh Hamilton",
+        "Tori Spelling"
+      ],
+      "description": "A mentally unbalanced young woman - who is convinced she is Jackie Kennedy - flies into a murderous rage when her brother returns home to reveal he is engaged.",
+      "director": [
+        "Mark Waters"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0119324/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt0113321",
+      "type": "movie",
+      "name": "Home for the Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt0113321/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113321/img",
+      "cast": [
+        "Holly Hunter",
+        "Anne Bancroft",
+        "Robert Downey Jr."
+      ],
+      "description": "After being fired, making out with her soon-to-be ex-boss, and discovering that her daughter plans to spend Thanksgiving with her boyfriend, Claudia Larson faces the unenviable task of spending the holiday with her exceedingly dul...",
+      "director": [
+        "Jodie Foster"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0113321/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt0101786",
+      "type": "movie",
+      "name": "Dutch",
+      "poster": "https://images.metahub.space/poster/medium/tt0101786/img",
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101786/img",
+      "cast": [
+        "Ed O&apos;Neill",
+        "Ethan Embry",
+        "JoBeth Williams"
+      ],
+      "description": "To get to know his girlfriend's son, a working-class good guy volunteers to pick him up from his prep school, only to learn that he isn't the nicest young man.",
+      "director": [
+        "Peter Faiman"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0101786/img",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt1201167",
+      "type": "movie",
+      "name": "Funny People",
+      "poster": "https://images.metahub.space/poster/medium/tt1201167/img",
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt1201167/img",
+      "cast": [
+        "Adam Sandler",
+        "Seth Rogen",
+        "Leslie Mann"
+      ],
+      "description": "When seasoned comedian George Simmons learns of his terminal, inoperable health condition, his desire to form a genuine friendship causes him to take a relatively green performer under his wing as his opening act.",
+      "director": [
+        "Judd Apatow"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1201167/img",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt0064002",
+      "type": "movie",
+      "name": "Alice's Restaurant",
+      "poster": "https://images.metahub.space/poster/medium/tt0064002/img",
+      "releaseInfo": "1969",
+      "background": "https://images.metahub.space/background/medium/tt0064002/img",
+      "cast": [
+        "Arlo Guthrie",
+        "Patricia Quinn",
+        "James Broderick"
+      ],
+      "description": "A cinematic adaption of Arlo Guthrie's classic story-song.",
+      "director": [
+        "Arthur Penn"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0064002/img",
+      "runtime": "111 min"
+    },
+    {
+      "id": "tt1621039",
+      "type": "movie",
+      "name": "Free Birds",
+      "poster": "https://images.metahub.space/poster/medium/tt1621039/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1621039/img",
+      "cast": [
+        "Woody Harrelson",
+        "Owen Wilson",
+        "Dan Fogler"
+      ],
+      "description": "A pair of turkeys discover a time machine and decide to use it to travel to the first Thanksgiving, to take turkeys off the menu forever.",
+      "director": [
+        "Jimmy Hayward"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt1621039/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt7461200",
+      "type": "movie",
+      "name": "The Oath",
+      "poster": "https://images.metahub.space/poster/medium/tt7461200/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt7461200/img",
+      "cast": [
+        "Ike Barinholtz",
+        "Tiffany Haddish",
+        "Nora Dunn"
+      ],
+      "description": "In a politically divided America, a man struggles to make it through the Thanksgiving holiday without destroying his family.",
+      "director": [
+        "Ike Barinholtz"
+      ],
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt7461200/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt6689414",
+      "type": "movie",
+      "name": "Grandma Werewolf",
+      "poster": "https://images.metahub.space/poster/medium/tt6689414/img",
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt6689414/img",
+      "cast": [
+        "Trevor Brooks",
+        "James Wosochlo",
+        "America Ramos"
+      ],
+      "description": "When a dysfunctional family goes to their recently widowed grandmother's cabin for Thanksgiving, they find out that their grandmother is actually a werewolf.",
+      "director": [
+        "Zachary Willis"
+      ],
+      "genres": [
+        "Horror",
+        "Fantasy",
+        "Comedy"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://live.metahub.space/logo/medium/tt6689414/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt11649338",
+      "type": "movie",
+      "name": "Black Friday",
+      "poster": "https://images.metahub.space/poster/medium/tt11649338/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11649338/img",
+      "cast": [
+        "Devon Sawa",
+        "Ivana Baquero",
+        "Ryan Lee"
+      ],
+      "description": "A group of toy store employees must protect each other from a horde of parasite-infected shoppers.",
+      "director": [
+        "Casey Tebo"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt11649338/img",
+      "runtime": "84 min"
+    },
+    {
+      "id": "tt1129441",
+      "type": "movie",
+      "name": "ThanksKilling",
+      "poster": "https://images.metahub.space/poster/medium/tt1129441/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt1129441/img",
+      "cast": [
+        "Wanda Lust",
+        "Natasha Cordova",
+        "Lindsey Anderson"
+      ],
+      "description": "A homicidal turkey axes off college kids during Thanksgiving break.",
+      "director": [
+        "Jordan Downey"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1129441/img",
+      "runtime": "67 min"
+    },
+    {
+      "id": "tt2106675",
+      "type": "movie",
+      "name": "ThanksKilling 3",
+      "poster": "https://images.metahub.space/poster/medium/tt2106675/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2106675/img",
+      "cast": [
+        "Daniel Usaj",
+        "Joe Hartzler",
+        "Preston Altree"
+      ],
+      "description": "Fowl-mouthed villain Turkie carves through the likes of a rapping grandma, a mindless puppet, a wig-wearing inventor, a bisexual space worm, and their equally ridiculous friends on his quest to recover the last copy of \"ThanksKill...",
+      "director": [
+        "Jordan Downey"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2106675/img",
+      "runtime": "99 min"
+    }
+  ]
+}

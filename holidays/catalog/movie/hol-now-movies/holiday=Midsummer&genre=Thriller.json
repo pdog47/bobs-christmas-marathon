@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt4332232",
+      "type": "movie",
+      "name": "Fractured",
+      "poster": "https://images.metahub.space/poster/medium/tt4332232/img",
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt4332232/img",
+      "cast": [
+        "Sam Worthington",
+        "Lily Rabe",
+        "Lucy Capri"
+      ],
+      "description": "A couple stops at a gas station, where their 6 y.o. daughter's arm is fractured. They hurry to a hospital. Something strange is going on there. The wife and daughter go missing.",
+      "director": [
+        "Brad Anderson"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt4332232/img",
+      "runtime": "99 min"
+    },
+    {
+      "id": "tt1905005",
+      "type": "movie",
+      "name": "Rage: Midsummer's Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt1905005/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt1905005/img",
+      "cast": [
+        "Michael Vardian",
+        "Holly Georgia",
+        "Johnny Sachon"
+      ],
+      "description": "American and British friends studying in Finland decide to take up an offer to travel to the Arctic Circle and experience the mysterious, pagan celebration of Midsummer's Eve.",
+      "director": [
+        "Tii Ricks"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "3.4",
+      "logo": "https://images.metahub.space/logo/medium/tt1905005/img",
+      "runtime": "93 min"
+    }
+  ]
+}

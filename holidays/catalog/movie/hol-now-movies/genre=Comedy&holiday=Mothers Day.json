@@ -1,0 +1,400 @@
+{
+  "metas": [
+    {
+      "id": "tt6710474",
+      "type": "movie",
+      "name": "Everything Everywhere All at Once",
+      "poster": "https://images.metahub.space/poster/medium/tt6710474/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt6710474/img",
+      "cast": [
+        "Michelle Yeoh",
+        "Stephanie Hsu",
+        "Jamie Lee Curtis"
+      ],
+      "description": "A middle-aged Chinese immigrant is swept up into an insane adventure in which she alone can save existence by exploring other universes and connecting with the lives she could have led.",
+      "director": [
+        "Daniel Kwan",
+        "Daniel Scheinert"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt6710474/img",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt4925292",
+      "type": "movie",
+      "name": "Lady Bird",
+      "poster": "https://images.metahub.space/poster/medium/tt4925292/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4925292/img",
+      "cast": [
+        "Saoirse Ronan",
+        "Laurie Metcalf",
+        "Tracy Letts"
+      ],
+      "description": "A fiercely independent teenager tries to make her own way in the world while wanting to get out of her hometown of Sacramento, California, and to get away from her complicated mother and recently-unemployed father.",
+      "director": [
+        "Greta Gerwig"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt4925292/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0086425",
+      "type": "movie",
+      "name": "Terms of Endearment",
+      "poster": "https://images.metahub.space/poster/medium/tt0086425/img",
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0086425/img",
+      "cast": [
+        "Shirley MacLaine",
+        "Debra Winger",
+        "Jack Nicholson"
+      ],
+      "description": "Widow Aurora Greenway juggles her own struggles with a new romantic interest while trying to sort out the emotional problems of her daughter who's married to a philandering husband.",
+      "director": [
+        "James L. Brooks"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0086425/img",
+      "runtime": "132 min"
+    },
+    {
+      "id": "tt0098384",
+      "type": "movie",
+      "name": "Steel Magnolias",
+      "poster": "https://images.metahub.space/poster/medium/tt0098384/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098384/img",
+      "cast": [
+        "Shirley MacLaine",
+        "Olympia Dukakis",
+        "Sally Field"
+      ],
+      "description": "A young beautician, newly arrived in a small Louisiana town, finds work at the local salon, where a small group of women share a close bond of friendship, and welcome her into the fold.",
+      "director": [
+        "Herbert Ross"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0098384/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt0296166",
+      "type": "movie",
+      "name": "Real Women Have Curves",
+      "poster": "https://images.metahub.space/poster/medium/tt0296166/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0296166/img",
+      "cast": [
+        "America Ferrera",
+        "Lupe Ontiveros",
+        "Ingrid Oliu"
+      ],
+      "description": "In East Los Angeles, an 18-year-old struggles between her ambitions of going to college and the desires of her domineering mother for her to get married, have children, and oversee the small, rundown family-owned textile factory.",
+      "director": [
+        "Patricia Cardoso"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0296166/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0111127",
+      "type": "movie",
+      "name": "Serial Mom",
+      "poster": "https://images.metahub.space/poster/medium/tt0111127/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0111127/img",
+      "cast": [
+        "Kathleen Turner",
+        "Sam Waterston",
+        "Ricki Lake"
+      ],
+      "description": "She's the perfect all-American parent: a great cook and homemaker, a devoted recycler, and a woman who'll literally kill to keep her children happy.",
+      "director": [
+        "John Waters"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0111127/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0120686",
+      "type": "movie",
+      "name": "Stepmom",
+      "poster": "https://images.metahub.space/poster/medium/tt0120686/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120686/img",
+      "cast": [
+        "Julia Roberts",
+        "Susan Sarandon",
+        "Ed Harris"
+      ],
+      "description": "A terminally ill woman must deal with her ex-husband's new lover, who will be their children's stepmother.",
+      "director": [
+        "Chris Columbus"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0120686/img",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt0100140",
+      "type": "movie",
+      "name": "Mermaids",
+      "poster": "https://images.metahub.space/poster/medium/tt0100140/img",
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100140/img",
+      "cast": [
+        "Cher",
+        "Bob Hoskins",
+        "Winona Ryder"
+      ],
+      "description": "An unconventional single mother relocates with her two daughters to a small Massachusetts town in 1963, where a number of events and relationships both challenge and strengthen their familial bonds.",
+      "director": [
+        "Richard Benjamin"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0100140/img",
+      "runtime": "110 min"
+    },
+    {
+      "id": "tt0085970",
+      "type": "movie",
+      "name": "Mr. Mom",
+      "poster": "https://images.metahub.space/poster/medium/tt0085970/img",
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085970/img",
+      "cast": [
+        "Michael Keaton",
+        "Teri Garr",
+        "Frederick Koehler"
+      ],
+      "description": "After he's suddenly laid off, a husband switches roles with his wife. She returns to the workforce, and he becomes a stay-at-home dad, and he has to take care of three young children, a job he has no clue how to do.",
+      "director": [
+        "Stan Dragoti"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0085970/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0795421",
+      "type": "movie",
+      "name": "Mamma Mia!",
+      "poster": "https://images.metahub.space/poster/medium/tt0795421/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0795421/img",
+      "cast": [
+        "Meryl Streep",
+        "Pierce Brosnan",
+        "Amanda Seyfried"
+      ],
+      "description": "Independent hotelier Donna is preparing for her daughter's wedding with the help of two old friends. Meanwhile, spirited bride-to-be Sophie invites three men from her mother's past in order to discern which is her biological father.",
+      "director": [
+        "Phyllida Lloyd"
+      ],
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0795421/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt0322330",
+      "type": "movie",
+      "name": "Freaky Friday",
+      "poster": "https://images.metahub.space/poster/medium/tt0322330/img",
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0322330/img",
+      "cast": [
+        "Jamie Lee Curtis",
+        "Lindsay Lohan",
+        "Mark Harmon"
+      ],
+      "description": "Dr. Tess Coleman and her daughter, Anna, do not get along with each other. However, things take a turn when, in a freak accident, they switch bodies and are forced to live each other's lives.",
+      "director": [
+        "Mark Waters"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0322330/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt4651520",
+      "type": "movie",
+      "name": "Bad Moms",
+      "poster": "https://images.metahub.space/poster/medium/tt4651520/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4651520/img",
+      "cast": [
+        "Mila Kunis",
+        "Kathryn Hahn",
+        "Kristen Bell"
+      ],
+      "description": "When three overworked and under-appreciated moms are pushed beyond their limits, they ditch their conventional responsibilities for a jolt of long overdue freedom, fun and comedic self-indulgence.",
+      "director": [
+        "Jon Lucas",
+        "Scott Moore"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt4651520/img",
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt8521876",
+      "type": "movie",
+      "name": "Yes Day",
+      "poster": "https://images.metahub.space/poster/medium/tt8521876/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt8521876/img",
+      "cast": [
+        "Jennifer Garner",
+        "Edgar Ramírez",
+        "Jenna Ortega"
+      ],
+      "description": "A mom and dad who usually say no decide to say yes to their kids' wildest requests with a few ground rules on a whirlwind day of fun and adventure.",
+      "director": [
+        "Miguel Arteta"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt8521876/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt4824302",
+      "type": "movie",
+      "name": "Mother's Day",
+      "poster": "https://images.metahub.space/poster/medium/tt4824302/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4824302/img",
+      "cast": [
+        "Jennifer Aniston",
+        "Kate Hudson",
+        "Julia Roberts"
+      ],
+      "description": "Three generations come together in the week leading up to Mother's Day.",
+      "director": [
+        "Garry Marshall"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt4824302/img",
+      "runtime": "118 min"
+    },
+    {
+      "id": "tt0081186",
+      "type": "movie",
+      "name": "Mother's Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0081186/img",
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0081186/img",
+      "cast": [
+        "Tiana Pierce",
+        "Nancy Hendrickson",
+        "Deborah Luce"
+      ],
+      "description": "Two brothers kidnap and brutalize three women for the pleasure of their demented mother.",
+      "director": [
+        "Charles Kaufman"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0081186/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt4419364",
+      "type": "movie",
+      "name": "Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4419364/img",
+      "cast": [
+        "Madeleine Coghlan",
+        "Savannah Kennick",
+        "Rick Peters"
+      ],
+      "description": "'Holidays' is an anthology feature film that puts a uniquely dark and original spin on some of the most iconic and beloved holidays of all time by challenging our folklore, traditions and assumptions.",
+      "director": [
+        "Anthony Scott Burns",
+        "Kevin Kölsch",
+        "Nicholas McCarthy"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4419364/img",
+      "runtime": "104 min"
+    }
+  ]
+}

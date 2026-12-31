@@ -1,0 +1,55 @@
+{
+  "metas": [
+    {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0145487/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0145487/img",
+      "cast": [
+        "Tobey Maguire",
+        "Kirsten Dunst",
+        "Willem Dafoe"
+      ],
+      "description": "A shy teenager is bitten by a genetically modified spider and uses his new spider-like abilities to fight injustice as a masked superhero.",
+      "director": [
+        "Sam Raimi"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0145487/img",
+      "runtime": "121 min"
+    },
+    {
+      "id": "tt1232829",
+      "type": "movie",
+      "name": "21 Jump Street",
+      "poster": "https://images.metahub.space/poster/medium/tt1232829/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1232829/img",
+      "cast": [
+        "Jonah Hill",
+        "Channing Tatum",
+        "Ice Cube"
+      ],
+      "description": "A pair of underachieving cops are sent back to a local high school to blend in and bring down a synthetic drug ring.",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1232829/img",
+      "runtime": "109 min"
+    }
+  ]
+}

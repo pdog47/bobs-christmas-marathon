@@ -1,0 +1,77 @@
+{
+  "metas": [
+    {
+      "id": "tt0266543",
+      "type": "movie",
+      "name": "Finding Nemo",
+      "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0266543/img",
+      "cast": [
+        "Albert Brooks",
+        "Ellen DeGeneres",
+        "Alexander Gould"
+      ],
+      "description": "After his son is captured in the Great Barrier Reef and taken to Sydney, a timid clownfish sets out on a journey to bring him home.",
+      "director": [
+        "Andrew Stanton",
+        "Lee Unkrich"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0097576",
+      "type": "movie",
+      "name": "Indiana Jones and the Last Crusade",
+      "poster": "https://images.metahub.space/poster/medium/tt0097576/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097576/img",
+      "cast": [
+        "Harrison Ford",
+        "Sean Connery",
+        "Alison Doody"
+      ],
+      "description": "In 1938, after his father goes missing while pursuing the Holy Grail, Indiana Jones finds himself up against the Nazis again to stop them from obtaining its powers.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Adventure"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0097576/img",
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt0085995",
+      "type": "movie",
+      "name": "National Lampoon's Vacation",
+      "poster": "https://images.metahub.space/poster/medium/tt0085995/img",
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085995/img",
+      "cast": [
+        "Chevy Chase",
+        "Beverly D&apos;Angelo",
+        "Imogene Coca"
+      ],
+      "description": "The Griswold family's cross-country drive in their brand new Wagon Family Truckster to the Walley World theme park in California proves to be much more arduous than they ever anticipated.",
+      "director": [
+        "Harold Ramis"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0085995/img",
+      "runtime": "99 min"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "metas": [
+    {
+      "id": "tt9071322",
+      "type": "movie",
+      "name": "Dark Waters",
+      "poster": "https://images.metahub.space/poster/medium/tt9071322/img",
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt9071322/img",
+      "cast": [
+        "Mark Ruffalo",
+        "Anne Hathaway",
+        "Tim Robbins"
+      ],
+      "description": "A corporate defense attorney takes on an environmental lawsuit against a chemical company that exposes a lengthy history of pollution.",
+      "director": [
+        "Todd Haynes"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt9071322/img",
+      "runtime": "126 min"
+    },
+    {
+      "id": "tt0195685",
+      "type": "movie",
+      "name": "Erin Brockovich",
+      "poster": "https://images.metahub.space/poster/medium/tt0195685/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0195685/img",
+      "cast": [
+        "Julia Roberts",
+        "Albert Finney",
+        "David Brisbin"
+      ],
+      "description": "A flamboyant law firm secretary works tirelessly to gain justice for a small town wrecked by a utility company's pollution.",
+      "director": [
+        "Steven Soderbergh"
+      ],
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0195685/img",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt3967856",
+      "type": "movie",
+      "name": "Okja",
+      "poster": "https://images.metahub.space/poster/medium/tt3967856/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt3967856/img",
+      "cast": [
+        "Tilda Swinton",
+        "Paul Dano",
+        "Ahn Seo-hyun"
+      ],
+      "description": "A young girl risks everything to prevent a powerful, multinational company from kidnapping her best friend - a fascinating beast named Okja.",
+      "director": [
+        "Bong Joon Ho"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt3967856/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt11286314",
+      "type": "movie",
+      "name": "Don't Look Up",
+      "poster": "https://images.metahub.space/poster/medium/tt11286314/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11286314/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Jennifer Lawrence",
+        "Meryl Streep"
+      ],
+      "description": "Two low-level astronomers must go on a giant media tour to warn humankind of an approaching comet that will destroy planet Earth.",
+      "director": [
+        "Adam McKay"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt11286314/img",
+      "runtime": "138 min"
+    }
+  ]
+}

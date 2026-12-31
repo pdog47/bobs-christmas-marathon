@@ -1,0 +1,101 @@
+{
+  "metas": [
+    {
+      "id": "tt0068646",
+      "type": "movie",
+      "name": "The Godfather",
+      "poster": "https://images.metahub.space/poster/medium/tt0068646/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0068646/img",
+      "cast": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan"
+      ],
+      "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "9.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
+      "runtime": "175 min"
+    },
+    {
+      "id": "tt0056592",
+      "type": "movie",
+      "name": "To Kill a Mockingbird",
+      "poster": "https://images.metahub.space/poster/medium/tt0056592/img",
+      "releaseInfo": "1962",
+      "background": "https://images.metahub.space/background/medium/tt0056592/img",
+      "cast": [
+        "Gregory Peck",
+        "John Megna",
+        "Frank Overton"
+      ],
+      "description": "A widowed lawyer in Depression-era Alabama defends a black man against a false rape charge while teaching his young children about the sad reality of prejudice.",
+      "director": [
+        "Robert Mulligan"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0056592/img",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt0264464",
+      "type": "movie",
+      "name": "Catch Me If You Can",
+      "poster": "https://images.metahub.space/poster/medium/tt0264464/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0264464/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Tom Hanks",
+        "Christopher Walken"
+      ],
+      "description": "A runaway teenager lives an exciting life by forging checks and impersonating several professions, but his fraudulent activities soon attract the attention of the FBI.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0264464/img",
+      "runtime": "141 min"
+    },
+    {
+      "id": "tt3605418",
+      "type": "movie",
+      "name": "Knock Knock",
+      "poster": "https://images.metahub.space/poster/medium/tt3605418/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3605418/img",
+      "cast": [
+        "Keanu Reeves",
+        "Lorenza Izzo",
+        "Ana de Armas"
+      ],
+      "description": "A devoted family man helps two stranded young women who knock on his door, but his kind gesture turns into a deadly game of cat-and-mouse.",
+      "director": [
+        "Eli Roth"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt3605418/img",
+      "runtime": "99 min"
+    }
+  ]
+}

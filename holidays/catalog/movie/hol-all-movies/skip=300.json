@@ -1,6 +1,205 @@
 {
   "metas": [
     {
+      "id": "tt0106449",
+      "type": "movie",
+      "name": "Body Bags",
+      "poster": "https://images.metahub.space/poster/medium/tt0106449/img",
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0106449/img",
+      "cast": [
+        "John Carpenter",
+        "Tom Arnold",
+        "Tobe Hooper"
+      ],
+      "description": "A horror anthology containing three stories: a female college student is terrorized at work by a serial killer; a hair transplant goes horribly wrong; and a baseball player loses an eye and gets a new one from a recently executed ...",
+      "director": [
+        "John Carpenter",
+        "Tobe Hooper",
+        "Larry Sulkis"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0106449/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0107688",
+      "type": "movie",
+      "name": "The Nightmare Before Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0107688/img",
+      "cast": [
+        "Danny Elfman",
+        "Chris Sarandon",
+        "Catherine O&apos;Hara"
+      ],
+      "description": "Jack Skellington, king of Halloween Town, discovers Christmas Town, but his attempts to bring Christmas to his home causes confusion.",
+      "director": [
+        "Henry Selick"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0107688/img",
+      "runtime": "76 min"
+    },
+    {
+      "id": "tt0200659",
+      "type": "movie",
+      "name": "Ghostwatch",
+      "poster": "https://images.metahub.space/poster/medium/tt0200659/img",
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0200659/img",
+      "cast": [
+        "Michael Parkinson",
+        "Sarah Greene",
+        "Mike Smith"
+      ],
+      "description": "In a \"live\" broadcast on Halloween night, a BBC team investigate a reported poltergeist in an ordinary London home.",
+      "director": [
+        "Lesley Manning"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0200659/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0102690",
+      "type": "movie",
+      "name": "Popcorn",
+      "poster": "https://images.metahub.space/poster/medium/tt0102690/img",
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0102690/img",
+      "cast": [
+        "Jill Schoelen",
+        "Tom Villard",
+        "Dee Wallace"
+      ],
+      "description": "A master of disguise deranged killer begins killing off the college students who are organizing a horror-movie marathon in an abandoned theater.",
+      "director": [
+        "Mark Herrier",
+        "Alan Ormsby"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0102690/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0094886",
+      "type": "movie",
+      "name": "Clownhouse",
+      "poster": "https://images.metahub.space/poster/medium/tt0094886/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0094886/img",
+      "cast": [
+        "Nathan Forrest Winters",
+        "Brian McHugh",
+        "Sam Rockwell"
+      ],
+      "description": "Just before Halloween, three young brothers alone in a big house are menaced by three escaped mental patients who have murdered some traveling circus clowns and taken their identities.",
+      "director": [
+        "Victor Salva"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0094886/img",
+      "runtime": "81 min"
+    },
+    {
+      "id": "tt0097474",
+      "type": "movie",
+      "name": "Halloween 5: The Revenge of Michael Myers",
+      "poster": "https://images.metahub.space/poster/medium/tt0097474/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097474/img",
+      "cast": [
+        "Donald Pleasence",
+        "Ellie Cornell",
+        "Beau Starr"
+      ],
+      "description": "One year after the events of Halloween 4: The Return of Michael Myers (1988), the Shape returns to Haddonfield once again in an attempt to kill his now-mute niece.",
+      "director": [
+        "Dominique Othenin-Girard"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0097474/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0093624",
+      "type": "movie",
+      "name": "Night of the Demons",
+      "poster": "https://images.metahub.space/poster/medium/tt0093624/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0093624/img",
+      "cast": [
+        "Cathy Podewell",
+        "Alvin Alexis",
+        "Hal Havins"
+      ],
+      "description": "Ten teenagers party at an abandoned funeral parlor on Halloween night. When an evil force awakens, demonic spirits keep them from leaving and turn their gathering into a living Hell.",
+      "director": [
+        "Kevin Tenney"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0093624/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0095271",
+      "type": "movie",
+      "name": "Halloween 4: The Return of Michael Myers",
+      "poster": "https://images.metahub.space/poster/medium/tt0095271/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095271/img",
+      "cast": [
+        "Donald Pleasence",
+        "Ellie Cornell",
+        "Danielle Harris"
+      ],
+      "description": "Ten years after his original massacre, the invalid Michael Myers awakens on Halloween Eve and returns to Haddonfield to kill his seven-year-old niece. Can Dr. Loomis stop him?",
+      "director": [
+        "Dwight H. Little"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0095271/img",
+      "runtime": "88 min"
+    },
+    {
       "id": "tt0095484",
       "type": "movie",
       "name": "Lady in White",
@@ -2219,202 +2418,6 @@
       ],
       "imdbRating": "4.1",
       "logo": "https://images.metahub.space/logo/medium/tt4602554/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt4971408",
-      "type": "movie",
-      "name": "Await Further Instructions",
-      "poster": "https://images.metahub.space/poster/medium/tt4971408/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt4971408/img",
-      "cast": [
-        "Sam Gittins",
-        "Neerja Naik",
-        "Abigail Cruttenden"
-      ],
-      "description": "A family's Christmas takes a strange turn when they awake to find themselves trapped inside and begin receiving mysterious instructions through the television.",
-      "director": [
-        "Johnny Kevorkian"
-      ],
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt4971408/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt5273720",
-      "type": "movie",
-      "name": "All the Creatures Were Stirring",
-      "poster": "https://images.metahub.space/poster/medium/tt5273720/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt5273720/img",
-      "cast": [
-        "Constance Wu",
-        "Jonathan Kite",
-        "Jocelin Donahue"
-      ],
-      "description": "When an awkward date on Christmas Eve leads a couple into a strange theater, they're treated to a bizarre and frightening collection of Christmas stories, featuring a wide ensemble of characters doing their best to avoid the horro...",
-      "director": [
-        "David Ian McKendry",
-        "Rebekah McKendry"
-      ],
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt5273720/img",
-      "runtime": "80 min"
-    },
-    {
-      "id": "tt6328004",
-      "type": "movie",
-      "name": "Secret Santa",
-      "poster": "https://images.metahub.space/poster/medium/tt6328004/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt6328004/img",
-      "cast": [
-        "Michael Rady",
-        "Drew Lynch",
-        "Debra Sullivan"
-      ],
-      "description": "Christmas dinner brings tidings of death when someone enacts revenge, and out of the bloody madness rises a hero who must face all odds to stop an outbreak before it's too late.",
-      "director": [
-        "Adam Marcus"
-      ],
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "5.0",
-      "logo": "https://images.metahub.space/logo/medium/tt6328004/img",
-      "runtime": "89 min"
-    },
-    {
-      "id": "tt6998650",
-      "type": "movie",
-      "name": "Christmas Presence",
-      "poster": "https://images.metahub.space/poster/medium/tt6998650/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt6998650/img",
-      "cast": [
-        "Charlotte Atkinson",
-        "Elsie Bennett",
-        "Lorna Brown"
-      ],
-      "description": "A diverse group of friends gather for the festive season in a remote lodge but soon plans go awry. One of the friends goes missing and the truth behind why the lodge was booked for the holiday is disclosed. Christmas quickly turns...",
-      "director": [
-        "James Edward Cook"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "3.9",
-      "logo": "https://images.metahub.space/logo/medium/tt6998650/img",
-      "runtime": "85 min"
-    },
-    {
-      "id": "tt8305692",
-      "type": "movie",
-      "name": "Santa Jaws",
-      "poster": "https://images.metahub.space/poster/medium/tt8305692/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt8305692/img",
-      "cast": [
-        "Reid Miller",
-        "Courtney Lauren Cummings",
-        "Jim Klock"
-      ],
-      "description": "Trying to survive his family Christmas, Cody makes a wish to be alone, which ends up backfiring when a shark manifests and kills his entire family.",
-      "director": [
-        "Misty Talley"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "imdbRating": "4.0",
-      "logo": "https://images.metahub.space/logo/medium/tt8305692/img",
-      "runtime": "89 min"
-    },
-    {
-      "id": "tt4906164",
-      "type": "movie",
-      "name": "Mercy Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt4906164/img",
-      "releaseInfo": "2017",
-      "background": "https://images.metahub.space/background/medium/tt4906164/img",
-      "cast": [
-        "David Rupprecht",
-        "Casey O&apos;Keefe",
-        "Steven T. Bartlett"
-      ],
-      "description": "When Michael Briskett meets the perfect woman, his ideal Christmas dream comes true when she invites him to her family's holiday celebration. Dreams shattered, Michael struggles to survive once he realizes HE will be Christmas din...",
-      "director": [
-        "Ryan Nelson"
-      ],
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "5.3",
-      "logo": "https://images.metahub.space/logo/medium/tt4906164/img",
-      "runtime": "83 min"
-    },
-    {
-      "id": "tt5565200",
-      "type": "movie",
-      "name": "Let's Kill Grandpa This Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt5565200/img",
-      "releaseInfo": "2017",
-      "background": "https://live.metahub.space/background/medium/tt5565200/img",
-      "cast": [
-        "Diana Bologna",
-        "Alexandra Cohler",
-        "Brian Gianci"
-      ],
-      "description": "A downtrodden unemployed pushover is lured into a sordid family conspiracy to murder his wife's grandfather on Christmas day.",
-      "director": [
-        "Brian Gianci"
-      ],
-      "genres": [
-        "Thriller",
-        "Comedy"
-      ],
-      "imdbRating": "4.2",
-      "logo": "https://live.metahub.space/logo/medium/tt5565200/img",
-      "runtime": "79 min"
-    },
-    {
-      "id": "tt6126492",
-      "type": "movie",
-      "name": "Mother Krampus",
-      "poster": "https://images.metahub.space/poster/medium/tt6126492/img",
-      "releaseInfo": "2017",
-      "background": "https://images.metahub.space/background/medium/tt6126492/img",
-      "cast": [
-        "Claire-Maria Fox",
-        "Tony Manders",
-        "Faye Goodwin"
-      ],
-      "description": "Based on the myth of Frau Perchta, a witch that comes on the 12 days of Christmas taking children each night.",
-      "director": [
-        "James Klass"
-      ],
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "3.2",
-      "logo": "https://images.metahub.space/logo/medium/tt6126492/img",
       "runtime": "90 min"
     }
   ]

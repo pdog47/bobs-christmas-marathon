@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt0120669",
+      "type": "movie",
+      "name": "Fear and Loathing in Las Vegas",
+      "poster": "https://images.metahub.space/poster/medium/tt0120669/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120669/img",
+      "cast": [
+        "Johnny Depp",
+        "Benicio Del Toro",
+        "Tobey Maguire"
+      ],
+      "description": "An oddball journalist and his psychopathic lawyer travel to Las Vegas for a series of psychedelic escapades.",
+      "director": [
+        "Terry Gilliam"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0120669/img",
+      "runtime": "118 min"
+    },
+    {
+      "id": "tt0366551",
+      "type": "movie",
+      "name": "Harold & Kumar Go to White Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt0366551/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0366551/img",
+      "cast": [
+        "John Cho",
+        "Kal Penn",
+        "Ethan Embry"
+      ],
+      "description": "A Korean-American office worker and his Indian-American stoner friend embark on a quest to satisfy their desire for White Castle burgers.",
+      "director": [
+        "Danny Leiner"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0366551/img",
+      "runtime": "88 min"
+    }
+  ]
+}

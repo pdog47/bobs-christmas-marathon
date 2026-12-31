@@ -13,9 +13,12 @@ Static Stremio addons on GitHub Pages (public repo `pdog47/bobs-christmas-marath
 Install URL: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.json
 
 ## holiday marathons
-- Rows: Holiday Now: Episodes / Horror / Movies, Coming Up: Horror, Holiday Horror: All, Holiday Movies: All, Holiday Episodes: All (genre dropdowns).
+- Rows: Holiday Now: Episodes, Holiday Movies Now, Holiday Episodes: All.
+- Holiday Movies Now (`hol-now-movies`) is the one home for movies, horror included, sorted by IMDb rating. No holiday picked = the current holiday. Two dropdowns, `genre` and `holiday`, each combination a static file in both orders (Stremio puts the last-touched dropdown first in the URL). Genre list: `MOVIE_GENRES`.
+- The old split rows (hol-now-horror, hol-next-horror, hol-all-movies, hol-all-nonhorror) left the manifest in 1.2.0 but their files still build, for installs that have the old manifest. New rows need a remove and reinstall in Stremio.
 - Rotation: `.github/workflows/holidays.yml` runs `build_holidays.py` daily (10:17 UTC) and commits only when output changes. Catalog names in the manifest never change (Stremio caches the manifest); only contents rotate.
 - Holiday table and date rules live in `build_holidays.py` (`HOLIDAY`). Hanukkah uses a Hebrew calendar calc (`--selftest`). Test any date with `--date YYYY-MM-DD`, then rebuild with no flag before committing.
+- New Year's movies: Wikipedia "List of films set around New Year", matched to Cinemeta by title and year (2026-12-31).
 - Rows without a `skip` extra send the full list (no 100 cap). Rows with `skip` are paged by 100.
 
 ## holiday cable

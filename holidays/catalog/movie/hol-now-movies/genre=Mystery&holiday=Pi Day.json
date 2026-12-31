@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt0268978",
+      "type": "movie",
+      "name": "A Beautiful Mind",
+      "poster": "https://images.metahub.space/poster/medium/tt0268978/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0268978/img",
+      "cast": [
+        "Russell Crowe",
+        "Ed Harris",
+        "Jennifer Connelly"
+      ],
+      "description": "A mathematical genius, John Nash made an astonishing discovery early in his career and stood on the brink of international acclaim. But Nash soon found himself on a harrowing journey of self-discovery.",
+      "director": [
+        "Ron Howard"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0268978/img",
+      "runtime": "136 min"
+    },
+    {
+      "id": "tt0377107",
+      "type": "movie",
+      "name": "Proof",
+      "poster": "https://images.metahub.space/poster/medium/tt0377107/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0377107/img",
+      "cast": [
+        "Gwyneth Paltrow",
+        "Anthony Hopkins",
+        "Hope Davis"
+      ],
+      "description": "The daughter of a brilliant but mentally disturbed mathematician, recently deceased, tries to come to grips with her possible inheritance: his insanity. Complicating matters are one of her father's ex-students, who wants to search...",
+      "director": [
+        "John Madden"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0377107/img",
+      "runtime": "100 min"
+    }
+  ]
+}

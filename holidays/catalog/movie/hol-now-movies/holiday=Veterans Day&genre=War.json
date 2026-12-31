@@ -1,0 +1,102 @@
+{
+  "metas": [
+    {
+      "id": "tt0120815",
+      "type": "movie",
+      "name": "Saving Private Ryan",
+      "poster": "https://images.metahub.space/poster/medium/tt0120815/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120815/img",
+      "cast": [
+        "Tom Hanks",
+        "Matt Damon",
+        "Tom Sizemore"
+      ],
+      "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120815/img",
+      "runtime": "169 min"
+    },
+    {
+      "id": "tt0078788",
+      "type": "movie",
+      "name": "Apocalypse Now",
+      "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0078788/img",
+      "cast": [
+        "Martin Sheen",
+        "Marlon Brando",
+        "Robert Duvall"
+      ],
+      "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god.",
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "War"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0078788/img",
+      "runtime": "147 min"
+    },
+    {
+      "id": "tt0093058",
+      "type": "movie",
+      "name": "Full Metal Jacket",
+      "poster": "https://images.metahub.space/poster/medium/tt0093058/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093058/img",
+      "cast": [
+        "Matthew Modine",
+        "R. Lee Ermey",
+        "Vincent D&apos;Onofrio"
+      ],
+      "description": "A pragmatic U.S. Marine observes the dehumanizing effects the Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0093058/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt0942385",
+      "type": "movie",
+      "name": "Tropic Thunder",
+      "poster": "https://images.metahub.space/poster/medium/tt0942385/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0942385/img",
+      "cast": [
+        "Ben Stiller",
+        "Jack Black",
+        "Robert Downey Jr."
+      ],
+      "description": "Through a series of freak occurrences, a group of actors shooting a big-budget war movie are forced to become the soldiers they are portraying.",
+      "director": [
+        "Ben Stiller"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "War"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0942385/img",
+      "runtime": "107 min"
+    }
+  ]
+}

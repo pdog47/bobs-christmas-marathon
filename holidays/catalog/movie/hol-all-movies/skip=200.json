@@ -1,6 +1,199 @@
 {
   "metas": [
     {
+      "id": "tt1396484",
+      "type": "movie",
+      "name": "It",
+      "poster": "https://images.metahub.space/poster/medium/tt1396484/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt1396484/img",
+      "cast": [
+        "Bill Skarsgård",
+        "Jaeden Martell",
+        "Finn Wolfhard"
+      ],
+      "description": "In the summer of 1989, a group of bullied kids band together to destroy a shape-shifting monster, which disguises itself as a clown and preys on the children of Derry, their small Maine town.",
+      "director": [
+        "Andy Muschietti"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1396484/img",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt3602128",
+      "type": "movie",
+      "name": "Night of the Living Deb",
+      "poster": "https://images.metahub.space/poster/medium/tt3602128/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3602128/img",
+      "cast": [
+        "Maria Thayer",
+        "Michael Cassidy",
+        "Julie Brister"
+      ],
+      "description": "After a girls' night out, endearingly awkward Deb wakes up in the apartment of the most attractive guy in Portland, Maine. Pretty boy Ryan only knows it was a mistake and ushers her out the door into a full-scale zombie apocalypse.",
+      "director": [
+        "Kyle Rankin"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt3602128/img",
+      "runtime": "84 min"
+    },
+    {
+      "id": "tt1713476",
+      "type": "movie",
+      "name": "The Bay",
+      "poster": "https://images.metahub.space/poster/medium/tt1713476/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1713476/img",
+      "cast": [
+        "Will Rogers",
+        "Kristen Connolly",
+        "Kether Donohue"
+      ],
+      "description": "Chaos breaks out in a small Maryland town after an ecological disaster occurs.",
+      "director": [
+        "Barry Levinson"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1713476/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt0443706",
+      "type": "movie",
+      "name": "Zodiac",
+      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0443706/img",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
+      ],
+      "description": "Between 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree.",
+      "director": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0443706/img",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt0119345",
+      "type": "movie",
+      "name": "I Know What You Did Last Summer",
+      "poster": "https://images.metahub.space/poster/medium/tt0119345/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0119345/img",
+      "cast": [
+        "Jennifer Love Hewitt",
+        "Sarah Michelle Gellar",
+        "Anne Heche"
+      ],
+      "description": "Four young friends bound by a tragic accident are reunited when they find themselves being stalked by a hook-wielding maniac in their small seaside town.",
+      "director": [
+        "Jim Gillespie"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0119345/img",
+      "runtime": "102 min"
+    },
+    {
+      "id": "tt0099697",
+      "type": "movie",
+      "name": "Graveyard Shift",
+      "poster": "https://images.metahub.space/poster/medium/tt0099697/img",
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0099697/img",
+      "cast": [
+        "David Andrews",
+        "Kelly Wolf",
+        "Stephen Macht"
+      ],
+      "description": "In a very old textile mill with a serious rat infestation, deadly accidents start happening, but the corrupt foreman continues to put his workers in danger, until they discover a horrifying secret deep in the basement.",
+      "director": [
+        "Ralph S. Singleton"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0099697/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0089907",
+      "type": "movie",
+      "name": "The Return of the Living Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt0089907/img",
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0089907/img",
+      "cast": [
+        "Clu Gulager",
+        "James Karen",
+        "Don Calfa"
+      ],
+      "description": "Two employees at a medical supply warehouse accidentally release a toxic gas from a misplaced top-secret U.S. Army shipment, causing the dead to rise from a nearby cemetery with an insatiable hunger for human brains.",
+      "director": [
+        "Dan O&apos;Bannon"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0089907/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0090021",
+      "type": "movie",
+      "name": "Silver Bullet",
+      "poster": "https://images.metahub.space/poster/medium/tt0090021/img",
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0090021/img",
+      "cast": [
+        "Gary Busey",
+        "Everett McGill",
+        "Corey Haim"
+      ],
+      "description": "In a small town, brutal killings start to plague the close-knit community. Marty Coslaw, a paraplegic boy, is convinced the murders are the doings of a werewolf.",
+      "director": [
+        "Daniel Attias"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0090021/img",
+      "runtime": "95 min"
+    },
+    {
       "id": "tt0073195",
       "type": "movie",
       "name": "Jaws",
@@ -2255,205 +2448,6 @@
       "imdbRating": "5.9",
       "logo": "https://images.metahub.space/logo/medium/tt0110667/img",
       "runtime": "96 min"
-    },
-    {
-      "id": "tt0106449",
-      "type": "movie",
-      "name": "Body Bags",
-      "poster": "https://images.metahub.space/poster/medium/tt0106449/img",
-      "releaseInfo": "1993",
-      "background": "https://images.metahub.space/background/medium/tt0106449/img",
-      "cast": [
-        "John Carpenter",
-        "Tom Arnold",
-        "Tobe Hooper"
-      ],
-      "description": "A horror anthology containing three stories: a female college student is terrorized at work by a serial killer; a hair transplant goes horribly wrong; and a baseball player loses an eye and gets a new one from a recently executed ...",
-      "director": [
-        "John Carpenter",
-        "Tobe Hooper",
-        "Larry Sulkis"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0106449/img",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt0107688",
-      "type": "movie",
-      "name": "The Nightmare Before Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
-      "releaseInfo": "1993",
-      "background": "https://images.metahub.space/background/medium/tt0107688/img",
-      "cast": [
-        "Danny Elfman",
-        "Chris Sarandon",
-        "Catherine O&apos;Hara"
-      ],
-      "description": "Jack Skellington, king of Halloween Town, discovers Christmas Town, but his attempts to bring Christmas to his home causes confusion.",
-      "director": [
-        "Henry Selick"
-      ],
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
-      ],
-      "imdbRating": "7.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0107688/img",
-      "runtime": "76 min"
-    },
-    {
-      "id": "tt0200659",
-      "type": "movie",
-      "name": "Ghostwatch",
-      "poster": "https://images.metahub.space/poster/medium/tt0200659/img",
-      "releaseInfo": "1992",
-      "background": "https://images.metahub.space/background/medium/tt0200659/img",
-      "cast": [
-        "Michael Parkinson",
-        "Sarah Greene",
-        "Mike Smith"
-      ],
-      "description": "In a \"live\" broadcast on Halloween night, a BBC team investigate a reported poltergeist in an ordinary London home.",
-      "director": [
-        "Lesley Manning"
-      ],
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0200659/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0102690",
-      "type": "movie",
-      "name": "Popcorn",
-      "poster": "https://images.metahub.space/poster/medium/tt0102690/img",
-      "releaseInfo": "1991",
-      "background": "https://images.metahub.space/background/medium/tt0102690/img",
-      "cast": [
-        "Jill Schoelen",
-        "Tom Villard",
-        "Dee Wallace"
-      ],
-      "description": "A master of disguise deranged killer begins killing off the college students who are organizing a horror-movie marathon in an abandoned theater.",
-      "director": [
-        "Mark Herrier",
-        "Alan Ormsby"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0102690/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0094886",
-      "type": "movie",
-      "name": "Clownhouse",
-      "poster": "https://images.metahub.space/poster/medium/tt0094886/img",
-      "releaseInfo": "1989",
-      "background": "https://images.metahub.space/background/medium/tt0094886/img",
-      "cast": [
-        "Nathan Forrest Winters",
-        "Brian McHugh",
-        "Sam Rockwell"
-      ],
-      "description": "Just before Halloween, three young brothers alone in a big house are menaced by three escaped mental patients who have murdered some traveling circus clowns and taken their identities.",
-      "director": [
-        "Victor Salva"
-      ],
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "5.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0094886/img",
-      "runtime": "81 min"
-    },
-    {
-      "id": "tt0097474",
-      "type": "movie",
-      "name": "Halloween 5: The Revenge of Michael Myers",
-      "poster": "https://images.metahub.space/poster/medium/tt0097474/img",
-      "releaseInfo": "1989",
-      "background": "https://images.metahub.space/background/medium/tt0097474/img",
-      "cast": [
-        "Donald Pleasence",
-        "Ellie Cornell",
-        "Beau Starr"
-      ],
-      "description": "One year after the events of Halloween 4: The Return of Michael Myers (1988), the Shape returns to Haddonfield once again in an attempt to kill his now-mute niece.",
-      "director": [
-        "Dominique Othenin-Girard"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0097474/img",
-      "runtime": "98 min"
-    },
-    {
-      "id": "tt0093624",
-      "type": "movie",
-      "name": "Night of the Demons",
-      "poster": "https://images.metahub.space/poster/medium/tt0093624/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0093624/img",
-      "cast": [
-        "Cathy Podewell",
-        "Alvin Alexis",
-        "Hal Havins"
-      ],
-      "description": "Ten teenagers party at an abandoned funeral parlor on Halloween night. When an evil force awakens, demonic spirits keep them from leaving and turn their gathering into a living Hell.",
-      "director": [
-        "Kevin Tenney"
-      ],
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "6.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0093624/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt0095271",
-      "type": "movie",
-      "name": "Halloween 4: The Return of Michael Myers",
-      "poster": "https://images.metahub.space/poster/medium/tt0095271/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0095271/img",
-      "cast": [
-        "Donald Pleasence",
-        "Ellie Cornell",
-        "Danielle Harris"
-      ],
-      "description": "Ten years after his original massacre, the invalid Michael Myers awakens on Halloween Eve and returns to Haddonfield to kill his seven-year-old niece. Can Dr. Loomis stop him?",
-      "director": [
-        "Dwight H. Little"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "5.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0095271/img",
-      "runtime": "88 min"
     }
   ]
 }

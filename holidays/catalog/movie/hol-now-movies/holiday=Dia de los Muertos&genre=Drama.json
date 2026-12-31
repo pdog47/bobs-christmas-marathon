@@ -1,0 +1,78 @@
+{
+  "metas": [
+    {
+      "id": "tt2380307",
+      "type": "movie",
+      "name": "Coco",
+      "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt2380307/img",
+      "cast": [
+        "Anthony Gonzalez",
+        "Gael García Bernal",
+        "Benjamin Bratt"
+      ],
+      "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer.",
+      "director": [
+        "Adrian Molina",
+        "Lee Unkrich"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2380307/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0054042",
+      "type": "movie",
+      "name": "Macario",
+      "poster": "https://images.metahub.space/poster/medium/tt0054042/img",
+      "releaseInfo": "1960",
+      "background": "https://images.metahub.space/background/medium/tt0054042/img",
+      "cast": [
+        "Ignacio López Tarso",
+        "Pina Pellicer",
+        "Enrique Lucero"
+      ],
+      "description": "Poor and hungry peasant Macario wishes to have a good meal for All Saint's Day. After his wife cooks him a turkey he has three apparitions: The Devil, God, and the Death.",
+      "director": [
+        "Roberto Gavaldón"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdbRating": "8.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0054042/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0088322",
+      "type": "movie",
+      "name": "Under the Volcano",
+      "poster": "https://images.metahub.space/poster/medium/tt0088322/img",
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0088322/img",
+      "cast": [
+        "Albert Finney",
+        "Jacqueline Bisset",
+        "Anthony Andrews"
+      ],
+      "description": "A day in the life of a self-destructive British consul in Mexico on the eve of World War II.",
+      "director": [
+        "John Huston"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0088322/img",
+      "runtime": "112 min"
+    }
+  ]
+}

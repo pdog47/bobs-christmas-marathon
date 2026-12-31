@@ -69,6 +69,17 @@ HOLIDAYS = [
 ]
 HOLIDAY = {row[0]: row for row in HOLIDAYS}
 
+# Holiday Movies Now: one row, two dropdowns. Cinemeta genre names on the right.
+MOVIE_GENRES = {
+    "Horror": {"Horror"}, "Comedy": {"Comedy"}, "Romance": {"Romance"}, "Drama": {"Drama"},
+    "Thriller": {"Thriller"}, "Mystery": {"Mystery"}, "Crime": {"Crime", "Film-Noir"},
+    "Action": {"Action"}, "Adventure": {"Adventure"}, "Sci-Fi": {"Sci-Fi", "Science Fiction"},
+    "Fantasy": {"Fantasy"}, "Family": {"Family"}, "Animation": {"Animation"},
+    "Musical": {"Musical", "Music"}, "Western": {"Western"}, "War": {"War"},
+    "Documentary": {"Documentary"}, "True Crime": set(),
+}
+ALL_HOLIDAYS = "All Holidays"
+
 
 def read_json(path):
     with path.open(encoding="utf-8") as stream:
@@ -244,8 +255,7 @@ def main():
             if movie.get("group") == "horror" and movie.get("type") == "movie":
                 horror_by_holiday[key].append(movie)
             if movie.get("group") in ("movie", "classic"):
-                if movie.get("group") != "classic" or key == "christmas":
-                    nonhorror_by_holiday[key].append(movie)
+                nonhorror_by_holiday[key].append(movie)
     episode_counts = {key: sum(len(v) for v in episodes.get(key, {}).values()) for key in HOLIDAY}
     eligible = [key for key, *_ in HOLIDAYS if HOLIDAY[key][2] != "browse" and (horror_by_holiday[key] or nonhorror_by_holiday[key] or episode_counts[key])]
     active = []
@@ -274,15 +284,21 @@ def main():
     OUTPUT.mkdir(parents=True)
     catalogs = [
         {"type": "series", "id": "hol-now-episodes", "name": "Holiday Now: Episodes"},
-        {"type": "movie", "id": "hol-now-horror", "name": "Holiday Now: Horror"},
-        {"type": "movie", "id": "hol-now-movies", "name": "Holiday Now: Movies"},
-        {"type": "movie", "id": "hol-next-horror", "name": "Coming Up: Horror"},
-        {"type": "movie", "id": "hol-all-movies", "name": "Holiday Horror: All", "extra": [{"name": "genre", "options": [HOLIDAY[k][1] for k in HOLIDAY if horror_by_holiday[k]], "isRequired": False}, {"name": "skip"}]},
-        {"type": "movie", "id": "hol-all-nonhorror", "name": "Holiday Movies: All", "extra": [{"name": "genre", "options": [HOLIDAY[k][1] for k in HOLIDAY if nonhorror_by_holiday[k]] + (["Christmas True Crime"] if any(m["group"] == "truecrime" and "christmas" in m.get("holidays", []) for m in movies_source) else []), "isRequired": False}, {"name": "skip"}]},
+        {"type": "movie", "id": "hol-now-movies", "name": "Holiday Movies Now", "extra": [
+            {"name": "genre", "options": list(MOVIE_GENRES), "isRequired": False},
+            {"name": "holiday", "options": [ALL_HOLIDAYS] + [HOLIDAY[k][1] for k in HOLIDAY if movies_by_holiday[k]], "isRequired": False},
+        ]},
         {"type": "series", "id": "hol-all-episodes", "name": "Holiday Episodes: All", "extra": [{"name": "genre", "options": [HOLIDAY[k][1] for k in HOLIDAY if episode_counts[k]], "isRequired": False}]},
     ]
-    catalogs = [catalogs[0], catalogs[1], catalogs[2], catalogs[3], catalogs[4], catalogs[5], catalogs[6]]
-    manifest = {"id": "community.preston.holiday-marathons", "version": "1.1.0", "name": "Holiday Marathons", "description": "Rotating holiday episodes, horror, and regular holiday movies across 39 holidays.", "resources": ["catalog", {"name": "meta", "types": ["series"], "idPrefixes": ["hol-"]}], "types": ["movie", "series"], "idPrefixes": ["hol-"], "behaviorHints": {"configurable": False}, "catalogs": catalogs}
+    # Rows from manifest 1.1.0. Stremio keeps the manifest it installed, so these files
+    # keep getting built for anyone who has not reinstalled. They are not in the manifest.
+    legacy_catalogs = [
+        {"type": "movie", "id": "hol-now-horror"},
+        {"type": "movie", "id": "hol-next-horror"},
+        {"type": "movie", "id": "hol-all-movies", "extra": [{"name": "skip"}]},
+        {"type": "movie", "id": "hol-all-nonhorror", "extra": [{"name": "skip"}]},
+    ]
+    manifest = {"id": "community.preston.holiday-marathons", "version": "1.2.0", "name": "Holiday Marathons", "description": "Rotating holiday episodes and one row of holiday movies, filtered by genre and holiday.", "resources": ["catalog", {"name": "meta", "types": ["series"], "idPrefixes": ["hol-"]}], "types": ["movie", "series"], "idPrefixes": ["hol-"], "behaviorHints": {"configurable": False}, "catalogs": catalogs}
     write_json(OUTPUT / "manifest.json", manifest)
     show_records = {}
     for key in HOLIDAY:
@@ -352,7 +368,6 @@ def main():
         )
     now_eps = series_previews(now_episode_key, now_episode_key != now_key) if now_episode_key else []
     now_horror = sorted(horror_by_holiday[now_key], key=lambda m: (-int(m["year"]), m["id"]))
-    now_movies = sorted(nonhorror_by_holiday[now_key], key=lambda m: (-int(m["year"]), m["id"]))
     next_horror = sorted(horror_by_holiday[next_key], key=lambda m: (-int(m["year"]), m["id"]))
     if not next_horror:
         next_horror = sorted(movies_by_holiday[next_key], key=lambda m: (-int(m["year"]), m["id"]))
@@ -373,6 +388,26 @@ def main():
             if key != "releaseInfo":
                 preview[key] = value
         return preview
+
+    def movie_genres(movie):
+        found = set(movie_meta.get(movie["id"], {}).get("genres", []))
+        names = {name for name, tags in MOVIE_GENRES.items() if tags & found}
+        if movie.get("group") == "horror":
+            names.add("Horror")
+        if movie.get("group") == "truecrime":
+            names.add("True Crime")
+        return names
+
+    def rating(movie):
+        try:
+            return float(movie_meta.get(movie["id"], {}).get("imdbRating"))
+        except (TypeError, ValueError):
+            return 0.0
+
+    def best_first(movies):
+        unique = {movie["id"]: movie for movie in movies}
+        return sorted(unique.values(), key=lambda m: (-rating(m), -int(m["year"]), m["id"]))
+
     all_episode_previews = []
     for key in HOLIDAY:
         if episode_counts[key]:
@@ -380,7 +415,7 @@ def main():
     output_catalogs = {
         "hol-now-episodes": now_eps,
         "hol-now-horror": [movie_preview(m) for m in now_horror],
-        "hol-now-movies": [movie_preview(m) for m in now_movies],
+        "hol-now-movies": [movie_preview(m) for m in best_first(movies_by_holiday[now_key])],
         "hol-next-horror": [movie_preview(m) for m in next_horror],
         "hol-all-movies": [movie_preview(m) for m in all_horror],
         "hol-all-episodes": all_episode_previews,
@@ -402,7 +437,7 @@ def main():
         if movie["id"] not in seen_ids:
             all_nonhorror.append(movie_preview(movie)); seen_ids.add(movie["id"])
     output_catalogs["hol-all-nonhorror"] = all_nonhorror
-    for catalog in catalogs:
+    for catalog in catalogs + legacy_catalogs:
         entries = output_catalogs[catalog["id"]]
         if not any(e.get("name") == "skip" for e in catalog.get("extra", [])):
             # no paging declared: Stremio only asks once, so send the whole list
@@ -411,6 +446,21 @@ def main():
         for offset in range(0, len(entries), 100):
             target = OUTPUT / "catalog" / catalog["type"] / catalog["id"] / f"skip={offset}.json" if offset else OUTPUT / "catalog" / catalog["type"] / f"{catalog['id']}.json"
             write_json(target, {"metas": entries[offset:offset + 100]})
+    # Static hosting, so every dropdown combination is its own file. Stremio puts the
+    # dropdown you touched last first in the URL, so pairs are written in both orders.
+    # Empty combinations are written too: a 404 shows as an addon error.
+    movie_sets = {None: movies_by_holiday[now_key], ALL_HOLIDAYS: movies_source}
+    movie_sets.update({HOLIDAY[k][1]: movies_by_holiday[k] for k in HOLIDAY if movies_by_holiday[k]})
+    combo_dir = OUTPUT / "catalog/movie/hol-now-movies"
+    for holiday_name, movies in movie_sets.items():
+        ranked = best_first(movies)
+        for genre in (None, *MOVIE_GENRES):
+            if holiday_name is None and genre is None:
+                continue  # the plain catalog file, written above
+            metas = [movie_preview(m) for m in ranked if genre is None or genre in movie_genres(m)]
+            parts = [f"{k}={v}" for k, v in (("genre", genre), ("holiday", holiday_name)) if v]
+            for name in {"&".join(parts), "&".join(reversed(parts))}:
+                write_json(combo_dir / f"{name}.json", {"metas": metas})
     for key in HOLIDAY:
         if horror_by_holiday[key]:
             items = []
@@ -438,7 +488,7 @@ def main():
 
 A rotating Stremio addon with holiday episodes, horror, and regular holiday movies across 39 holidays. Install: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.json
 
-Rows include Holiday Now: Episodes, Holiday Now: Horror, Holiday Now: Movies, Coming Up: Horror, Holiday Horror: All, Holiday Movies: All, and Holiday Episodes: All. Holidays with content can have horror movies, regular holiday movies, or episodes. The now holiday is selected from each holiday's lead and grace window; active dates prefer the nearest occurrence, with content count as a tie-breaker. When no holiday is active, the next upcoming holiday with content is shown. Birthdays is browse-only. Spring Break, Prom Night, Graduation, Wedding Day, Summer Camp, and Back to School use an approximate season, not a fixed date. Hanukkah dates use the Hebrew calendar.
+Rows: Holiday Now: Episodes, Holiday Movies Now, and Holiday Episodes: All. Holiday Movies Now holds every holiday movie, horror included, best rated first. It opens on the current holiday, and Discover has a genre dropdown and a holiday dropdown that work together. Holidays with content can have horror movies, regular holiday movies, or episodes. The now holiday is selected from each holiday's lead and grace window; active dates prefer the nearest occurrence, with content count as a tie-breaker. When no holiday is active, the next upcoming holiday with content is shown. Birthdays is browse-only. Spring Break, Prom Night, Graduation, Wedding Day, Summer Camp, and Back to School use an approximate season, not a fixed date. Hanukkah dates use the Hebrew calendar.
 
 ## Sources
 

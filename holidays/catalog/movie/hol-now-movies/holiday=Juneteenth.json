@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "tt11394158",
+      "type": "movie",
+      "name": "Miss Juneteenth",
+      "poster": "https://images.metahub.space/poster/medium/tt11394158/img",
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt11394158/img",
+      "cast": [
+        "Nicole Beharie",
+        "Liz Mikel",
+        "Marcus M. Mauldin"
+      ],
+      "description": "A former beauty queen and single mom prepares her rebellious teenage daughter for the \"Miss Juneteenth\" pageant.",
+      "director": [
+        "Channing Godfrey Peoples"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt11394158/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt11703244",
+      "type": "movie",
+      "name": "The Blackening",
+      "poster": "https://images.metahub.space/poster/medium/tt11703244/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11703244/img",
+      "cast": [
+        "Grace Byers",
+        "Jermaine Fowler",
+        "Melvin Gregg"
+      ],
+      "description": "Seven friends go away for the weekend and end up trapped in a cabin with a killer who has a vendetta. Will their street smarts and knowledge of horror movies help them stay alive? Probably not.",
+      "director": [
+        "Tim Story"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt11703244/img",
+      "runtime": "97 min"
+    }
+  ]
+}

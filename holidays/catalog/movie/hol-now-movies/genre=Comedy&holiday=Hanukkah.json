@@ -1,0 +1,77 @@
+{
+  "metas": [
+    {
+      "id": "tt0090633",
+      "type": "movie",
+      "name": "An American Tail",
+      "poster": "https://images.metahub.space/poster/medium/tt0090633/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0090633/img",
+      "cast": [
+        "Dom DeLuise",
+        "Christopher Plummer",
+        "Erica Yohn"
+      ],
+      "description": "While emigrating to the United States, a young Russian mouse gets separated from his family and must locate them while trying to survive in a new country.",
+      "director": [
+        "Don Bluth"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0090633/img",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt0317640",
+      "type": "movie",
+      "name": "The Hebrew Hammer",
+      "poster": "https://images.metahub.space/poster/medium/tt0317640/img",
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0317640/img",
+      "cast": [
+        "Adam Goldberg",
+        "Andy Dick",
+        "Judy Greer"
+      ],
+      "description": "An orthodox Jewish blaxploitation hero saves Hanukkah from the clutches of Santa Claus' evil son.",
+      "director": [
+        "Jonathan Kesselman"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0317640/img",
+      "runtime": "81 min"
+    },
+    {
+      "id": "tt0271263",
+      "type": "movie",
+      "name": "Eight Crazy Nights",
+      "poster": "https://images.metahub.space/poster/medium/tt0271263/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0271263/img",
+      "cast": [
+        "Adam Sandler",
+        "Rob Schneider",
+        "Jackie Sandler"
+      ],
+      "description": "Davey Stone, an alcoholic with a criminal record, is sentenced to community service under the supervision of an elderly referee. Davey is then faced with trying to reform and abandon his bad habits.",
+      "director": [
+        "Seth Kearsley"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Musical"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0271263/img",
+      "runtime": "76 min"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "metas": [
+    {
+      "id": "tt0064002",
+      "type": "movie",
+      "name": "Alice's Restaurant",
+      "poster": "https://images.metahub.space/poster/medium/tt0064002/img",
+      "releaseInfo": "1969",
+      "background": "https://images.metahub.space/background/medium/tt0064002/img",
+      "cast": [
+        "Arlo Guthrie",
+        "Patricia Quinn",
+        "James Broderick"
+      ],
+      "description": "A cinematic adaption of Arlo Guthrie's classic story-song.",
+      "director": [
+        "Arthur Penn"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0064002/img",
+      "runtime": "111 min"
+    }
+  ]
+}

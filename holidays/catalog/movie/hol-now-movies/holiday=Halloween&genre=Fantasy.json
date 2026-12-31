@@ -1,0 +1,557 @@
+{
+  "metas": [
+    {
+      "id": "tt0054042",
+      "type": "movie",
+      "name": "Macario",
+      "poster": "https://images.metahub.space/poster/medium/tt0054042/img",
+      "releaseInfo": "1960",
+      "background": "https://images.metahub.space/background/medium/tt0054042/img",
+      "cast": [
+        "Ignacio López Tarso",
+        "Pina Pellicer",
+        "Enrique Lucero"
+      ],
+      "description": "Poor and hungry peasant Macario wishes to have a good meal for All Saint's Day. After his wife cooks him a turkey he has three apparitions: The Devil, God, and the Death.",
+      "director": [
+        "Roberto Gavaldón"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdbRating": "8.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0054042/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0094721",
+      "type": "movie",
+      "name": "Beetlejuice",
+      "poster": "https://images.metahub.space/poster/medium/tt0094721/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0094721/img",
+      "cast": [
+        "Alec Baldwin",
+        "Geena Davis",
+        "Michael Keaton"
+      ],
+      "description": "The spirits of a deceased couple are harassed by an unbearable family that has moved into their home, and hire a malicious spirit to drive them out.",
+      "director": [
+        "Tim Burton"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0094721/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt0101272",
+      "type": "movie",
+      "name": "The Addams Family",
+      "poster": "https://images.metahub.space/poster/medium/tt0101272/img",
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101272/img",
+      "cast": [
+        "Anjelica Huston",
+        "Raul Julia",
+        "Christopher Lloyd"
+      ],
+      "description": "Con artists plan to fleece an eccentric family using an accomplice who claims to be their long-lost uncle.",
+      "director": [
+        "Barry Sonnenfeld"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0101272/img",
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0107120",
+      "type": "movie",
+      "name": "Hocus Pocus",
+      "poster": "https://images.metahub.space/poster/medium/tt0107120/img",
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0107120/img",
+      "cast": [
+        "Bette Midler",
+        "Sarah Jessica Parker",
+        "Kathy Najimy"
+      ],
+      "description": "A teenage boy named Max and his little sister move to Salem, where he struggles to fit in before awakening a trio of diabolical witches that were executed in the 17th century.",
+      "director": [
+        "Kenny Ortega"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0107120/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt0210070",
+      "type": "movie",
+      "name": "Ginger Snaps",
+      "poster": "https://images.metahub.space/poster/medium/tt0210070/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0210070/img",
+      "cast": [
+        "Emily Perkins",
+        "Katharine Isabelle",
+        "Kris Lemche"
+      ],
+      "description": "Two death-obsessed sisters, outcasts in their suburban neighborhood, must deal with the tragic consequences when one of them is bitten by a deadly werewolf.",
+      "director": [
+        "John Fawcett"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0210070/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt0083767",
+      "type": "movie",
+      "name": "Creepshow",
+      "poster": "https://images.metahub.space/poster/medium/tt0083767/img",
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083767/img",
+      "cast": [
+        "Hal Holbrook",
+        "Leslie Nielsen",
+        "Adrienne Barbeau"
+      ],
+      "description": "Five grisly tales from a kid's comic book about a murdered father rising from his grave, a bizarre meteor, a vengeful husband, a mysterious crate's occupant, and a plague of cockroaches.",
+      "director": [
+        "George A. Romero"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0083767/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt0095484",
+      "type": "movie",
+      "name": "Lady in White",
+      "poster": "https://images.metahub.space/poster/medium/tt0095484/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095484/img",
+      "cast": [
+        "Lukas Haas",
+        "Len Cariou",
+        "Alex Rocco"
+      ],
+      "description": "An author tells the story of how, as a young boy growing up in a 1960s small town, he was haunted after witnessing the murder of a little girl.",
+      "director": [
+        "Frank LaLoggia"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0095484/img",
+      "runtime": "113 min"
+    },
+    {
+      "id": "tt0120791",
+      "type": "movie",
+      "name": "Practical Magic",
+      "poster": "https://images.metahub.space/poster/medium/tt0120791/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120791/img",
+      "cast": [
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Stockard Channing"
+      ],
+      "description": "Two witch sisters, raised by their eccentric aunts in a small town, face closed-minded prejudice and a curse which threatens to prevent them ever finding lasting love.",
+      "director": [
+        "Griffin Dunne"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0120791/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt0138510",
+      "type": "movie",
+      "name": "Idle Hands",
+      "poster": "https://images.metahub.space/poster/medium/tt0138510/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0138510/img",
+      "cast": [
+        "Devon Sawa",
+        "Seth Green",
+        "Elden Henson"
+      ],
+      "description": "A teenage slacker's right hand becomes possessed with murderous intent.",
+      "director": [
+        "Rodman Flender"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0138510/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt0313634",
+      "type": "movie",
+      "name": "The Scream Team",
+      "poster": "https://images.metahub.space/poster/medium/tt0313634/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0313634/img",
+      "cast": [
+        "Mark Rendall",
+        "Kat Dennings",
+        "Robert Bockstael"
+      ],
+      "description": "Richard Carlyle returns to Steeple Falls with his two kids, Claire and Ian, after his father dies. Not having a good relationship with his dad, Richard wants to sell the hardware business and the house before returning to Boston. ...",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0313634/img",
+      "runtime": "88 min"
+    },
+    {
+      "id": "tt0112642",
+      "type": "movie",
+      "name": "Casper",
+      "poster": "https://images.metahub.space/poster/medium/tt0112642/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0112642/img",
+      "cast": [
+        "Bill Pullman",
+        "Christina Ricci",
+        "Cathy Moriarty"
+      ],
+      "description": "An afterlife therapist and his daughter meet a friendly young ghost when they move into a crumbling mansion in order to rid the premises of wicked spirits.",
+      "director": [
+        "Rob Letterman",
+        "Brad Silberling"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0112642/img",
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0093624",
+      "type": "movie",
+      "name": "Night of the Demons",
+      "poster": "https://images.metahub.space/poster/medium/tt0093624/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0093624/img",
+      "cast": [
+        "Cathy Podewell",
+        "Alvin Alexis",
+        "Hal Havins"
+      ],
+      "description": "Ten teenagers party at an abandoned funeral parlor on Halloween night. When an evil force awakens, demonic spirits keep them from leaving and turn their gathering into a living Hell.",
+      "director": [
+        "Kevin Tenney"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0093624/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt11909878",
+      "type": "movie",
+      "name": "Hocus Pocus 2",
+      "poster": "https://images.metahub.space/poster/medium/tt11909878/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11909878/img",
+      "cast": [
+        "Bette Midler",
+        "Sarah Jessica Parker",
+        "Kathy Najimy"
+      ],
+      "description": "Two young women accidentally bring back the Sanderson Sisters to modern day Salem and must figure out how to stop the child-hungry witches from wreaking havoc on the world.",
+      "director": [
+        "Anne Fletcher"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt11909878/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt0110667",
+      "type": "movie",
+      "name": "Night of the Demons 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0110667/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0110667/img",
+      "cast": [
+        "Cristi Harris",
+        "Darin Heames",
+        "Bobby Jacoby"
+      ],
+      "description": "High school students throw a Halloween party in a mansion haunted by a young demon.",
+      "director": [
+        "Brian Trenchard-Smith"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0110667/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt2105044",
+      "type": "movie",
+      "name": "V/H/S",
+      "poster": "https://images.metahub.space/poster/medium/tt2105044/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2105044/img",
+      "cast": [
+        "Calvin Lee Reeder",
+        "Lane Hughes",
+        "Adam Wingard"
+      ],
+      "description": "When a group of misfits is hired by an unknown third party to burglarize a desolate house and acquire a rare VHS tape, they discover more found footage than they bargained for.",
+      "director": [
+        "Matt Bettinelli-Olpin",
+        "David Bruckner",
+        "Tyler Gillett"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt2105044/img",
+      "runtime": "116 min"
+    },
+    {
+      "id": "tt1727516",
+      "type": "movie",
+      "name": "Livid",
+      "poster": "https://images.metahub.space/poster/medium/tt1727516/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1727516/img",
+      "cast": [
+        "Chloé Coulloud",
+        "Félix Moati",
+        "Jérémy Kapone"
+      ],
+      "description": "The suggestion of a big treasure hidden somewhere inside Mrs Jessel's once renowned classical dance academy will become an irresistible lure to a fiendish trap for Lucie and her friends.",
+      "director": [
+        "Alexandre Bustillo",
+        "Julien Maury"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1727516/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt9204328",
+      "type": "movie",
+      "name": "Dark Harvest",
+      "poster": "https://images.metahub.space/poster/medium/tt9204328/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt9204328/img",
+      "cast": [
+        "Casey Likes",
+        "Emyri Crutchfield",
+        "Dustin Ceithamer"
+      ],
+      "description": "In a small Midwestern town, a deadly annual ritual unfolds when the mythical nightmare, Sawtooth Jack, rises from the cornfields and challenges the town’s teenage boys in a bloody battle of survival.",
+      "director": [
+        "David Slade"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt9204328/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt4163020",
+      "type": "movie",
+      "name": "Tales of Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt4163020/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt4163020/img",
+      "cast": [
+        "Adrienne Barbeau",
+        "Hunter Smit",
+        "Cameron Easton"
+      ],
+      "description": "Ten stories are woven together by their shared theme of Halloween night in an American suburb, where ghouls, imps, aliens and axe murderers appear for one night only to terrorize unsuspecting residents.",
+      "director": [
+        "Darren Lynn Bousman",
+        "Axelle Carolyn",
+        "Adam Gierasch"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt4163020/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt4844150",
+      "type": "movie",
+      "name": "A Babysitter's Guide to Monster Hunting",
+      "poster": "https://images.metahub.space/poster/medium/tt4844150/img",
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt4844150/img",
+      "cast": [
+        "Tamara Smart",
+        "Oona Laurence",
+        "Tom Felton"
+      ],
+      "description": "A babysitter embarks on a mission to save a child who's been abducted by monsters.",
+      "director": [
+        "Rachel Talalay"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt4844150/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt4419364",
+      "type": "movie",
+      "name": "Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4419364/img",
+      "cast": [
+        "Madeleine Coghlan",
+        "Savannah Kennick",
+        "Rick Peters"
+      ],
+      "description": "'Holidays' is an anthology feature film that puts a uniquely dark and original spin on some of the most iconic and beloved holidays of all time by challenging our folklore, traditions and assumptions.",
+      "director": [
+        "Anthony Scott Burns",
+        "Kevin Kölsch",
+        "Nicholas McCarthy"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4419364/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt1268809",
+      "type": "movie",
+      "name": "Night of the Demons",
+      "poster": "https://images.metahub.space/poster/medium/tt1268809/img",
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt1268809/img",
+      "cast": [
+        "Tatyana Kanavka",
+        "Michael Arata",
+        "Shannon Elizabeth"
+      ],
+      "description": "A group of kids go to a Halloween party, only to have to face down a group of demons.",
+      "director": [
+        "Adam Gierasch"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1268809/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "metas": [
+    {
+      "id": "tt0106220",
+      "type": "movie",
+      "name": "Addams Family Values",
+      "poster": "https://images.metahub.space/poster/medium/tt0106220/img",
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0106220/img",
+      "cast": [
+        "Anjelica Huston",
+        "Raul Julia",
+        "Christopher Lloyd"
+      ],
+      "description": "The Addams Family try to rescue their beloved Uncle Fester from his gold-digging new love, a black widow named Debbie.",
+      "director": [
+        "Barry Sonnenfeld"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0106220/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0101497",
+      "type": "movie",
+      "name": "The Boneyard",
+      "poster": "https://images.metahub.space/poster/medium/tt0101497/img",
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101497/img",
+      "cast": [
+        "Ed Nelson",
+        "Deborah Rose",
+        "Norman Fell"
+      ],
+      "description": "Children turned into zombies wreak havoc in a coroner's building with just a burned-out psychic, an experienced cop and two coroners to stop the madness.",
+      "director": [
+        "James Cummins"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0101497/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt6689414",
+      "type": "movie",
+      "name": "Grandma Werewolf",
+      "poster": "https://images.metahub.space/poster/medium/tt6689414/img",
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt6689414/img",
+      "cast": [
+        "Trevor Brooks",
+        "James Wosochlo",
+        "America Ramos"
+      ],
+      "description": "When a dysfunctional family goes to their recently widowed grandmother's cabin for Thanksgiving, they find out that their grandmother is actually a werewolf.",
+      "director": [
+        "Zachary Willis"
+      ],
+      "genres": [
+        "Horror",
+        "Fantasy",
+        "Comedy"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://live.metahub.space/logo/medium/tt6689414/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
+    }
+  ]
+}

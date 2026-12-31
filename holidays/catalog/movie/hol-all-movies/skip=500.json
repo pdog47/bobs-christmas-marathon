@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt0082498",
+      "type": "movie",
+      "name": "Happy Birthday to Me",
+      "poster": "https://images.metahub.space/poster/medium/tt0082498/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082498/img",
+      "cast": [
+        "Melissa Sue Anderson",
+        "Glenn Ford",
+        "Lawrence Dane"
+      ],
+      "description": "At the snobby Crawford Academy, Virginia's group of friends start to go missing years after horrible events that happened to her as a child around her birthday.",
+      "director": [
+        "J. Lee Thompson"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0082498/img",
+      "runtime": "110 min"
+    },
+    {
+      "id": "tt0070423",
+      "type": "movie",
+      "name": "The Mutations",
+      "poster": "https://images.metahub.space/poster/medium/tt0070423/img",
+      "releaseInfo": "1974",
+      "background": "https://images.metahub.space/background/medium/tt0070423/img",
+      "cast": [
+        "Donald Pleasence",
+        "Tom Baker",
+        "Brad Harris"
+      ],
+      "description": "A rogue biologist abducts students to accelerate evolution through genetic hybridization. He grafts botanical traits onto human subjects within a secluded laboratory while employing a disfigured assistant to procure fresh biologic...",
+      "director": [
+        "Jack Cardiff"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0070423/img",
+      "runtime": "92 min"
+    }
+  ]
+}

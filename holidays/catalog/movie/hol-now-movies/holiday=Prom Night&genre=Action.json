@@ -1,0 +1,55 @@
+{
+  "metas": [
+    {
+      "id": "tt1232829",
+      "type": "movie",
+      "name": "21 Jump Street",
+      "poster": "https://images.metahub.space/poster/medium/tt1232829/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1232829/img",
+      "cast": [
+        "Jonah Hill",
+        "Channing Tatum",
+        "Ice Cube"
+      ],
+      "description": "A pair of underachieving cops are sent back to a local high school to blend in and bring down a synthetic drug ring.",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1232829/img",
+      "runtime": "109 min"
+    },
+    {
+      "id": "tt0926063",
+      "type": "movie",
+      "name": "Dance of the Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt0926063/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0926063/img",
+      "cast": [
+        "Jared Kusnitz",
+        "Greyson Chadwick",
+        "Chandler Darby"
+      ],
+      "description": "On the night of the big High-School Prom, the dead rise to eat the living, and the only people who can stop them are the losers who couldn't get dates to the dance.",
+      "director": [
+        "Gregg Bishop"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0926063/img",
+      "runtime": "87 min"
+    }
+  ]
+}

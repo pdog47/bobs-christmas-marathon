@@ -1,0 +1,125 @@
+{
+  "metas": [
+    {
+      "id": "tt8969332",
+      "type": "movie",
+      "name": "The Biggest Little Farm",
+      "poster": "https://images.metahub.space/poster/medium/tt8969332/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8969332/img",
+      "cast": [
+        "John Chester",
+        "Molly Chester",
+        "Todd"
+      ],
+      "description": "Documentarian John Chester and his wife Molly work to develop a sustainable farm on 200 acres outside of Los Angeles.",
+      "director": [
+        "John Chester"
+      ],
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt8969332/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0013257",
+      "type": "movie",
+      "name": "Häxan",
+      "poster": "https://images.metahub.space/poster/medium/tt0013257/img",
+      "releaseInfo": "1922",
+      "background": "https://images.metahub.space/background/medium/tt0013257/img",
+      "cast": [
+        "Benjamin Christensen",
+        "Elisabeth Christensen",
+        "Maren Pedersen"
+      ],
+      "description": "Fictionalized documentary showing the evolution of witchcraft, from its pagan roots to its confusion with hysteria in Eastern Europe.",
+      "director": [
+        "Benjamin Christensen"
+      ],
+      "genres": [
+        "Documentary",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0013257/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt3229518",
+      "type": "movie",
+      "name": "The Irish Pub",
+      "poster": "https://images.metahub.space/poster/medium/tt3229518/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt3229518/img",
+      "cast": [
+        "Liam Aherne",
+        "Willie Aherne",
+        "Bobby Blackwell"
+      ],
+      "description": "The tradition of the Irish pub. Speaking to pub owners all over Ireland, Alex Fegan gets into the heart of what makes \"the Irish pub\" the institution that it is.",
+      "director": [
+        "Alex Fegan"
+      ],
+      "genres": [
+        "Documentary",
+        "History",
+        "Music"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3229518/img",
+      "runtime": "75 min"
+    },
+    {
+      "id": "tt33079160",
+      "type": "series",
+      "name": "American Murder: Laci Peterson",
+      "poster": "https://images.metahub.space/poster/medium/tt33079160/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt33079160/img",
+      "cast": [
+        "Laci Peterson",
+        "Scott Peterson",
+        "Sharon Rocha"
+      ],
+      "description": "The case of Laci Peterson's disappearance and murder shook the US in 2002. Her husband Scott was convicted, though he maintains innocence. Twenty years later, Laci's mother and friends speak out, revisiting this tragedy.",
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt33079160/img",
+      "runtime": "53 min"
+    },
+    {
+      "id": "tt6333052",
+      "type": "movie",
+      "name": "Casting JonBenet",
+      "poster": "https://images.metahub.space/poster/medium/tt6333052/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt6333052/img",
+      "cast": [
+        "Hannah Cagwin",
+        "Aeona Cruz",
+        "Liv Bagley"
+      ],
+      "description": "In the months following the unsolved murder of 6-year-old beauty queen JonBenet Ramsey, responses were elicited from her Colorado hometown community, creating a work of art from the collective memories and mythologies the crime in...",
+      "director": [
+        "Kitty Green"
+      ],
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt6333052/img",
+      "runtime": "81 min"
+    }
+  ]
+}

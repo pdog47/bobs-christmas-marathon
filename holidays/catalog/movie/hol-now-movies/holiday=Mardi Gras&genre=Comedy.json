@@ -1,0 +1,78 @@
+{
+  "metas": [
+    {
+      "id": "tt0045468",
+      "type": "movie",
+      "name": "Abbott and Costello Go to Mars",
+      "poster": "https://images.metahub.space/poster/medium/tt0045468/img",
+      "releaseInfo": "1953",
+      "background": "https://images.metahub.space/background/medium/tt0045468/img",
+      "cast": [
+        "Bud Abbott",
+        "Lou Costello",
+        "Robert Paige"
+      ],
+      "description": "Two workmen accidentally launch a space rocket intended for Mars, and find mistakenly landing in New Orleans just the beginning of their misadventures.",
+      "director": [
+        "Charles Lamont"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0045468/img",
+      "runtime": "77 min"
+    },
+    {
+      "id": "tt0422401",
+      "type": "movie",
+      "name": "Hatchet",
+      "poster": "https://images.metahub.space/poster/medium/tt0422401/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0422401/img",
+      "cast": [
+        "Kane Hodder",
+        "Joel David Moore",
+        "Deon Richmond"
+      ],
+      "description": "When a group of tourists in a New Orleans haunted swamp tour find themselves stranded in the wilderness, their evening of fun and spooks turns into a horrific nightmare.",
+      "director": [
+        "Adam Green"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0422401/img",
+      "runtime": "84 min"
+    },
+    {
+      "id": "tt0462341",
+      "type": "movie",
+      "name": "Hoodoo for Voodoo",
+      "poster": "https://images.metahub.space/poster/medium/tt0462341/img",
+      "releaseInfo": "2006",
+      "background": "https://live.metahub.space/background/medium/tt0462341/img",
+      "cast": [
+        "Linnea Quigley",
+        "Brunhilda Zekthi",
+        "Chris McDaniel"
+      ],
+      "description": "After winning an all-expenses-paid Mardis Gras vacation in New Orleans, a tight-knit group of college friends prepare for the time of their lives. But boobs, beads and debauchery get pushed to the back burner when murder bubbles up to the surface. A local tourist trap hawking voodoo trinkets seems to be the source of all the trouble, but no one's sure who's pulling the strings when it comes to orchestrating the killings.",
+      "director": [
+        "Steven Shea"
+      ],
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://live.metahub.space/logo/medium/tt0462341/img",
+      "runtime": "79 min"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt0041113",
+      "type": "movie",
+      "name": "All the King's Men",
+      "poster": "https://images.metahub.space/poster/medium/tt0041113/img",
+      "releaseInfo": "1949",
+      "background": "https://images.metahub.space/background/medium/tt0041113/img",
+      "cast": [
+        "Broderick Crawford",
+        "John Ireland",
+        "Joanne Dru"
+      ],
+      "description": "The rise and fall of a grass-roots rural politician who eventually becomes mired in the sort of political corruption he vehemently railed against on his way to the governor's mansion.",
+      "director": [
+        "Robert Rossen"
+      ],
+      "genres": [
+        "Drama",
+        "Film-Noir"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0041113/img",
+      "runtime": "109 min"
+    },
+    {
+      "id": "tt4094724",
+      "type": "movie",
+      "name": "The Purge: Election Year",
+      "poster": "https://images.metahub.space/poster/medium/tt4094724/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4094724/img",
+      "cast": [
+        "Frank Grillo",
+        "Elizabeth Mitchell",
+        "Mykelti Williamson"
+      ],
+      "description": "Senator Charlie Roan and her head of security must survive an annual night of terror where all crime is legal.",
+      "director": [
+        "James DeMonaco"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt4094724/img",
+      "runtime": "109 min"
+    }
+  ]
+}

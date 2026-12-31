@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt0116361",
+      "type": "movie",
+      "name": "Freeway",
+      "poster": "https://images.metahub.space/poster/medium/tt0116361/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0116361/img",
+      "cast": [
+        "Reese Witherspoon",
+        "Kiefer Sutherland",
+        "Bokeem Woodbine"
+      ],
+      "description": "A twisted take on \"Little Red Riding Hood\", with a teenage juvenile delinquent on the run from a social worker travelling to her grandmother's house and being hounded by a charming, but sadistic, serial killer and pedophile.",
+      "director": [
+        "Matthew Bright"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0116361/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt0062301",
+      "type": "movie",
+      "name": "The St. Valentine's Day Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt0062301/img",
+      "releaseInfo": "1967",
+      "background": "https://images.metahub.space/background/medium/tt0062301/img",
+      "cast": [
+        "Jason Robards",
+        "George Segal",
+        "Ralph Meeker"
+      ],
+      "description": "Al Capone's Valentine's Day surprise for the rival Bugs Moran gang in 1929 Chicago.",
+      "director": [
+        "Roger Corman"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0062301/img",
+      "runtime": "100 min"
+    }
+  ]
+}

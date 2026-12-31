@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt0092005",
+      "type": "movie",
+      "name": "Stand by Me",
+      "poster": "https://images.metahub.space/poster/medium/tt0092005/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0092005/img",
+      "cast": [
+        "Wil Wheaton",
+        "River Phoenix",
+        "Corey Feldman"
+      ],
+      "description": "A writer recounts a childhood journey with his friends to view the body of a boy who went missing in the woods.",
+      "director": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0092005/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0098627",
+      "type": "movie",
+      "name": "Weekend at Bernie's",
+      "poster": "https://images.metahub.space/poster/medium/tt0098627/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098627/img",
+      "cast": [
+        "Andrew McCarthy",
+        "Jonathan Silverman",
+        "Catherine Mary Stewart"
+      ],
+      "description": "Two idiots try to pretend that their murdered employer is really alive, leading the hitman to attempt to track him down to finish him off.",
+      "director": [
+        "Ted Kotcheff"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0098627/img",
+      "runtime": "98 min"
+    }
+  ]
+}

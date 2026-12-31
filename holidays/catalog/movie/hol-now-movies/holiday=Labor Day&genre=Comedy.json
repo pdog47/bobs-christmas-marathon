@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt0098627",
+      "type": "movie",
+      "name": "Weekend at Bernie's",
+      "poster": "https://images.metahub.space/poster/medium/tt0098627/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098627/img",
+      "cast": [
+        "Andrew McCarthy",
+        "Jonathan Silverman",
+        "Catherine Mary Stewart"
+      ],
+      "description": "Two idiots try to pretend that their murdered employer is really alive, leading the hitman to attempt to track him down to finish him off.",
+      "director": [
+        "Ted Kotcheff"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0098627/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt1595025",
+      "type": "movie",
+      "name": "The Victorville Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt1595025/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1595025/img",
+      "cast": [
+        "Patrick Atherton",
+        "Chris Bailey",
+        "Briana Baker"
+      ],
+      "description": "A group of nine friends decide to spend Labor Day in the desert town of Victorville. Meanwhile, for the first time in it's less than illustrious history, Victorville finds itself terrorized by an uncatchable serial killer. Unknowi...",
+      "director": [
+        "Riley Wood"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "4.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1595025/img",
+      "runtime": "90 min"
+    }
+  ]
+}

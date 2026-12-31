@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt0112346",
+      "type": "movie",
+      "name": "The American President",
+      "poster": "https://images.metahub.space/poster/medium/tt0112346/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0112346/img",
+      "cast": [
+        "Michael Douglas",
+        "Annette Bening",
+        "Martin Sheen"
+      ],
+      "description": "The U.S. President falls for a lobbyist during a re-election battle that's already tough enough.",
+      "director": [
+        "Rob Reiner"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0112346/img",
+      "runtime": "113 min"
+    },
+    {
+      "id": "tt3602128",
+      "type": "movie",
+      "name": "Night of the Living Deb",
+      "poster": "https://images.metahub.space/poster/medium/tt3602128/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3602128/img",
+      "cast": [
+        "Maria Thayer",
+        "Michael Cassidy",
+        "Julie Brister"
+      ],
+      "description": "After a girls' night out, endearingly awkward Deb wakes up in the apartment of the most attractive guy in Portland, Maine. Pretty boy Ryan only knows it was a mistake and ushers her out the door into a full-scale zombie apocalypse.",
+      "director": [
+        "Kyle Rankin"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt3602128/img",
+      "runtime": "84 min"
+    }
+  ]
+}

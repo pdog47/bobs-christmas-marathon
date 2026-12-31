@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt2379713",
+      "type": "movie",
+      "name": "Spectre",
+      "poster": "https://images.metahub.space/poster/medium/tt2379713/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2379713/img",
+      "cast": [
+        "Daniel Craig",
+        "Christoph Waltz",
+        "Léa Seydoux"
+      ],
+      "description": "A cryptic message from James Bond's past sends him on a trail to uncover the existence of a sinister organisation named SPECTRE. With a new threat dawning, Bond learns the terrible truth about the author of all his pain in his mos...",
+      "director": [
+        "Sam Mendes"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt2379713/img",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt0428212",
+      "type": "movie",
+      "name": "All Souls Day: Dia de los Muertos",
+      "poster": "https://images.metahub.space/poster/medium/tt0428212/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0428212/img",
+      "cast": [
+        "Marisa Ramirez",
+        "Travis Wester",
+        "Nichole Hiltz"
+      ],
+      "description": "During a Day of the Dead celebration, the dead come to life to prey upon the living.",
+      "director": [
+        "Jeremy Kasten"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0428212/img",
+      "runtime": "88 min"
+    }
+  ]
+}

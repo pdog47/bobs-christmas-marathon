@@ -1,0 +1,80 @@
+{
+  "metas": [
+    {
+      "id": "tt2380307",
+      "type": "movie",
+      "name": "Coco",
+      "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt2380307/img",
+      "cast": [
+        "Anthony Gonzalez",
+        "Gael García Bernal",
+        "Benjamin Bratt"
+      ],
+      "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer.",
+      "director": [
+        "Adrian Molina",
+        "Lee Unkrich"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2380307/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt2097298",
+      "type": "movie",
+      "name": "McFarland, USA",
+      "poster": "https://images.metahub.space/poster/medium/tt2097298/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2097298/img",
+      "cast": [
+        "Kevin Costner",
+        "Maria Bello",
+        "Ramiro Rodriguez"
+      ],
+      "description": "Jim White moves his family after losing his last job as a football coach, and at his new school he turns seven disappointing students into one of the best cross-country teams in the region.",
+      "director": [
+        "Niki Caro"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt2097298/img",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt0120094",
+      "type": "movie",
+      "name": "Selena",
+      "poster": "https://images.metahub.space/poster/medium/tt0120094/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0120094/img",
+      "cast": [
+        "Jennifer Lopez",
+        "Edward James Olmos",
+        "Jon Seda"
+      ],
+      "description": "The true story of Selena, a Texas-born Tejana singer who rose from cult status to performing at the Astrodome, as well as having chart-topping albums on the Latin music charts.",
+      "director": [
+        "Gregory Nava"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0120094/img",
+      "runtime": "127 min"
+    }
+  ]
+}

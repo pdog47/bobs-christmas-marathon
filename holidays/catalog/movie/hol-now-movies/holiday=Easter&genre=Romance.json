@@ -1,0 +1,77 @@
+{
+  "metas": [
+    {
+      "id": "tt0098384",
+      "type": "movie",
+      "name": "Steel Magnolias",
+      "poster": "https://images.metahub.space/poster/medium/tt0098384/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098384/img",
+      "cast": [
+        "Shirley MacLaine",
+        "Olympia Dukakis",
+        "Sally Field"
+      ],
+      "description": "A young beautician, newly arrived in a small Louisiana town, finds work at the local salon, where a small group of women share a close bond of friendship, and welcome her into the fold.",
+      "director": [
+        "Herbert Ross"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0098384/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt0040308",
+      "type": "movie",
+      "name": "Easter Parade",
+      "poster": "https://images.metahub.space/poster/medium/tt0040308/img",
+      "releaseInfo": "1948",
+      "background": "https://images.metahub.space/background/medium/tt0040308/img",
+      "cast": [
+        "Judy Garland",
+        "Fred Astaire",
+        "Peter Lawford"
+      ],
+      "description": "A nightclub performer hires a naive chorus girl to become his new dance partner to make his former partner jealous and to prove he can make any partner a star.",
+      "director": [
+        "Charles Walters"
+      ],
+      "genres": [
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0040308/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt0241303",
+      "type": "movie",
+      "name": "Chocolat",
+      "poster": "https://images.metahub.space/poster/medium/tt0241303/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0241303/img",
+      "cast": [
+        "Juliette Binoche",
+        "Johnny Depp",
+        "Judi Dench"
+      ],
+      "description": "Single mother Vianne Rocher and her young daughter arrive in a rural French town in the winter of 1959, and open an unusual chocolate shop that disrupts the moral fiber of the strictly Catholic townsfolk and mayor.",
+      "director": [
+        "Lasse Hallström"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0241303/img",
+      "runtime": "121 min"
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "metas": [
+    {
+      "id": "tt0120815",
+      "type": "movie",
+      "name": "Saving Private Ryan",
+      "poster": "https://images.metahub.space/poster/medium/tt0120815/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120815/img",
+      "cast": [
+        "Tom Hanks",
+        "Matt Damon",
+        "Tom Sizemore"
+      ],
+      "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120815/img",
+      "runtime": "169 min"
+    },
+    {
+      "id": "tt0078788",
+      "type": "movie",
+      "name": "Apocalypse Now",
+      "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0078788/img",
+      "cast": [
+        "Martin Sheen",
+        "Marlon Brando",
+        "Robert Duvall"
+      ],
+      "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god.",
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "War"
+      ],
+      "imdbRating": "8.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0078788/img",
+      "runtime": "147 min"
+    },
+    {
+      "id": "tt0093058",
+      "type": "movie",
+      "name": "Full Metal Jacket",
+      "poster": "https://images.metahub.space/poster/medium/tt0093058/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093058/img",
+      "cast": [
+        "Matthew Modine",
+        "R. Lee Ermey",
+        "Vincent D&apos;Onofrio"
+      ],
+      "description": "A pragmatic U.S. Marine observes the dehumanizing effects the Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0093058/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt0036868",
+      "type": "movie",
+      "name": "The Best Years of Our Lives",
+      "poster": "https://images.metahub.space/poster/medium/tt0036868/img",
+      "releaseInfo": "1946",
+      "background": "https://images.metahub.space/background/medium/tt0036868/img",
+      "cast": [
+        "Myrna Loy",
+        "Dana Andrews",
+        "Fredric March"
+      ],
+      "description": "Three WWII veterans return home forever changed and find it difficult to adjust to their new realities.",
+      "director": [
+        "William Wyler"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0036868/img",
+      "runtime": "171 min"
+    },
+    {
+      "id": "tt0091763",
+      "type": "movie",
+      "name": "Platoon",
+      "poster": "https://images.metahub.space/poster/medium/tt0091763/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091763/img",
+      "cast": [
+        "Charlie Sheen",
+        "Tom Berenger",
+        "Willem Dafoe"
+      ],
+      "description": "Chris Taylor, a naive American, volunteers for Vietnam combat. He feels insignificant among experienced soldiers. Two sergeants, harsh Barnes and cooperative Elias, clash over an illegal killing during a raid. Chris faces meltdown.",
+      "director": [
+        "Oliver Stone"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0091763/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt0066206",
+      "type": "movie",
+      "name": "Patton",
+      "poster": "https://images.metahub.space/poster/medium/tt0066206/img",
+      "releaseInfo": "1970",
+      "background": "https://images.metahub.space/background/medium/tt0066206/img",
+      "cast": [
+        "George C. Scott",
+        "Karl Malden",
+        "Stephen Young"
+      ],
+      "description": "The World War II phase of the career of controversial American general George S. Patton.",
+      "director": [
+        "Franklin J. Schaffner"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0066206/img",
+      "runtime": "172 min"
+    },
+    {
+      "id": "tt0114863",
+      "type": "movie",
+      "name": "Ulysses' Gaze",
+      "poster": "https://images.metahub.space/poster/medium/tt0114863/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0114863/img",
+      "cast": [
+        "Harvey Keitel",
+        "Maia Morgenstern",
+        "Erland Josephson"
+      ],
+      "description": "An exiled filmmaker finally returns to his home country where former mysteries and afflictions of his early life come back to haunt him once more.",
+      "director": [
+        "Theodoros Angelopoulos"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0114863/img",
+      "runtime": "176 min"
+    },
+    {
+      "id": "tt0887912",
+      "type": "movie",
+      "name": "The Hurt Locker",
+      "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0887912/img",
+      "cast": [
+        "Jeremy Renner",
+        "Anthony Mackie",
+        "Brian Geraghty"
+      ],
+      "description": "During the Iraq War, a Sergeant recently assigned to an army bomb squad is put at odds with his squad mates due to his maverick way of handling his work.",
+      "director": [
+        "Kathryn Bigelow"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "War"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0887912/img",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt0075784",
+      "type": "movie",
+      "name": "A Bridge Too Far",
+      "poster": "https://images.metahub.space/poster/medium/tt0075784/img",
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0075784/img",
+      "cast": [
+        "Sean Connery",
+        "Ryan O&apos;Neal",
+        "Michael Caine"
+      ],
+      "description": "Operation Market Garden, September 1944: The Allies attempt to capture several strategically important bridges in the Netherlands in the hope of breaking the German lines.",
+      "director": [
+        "Richard Attenborough"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0075784/img",
+      "runtime": "175 min"
+    },
+    {
+      "id": "tt0187393",
+      "type": "movie",
+      "name": "The Patriot",
+      "poster": "https://images.metahub.space/poster/medium/tt0187393/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0187393/img",
+      "cast": [
+        "Mel Gibson",
+        "Heath Ledger",
+        "Joely Richardson"
+      ],
+      "description": "Peaceful farmer Benjamin Martin is driven to lead the Colonial Militia during the American Revolution when a sadistic British officer murders his son.",
+      "director": [
+        "Roland Emmerich"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0187393/img",
+      "runtime": "165 min"
+    },
+    {
+      "id": "tt0096969",
+      "type": "movie",
+      "name": "Born on the Fourth of July",
+      "poster": "https://images.metahub.space/poster/medium/tt0096969/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0096969/img",
+      "cast": [
+        "Tom Cruise",
+        "Bryan Larkin",
+        "Raymond J. Barry"
+      ],
+      "description": "The biography of Ron Kovic. Paralyzed in the Vietnam war, he becomes an anti-war and pro-human rights political activist after feeling betrayed by the country for which he fought.",
+      "director": [
+        "Oliver Stone"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0096969/img",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt0053143",
+      "type": "movie",
+      "name": "Operation Petticoat",
+      "poster": "https://images.metahub.space/poster/medium/tt0053143/img",
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0053143/img",
+      "cast": [
+        "Cary Grant",
+        "Tony Curtis",
+        "Joan O'Brien"
+      ],
+      "description": "During World War II, a commander finds himself stuck with a decrepit (and pink) submarine, a con man executive officer, and a group of army nurses.",
+      "director": [
+        "Blake Edwards"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0053143/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt0942385",
+      "type": "movie",
+      "name": "Tropic Thunder",
+      "poster": "https://images.metahub.space/poster/medium/tt0942385/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0942385/img",
+      "cast": [
+        "Ben Stiller",
+        "Jack Black",
+        "Robert Downey Jr."
+      ],
+      "description": "Through a series of freak occurrences, a group of actors shooting a big-budget war movie are forced to become the soldiers they are portraying.",
+      "director": [
+        "Ben Stiller"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "War"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0942385/img",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt0100133",
+      "type": "movie",
+      "name": "Memphis Belle",
+      "poster": "https://images.metahub.space/poster/medium/tt0100133/img",
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0100133/img",
+      "cast": [
+        "Matthew Modine",
+        "Eric Stoltz",
+        "Tate Donovan"
+      ],
+      "description": "In 1943, the crew of a B-17 based in the UK prepares for its 25th and final bombing mission over Germany before returning home to the USA.",
+      "director": [
+        "Michael Caton-Jones"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0100133/img",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt0080157",
+      "type": "movie",
+      "name": "Yanks",
+      "poster": "https://images.metahub.space/poster/medium/tt0080157/img",
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0080157/img",
+      "cast": [
+        "Richard Gere",
+        "Lisa Eichhorn",
+        "Vanessa Redgrave"
+      ],
+      "description": "Joining WWII, USA ships soldiers to UK. Matt and John arrive in 1942. Each see a local woman - married or to be engaged with soldiers serving faraway.",
+      "director": [
+        "John Schlesinger"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0080157/img",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt0023876",
+      "type": "movie",
+      "name": "Cavalcade",
+      "poster": "https://images.metahub.space/poster/medium/tt0023876/img",
+      "releaseInfo": "1933",
+      "background": "https://images.metahub.space/background/medium/tt0023876/img",
+      "cast": [
+        "Diana Wynyard",
+        "Clive Brook",
+        "Una O&apos;Connor"
+      ],
+      "description": "A portrayal of the triumphs and tragedies of two English families, the upper-crust Marryots and the working-class Bridgeses, from 1899 to 1933.",
+      "director": [
+        "Frank Lloyd"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0023876/img",
+      "runtime": "112 min"
+    },
+    {
+      "id": "tt0079576",
+      "type": "movie",
+      "name": "More American Graffiti",
+      "poster": "https://images.metahub.space/poster/medium/tt0079576/img",
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0079576/img",
+      "cast": [
+        "Candy Clark",
+        "Bo Hopkins",
+        "Ron Howard"
+      ],
+      "description": "Told in four different New Year's Eves in the mid 1960s, John, Terry, Debbie, Steve and Laurie deal with adulthood, the Vietnam war, peace rallies, and relationships.",
+      "director": [
+        "Bill Norton"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0079576/img",
+      "runtime": "111 min"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "metas": [
+    {
+      "id": "tt1745960",
+      "type": "movie",
+      "name": "Top Gun: Maverick",
+      "poster": "https://images.metahub.space/poster/medium/tt1745960/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt1745960/img",
+      "cast": [
+        "Tom Cruise",
+        "Jennifer Connelly",
+        "Miles Teller"
+      ],
+      "description": "The story involves Maverick confronting his past while training a group of younger Top Gun graduates, including the son of his deceased best friend, for a dangerous mission.",
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1745960/img",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt0187393",
+      "type": "movie",
+      "name": "The Patriot",
+      "poster": "https://images.metahub.space/poster/medium/tt0187393/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0187393/img",
+      "cast": [
+        "Mel Gibson",
+        "Heath Ledger",
+        "Joely Richardson"
+      ],
+      "description": "Peaceful farmer Benjamin Martin is driven to lead the Colonial Militia during the American Revolution when a sadistic British officer murders his son.",
+      "director": [
+        "Roland Emmerich"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0187393/img",
+      "runtime": "165 min"
+    },
+    {
+      "id": "tt0116629",
+      "type": "movie",
+      "name": "Independence Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0116629/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0116629/img",
+      "cast": [
+        "Will Smith",
+        "Bill Pullman",
+        "Jeff Goldblum"
+      ],
+      "description": "The aliens are coming and their goal is to invade and destroy Earth. Fighting superior technology, mankind's best weapon is the will to survive.",
+      "director": [
+        "Roland Emmerich"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0116629/img",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt0458339",
+      "type": "movie",
+      "name": "Captain America: The First Avenger",
+      "poster": "https://images.metahub.space/poster/medium/tt0458339/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt0458339/img",
+      "cast": [
+        "Chris Evans",
+        "Hugo Weaving",
+        "Samuel L. Jackson"
+      ],
+      "description": "Steve Rogers, a rejected military soldier, transforms into Captain America after taking a dose of a \"Super-Soldier serum\". But being Captain America comes at a price as he attempts to take down a warmonger and a terrorist organiza...",
+      "director": [
+        "Joe Johnston"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0458339/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt0368891",
+      "type": "movie",
+      "name": "National Treasure",
+      "poster": "https://images.metahub.space/poster/medium/tt0368891/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0368891/img",
+      "cast": [
+        "Nicolas Cage",
+        "Diane Kruger",
+        "Justin Bartha"
+      ],
+      "description": "A historian races to find the legendary Templar Treasure before a team of mercenaries.",
+      "director": [
+        "Jon Turteltaub"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0368891/img",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt0118571",
+      "type": "movie",
+      "name": "Air Force One",
+      "poster": "https://images.metahub.space/poster/medium/tt0118571/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0118571/img",
+      "cast": [
+        "Harrison Ford",
+        "Gary Oldman",
+        "Glenn Close"
+      ],
+      "description": "The US President must save himself and his family when Air Force One is hijacked by communist radicals with them on board.",
+      "director": [
+        "Wolfgang Petersen"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0118571/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt1628841",
+      "type": "movie",
+      "name": "Independence Day: Resurgence",
+      "poster": "https://images.metahub.space/poster/medium/tt1628841/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt1628841/img",
+      "cast": [
+        "Liam Hemsworth",
+        "Jeff Goldblum",
+        "Bill Pullman"
+      ],
+      "description": "Two decades after the first Independence Day invasion, Earth is faced with a new extra-Solar threat. But will mankind's new space defenses be enough?",
+      "director": [
+        "Roland Emmerich"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1628841/img",
+      "runtime": "120 min"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt6663582",
+      "type": "movie",
+      "name": "The Spy Who Dumped Me",
+      "poster": "https://images.metahub.space/poster/medium/tt6663582/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt6663582/img",
+      "cast": [
+        "Justin Theroux",
+        "Kate McKinnon",
+        "Blanka Györfi-Tóth"
+      ],
+      "description": "Best friends Audrey and Morgan unwittingly become entangled in an international conspiracy when one of them discovers that the boyfriend who dumped her was actually a spy.",
+      "director": [
+        "Susanna Fogel"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt6663582/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt8169446",
+      "type": "movie",
+      "name": "Wine Country",
+      "poster": "https://images.metahub.space/poster/medium/tt8169446/img",
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8169446/img",
+      "cast": [
+        "Amy Poehler",
+        "Rachel Dratch",
+        "Ana Gasteyer"
+      ],
+      "description": "During a vacation to Napa Valley, a group of long time friends reunite and revisit past choices in this hilarious and heartfelt comedy from director Amy Poehler.",
+      "director": [
+        "Amy Poehler"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt8169446/img",
+      "runtime": "103 min"
+    }
+  ]
+}

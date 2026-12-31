@@ -1,0 +1,80 @@
+{
+  "metas": [
+    {
+      "id": "tt5198068",
+      "type": "movie",
+      "name": "Wolfwalkers",
+      "poster": "https://images.metahub.space/poster/medium/tt5198068/img",
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt5198068/img",
+      "cast": [
+        "Honor Kneafsey",
+        "Eva Whittaker",
+        "Sean Bean"
+      ],
+      "description": "A young apprentice hunter and her father journey to Ireland to help wipe out the last wolf pack. But everything changes when she befriends a free-spirited girl from a mysterious tribe rumored to transform into wolves by night.",
+      "director": [
+        "Tomm Moore",
+        "Ross Stewart"
+      ],
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt5198068/img",
+      "runtime": "102 min"
+    },
+    {
+      "id": "tt1525366",
+      "type": "movie",
+      "name": "Grabbers",
+      "poster": "https://images.metahub.space/poster/medium/tt1525366/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1525366/img",
+      "cast": [
+        "Killian Coyle",
+        "Stuart Graham",
+        "Michael Hough"
+      ],
+      "description": "When an island off the coast of Ireland is invaded by bloodsucking aliens, the heroes discover that getting drunk is the only way to survive.",
+      "director": [
+        "Jon Wright"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1525366/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0274636",
+      "type": "movie",
+      "name": "The Luck of the Irish",
+      "poster": "https://images.metahub.space/poster/medium/tt0274636/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0274636/img",
+      "cast": [
+        "Ryan Merriman",
+        "Henry Gibson",
+        "Alexis Lopez"
+      ],
+      "description": "A teenager must battle for a gold charm to keep his family from being controlled by an evil leprechaun.",
+      "director": [
+        "Paul Hoen"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0274636/img",
+      "runtime": "86 min"
+    }
+  ]
+}

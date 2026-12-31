@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt9686790",
+      "type": "movie",
+      "name": "Shotgun Wedding",
+      "poster": "https://images.metahub.space/poster/medium/tt9686790/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt9686790/img",
+      "cast": [
+        "Jennifer Lopez",
+        "Josh Duhamel",
+        "Lenny Kravitz"
+      ],
+      "description": "Darcy and Tom gather their families for the ultimate destination wedding, but when the entire wedding party is taken hostage the bride and groom must save their loved ones--if they don't kill each other first.",
+      "director": [
+        "Jason Moore"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt9686790/img",
+      "runtime": "101 min"
+    },
+    {
+      "id": "tt1649444",
+      "type": "movie",
+      "name": "[REC] 3: Genesis",
+      "poster": "https://images.metahub.space/poster/medium/tt1649444/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1649444/img",
+      "cast": [
+        "Leticia Dolera",
+        "Diego Martín",
+        "Ismael Martínez"
+      ],
+      "description": "A couple's wedding day turns horrific as some of the guests start showing signs of a strange illness.",
+      "director": [
+        "Paco Plaza"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1649444/img",
+      "runtime": "80 min"
+    }
+  ]
+}

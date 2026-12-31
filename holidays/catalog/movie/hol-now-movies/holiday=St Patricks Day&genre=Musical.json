@@ -1,0 +1,79 @@
+{
+  "metas": [
+    {
+      "id": "tt3544112",
+      "type": "movie",
+      "name": "Sing Street",
+      "poster": "https://images.metahub.space/poster/medium/tt3544112/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3544112/img",
+      "cast": [
+        "Ferdia Walsh-Peelo",
+        "Aidan Gillen",
+        "Maria Doyle Kennedy"
+      ],
+      "description": "A young lad notices a beautiful girl who begins to occupy his thoughts. While struggling with poverty, personal relationships and life's woes, he starts a band, hoping to catch her attention.",
+      "director": [
+        "John Carney"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt3544112/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0907657",
+      "type": "movie",
+      "name": "Once",
+      "poster": "https://images.metahub.space/poster/medium/tt0907657/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0907657/img",
+      "cast": [
+        "Glen Hansard",
+        "Markéta Irglová",
+        "Hugh Walsh"
+      ],
+      "description": "A modern-day musical about a busker and an immigrant and their eventful week in Dublin, as they write, rehearse and record songs that tell their love story.",
+      "director": [
+        "John Carney"
+      ],
+      "genres": [
+        "Drama",
+        "Music",
+        "Musical"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0907657/img",
+      "runtime": "87 min"
+    },
+    {
+      "id": "tt3229518",
+      "type": "movie",
+      "name": "The Irish Pub",
+      "poster": "https://images.metahub.space/poster/medium/tt3229518/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt3229518/img",
+      "cast": [
+        "Liam Aherne",
+        "Willie Aherne",
+        "Bobby Blackwell"
+      ],
+      "description": "The tradition of the Irish pub. Speaking to pub owners all over Ireland, Alex Fegan gets into the heart of what makes \"the Irish pub\" the institution that it is.",
+      "director": [
+        "Alex Fegan"
+      ],
+      "genres": [
+        "Documentary",
+        "History",
+        "Music"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3229518/img",
+      "runtime": "75 min"
+    }
+  ]
+}

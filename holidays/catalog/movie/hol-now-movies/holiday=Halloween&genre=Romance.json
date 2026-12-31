@@ -1,0 +1,79 @@
+{
+  "metas": [
+    {
+      "id": "tt0120791",
+      "type": "movie",
+      "name": "Practical Magic",
+      "poster": "https://images.metahub.space/poster/medium/tt0120791/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120791/img",
+      "cast": [
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Stockard Channing"
+      ],
+      "description": "Two witch sisters, raised by their eccentric aunts in a small town, face closed-minded prejudice and a curse which threatens to prevent them ever finding lasting love.",
+      "director": [
+        "Griffin Dunne"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0120791/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt0089593",
+      "type": "movie",
+      "name": "The Midnight Hour",
+      "poster": "https://images.metahub.space/poster/medium/tt0089593/img",
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0089593/img",
+      "cast": [
+        "Jonelle Allen",
+        "Shari Belafonte",
+        "LeVar Burton"
+      ],
+      "description": "Phil, Melissa, Mitch, Mary, and Vinnie are high school friends, who unwittingly raise the dead on Halloween night. Once the dead have returned, Pitchford Cove will never be the same again....or will it?",
+      "director": [
+        "Jack Bender"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0089593/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt10665342",
+      "type": "movie",
+      "name": "Halloween Ends",
+      "poster": "https://images.metahub.space/poster/medium/tt10665342/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt10665342/img",
+      "cast": [
+        "Jamie Lee Curtis",
+        "Andi Matichak",
+        "James Jude Courtney"
+      ],
+      "description": "A cascade of violence and terror forces Laurie Strode to confront the evil she can't control.",
+      "director": [
+        "David Gordon Green"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Romance"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt10665342/img",
+      "runtime": "111 min"
+    }
+  ]
+}

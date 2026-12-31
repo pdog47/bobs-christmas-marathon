@@ -1,0 +1,81 @@
+{
+  "metas": [
+    {
+      "id": "tt0097351",
+      "type": "movie",
+      "name": "Field of Dreams",
+      "poster": "https://images.metahub.space/poster/medium/tt0097351/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097351/img",
+      "cast": [
+        "Kevin Costner",
+        "James Earl Jones",
+        "Ray Liotta"
+      ],
+      "description": "Iowa farmer Ray Kinsella is inspired by a voice he can't ignore to pursue a dream he can hardly believe. Supported by his wife, Ray begins the quest by turning his ordinary cornfield into a place where dreams can come true.",
+      "director": [
+        "Phil Alden Robinson"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0097351/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0083767",
+      "type": "movie",
+      "name": "Creepshow",
+      "poster": "https://images.metahub.space/poster/medium/tt0083767/img",
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083767/img",
+      "cast": [
+        "Hal Holbrook",
+        "Leslie Nielsen",
+        "Adrienne Barbeau"
+      ],
+      "description": "Five grisly tales from a kid's comic book about a murdered father rising from his grave, a bizarre meteor, a vengeful husband, a mysterious crate's occupant, and a plague of cockroaches.",
+      "director": [
+        "George A. Romero"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0083767/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt4419364",
+      "type": "movie",
+      "name": "Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4419364/img",
+      "cast": [
+        "Madeleine Coghlan",
+        "Savannah Kennick",
+        "Rick Peters"
+      ],
+      "description": "'Holidays' is an anthology feature film that puts a uniquely dark and original spin on some of the most iconic and beloved holidays of all time by challenging our folklore, traditions and assumptions.",
+      "director": [
+        "Anthony Scott Burns",
+        "Kevin Kölsch",
+        "Nicholas McCarthy"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4419364/img",
+      "runtime": "104 min"
+    }
+  ]
+}

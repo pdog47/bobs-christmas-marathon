@@ -1,0 +1,77 @@
+{
+  "metas": [
+    {
+      "id": "tt0021814",
+      "type": "movie",
+      "name": "Dracula",
+      "poster": "https://images.metahub.space/poster/medium/tt0021814/img",
+      "releaseInfo": "1931",
+      "background": "https://images.metahub.space/background/medium/tt0021814/img",
+      "cast": [
+        "Bela Lugosi",
+        "Helen Chandler",
+        "David Manners"
+      ],
+      "description": "Transylvanian vampire Count Dracula bends a naive real estate agent to his will, then takes up residence at a London estate where he sleeps in his coffin by day and searches for potential victims by night.",
+      "director": [
+        "Tod Browning",
+        "Karl Freund"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0021814/img",
+      "runtime": "74 min"
+    },
+    {
+      "id": "tt0365960",
+      "type": "movie",
+      "name": "Zero Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0365960/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0365960/img",
+      "cast": [
+        "Cal Robertson",
+        "Andre Keuck",
+        "Serataren Adragna"
+      ],
+      "description": "Two troubled adolescents chronicle the events that ultimately lead up to a terrifying assault on their school.",
+      "director": [
+        "Ben Coccio"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0365960/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt0323808",
+      "type": "movie",
+      "name": "The Wicker Tree",
+      "poster": "https://images.metahub.space/poster/medium/tt0323808/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt0323808/img",
+      "cast": [
+        "Brittania Nicol",
+        "Henry Garrett",
+        "Graham McTavish"
+      ],
+      "description": "Charmed by the residents of Tressock, Scotland, two young missionaries accept the invitation to participate in a local festival, fully unaware of the consequences of their decision.",
+      "director": [
+        "Robin Hardy"
+      ],
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0323808/img",
+      "runtime": "96 min"
+    }
+  ]
+}

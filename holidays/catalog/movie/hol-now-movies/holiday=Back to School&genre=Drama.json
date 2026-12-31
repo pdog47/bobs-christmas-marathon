@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt0097165",
+      "type": "movie",
+      "name": "Dead Poets Society",
+      "poster": "https://images.metahub.space/poster/medium/tt0097165/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097165/img",
+      "cast": [
+        "Robin Williams",
+        "Robert Sean Leonard",
+        "Ethan Hawke"
+      ],
+      "description": "A maverick teacher at a prestigious New England boys' boarding school uses poetry to embolden his pupils to new heights of self-expression.",
+      "director": [
+        "Peter Weir"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0097165/img",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt1196141",
+      "type": "movie",
+      "name": "Diary of a Wimpy Kid",
+      "poster": "https://images.metahub.space/poster/medium/tt1196141/img",
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt1196141/img",
+      "cast": [
+        "Zachary Gordon",
+        "Robert Capron",
+        "Rachael Harris"
+      ],
+      "description": "Greg Heffley is a 12-year-old who is fresh out of elementary and transitions to middle school, where he has to learn the consequences and responsibility to survive the year.",
+      "director": [
+        "Thor Freudenthal"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1196141/img",
+      "runtime": "92 min"
+    }
+  ]
+}

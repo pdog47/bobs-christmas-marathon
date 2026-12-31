@@ -1,0 +1,55 @@
+{
+  "metas": [
+    {
+      "id": "tt4902904",
+      "type": "movie",
+      "name": "The Resurrection of Gavin Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt4902904/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4902904/img",
+      "cast": [
+        "Brett Dalton",
+        "Anjelah Johnson-Reyes",
+        "Neil Flynn"
+      ],
+      "description": "A washed-up former child star, forced to do community service at a local megachurch, pretends to be a Christian to land the part of Jesus in their annual Passion Play, only to discover that the most important role of his life is f...",
+      "director": [
+        "Dallas Jenkins"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt4902904/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0198033",
+      "type": "movie",
+      "name": "Yogi the Easter Bear",
+      "poster": "https://images.metahub.space/poster/medium/tt0198033/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0198033/img",
+      "cast": [
+        "Charlie Adler",
+        "Gregg Berger",
+        "Greg Burson"
+      ],
+      "description": "When Yogi eats all of the candy for Jellystone's Easter Jamboree, Ranger Smith threatens to send him to a Siberian Circus. The only way for Yogi to save the day is to find the real Easter Bunny and bring him to the Jamboree.",
+      "director": [
+        "Robert Alvarez",
+        "Hawley Pratt"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0198033/img",
+      "runtime": "46 min"
+    }
+  ]
+}

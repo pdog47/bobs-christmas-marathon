@@ -1,0 +1,103 @@
+{
+  "metas": [
+    {
+      "id": "tt0887912",
+      "type": "movie",
+      "name": "The Hurt Locker",
+      "poster": "https://images.metahub.space/poster/medium/tt0887912/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0887912/img",
+      "cast": [
+        "Jeremy Renner",
+        "Anthony Mackie",
+        "Brian Geraghty"
+      ],
+      "description": "During the Iraq War, a Sergeant recently assigned to an army bomb squad is put at odds with his squad mates due to his maverick way of handling his work.",
+      "director": [
+        "Kathryn Bigelow"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller",
+        "War"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0887912/img",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt0095611",
+      "type": "movie",
+      "name": "Memorial Valley Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt0095611/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095611/img",
+      "cast": [
+        "John Kerry",
+        "Mark Mears",
+        "Mark Caso"
+      ],
+      "description": "A newly opened campsite is terrorized by a primitive young man who begins killing campers to defend his territory.",
+      "director": [
+        "Robert Hughes"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0095611/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt26899693",
+      "type": "movie",
+      "name": "Attack of the Meth Gator",
+      "poster": "https://images.metahub.space/poster/medium/tt26899693/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt26899693/img",
+      "cast": [
+        "LaRonn Marzett",
+        "Ray Acevedo",
+        "Vanesa Tamayo"
+      ],
+      "description": "When an alligator eats a load of drugs all hell breaks loose in Florida.",
+      "director": [
+        "Christopher Ray"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "3.3",
+      "logo": "https://images.metahub.space/logo/medium/tt26899693/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt3869392",
+      "type": "movie",
+      "name": "Abandoned Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt3869392/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3869392/img",
+      "cast": [
+        "Ivan Adame",
+        "Hannah Johnson",
+        "Sarah Nicklin"
+      ],
+      "description": "A security guard, trapped in a run-down inner-city medical clinic, is terrorized by supernatural forces which threaten to overtake her.",
+      "director": [
+        "Mark W. Curran"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "2.8",
+      "logo": "https://images.metahub.space/logo/medium/tt3869392/img",
+      "runtime": "77 min"
+    }
+  ]
+}

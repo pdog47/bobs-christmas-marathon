@@ -1,0 +1,665 @@
+{
+  "metas": [
+    {
+      "id": "tt0407887",
+      "type": "movie",
+      "name": "The Departed",
+      "poster": "https://images.metahub.space/poster/medium/tt0407887/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0407887/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Matt Damon",
+        "Jack Nicholson"
+      ],
+      "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "8.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0407887/img",
+      "runtime": "151 min"
+    },
+    {
+      "id": "tt5198068",
+      "type": "movie",
+      "name": "Wolfwalkers",
+      "poster": "https://images.metahub.space/poster/medium/tt5198068/img",
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt5198068/img",
+      "cast": [
+        "Honor Kneafsey",
+        "Eva Whittaker",
+        "Sean Bean"
+      ],
+      "description": "A young apprentice hunter and her father journey to Ireland to help wipe out the last wolf pack. But everything changes when she befriends a free-spirited girl from a mysterious tribe rumored to transform into wolves by night.",
+      "director": [
+        "Tomm Moore",
+        "Ross Stewart"
+      ],
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt5198068/img",
+      "runtime": "102 min"
+    },
+    {
+      "id": "tt3544112",
+      "type": "movie",
+      "name": "Sing Street",
+      "poster": "https://images.metahub.space/poster/medium/tt3544112/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3544112/img",
+      "cast": [
+        "Ferdia Walsh-Peelo",
+        "Aidan Gillen",
+        "Maria Doyle Kennedy"
+      ],
+      "description": "A young lad notices a beautiful girl who begins to occupy his thoughts. While struggling with poverty, personal relationships and life's woes, he starts a band, hoping to catch her attention.",
+      "director": [
+        "John Carney"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt3544112/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt11436686",
+      "type": "movie",
+      "name": "St. Patrick's Day",
+      "poster": "https://images.metahub.space/poster/medium/tt11436686/img",
+      "releaseInfo": "2021",
+      "background": "https://live.metahub.space/background/medium/tt11436686/img",
+      "cast": [
+        "Isaac Yarborough",
+        "Hailey Jensen",
+        "Raven Stone"
+      ],
+      "description": "A group of teenagers are picked off one by one by an axe-wielding maniac during a perfectly normal St. Patrick’s Day party. A love letter to the terrible B-Grade horror you’d find on the video store shelf from your local Mom & Pop Shop, St. Patrick’s Day is a giallo-coated gore-fest that’ll satisfy all your holiday-horror needs!",
+      "director": [
+        "Jared Campbell"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://live.metahub.space/logo/medium/tt11436686/img",
+      "runtime": "45 min"
+    },
+    {
+      "id": "tt0907657",
+      "type": "movie",
+      "name": "Once",
+      "poster": "https://images.metahub.space/poster/medium/tt0907657/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0907657/img",
+      "cast": [
+        "Glen Hansard",
+        "Markéta Irglová",
+        "Hugh Walsh"
+      ],
+      "description": "A modern-day musical about a busker and an immigrant and their eventful week in Dublin, as they write, rehearse and record songs that tell their love story.",
+      "director": [
+        "John Carney"
+      ],
+      "genres": [
+        "Drama",
+        "Music",
+        "Musical"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0907657/img",
+      "runtime": "87 min"
+    },
+    {
+      "id": "tt15109082",
+      "type": "movie",
+      "name": "The Quiet Girl",
+      "poster": "https://images.metahub.space/poster/medium/tt15109082/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt15109082/img",
+      "cast": [
+        "Carrie Crowley",
+        "Andrew Bennett",
+        "Catherine Clinch"
+      ],
+      "description": "In rural Ireland, a quiet, neglected girl is sent away from her dysfunctional family to live with relatives for the summer where she blossoms and learns what it is to be loved.",
+      "director": [
+        "Colm Bairéad"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt15109082/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0045061",
+      "type": "movie",
+      "name": "The Quiet Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0045061/img",
+      "releaseInfo": "1952",
+      "background": "https://images.metahub.space/background/medium/tt0045061/img",
+      "cast": [
+        "John Wayne",
+        "Maureen O&apos;Hara",
+        "Barry Fitzgerald"
+      ],
+      "description": "An Irish-born boxer returns to his homeland to reclaim his family's farm and begins a turbulent romance with a beautiful spitfire.",
+      "director": [
+        "John Ford"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0045061/img",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt11813216",
+      "type": "movie",
+      "name": "The Banshees of Inisherin",
+      "poster": "https://images.metahub.space/poster/medium/tt11813216/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11813216/img",
+      "cast": [
+        "Colin Farrell",
+        "Brendan Gleeson",
+        "Kerry Condon"
+      ],
+      "description": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them.",
+      "director": [
+        "Martin McDonagh"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt11813216/img",
+      "runtime": "114 min"
+    },
+    {
+      "id": "tt0144117",
+      "type": "movie",
+      "name": "The Boondock Saints",
+      "poster": "https://images.metahub.space/poster/medium/tt0144117/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0144117/img",
+      "cast": [
+        "Willem Dafoe",
+        "Sean Patrick Flanery",
+        "Norman Reedus"
+      ],
+      "description": "Two Irish Catholic brothers become vigilantes in order to try to wipe out Boston's criminal underworld in the name of God.",
+      "director": [
+        "Troy Duffy"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0144117/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt2381111",
+      "type": "movie",
+      "name": "Brooklyn",
+      "poster": "https://images.metahub.space/poster/medium/tt2381111/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2381111/img",
+      "cast": [
+        "Saoirse Ronan",
+        "Emory Cohen",
+        "Domhnall Gleeson"
+      ],
+      "description": "An Irish immigrant lands in 1950s Brooklyn, where she quickly falls into a romance with a local. When her past catches up with her, however, she must choose between two countries and the lives that exist within.",
+      "director": [
+        "John Crowley"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2381111/img",
+      "runtime": "111 min"
+    },
+    {
+      "id": "tt0217505",
+      "type": "movie",
+      "name": "Gangs of New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0217505/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0217505/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Cameron Diaz",
+        "Daniel Day-Lewis"
+      ],
+      "description": "In 1862, Amsterdam Vallon returns to the Five Points area of New York City seeking revenge against Bill the Butcher; his father's killer.",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0217505/img",
+      "runtime": "168 min"
+    },
+    {
+      "id": "tt3229518",
+      "type": "movie",
+      "name": "The Irish Pub",
+      "poster": "https://images.metahub.space/poster/medium/tt3229518/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt3229518/img",
+      "cast": [
+        "Liam Aherne",
+        "Willie Aherne",
+        "Bobby Blackwell"
+      ],
+      "description": "The tradition of the Irish pub. Speaking to pub owners all over Ireland, Alex Fegan gets into the heart of what makes \"the Irish pub\" the institution that it is.",
+      "director": [
+        "Alex Fegan"
+      ],
+      "genres": [
+        "Documentary",
+        "History",
+        "Music"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3229518/img",
+      "runtime": "75 min"
+    },
+    {
+      "id": "tt0166396",
+      "type": "movie",
+      "name": "Waking Ned Devine",
+      "poster": "https://images.metahub.space/poster/medium/tt0166396/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0166396/img",
+      "cast": [
+        "Ian Bannen",
+        "David Kelly",
+        "Fionnula Flanagan"
+      ],
+      "description": "When a lottery winner dies of shock, his fellow townsfolk attempt to claim the money.",
+      "director": [
+        "Kirk Jones"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0166396/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt12789558",
+      "type": "movie",
+      "name": "Belfast",
+      "poster": "https://images.metahub.space/poster/medium/tt12789558/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt12789558/img",
+      "cast": [
+        "Jude Hill",
+        "Lewis McAskie",
+        "Caitríona Balfe"
+      ],
+      "description": "A young boy and his working-class Belfast family experience the tumultuous late 1960s.",
+      "director": [
+        "Kenneth Branagh"
+      ],
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt12789558/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt27196021",
+      "type": "movie",
+      "name": "Small Things Like These",
+      "poster": "https://images.metahub.space/poster/medium/tt27196021/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt27196021/img",
+      "cast": [
+        "Cillian Murphy",
+        "Eileen Walsh",
+        "Emily Watson"
+      ],
+      "description": "In 1985 devoted father Bill Furlong discovers disturbing secrets kept by the local convent and uncovers shocking truths of his own.",
+      "director": [
+        "Tim Mielants"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt27196021/img",
+      "runtime": "99 min"
+    },
+    {
+      "id": "tt1525366",
+      "type": "movie",
+      "name": "Grabbers",
+      "poster": "https://images.metahub.space/poster/medium/tt1525366/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1525366/img",
+      "cast": [
+        "Killian Coyle",
+        "Stuart Graham",
+        "Michael Hough"
+      ],
+      "description": "When an island off the coast of Ireland is invaded by bloodsucking aliens, the heroes discover that getting drunk is the only way to survive.",
+      "director": [
+        "Jon Wright"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt1525366/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0075930",
+      "type": "movie",
+      "name": "God Told Me To",
+      "poster": "https://images.metahub.space/poster/medium/tt0075930/img",
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0075930/img",
+      "cast": [
+        "Tony Lo Bianco",
+        "Deborah Raffin",
+        "Sandy Dennis"
+      ],
+      "description": "A New York detective investigates a series of murders committed by random New Yorkers who claim that \"God told them to.\"",
+      "director": [
+        "Larry Cohen"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0075930/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0274636",
+      "type": "movie",
+      "name": "The Luck of the Irish",
+      "poster": "https://images.metahub.space/poster/medium/tt0274636/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0274636/img",
+      "cast": [
+        "Ryan Merriman",
+        "Henry Gibson",
+        "Alexis Lopez"
+      ],
+      "description": "A teenager must battle for a gold charm to keep his family from being controlled by an evil leprechaun.",
+      "director": [
+        "Paul Hoen"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0274636/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0095583",
+      "type": "movie",
+      "name": "Maniac Cop",
+      "poster": "https://images.metahub.space/poster/medium/tt0095583/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095583/img",
+      "cast": [
+        "Tom Atkins",
+        "Bruce Campbell",
+        "Laurene Landon"
+      ],
+      "description": "A killer dressed in a police uniform begins murdering innocent people on the streets of New York City.",
+      "director": [
+        "William Lustig"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt0397078",
+      "type": "movie",
+      "name": "Just My Luck",
+      "poster": "https://images.metahub.space/poster/medium/tt0397078/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0397078/img",
+      "cast": [
+        "Lindsay Lohan",
+        "Chris Pine",
+        "Samaire Armstrong"
+      ],
+      "description": "Manhattanite Ashley is known to many as the luckiest woman around. After a chance encounter with a down-and-out young man, however, she realizes that she's swapped her fortune for his.",
+      "director": [
+        "Donald Petrie"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0397078/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt21957774",
+      "type": "movie",
+      "name": "Irish Wish",
+      "poster": "https://images.metahub.space/poster/medium/tt21957774/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt21957774/img",
+      "cast": [
+        "Lindsay Lohan",
+        "Ed Speleers",
+        "Alexander Vlahos"
+      ],
+      "description": "When the love of Maddie's life gets engaged to her best friend, she puts her feelings aside to be a bridesmaid at their wedding in Ireland.",
+      "director": [
+        "Janeen Damian"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt21957774/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt4419364",
+      "type": "movie",
+      "name": "Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt4419364/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4419364/img",
+      "cast": [
+        "Madeleine Coghlan",
+        "Savannah Kennick",
+        "Rick Peters"
+      ],
+      "description": "'Holidays' is an anthology feature film that puts a uniquely dark and original spin on some of the most iconic and beloved holidays of all time by challenging our folklore, traditions and assumptions.",
+      "director": [
+        "Anthony Scott Burns",
+        "Kevin Kölsch",
+        "Nicholas McCarthy"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4419364/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt0110329",
+      "type": "movie",
+      "name": "Leprechaun 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0110329/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0110329/img",
+      "cast": [
+        "Warwick Davis",
+        "Charlie Heath",
+        "Shevonne Durkin"
+      ],
+      "description": "On his one thousandth birthday, an evil leprechaun selects the descendant of one of his slaves to have as his bride, leaving it up to the girl's boyfriend to save her.",
+      "director": [
+        "Rodman Flender"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0110329/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt1876454",
+      "type": "movie",
+      "name": "Red Clover",
+      "poster": "https://images.metahub.space/poster/medium/tt1876454/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1876454/img",
+      "cast": [
+        "Derek Babb",
+        "Kent Jude Bernard",
+        "Chase Boltin"
+      ],
+      "description": "A young woman accidentally releases a homicidal leprechaun while hunting, which brings back memories of her town's deadly past.",
+      "director": [
+        "Drew Daywalt"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1876454/img",
+      "runtime": "88 min"
+    },
+    {
+      "id": "tt33834350",
+      "type": "movie",
+      "name": "St. Patrick's Day Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt33834350/img",
+      "releaseInfo": "2025",
+      "background": "https://live.metahub.space/background/medium/tt33834350/img",
+      "cast": [
+        "Marta Svetek",
+        "Ayvianna Snow",
+        "Ben Manning"
+      ],
+      "description": "On a trip to Dublin to celebrate St. Patrick's Day, four friends agree to spend the night in an abandoned tavern, where they are stalked by an undead killer in search of revenge for a tragedy that occurred centuries before.",
+      "director": [
+        "Steve Lawson"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://live.metahub.space/logo/medium/tt33834350/img",
+      "runtime": "83 min"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
+    },
+    {
+      "id": "tt2207484",
+      "type": "movie",
+      "name": "Muck",
+      "poster": "https://images.metahub.space/poster/medium/tt2207484/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2207484/img",
+      "cast": [
+        "Lachlan Buchanan",
+        "Puja",
+        "Bryce Draper"
+      ],
+      "description": "After narrowly escaping an ancient burial ground, a group of friends find themselves trapped between two evils, forcing them to fight, die, or go back the way they came.",
+      "director": [
+        "Steve Wolsh"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2207484/img",
+      "runtime": "99 min"
+    }
+  ]
+}

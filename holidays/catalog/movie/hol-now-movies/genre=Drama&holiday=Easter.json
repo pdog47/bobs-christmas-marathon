@@ -1,0 +1,251 @@
+{
+  "metas": [
+    {
+      "id": "tt0052618",
+      "type": "movie",
+      "name": "Ben-Hur",
+      "poster": "https://images.metahub.space/poster/medium/tt0052618/img",
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0052618/img",
+      "cast": [
+        "Charlton Heston",
+        "Jack Hawkins",
+        "Stephen Boyd"
+      ],
+      "description": "A Jewish prince is betrayed and sent into slavery by a Roman friend in 1st-century Jerusalem, but it's not long before he regains his freedom and comes back for revenge.",
+      "director": [
+        "William Wyler"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0052618/img",
+      "runtime": "212 min"
+    },
+    {
+      "id": "tt0070239",
+      "type": "movie",
+      "name": "Jesus Christ Superstar",
+      "poster": "https://images.metahub.space/poster/medium/tt0070239/img",
+      "releaseInfo": "1973",
+      "background": "https://images.metahub.space/background/medium/tt0070239/img",
+      "cast": [
+        "Ted Neeley",
+        "Carl Anderson",
+        "Yvonne Elliman"
+      ],
+      "description": "Film version of the musical stage play, presenting the last few weeks of Christ's life told in an anachronistic manner.",
+      "director": [
+        "Norman Jewison"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "Musical"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0070239/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt0098384",
+      "type": "movie",
+      "name": "Steel Magnolias",
+      "poster": "https://images.metahub.space/poster/medium/tt0098384/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098384/img",
+      "cast": [
+        "Shirley MacLaine",
+        "Olympia Dukakis",
+        "Sally Field"
+      ],
+      "description": "A young beautician, newly arrived in a small Louisiana town, finds work at the local salon, where a small group of women share a close bond of friendship, and welcome her into the fold.",
+      "director": [
+        "Herbert Ross"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0098384/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt0241303",
+      "type": "movie",
+      "name": "Chocolat",
+      "poster": "https://images.metahub.space/poster/medium/tt0241303/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0241303/img",
+      "cast": [
+        "Juliette Binoche",
+        "Johnny Depp",
+        "Judi Dench"
+      ],
+      "description": "Single mother Vianne Rocher and her young daughter arrive in a rural French town in the winter of 1959, and open an unusual chocolate shop that disrupts the moral fiber of the strictly Catholic townsfolk and mayor.",
+      "director": [
+        "Lasse Hallström"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0241303/img",
+      "runtime": "121 min"
+    },
+    {
+      "id": "tt3231054",
+      "type": "movie",
+      "name": "Risen",
+      "poster": "https://images.metahub.space/poster/medium/tt3231054/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3231054/img",
+      "cast": [
+        "Joseph Fiennes",
+        "Tom Felton",
+        "Peter Firth"
+      ],
+      "description": "In 33 AD, a Roman Tribune in Judea is tasked to find the missing body of Jesus Christ, who rose from the dead.",
+      "director": [
+        "Kevin Reynolds"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3231054/img",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt4902904",
+      "type": "movie",
+      "name": "The Resurrection of Gavin Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt4902904/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4902904/img",
+      "cast": [
+        "Brett Dalton",
+        "Anjelah Johnson-Reyes",
+        "Neil Flynn"
+      ],
+      "description": "A washed-up former child star, forced to do community service at a local megachurch, pretends to be a Christian to land the part of Jesus in their annual Passion Play, only to discover that the most important role of his life is f...",
+      "director": [
+        "Dallas Jenkins"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt4902904/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0142804",
+      "type": "movie",
+      "name": "Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt0142804/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0142804/img",
+      "cast": [
+        "Christopher Lambert",
+        "Mike Anscombe",
+        "Jeff J.J. Authors"
+      ],
+      "description": "Chicago homicide detectives Prudhome and Hollingsworth are assigned to investigate a murder. Both become entangled in the plot of a serial killer whose goal is to recreate the body of Christ.",
+      "director": [
+        "Russell Mulcahy"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0142804/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt15502356",
+      "type": "movie",
+      "name": "Family Dinner",
+      "poster": "https://images.metahub.space/poster/medium/tt15502356/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt15502356/img",
+      "cast": [
+        "Pia Hierzegger",
+        "Michael Pink",
+        "Nina Katlein"
+      ],
+      "description": "An overweight teenager spends the holidays at her aunt's farm in the hope of getting help to lose weight, but soon after her arrival, she begins to suspect that something is very wrong at this place.",
+      "director": [
+        "Peter Hengl"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt15502356/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt1002563",
+      "type": "movie",
+      "name": "The Young Messiah",
+      "poster": "https://images.metahub.space/poster/medium/tt1002563/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt1002563/img",
+      "cast": [
+        "Adam Greaves-Neal",
+        "Vincent Walsh",
+        "Sara Lazzaro"
+      ],
+      "description": "Tells the story of Jesus Christ at age seven as he and his family depart Egypt to return home to Nazareth. Told from his childhood perspective, it follows young Jesus as he grows into his religious identity.",
+      "director": [
+        "Cyrus Nowrasteh"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1002563/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt0163983",
+      "type": "movie",
+      "name": "Bless the Child",
+      "poster": "https://images.metahub.space/poster/medium/tt0163983/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0163983/img",
+      "cast": [
+        "Kim Basinger",
+        "Jimmy Smits",
+        "Rufus Sewell"
+      ],
+      "description": "Cody, a little girl abandoned by her mother and raised by her aunt, a nurse, is kidnapped. The girl's guardian, aided by an F.B.I. agent, learn that Cody has supernatural abilities, and the abductees are a Satanic cult willing to ...",
+      "director": [
+        "Chuck Russell"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0163983/img",
+      "runtime": "107 min"
+    }
+  ]
+}

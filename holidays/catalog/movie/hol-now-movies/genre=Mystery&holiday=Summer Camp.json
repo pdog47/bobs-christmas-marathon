@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt0080761",
+      "type": "movie",
+      "name": "Friday the 13th",
+      "poster": "https://images.metahub.space/poster/medium/tt0080761/img",
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0080761/img",
+      "cast": [
+        "Betsy Palmer",
+        "Adrienne King",
+        "Jeannine Taylor"
+      ],
+      "description": "A group of teenage camp counselors attempt to re-open an abandoned summer camp with a tragic past, but they are stalked by a mysterious, relentless killer.",
+      "director": [
+        "Sean S. Cunningham"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0080761/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt8998472",
+      "type": "movie",
+      "name": "You Might Be the Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt8998472/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8998472/img",
+      "cast": [
+        "Fran Kranz",
+        "Alyson Hannigan",
+        "Brittany S. Hall"
+      ],
+      "description": "A camp counselor suffering from blackouts finds himself surrounded by murder victims. He turns to his horror movie enthusiast friend for advice, and to contend with the idea he may be the killer.",
+      "director": [
+        "Brett Simmons"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt8998472/img",
+      "runtime": "92 min"
+    }
+  ]
+}

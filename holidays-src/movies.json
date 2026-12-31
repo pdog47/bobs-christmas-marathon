@@ -2870,7 +2870,8 @@
   "name": "Holiday Inn",
   "year": 1942,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "listchallenges-tcm"
@@ -2881,7 +2882,8 @@
   "name": "Holiday Affair",
   "year": 1949,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -2914,7 +2916,8 @@
   "name": "Bundle of Joy",
   "year": 1956,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -2925,7 +2928,8 @@
   "name": "Bachelor Mother",
   "year": 1939,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -3013,7 +3017,8 @@
   "name": "The Apartment",
   "year": 1960,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -3024,7 +3029,8 @@
   "name": "Remember the Night",
   "year": 1939,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -3112,7 +3118,8 @@
   "name": "Room for One More",
   "year": 1952,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -3134,7 +3141,8 @@
   "name": "Desk Set",
   "year": 1957,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -3266,7 +3274,8 @@
   "name": "It Happened on Fifth Avenue",
   "year": 1947,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -3343,7 +3352,8 @@
   "name": "And So They Were Married",
   "year": 1936,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -3376,7 +3386,8 @@
   "name": "Backfire",
   "year": 1950,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -3398,7 +3409,8 @@
   "name": "My Reputation",
   "year": 1946,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "classic",
   "src": "tcm2025"
@@ -6594,7 +6606,8 @@
   "name": "An Affair to Remember",
   "year": 1957,
   "holidays": [
-   "valentines"
+   "valentines",
+   "newyear"
   ],
   "group": "movie",
   "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_Valentine%27s_Day"
@@ -8012,7 +8025,8 @@
   "name": "The Godfather",
   "year": 1972,
   "holidays": [
-   "fathersday"
+   "fathersday",
+   "newyear"
   ],
   "group": "movie",
   "src": "https://www.timeout.com/film/fathers-day-movies"
@@ -9225,7 +9239,8 @@
   "name": "Can't Buy Me Love",
   "year": 1987,
   "holidays": [
-   "prom"
+   "prom",
+   "newyear"
   ],
   "group": "movie",
   "src": "https://en.wikipedia.org/wiki/Category:Films_about_proms"
@@ -9747,5 +9762,1358 @@
   ],
   "group": "movie",
   "src": "https://www.timeout.com/uk/news/5-midsummer-movies-to-watch-on-the-longest-day-of-the-year-061924"
+ },
+ {
+  "id": "tt0398712",
+  "type": "movie",
+  "name": "Assault on Precinct 13",
+  "year": 2005,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0078856",
+  "type": "movie",
+  "name": "Beyond the Poseidon Adventure",
+  "year": 1979,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0073019",
+  "type": "movie",
+  "name": "Friday Foster",
+  "year": 1975,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0409182",
+  "type": "movie",
+  "name": "Poseidon",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0368578",
+  "type": "movie",
+  "name": "Are We There Yet?",
+  "year": 2005,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0096953",
+  "type": "movie",
+  "name": "Bloodhounds of Broadway",
+  "year": 1989,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0049397",
+  "type": "movie",
+  "name": "Carnival Night",
+  "year": 1956,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0090966",
+  "type": "movie",
+  "name": "Down and Out in Beverly Hills",
+  "year": 1986,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0028843",
+  "type": "movie",
+  "name": "Every Day's a Holiday",
+  "year": 1937,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0085551",
+  "type": "movie",
+  "name": "Get Crazy",
+  "year": 1983,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0015864",
+  "type": "movie",
+  "name": "The Gold Rush",
+  "year": 1925,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0110074",
+  "type": "movie",
+  "name": "The Hudsucker Proxy",
+  "year": 1994,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0054242",
+  "type": "movie",
+  "name": "The Passionate Thief",
+  "year": 1960,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0037840",
+  "type": "movie",
+  "name": "Junior Miss",
+  "year": 1945,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt4412362",
+  "type": "movie",
+  "name": "My Big Night",
+  "year": 2015,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0185542",
+  "type": "movie",
+  "name": "New Year's Day",
+  "year": 2000,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0089697",
+  "type": "movie",
+  "name": "No Surrender",
+  "year": 1985,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0117254",
+  "type": "movie",
+  "name": "Operation Happy New Year",
+  "year": 1996,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0053143",
+  "type": "movie",
+  "name": "Operation Petticoat",
+  "year": 1959,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0086081",
+  "type": "movie",
+  "name": "Party Party",
+  "year": 1983,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0093818",
+  "type": "movie",
+  "name": "Radio Days",
+  "year": 1987,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0086465",
+  "type": "movie",
+  "name": "Trading Places",
+  "year": 1983,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1178663",
+  "type": "movie",
+  "name": "Whatever Works",
+  "year": 2009,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0137338",
+  "type": "movie",
+  "name": "200 Cigarettes",
+  "year": 1999,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt2593410",
+  "type": "movie",
+  "name": "Bridge and Tunnel",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0083833",
+  "type": "movie",
+  "name": "Diner",
+  "year": 1982,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0095169",
+  "type": "movie",
+  "name": "For Keeps?",
+  "year": 1988,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0069815",
+  "type": "movie",
+  "name": "Happy New Year",
+  "year": 1973,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0119291",
+  "type": "movie",
+  "name": "Highball",
+  "year": 1997,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt14849194",
+  "type": "movie",
+  "name": "The Holdovers",
+  "year": 2023,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt6684884",
+  "type": "movie",
+  "name": "Ladies in Black",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0458413",
+  "type": "movie",
+  "name": "A Long Way Down",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0079576",
+  "type": "movie",
+  "name": "More American Graffiti",
+  "year": 1979,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0097964",
+  "type": "movie",
+  "name": "New Year's Day",
+  "year": 1989,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0087844",
+  "type": "movie",
+  "name": "One Night Stand",
+  "year": 1984,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0477095",
+  "type": "movie",
+  "name": "Starter for 10",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1295916",
+  "type": "movie",
+  "name": "Surviving New Year's",
+  "year": 2008,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0096200",
+  "type": "movie",
+  "name": "Sweet Hearts Dance",
+  "year": 1988,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0280477",
+  "type": "movie",
+  "name": "Better Luck Tomorrow",
+  "year": 2002,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0422091",
+  "type": "movie",
+  "name": "Dhoom",
+  "year": 2004,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0137494",
+  "type": "movie",
+  "name": "Entrapment",
+  "year": 1999,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0093145",
+  "type": "movie",
+  "name": "Happy New Year",
+  "year": 1987,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0021079",
+  "type": "movie",
+  "name": "Little Caesar",
+  "year": 1931,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0135155",
+  "type": "movie",
+  "name": "Poor Sasha",
+  "year": 1997,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0120324",
+  "type": "movie",
+  "name": "A Simple Plan",
+  "year": 1998,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0137799",
+  "type": "movie",
+  "name": "Ground Control",
+  "year": 1998,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0419358",
+  "type": "movie",
+  "name": "The Poseidon Adventure",
+  "year": 2005,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0120577",
+  "type": "movie",
+  "name": "54",
+  "year": 1998,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0023775",
+  "type": "movie",
+  "name": "Baby Face",
+  "year": 1933,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0118749",
+  "type": "movie",
+  "name": "Boogie Nights",
+  "year": 1997,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0023876",
+  "type": "movie",
+  "name": "Cavalcade",
+  "year": 1933,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0020827",
+  "type": "movie",
+  "name": "The Divorcee",
+  "year": 1930,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt2334649",
+  "type": "movie",
+  "name": "Fruitvale Station",
+  "year": 2013,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0051732",
+  "type": "movie",
+  "name": "Home Before Dark",
+  "year": 1958,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0036940",
+  "type": "movie",
+  "name": "I'll Be Seeing You",
+  "year": 1944,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0076172",
+  "type": "movie",
+  "name": "I Never Promised You a Rose Garden",
+  "year": 1977,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0076327",
+  "type": "movie",
+  "name": "Looking for Mr. Goodbar",
+  "year": 1977,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0053065",
+  "type": "movie",
+  "name": "Middle of the Night",
+  "year": 1959,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1560720",
+  "type": "movie",
+  "name": "The New Year",
+  "year": 2010,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0020216",
+  "type": "movie",
+  "name": "New Year's Eve",
+  "year": 1929,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0023305",
+  "type": "movie",
+  "name": "One Way Passage",
+  "year": 1932,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0041735",
+  "type": "movie",
+  "name": "The Passionate Friends",
+  "year": 1949,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0034012",
+  "type": "movie",
+  "name": "Penny Serenade",
+  "year": 1941,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt5776858",
+  "type": "movie",
+  "name": "Phantom Thread",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0183659",
+  "type": "movie",
+  "name": "Pollock",
+  "year": 2000,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0075148",
+  "type": "movie",
+  "name": "Rocky",
+  "year": 1976,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0079817",
+  "type": "movie",
+  "name": "Rocky II",
+  "year": 1979,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0055471",
+  "type": "movie",
+  "name": "Splendor in the Grass",
+  "year": 1961,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0078333",
+  "type": "movie",
+  "name": "The Stud",
+  "year": 1978,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0032176",
+  "type": "movie",
+  "name": "'Til We Meet Again",
+  "year": 1940,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1103275",
+  "type": "movie",
+  "name": "Two Lovers",
+  "year": 2008,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0114863",
+  "type": "movie",
+  "name": "Ulysses' Gaze",
+  "year": 1995,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0080157",
+  "type": "movie",
+  "name": "Yanks",
+  "year": 1979,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0043118",
+  "type": "movie",
+  "name": "Walk Softly, Stranger",
+  "year": 1950,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0092563",
+  "type": "movie",
+  "name": "Angel Heart",
+  "year": 1987,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0075620",
+  "type": "movie",
+  "name": "The Bees",
+  "year": 1978,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0409904",
+  "type": "movie",
+  "name": "Day Watch",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0067419",
+  "type": "movie",
+  "name": "The Mephisto Waltz",
+  "year": 1971,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0063522",
+  "type": "movie",
+  "name": "Rosemary's Baby",
+  "year": 1968,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0081505",
+  "type": "movie",
+  "name": "The Shining",
+  "year": 1980,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0780607",
+  "type": "movie",
+  "name": "The Signal",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0043278",
+  "type": "movie",
+  "name": "An American in Paris",
+  "year": 1951,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0276751",
+  "type": "movie",
+  "name": "About a Boy",
+  "year": 2002,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0090583",
+  "type": "movie",
+  "name": "About Last Night",
+  "year": 1986,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1826590",
+  "type": "movie",
+  "name": "About Last Night",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0096872",
+  "type": "movie",
+  "name": "Babycakes",
+  "year": 1989,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0261184",
+  "type": "movie",
+  "name": "Come Look at Me",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0457939",
+  "type": "movie",
+  "name": "The Holiday",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1292566",
+  "type": "movie",
+  "name": "How to Be Single",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt11441606",
+  "type": "movie",
+  "name": "I Hate New Year's",
+  "year": 2020,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0989000",
+  "type": "movie",
+  "name": "In Search of a Midnight Kiss",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0987918",
+  "type": "movie",
+  "name": "The Irony of Fate 2",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0029058",
+  "type": "movie",
+  "name": "It's Love I'm After",
+  "year": 1937,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0408985",
+  "type": "movie",
+  "name": "Last Holiday",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0031602",
+  "type": "movie",
+  "name": "Made for Each Other",
+  "year": 1939,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0027979",
+  "type": "movie",
+  "name": "The Moon's Our Home",
+  "year": 1936,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0045104",
+  "type": "movie",
+  "name": "The Rose Bowl Story",
+  "year": 1952,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0108451",
+  "type": "movie",
+  "name": "Untamed Heart",
+  "year": 1993,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt2124096",
+  "type": "movie",
+  "name": "Yolki 2",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt3121434",
+  "type": "movie",
+  "name": "Yolki 3",
+  "year": 2013,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt3877844",
+  "type": "movie",
+  "name": "Yolki 1914",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt5840988",
+  "type": "movie",
+  "name": "Yolki 5",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0115504",
+  "type": "movie",
+  "name": "Alien Nation: Millennium",
+  "year": 1996,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1569364",
+  "type": "movie",
+  "name": "Black Lightning",
+  "year": 2009,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1300854",
+  "type": "movie",
+  "name": "Iron Man 3",
+  "year": 2013,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1706620",
+  "type": "movie",
+  "name": "Snowpiercer",
+  "year": 2013,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0054387",
+  "type": "movie",
+  "name": "The Time Machine",
+  "year": 1960,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0104779",
+  "type": "movie",
+  "name": "Bitter Moon",
+  "year": 1992,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0058402",
+  "type": "movie",
+  "name": "Night Train to Paris",
+  "year": 1964,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt3247714",
+  "type": "movie",
+  "name": "Survivor",
+  "year": 2015,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0288243",
+  "type": "movie",
+  "name": "Taboo",
+  "year": 2002,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0164212",
+  "type": "movie",
+  "name": "Under Suspicion",
+  "year": 2000,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0099422",
+  "type": "movie",
+  "name": "Dick Tracy",
+  "year": 1990,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0054135",
+  "type": "movie",
+  "name": "Ocean's Eleven",
+  "year": 1960,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0055320",
+  "type": "movie",
+  "name": "Il posto",
+  "year": 1961,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt4513674",
+  "type": "movie",
+  "name": "Café Society",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0073179",
+  "type": "movie",
+  "name": "The Irony of Fate, or Enjoy Your Bath!",
+  "year": 1976,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1000774",
+  "type": "movie",
+  "name": "Sex and the City",
+  "year": 2008,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt1782568",
+  "type": "movie",
+  "name": "Six Degrees of Celebration",
+  "year": 2010,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0116118",
+  "type": "movie",
+  "name": "Doctor Who: The Movie",
+  "year": 1996,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0169858",
+  "type": "movie",
+  "name": "Neon Genesis Evangelion: The End of Evangelion",
+  "year": 1997,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0756321",
+  "type": "movie",
+  "name": "New Year's Adventures of Masha and Vitia",
+  "year": 1975,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt21651560",
+  "type": "movie",
+  "name": "V/H/S/99",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
  }
 ]

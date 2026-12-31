@@ -1,0 +1,79 @@
+{
+  "metas": [
+    {
+      "id": "tt0037913",
+      "type": "movie",
+      "name": "Mildred Pierce",
+      "poster": "https://images.metahub.space/poster/medium/tt0037913/img",
+      "releaseInfo": "1945",
+      "background": "https://images.metahub.space/background/medium/tt0037913/img",
+      "cast": [
+        "Joan Crawford",
+        "Jack Carson",
+        "Zachary Scott"
+      ],
+      "description": "A hard-working mother inches towards disaster as she divorces her husband and starts a successful restaurant business to support her spoiled daughter.",
+      "director": [
+        "Michael Curtiz"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Film-Noir"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0037913/img",
+      "runtime": "111 min"
+    },
+    {
+      "id": "tt0103074",
+      "type": "movie",
+      "name": "Thelma & Louise",
+      "poster": "https://images.metahub.space/poster/medium/tt0103074/img",
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0103074/img",
+      "cast": [
+        "Susan Sarandon",
+        "Geena Davis",
+        "Harvey Keitel"
+      ],
+      "description": "An Arkansas waitress and a housewife shoot a rapist and take off in a '66 Thunderbird.",
+      "director": [
+        "Ridley Scott"
+      ],
+      "genres": [
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0103074/img",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt0111127",
+      "type": "movie",
+      "name": "Serial Mom",
+      "poster": "https://images.metahub.space/poster/medium/tt0111127/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0111127/img",
+      "cast": [
+        "Kathleen Turner",
+        "Sam Waterston",
+        "Ricki Lake"
+      ],
+      "description": "She's the perfect all-American parent: a great cook and homemaker, a devoted recycler, and a woman who'll literally kill to keep her children happy.",
+      "director": [
+        "John Waters"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0111127/img",
+      "runtime": "94 min"
+    }
+  ]
+}

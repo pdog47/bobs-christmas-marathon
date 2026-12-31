@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt0247745",
+      "type": "movie",
+      "name": "Super Troopers",
+      "poster": "https://images.metahub.space/poster/medium/tt0247745/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0247745/img",
+      "cast": [
+        "Jay Chandrasekhar",
+        "Kevin Heffernan",
+        "André Vippolis"
+      ],
+      "description": "Five Vermont state troopers, avid pranksters with a knack for screwing up, try to save their jobs and out-do the local police department by solving a crime.",
+      "director": [
+        "Jay Chandrasekhar"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0247745/img",
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0242423",
+      "type": "movie",
+      "name": "Dude, Where's My Car?",
+      "poster": "https://images.metahub.space/poster/medium/tt0242423/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0242423/img",
+      "cast": [
+        "Ashton Kutcher",
+        "Seann William Scott",
+        "Jennifer Garner"
+      ],
+      "description": "Two potheads wake up after a night of partying and cannot remember where they parked their car.",
+      "director": [
+        "Danny Leiner"
+      ],
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0242423/img",
+      "runtime": "83 min"
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "metas": [
+    {
+      "id": "tt0054042",
+      "type": "movie",
+      "name": "Macario",
+      "poster": "https://images.metahub.space/poster/medium/tt0054042/img",
+      "releaseInfo": "1960",
+      "background": "https://images.metahub.space/background/medium/tt0054042/img",
+      "cast": [
+        "Ignacio López Tarso",
+        "Pina Pellicer",
+        "Enrique Lucero"
+      ],
+      "description": "Poor and hungry peasant Macario wishes to have a good meal for All Saint's Day. After his wife cooks him a turkey he has three apparitions: The Devil, God, and the Death.",
+      "director": [
+        "Roberto Gavaldón"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdbRating": "8.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0054042/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0327597",
+      "type": "movie",
+      "name": "Coraline",
+      "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt0327597/img",
+      "cast": [
+        "Dakota Fanning",
+        "Teri Hatcher",
+        "John Hodgman"
+      ],
+      "description": "Wandering her rambling old house in her boring new town, a young girl discovers a hidden door to a strangely idealized version of her life that seems too good to be true.",
+      "director": [
+        "Henry Selick"
+      ],
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0327597/img",
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0200659",
+      "type": "movie",
+      "name": "Ghostwatch",
+      "poster": "https://images.metahub.space/poster/medium/tt0200659/img",
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0200659/img",
+      "cast": [
+        "Michael Parkinson",
+        "Sarah Greene",
+        "Mike Smith"
+      ],
+      "description": "In a \"live\" broadcast on Halloween night, a BBC team investigate a reported poltergeist in an ordinary London home.",
+      "director": [
+        "Lesley Manning"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0200659/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0210070",
+      "type": "movie",
+      "name": "Ginger Snaps",
+      "poster": "https://images.metahub.space/poster/medium/tt0210070/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0210070/img",
+      "cast": [
+        "Emily Perkins",
+        "Katharine Isabelle",
+        "Kris Lemche"
+      ],
+      "description": "Two death-obsessed sisters, outcasts in their suburban neighborhood, must deal with the tragic consequences when one of them is bitten by a deadly werewolf.",
+      "director": [
+        "John Fawcett"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0210070/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt0082776",
+      "type": "movie",
+      "name": "Ms .45",
+      "poster": "https://images.metahub.space/poster/medium/tt0082776/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082776/img",
+      "cast": [
+        "Zoë Lund",
+        "Bogey",
+        "Albert Sinkys"
+      ],
+      "description": "After being attacked and raped twice in one day, a timid, mute seamstress takes to the streets of New York City with a .45 caliber pistol and a thirst for revenge.",
+      "director": [
+        "Abel Ferrara"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0082776/img",
+      "runtime": "81 min"
+    },
+    {
+      "id": "tt1502407",
+      "type": "movie",
+      "name": "Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1502407/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt1502407/img",
+      "cast": [
+        "Jamie Lee Curtis",
+        "Judy Greer",
+        "Andi Matichak"
+      ],
+      "description": "Laurie Strode confronts her long-time foe, Michael Myers, the masked figure who has haunted her since she narrowly escaped his killing spree on Halloween night four decades ago.",
+      "director": [
+        "David Gordon Green"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1502407/img",
+      "runtime": "106 min"
+    },
+    {
+      "id": "tt0384286",
+      "type": "movie",
+      "name": "Cry Wolf",
+      "poster": "https://images.metahub.space/poster/medium/tt0384286/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0384286/img",
+      "cast": [
+        "Julian Morris",
+        "Lindy Booth",
+        "Jared Padalecki"
+      ],
+      "description": "Eight unsuspecting high school seniors at a posh boarding school, who delight themselves on playing games of lies, come face-to-face with terror and learn that nobody believes a liar - even when they're telling the truth.",
+      "director": [
+        "Jeff Wadlow"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0384286/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0467421",
+      "type": "movie",
+      "name": "Twitches",
+      "poster": "https://images.metahub.space/poster/medium/tt0467421/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0467421/img",
+      "cast": [
+        "Tia Mowry",
+        "Tamera Mowry-Housley",
+        "Kristen Wilson"
+      ],
+      "description": "Twin witches who were separated at birth and were adopted by two different families meet on their 21st birthday and must use their powers to save the world in which they were born, where their birth mother still lives.",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0467421/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0090917",
+      "type": "movie",
+      "name": "Deadly Friend",
+      "poster": "https://images.metahub.space/poster/medium/tt0090917/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0090917/img",
+      "cast": [
+        "Matthew Labyorteaux",
+        "Kristy Swanson",
+        "Michael Sharrett"
+      ],
+      "description": "After his friend is killed by her abusive father, the new kid in town attempts to save her by implanting a robotic microchip into her brain.",
+      "director": [
+        "Wes Craven"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0090917/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt10665338",
+      "type": "movie",
+      "name": "Halloween Kills",
+      "poster": "https://images.metahub.space/poster/medium/tt10665338/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt10665338/img",
+      "cast": [
+        "Jamie Lee Curtis",
+        "Judy Greer",
+        "Andi Matichak"
+      ],
+      "description": "Surviving victims of Michael Myers form a vigilante mob and vow to end his reign of terror.",
+      "director": [
+        "David Gordon Green"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt10665338/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt5183500",
+      "type": "movie",
+      "name": "The Terror of Hallow's Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt5183500/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5183500/img",
+      "cast": [
+        "Caleb Thomas",
+        "Sarah Lancaster",
+        "Annie Read"
+      ],
+      "description": "After a fifteen-year-old is brutally beaten up by High School bullies, his wish for revenge unknowingly unleashes the Terror of Halloween.",
+      "director": [
+        "Todd Tucker"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt5183500/img",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt0013223",
+      "type": "movie",
+      "name": "The Headless Horseman",
+      "poster": "https://images.metahub.space/poster/medium/tt0013223/img",
+      "releaseInfo": "1922",
+      "background": "https://images.metahub.space/background/medium/tt0013223/img",
+      "cast": [
+        "Will Rogers",
+        "Lois Meredith",
+        "Ben Hendricks Jr.",
+        "Charles Graham"
+      ],
+      "description": "The village of Sleepy Hollow is getting ready to greet the new schoolteacher, Ichabod Crane, who is coming from New York. Crane has already heard of the village's legendary ghost, a headless horseman who is said to be searching for the head that he lost in battle. The schoolteacher has barely arrived when he begins to pursue the beautiful young heiress Katrina Van Tassel, angering Abraham Van Brunt, who is courting her. Crane's harsh, small-minded approach to teaching also turns some of the villagers against him. Soon there many who would like to see him leave the village altogether.",
+      "director": [
+        "Edward D. Venturini"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0013223/img",
+      "runtime": "68 min"
+    },
+    {
+      "id": "tt2036376",
+      "type": "movie",
+      "name": "Girls Against Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt2036376/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2036376/img",
+      "cast": [
+        "Nicole LaLiberte",
+        "Danielle Panabaker",
+        "Matthew Rauch"
+      ],
+      "description": "After a series of bad experiences with men, Shae teams up with her co-worker, Lu, who has a simple, deadly way of dealing with the opposite sex.",
+      "director": [
+        "Austin Chick"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt2036376/img",
+      "runtime": "87 min"
+    },
+    {
+      "id": "tt3827684",
+      "type": "movie",
+      "name": "The Hollow",
+      "poster": "https://images.metahub.space/poster/medium/tt3827684/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3827684/img",
+      "cast": [
+        "Jeff Fahey",
+        "James Callis",
+        "William Sadler"
+      ],
+      "description": "When a U.S. congressman's daughter passing through a small town in Mississippi dies in a mysterious triple homicide, a team of F.B.I. agents descends to investigate, the team's brilliant but jaded lead agent battling demons both p...",
+      "director": [
+        "Miles Doleac"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt3827684/img",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt2872810",
+      "type": "movie",
+      "name": "Mischief Night",
+      "poster": "https://images.metahub.space/poster/medium/tt2872810/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt2872810/img",
+      "cast": [
+        "Noell Coet",
+        "Daniel Hugh Kelly",
+        "Charlie O'Connell"
+      ],
+      "description": "Young Emily Walton, who has suffered from psychosomatic blindness ever since the car accident that took her mother's life, must summon every instinct at her disposal to protect herself and her loved ones from a mysterious intruder.",
+      "director": [
+        "Richard Schenkman"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt2872810/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt3305844",
+      "type": "movie",
+      "name": "Hellions",
+      "poster": "https://images.metahub.space/poster/medium/tt3305844/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3305844/img",
+      "cast": [
+        "Chloe Rose",
+        "Rachel Wilson",
+        "Rossif Sutherland"
+      ],
+      "description": "A teenager must survive a Halloween night from Hell when malevolent trick-or-treaters come knocking at her door.",
+      "director": [
+        "Bruce McDonald"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt3305844/img",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt0072792",
+      "type": "movie",
+      "name": "The Clown Murders",
+      "poster": "https://images.metahub.space/poster/medium/tt0072792/img",
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0072792/img",
+      "cast": [
+        "Stephen Young",
+        "Susan Keller",
+        "Lawrence Dane"
+      ],
+      "description": "Four men kidnap an old girlfriend on Halloween night as a joke to ruin a real estate deal, only to have a very real clown-masked killer stalk them seeking revenge.",
+      "director": [
+        "Martyn Burke"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0072792/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt1861343",
+      "type": "movie",
+      "name": "Hayride",
+      "poster": "https://images.metahub.space/poster/medium/tt1861343/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1861343/img",
+      "cast": [
+        "Richard Tyson",
+        "Sherri Eakin",
+        "Jeremy Ivy"
+      ],
+      "description": "A college student returning home for Halloween is forced to face his childhood fears when an escaped killer takes refuge in his family's \"Haunted Hayride\".",
+      "director": [
+        "Terron R. Parsons"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "3.4",
+      "logo": "https://images.metahub.space/logo/medium/tt1861343/img",
+      "runtime": "93 min"
+    }
+  ]
+}

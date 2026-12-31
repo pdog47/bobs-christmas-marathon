@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt0443706",
+      "type": "movie",
+      "name": "Zodiac",
+      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0443706/img",
+      "cast": [
+        "Jake Gyllenhaal",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
+      ],
+      "description": "Between 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree.",
+      "director": [
+        "David Fincher"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0443706/img",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt0118571",
+      "type": "movie",
+      "name": "Air Force One",
+      "poster": "https://images.metahub.space/poster/medium/tt0118571/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0118571/img",
+      "cast": [
+        "Harrison Ford",
+        "Gary Oldman",
+        "Glenn Close"
+      ],
+      "description": "The US President must save himself and his family when Air Force One is hijacked by communist radicals with them on board.",
+      "director": [
+        "Wolfgang Petersen"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0118571/img",
+      "runtime": "124 min"
+    }
+  ]
+}

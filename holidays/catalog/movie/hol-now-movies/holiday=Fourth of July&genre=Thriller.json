@@ -1,0 +1,78 @@
+{
+  "metas": [
+    {
+      "id": "tt1713476",
+      "type": "movie",
+      "name": "The Bay",
+      "poster": "https://images.metahub.space/poster/medium/tt1713476/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1713476/img",
+      "cast": [
+        "Will Rogers",
+        "Kristen Connolly",
+        "Kether Donohue"
+      ],
+      "description": "Chaos breaks out in a small Maryland town after an ecological disaster occurs.",
+      "director": [
+        "Barry Levinson"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1713476/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt10342730",
+      "type": "movie",
+      "name": "Spiral",
+      "poster": "https://images.metahub.space/poster/medium/tt10342730/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt10342730/img",
+      "cast": [
+        "Chris Rock",
+        "Samuel L. Jackson",
+        "Max Minghella"
+      ],
+      "description": "In this new chapter from the Book of Saw, a detective and his partner investigate grisly murders that are eerily reminiscent of the past.",
+      "director": [
+        "Darren Lynn Bousman"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt10342730/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
+    }
+  ]
+}

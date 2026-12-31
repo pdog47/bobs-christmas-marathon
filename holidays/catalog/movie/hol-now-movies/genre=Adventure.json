@@ -1,0 +1,327 @@
+{
+  "metas": [
+    {
+      "id": "tt0015864",
+      "type": "movie",
+      "name": "The Gold Rush",
+      "poster": "https://images.metahub.space/poster/medium/tt0015864/img",
+      "releaseInfo": "1925",
+      "background": "https://images.metahub.space/background/medium/tt0015864/img",
+      "cast": [
+        "Charles Chaplin",
+        "Mack Swain",
+        "Tom Murray"
+      ],
+      "description": "A prospector goes to the Klondike during the 1890s gold rush in hopes of making his fortune, and is smitten with a girl he sees in a dance hall.",
+      "director": [
+        "Charles Chaplin"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0015864/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0054387",
+      "type": "movie",
+      "name": "The Time Machine",
+      "poster": "https://images.metahub.space/poster/medium/tt0054387/img",
+      "releaseInfo": "1960",
+      "background": "https://images.metahub.space/background/medium/tt0054387/img",
+      "cast": [
+        "Rod Taylor",
+        "Alan Young",
+        "Yvette Mimieux"
+      ],
+      "description": "A turn-of-the-century inventor's vision for a utopian society is disillusioned when travelling forward in time reveals a dark and dangerous fate for humanity.",
+      "director": [
+        "George Pal"
+      ],
+      "genres": [
+        "Adventure",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0054387/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt1300854",
+      "type": "movie",
+      "name": "Iron Man 3",
+      "poster": "https://images.metahub.space/poster/medium/tt1300854/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1300854/img",
+      "cast": [
+        "Robert Downey Jr.",
+        "Guy Pearce",
+        "Gwyneth Paltrow"
+      ],
+      "description": "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution.",
+      "director": [
+        "Shane Black"
+      ],
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt1300854/img",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt0069113",
+      "type": "movie",
+      "name": "The Poseidon Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt0069113/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0069113/img",
+      "cast": [
+        "Gene Hackman",
+        "Ernest Borgnine",
+        "Shelley Winters"
+      ],
+      "description": "A group of passengers must embark on a harrowing struggle for survival after a rogue wave capsizes their cruise ship at sea.",
+      "director": [
+        "Ronald Neame"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0069113/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt0422091",
+      "type": "movie",
+      "name": "Dhoom",
+      "poster": "https://images.metahub.space/poster/medium/tt0422091/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0422091/img",
+      "cast": [
+        "Abhishek Bachchan",
+        "John Abraham",
+        "Uday Chopra"
+      ],
+      "description": "When a gang of suave, motorbike-riding robbers sweep through Mumbai, a no-nonsense detective teams up with a quirky mechanic to hunt them down.",
+      "director": [
+        "Sanjay Gadhvi"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0422091/img",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt0135155",
+      "type": "movie",
+      "name": "Poor Sasha",
+      "poster": "https://images.metahub.space/poster/medium/tt0135155/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0135155/img",
+      "cast": [
+        "Aleksandr Zbruev",
+        "Vera Glagoleva",
+        "Yuliya Chernova"
+      ],
+      "description": "On New Year's Eve, a girl wants to rob her rich mother's bank so that she stops working so hard and starts spending time with her daughter. The girl lacks parental warmth, her mother feels uncomfortable without a loved one.",
+      "director": [
+        "Tigran Keosayan"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0135155/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0116118",
+      "type": "movie",
+      "name": "Doctor Who: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0116118/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0116118/img",
+      "cast": [
+        "Paul McGann",
+        "Eric Roberts",
+        "Daphne Ashbrook"
+      ],
+      "description": "The newly-regenerated Doctor takes on the Master on the turn of the millennium, 31 December 1999.",
+      "director": [
+        "Geoffrey Sax"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0116118/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0409182",
+      "type": "movie",
+      "name": "Poseidon",
+      "poster": "https://images.metahub.space/poster/medium/tt0409182/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0409182/img",
+      "cast": [
+        "Richard Dreyfuss",
+        "Kurt Russell",
+        "Emmy Rossum"
+      ],
+      "description": "On New Year's Eve, the luxury ocean liner Poseidon capsizes after being swamped by a rogue wave. The survivors are left to fight for their lives as they attempt to escape the sinking ship.",
+      "director": [
+        "Wolfgang Petersen"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0409182/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0137799",
+      "type": "movie",
+      "name": "Ground Control",
+      "poster": "https://images.metahub.space/poster/medium/tt0137799/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0137799/img",
+      "cast": [
+        "Kiefer Sutherland",
+        "Robert Sean Leonard",
+        "Bruce McGill"
+      ],
+      "description": "A disgraced former air traffic controller is called back into service when the airport's traffic control system malfunctions.",
+      "director": [
+        "Richard Howard"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0137799/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0368578",
+      "type": "movie",
+      "name": "Are We There Yet?",
+      "poster": "https://images.metahub.space/poster/medium/tt0368578/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0368578/img",
+      "cast": [
+        "Ice Cube",
+        "Nia Long",
+        "Aleisha Allen"
+      ],
+      "description": "To impress a foxy divorcee, ladies' man Nick offers to take her kids on an extended road trip, unaware of the torture he's in for.",
+      "director": [
+        "Brian Levant"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0368578/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0078856",
+      "type": "movie",
+      "name": "Beyond the Poseidon Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt0078856/img",
+      "releaseInfo": "1979",
+      "background": "https://images.metahub.space/background/medium/tt0078856/img",
+      "cast": [
+        "Michael Caine",
+        "Sally Field",
+        "Telly Savalas"
+      ],
+      "description": "An extension of the previous film, wherein a group of adventurers return to the overturned ship to seek several fortunes.",
+      "director": [
+        "Irwin Allen"
+      ],
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0078856/img",
+      "runtime": "114 min"
+    },
+    {
+      "id": "tt9805504",
+      "type": "movie",
+      "name": "Break",
+      "poster": "https://images.metahub.space/poster/medium/tt9805504/img",
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt9805504/img",
+      "cast": [
+        "Irina Antonenko",
+        "Andrey Nazimov",
+        "Denis Kosyakov"
+      ],
+      "description": "Five young adults, who want to celebrate New Years Eve on top of a mountain, one of them drops out, they get stuck in a gondola lift. What started out as an adventurous party, soon becomes a fight for survival.",
+      "director": [
+        "Tigran Sahakyan"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt9805504/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0419358",
+      "type": "movie",
+      "name": "The Poseidon Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt0419358/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0419358/img",
+      "cast": [
+        "Adam Baldwin",
+        "Rutger Hauer",
+        "Steve Guttenberg"
+      ],
+      "description": "A cruise ship succumbs to a terrorist act and capsizes on New Year's eve. A ragtag group of survivors, spearheaded by a Priest and a homeland security agent, must journey through the upside down vessel and attempt an escape.",
+      "director": [
+        "John Putch"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "4.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0419358/img",
+      "runtime": "173 min"
+    }
+  ]
+}

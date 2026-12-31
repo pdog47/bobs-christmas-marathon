@@ -1,0 +1,79 @@
+{
+  "metas": [
+    {
+      "id": "tt0097351",
+      "type": "movie",
+      "name": "Field of Dreams",
+      "poster": "https://images.metahub.space/poster/medium/tt0097351/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097351/img",
+      "cast": [
+        "Kevin Costner",
+        "James Earl Jones",
+        "Ray Liotta"
+      ],
+      "description": "Iowa farmer Ray Kinsella is inspired by a voice he can't ignore to pursue a dream he can hardly believe. Supported by his wife, Ray begins the quest by turning his ordinary cornfield into a place where dreams can come true.",
+      "director": [
+        "Phil Alden Robinson"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0097351/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt1389137",
+      "type": "movie",
+      "name": "We Bought a Zoo",
+      "poster": "https://images.metahub.space/poster/medium/tt1389137/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1389137/img",
+      "cast": [
+        "Matt Damon",
+        "Scarlett Johansson",
+        "Thomas Haden Church"
+      ],
+      "description": "Set in Southern California, a father moves his young family to the countryside to renovate and re-open a struggling zoo.",
+      "director": [
+        "Cameron Crowe"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1389137/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt0101862",
+      "type": "movie",
+      "name": "Father of the Bride",
+      "poster": "https://images.metahub.space/poster/medium/tt0101862/img",
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101862/img",
+      "cast": [
+        "Steve Martin",
+        "Diane Keaton",
+        "Martin Short"
+      ],
+      "description": "With his daughter's wedding approaching, a father finds himself reluctant to let her go.",
+      "director": [
+        "Charles Shyer"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0101862/img",
+      "runtime": "105 min"
+    }
+  ]
+}

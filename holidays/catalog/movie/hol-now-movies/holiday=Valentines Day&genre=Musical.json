@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt0053291",
+      "type": "movie",
+      "name": "Some Like It Hot",
+      "poster": "https://images.metahub.space/poster/medium/tt0053291/img",
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0053291/img",
+      "cast": [
+        "Marilyn Monroe",
+        "Tony Curtis",
+        "Jack Lemmon"
+      ],
+      "description": "After two male musicians witness a mob hit, they flee the state in an all-female band disguised as women, but further complications set in.",
+      "director": [
+        "Billy Wilder"
+      ],
+      "genres": [
+        "Comedy",
+        "Music",
+        "Romance"
+      ],
+      "imdbRating": "8.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0053291/img",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt0094752",
+      "type": "movie",
+      "name": "Black Roses",
+      "poster": "https://images.metahub.space/poster/medium/tt0094752/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0094752/img",
+      "cast": [
+        "John Martin",
+        "Ken Swofford",
+        "Sal Viviano"
+      ],
+      "description": "Demons hypnotize the general public by posing as a rock and roll band.",
+      "director": [
+        "John Fasano"
+      ],
+      "genres": [
+        "Horror",
+        "Music"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0094752/img",
+      "runtime": "90 min"
+    }
+  ]
+}

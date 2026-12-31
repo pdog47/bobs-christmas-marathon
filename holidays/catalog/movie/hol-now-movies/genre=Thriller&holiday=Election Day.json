@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "tt0056218",
+      "type": "movie",
+      "name": "The Manchurian Candidate",
+      "poster": "https://images.metahub.space/poster/medium/tt0056218/img",
+      "releaseInfo": "1962",
+      "background": "https://images.metahub.space/background/medium/tt0056218/img",
+      "cast": [
+        "Frank Sinatra",
+        "Laurence Harvey",
+        "Janet Leigh"
+      ],
+      "description": "An American POW in the Korean War is brainwashed as an unwitting assassin for an international Communist conspiracy.",
+      "director": [
+        "John Frankenheimer"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0056218/img",
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt1124035",
+      "type": "movie",
+      "name": "The Ides of March",
+      "poster": "https://images.metahub.space/poster/medium/tt1124035/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1124035/img",
+      "cast": [
+        "Paul Giamatti",
+        "George Clooney",
+        "Philip Seymour Hoffman"
+      ],
+      "description": "A campaign press secretary becomes involved in a scandal that threatens his candidate's election chances.",
+      "director": [
+        "George Clooney"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt1124035/img",
+      "runtime": "101 min"
+    }
+  ]
+}

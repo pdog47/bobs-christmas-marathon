@@ -1,0 +1,102 @@
+{
+  "metas": [
+    {
+      "id": "tt0120669",
+      "type": "movie",
+      "name": "Fear and Loathing in Las Vegas",
+      "poster": "https://images.metahub.space/poster/medium/tt0120669/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120669/img",
+      "cast": [
+        "Johnny Depp",
+        "Benicio Del Toro",
+        "Tobey Maguire"
+      ],
+      "description": "An oddball journalist and his psychopathic lawyer travel to Las Vegas for a series of psychedelic escapades.",
+      "director": [
+        "Terry Gilliam"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0120669/img",
+      "runtime": "118 min"
+    },
+    {
+      "id": "tt0113118",
+      "type": "movie",
+      "name": "Friday",
+      "poster": "https://images.metahub.space/poster/medium/tt0113118/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113118/img",
+      "cast": [
+        "Ice Cube",
+        "Chris Tucker",
+        "Nia Long"
+      ],
+      "description": "It's Friday, and Craig and Smokey must come up with $200 they owe a local bully or there won't be a Saturday.",
+      "director": [
+        "F. Gary Gray"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0113118/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0083929",
+      "type": "movie",
+      "name": "Fast Times at Ridgemont High",
+      "poster": "https://images.metahub.space/poster/medium/tt0083929/img",
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083929/img",
+      "cast": [
+        "Sean Penn",
+        "Jennifer Jason Leigh",
+        "Judge Reinhold"
+      ],
+      "description": "A group of Southern California high school students ignore their studies in favor of indulging in their teenage distractions.",
+      "director": [
+        "Amy Heckerling"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0083929/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt1791528",
+      "type": "movie",
+      "name": "Inherent Vice",
+      "poster": "https://images.metahub.space/poster/medium/tt1791528/img",
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt1791528/img",
+      "cast": [
+        "Joaquin Phoenix",
+        "Josh Brolin",
+        "Owen Wilson"
+      ],
+      "description": "In 1970, drug-fueled Los Angeles private investigator Larry \"Doc\" Sportello investigates the disappearance of a former girlfriend.",
+      "director": [
+        "Paul Thomas Anderson"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1791528/img",
+      "runtime": "149 min"
+    }
+  ]
+}

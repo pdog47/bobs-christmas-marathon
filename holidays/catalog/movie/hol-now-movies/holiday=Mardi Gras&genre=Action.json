@@ -1,0 +1,78 @@
+{
+  "metas": [
+    {
+      "id": "tt3393786",
+      "type": "movie",
+      "name": "Jack Reacher: Never Go Back",
+      "poster": "https://images.metahub.space/poster/medium/tt3393786/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3393786/img",
+      "cast": [
+        "Tom Cruise",
+        "Cobie Smulders",
+        "Aldis Hodge"
+      ],
+      "description": "Investigator Jack Reacher goes on the lam to uncover the truth behind a major government conspiracy that involves the death of U.S. soldiers.",
+      "director": [
+        "Edward Zwick"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt3393786/img",
+      "runtime": "118 min"
+    },
+    {
+      "id": "tt1656186",
+      "type": "movie",
+      "name": "Stolen",
+      "poster": "https://images.metahub.space/poster/medium/tt1656186/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1656186/img",
+      "cast": [
+        "Nicolas Cage",
+        "Malin Akerman",
+        "Josh Lucas"
+      ],
+      "description": "A former thief frantically searches for his missing daughter, who has been kidnapped and locked in the trunk of a taxi.",
+      "director": [
+        "Simon West"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1656186/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt0219653",
+      "type": "movie",
+      "name": "Dracula 2000",
+      "poster": "https://images.metahub.space/poster/medium/tt0219653/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0219653/img",
+      "cast": [
+        "Gerard Butler",
+        "Justine Waddell",
+        "Jonny Lee Miller"
+      ],
+      "description": "Dracula slakes his blood thirst and renews his search for love in New Orleans.",
+      "director": [
+        "Patrick Lussier"
+      ],
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0219653/img",
+      "runtime": "99 min"
+    }
+  ]
+}

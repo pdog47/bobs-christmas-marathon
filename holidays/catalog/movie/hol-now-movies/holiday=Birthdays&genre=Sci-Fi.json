@@ -1,0 +1,53 @@
+{
+  "metas": [
+    {
+      "id": "tt8663516",
+      "type": "movie",
+      "name": "Child's Play",
+      "poster": "https://images.metahub.space/poster/medium/tt8663516/img",
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt8663516/img",
+      "cast": [
+        "Tim Matheson",
+        "Ben Daon",
+        "Zahra Anderson"
+      ],
+      "description": "A mother gives her 13-year-old son a toy doll for his birthday, unaware of its more sinister nature.",
+      "director": [
+        "Lars Klevberg"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt8663516/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0070423",
+      "type": "movie",
+      "name": "The Mutations",
+      "poster": "https://images.metahub.space/poster/medium/tt0070423/img",
+      "releaseInfo": "1974",
+      "background": "https://images.metahub.space/background/medium/tt0070423/img",
+      "cast": [
+        "Donald Pleasence",
+        "Tom Baker",
+        "Brad Harris"
+      ],
+      "description": "A rogue biologist abducts students to accelerate evolution through genetic hybridization. He grafts botanical traits onto human subjects within a secluded laboratory while employing a disfigured assistant to procure fresh biologic...",
+      "director": [
+        "Jack Cardiff"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0070423/img",
+      "runtime": "92 min"
+    }
+  ]
+}

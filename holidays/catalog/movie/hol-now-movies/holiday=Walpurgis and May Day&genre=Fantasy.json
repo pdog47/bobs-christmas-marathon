@@ -1,0 +1,80 @@
+{
+  "metas": [
+    {
+      "id": "tt0013257",
+      "type": "movie",
+      "name": "Häxan",
+      "poster": "https://images.metahub.space/poster/medium/tt0013257/img",
+      "releaseInfo": "1922",
+      "background": "https://images.metahub.space/background/medium/tt0013257/img",
+      "cast": [
+        "Benjamin Christensen",
+        "Elisabeth Christensen",
+        "Maren Pedersen"
+      ],
+      "description": "Fictionalized documentary showing the evolution of witchcraft, from its pagan roots to its confusion with hysteria in Eastern Europe.",
+      "director": [
+        "Benjamin Christensen"
+      ],
+      "genres": [
+        "Documentary",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0013257/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0021814",
+      "type": "movie",
+      "name": "Dracula",
+      "poster": "https://images.metahub.space/poster/medium/tt0021814/img",
+      "releaseInfo": "1931",
+      "background": "https://images.metahub.space/background/medium/tt0021814/img",
+      "cast": [
+        "Bela Lugosi",
+        "Helen Chandler",
+        "David Manners"
+      ],
+      "description": "Transylvanian vampire Count Dracula bends a naive real estate agent to his will, then takes up residence at a London estate where he sleeps in his coffin by day and searches for potential victims by night.",
+      "director": [
+        "Tod Browning",
+        "Karl Freund"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0021814/img",
+      "runtime": "74 min"
+    },
+    {
+      "id": "tt0091829",
+      "type": "movie",
+      "name": "Rawhead Rex",
+      "poster": "https://images.metahub.space/poster/medium/tt0091829/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091829/img",
+      "cast": [
+        "David Dukes",
+        "Kelly Piper",
+        "Hugh O'Conor"
+      ],
+      "description": "An ancient creature called Rawhead is awakened from its slumber near an Irish village and goes on a rampage killing anyone in sight.",
+      "director": [
+        "George Pavlou"
+      ],
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0091829/img",
+      "runtime": "89 min"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "metas": [
+    {
+      "id": "tt0407887",
+      "type": "movie",
+      "name": "The Departed",
+      "poster": "https://images.metahub.space/poster/medium/tt0407887/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0407887/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Matt Damon",
+        "Jack Nicholson"
+      ],
+      "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "8.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0407887/img",
+      "runtime": "151 min"
+    },
+    {
+      "id": "tt0144117",
+      "type": "movie",
+      "name": "The Boondock Saints",
+      "poster": "https://images.metahub.space/poster/medium/tt0144117/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0144117/img",
+      "cast": [
+        "Willem Dafoe",
+        "Sean Patrick Flanery",
+        "Norman Reedus"
+      ],
+      "description": "Two Irish Catholic brothers become vigilantes in order to try to wipe out Boston's criminal underworld in the name of God.",
+      "director": [
+        "Troy Duffy"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0144117/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt0217505",
+      "type": "movie",
+      "name": "Gangs of New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0217505/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0217505/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Cameron Diaz",
+        "Daniel Day-Lewis"
+      ],
+      "description": "In 1862, Amsterdam Vallon returns to the Five Points area of New York City seeking revenge against Bill the Butcher; his father's killer.",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0217505/img",
+      "runtime": "168 min"
+    },
+    {
+      "id": "tt0075930",
+      "type": "movie",
+      "name": "God Told Me To",
+      "poster": "https://images.metahub.space/poster/medium/tt0075930/img",
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0075930/img",
+      "cast": [
+        "Tony Lo Bianco",
+        "Deborah Raffin",
+        "Sandy Dennis"
+      ],
+      "description": "A New York detective investigates a series of murders committed by random New Yorkers who claim that \"God told them to.\"",
+      "director": [
+        "Larry Cohen"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0075930/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0095583",
+      "type": "movie",
+      "name": "Maniac Cop",
+      "poster": "https://images.metahub.space/poster/medium/tt0095583/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095583/img",
+      "cast": [
+        "Tom Atkins",
+        "Bruce Campbell",
+        "Laurene Landon"
+      ],
+      "description": "A killer dressed in a police uniform begins murdering innocent people on the streets of New York City.",
+      "director": [
+        "William Lustig"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
+      "runtime": "85 min"
+    }
+  ]
+}
