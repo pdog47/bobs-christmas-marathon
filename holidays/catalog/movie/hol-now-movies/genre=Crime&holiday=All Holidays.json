@@ -247,56 +247,6 @@
       "runtime": "93 min"
     },
     {
-      "id": "tt0037913",
-      "type": "movie",
-      "name": "Mildred Pierce",
-      "poster": "https://images.metahub.space/poster/medium/tt0037913/img",
-      "releaseInfo": "1945",
-      "background": "https://images.metahub.space/background/medium/tt0037913/img",
-      "cast": [
-        "Joan Crawford",
-        "Jack Carson",
-        "Zachary Scott"
-      ],
-      "description": "A hard-working mother inches towards disaster as she divorces her husband and starts a successful restaurant business to support her spoiled daughter.",
-      "director": [
-        "Michael Curtiz"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Film-Noir"
-      ],
-      "imdbRating": "7.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0037913/img",
-      "runtime": "111 min"
-    },
-    {
-      "id": "tt0025878",
-      "type": "movie",
-      "name": "The Thin Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0025878/img",
-      "releaseInfo": "1934",
-      "background": "https://images.metahub.space/background/medium/tt0025878/img",
-      "cast": [
-        "William Powell",
-        "Myrna Loy",
-        "Maureen O&apos;Sullivan"
-      ],
-      "description": "Former detective Nick Charles and his wealthy wife Nora investigate a murder case, mostly for the fun of it.",
-      "director": [
-        "W.S. Van Dyke"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "imdbRating": "7.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0025878/img",
-      "runtime": "91 min"
-    },
-    {
       "id": "tt0765429",
       "type": "movie",
       "name": "American Gangster",
@@ -319,31 +269,6 @@
       ],
       "imdbRating": "7.8",
       "logo": "https://images.metahub.space/logo/medium/tt0765429/img",
-      "runtime": "157 min"
-    },
-    {
-      "id": "tt0443706",
-      "type": "movie",
-      "name": "Zodiac",
-      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
-      "releaseInfo": "2007",
-      "background": "https://images.metahub.space/background/medium/tt0443706/img",
-      "cast": [
-        "Jake Gyllenhaal",
-        "Robert Downey Jr.",
-        "Mark Ruffalo"
-      ],
-      "description": "Between 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree.",
-      "director": [
-        "David Fincher"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0443706/img",
       "runtime": "157 min"
     },
     {
@@ -371,49 +296,54 @@
       "runtime": "116 min"
     },
     {
-      "id": "tt6463374",
-      "type": "series",
-      "name": "Homicide for the Holidays",
-      "poster": "https://images.metahub.space/poster/medium/tt6463374/img",
-      "releaseInfo": "2016",
-      "background": "https://images.metahub.space/background/medium/tt6463374/img",
+      "id": "tt0443706",
+      "type": "movie",
+      "name": "Zodiac",
+      "poster": "https://images.metahub.space/poster/medium/tt0443706/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0443706/img",
       "cast": [
-        "Larry Lemanski",
-        "Micah Strange",
-        "James Zeiss"
+        "Jake Gyllenhaal",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
       ],
-      "description": "Stories of crimes committed during the vacation period, told by family and friends of the victims.",
+      "description": "Between 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree.",
+      "director": [
+        "David Fincher"
+      ],
       "genres": [
-        "Crime"
+        "Crime",
+        "Drama",
+        "Mystery"
       ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt6463374/img",
-      "runtime": "51 min"
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0443706/img",
+      "runtime": "157 min"
     },
     {
-      "id": "tt0144117",
+      "id": "tt0025878",
       "type": "movie",
-      "name": "The Boondock Saints",
-      "poster": "https://images.metahub.space/poster/medium/tt0144117/img",
-      "releaseInfo": "1999",
-      "background": "https://images.metahub.space/background/medium/tt0144117/img",
+      "name": "The Thin Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0025878/img",
+      "releaseInfo": "1934",
+      "background": "https://images.metahub.space/background/medium/tt0025878/img",
       "cast": [
-        "Willem Dafoe",
-        "Sean Patrick Flanery",
-        "Norman Reedus"
+        "William Powell",
+        "Myrna Loy",
+        "Maureen O&apos;Sullivan"
       ],
-      "description": "Two Irish Catholic brothers become vigilantes in order to try to wipe out Boston's criminal underworld in the name of God.",
+      "description": "Former detective Nick Charles and his wealthy wife Nora investigate a murder case, mostly for the fun of it.",
       "director": [
-        "Troy Duffy"
+        "W.S. Van Dyke"
       ],
       "genres": [
-        "Action",
+        "Comedy",
         "Crime",
-        "Thriller"
+        "Mystery"
       ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0144117/img",
-      "runtime": "108 min"
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0025878/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0103074",
@@ -441,29 +371,78 @@
       "runtime": "130 min"
     },
     {
-      "id": "tt0027260",
+      "id": "tt0037913",
       "type": "movie",
-      "name": "After the Thin Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0027260/img",
-      "releaseInfo": "1936",
-      "background": "https://images.metahub.space/background/medium/tt0027260/img",
+      "name": "Mildred Pierce",
+      "poster": "https://images.metahub.space/poster/medium/tt0037913/img",
+      "releaseInfo": "1945",
+      "background": "https://images.metahub.space/background/medium/tt0037913/img",
       "cast": [
-        "William Powell",
-        "Myrna Loy",
-        "James Stewart"
+        "Joan Crawford",
+        "Jack Carson",
+        "Zachary Scott"
       ],
-      "description": "Private detective Nick Charles and his wealthy wife Nora are back home at last and hoping for a quiet New Year when there is a murder. The obvious suspect is his wife, Nora's cousin, Selma.",
+      "description": "A hard-working mother inches towards disaster as she divorces her husband and starts a successful restaurant business to support her spoiled daughter.",
       "director": [
-        "W.S. Van Dyke"
+        "Michael Curtiz"
       ],
       "genres": [
-        "Comedy",
         "Crime",
-        "Mystery"
+        "Drama",
+        "Film-Noir"
+      ],
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0037913/img",
+      "runtime": "111 min"
+    },
+    {
+      "id": "tt0144117",
+      "type": "movie",
+      "name": "The Boondock Saints",
+      "poster": "https://images.metahub.space/poster/medium/tt0144117/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0144117/img",
+      "cast": [
+        "Willem Dafoe",
+        "Sean Patrick Flanery",
+        "Norman Reedus"
+      ],
+      "description": "Two Irish Catholic brothers become vigilantes in order to try to wipe out Boston's criminal underworld in the name of God.",
+      "director": [
+        "Troy Duffy"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
       ],
       "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0027260/img",
-      "runtime": "112 min"
+      "logo": "https://images.metahub.space/logo/medium/tt0144117/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt0217505",
+      "type": "movie",
+      "name": "Gangs of New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0217505/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0217505/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Cameron Diaz",
+        "Daniel Day-Lewis"
+      ],
+      "description": "In 1862, Amsterdam Vallon returns to the Five Points area of New York City seeking revenge against Bill the Butcher; his father's killer.",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0217505/img",
+      "runtime": "168 min"
     },
     {
       "id": "tt2334649",
@@ -491,30 +470,6 @@
       "runtime": "85 min"
     },
     {
-      "id": "tt0217505",
-      "type": "movie",
-      "name": "Gangs of New York",
-      "poster": "https://images.metahub.space/poster/medium/tt0217505/img",
-      "releaseInfo": "2002",
-      "background": "https://images.metahub.space/background/medium/tt0217505/img",
-      "cast": [
-        "Leonardo DiCaprio",
-        "Cameron Diaz",
-        "Daniel Day-Lewis"
-      ],
-      "description": "In 1862, Amsterdam Vallon returns to the Five Points area of New York City seeking revenge against Bill the Butcher; his father's killer.",
-      "director": [
-        "Martin Scorsese"
-      ],
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0217505/img",
-      "runtime": "168 min"
-    },
-    {
       "id": "tt0120324",
       "type": "movie",
       "name": "A Simple Plan",
@@ -538,155 +493,6 @@
       "imdbRating": "7.5",
       "logo": "https://images.metahub.space/logo/medium/tt0120324/img",
       "runtime": "121 min"
-    },
-    {
-      "id": "tt0034965",
-      "type": "movie",
-      "name": "Larceny, Inc",
-      "poster": "https://images.metahub.space/poster/medium/tt0034965/img",
-      "releaseInfo": "1942",
-      "background": "https://images.metahub.space/background/medium/tt0034965/img",
-      "cast": [
-        "Edward G. Robinson",
-        "Jane Wyman",
-        "Broderick Crawford",
-        "Jack Carson"
-      ],
-      "description": "Three bumbling crooks buy a store so that they can rob the bank next door. When they soon discover the money they can make as legitimate businessmen, they abandon their plan. Trouble is, one of their cohorts, who's escaped from jail, won't let them.",
-      "director": [
-        "Lloyd Bacon"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0034965/img",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt0054687",
-      "type": "movie",
-      "name": "Blast of Silence",
-      "poster": "https://images.metahub.space/poster/medium/tt0054687/img",
-      "releaseInfo": "1961",
-      "background": "https://images.metahub.space/background/medium/tt0054687/img",
-      "cast": [
-        "Allen Baron",
-        "Molly McCarthy",
-        "Larry Tucker"
-      ],
-      "description": "A hired killer from Cleveland has a job to do on a second-string mob boss in New York, but a special girl from his past and a gun dealer with pet rats get in his way.",
-      "director": [
-        "Allen Baron"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0054687/img",
-      "runtime": "77 min"
-    },
-    {
-      "id": "tt0041113",
-      "type": "movie",
-      "name": "All the King's Men",
-      "poster": "https://images.metahub.space/poster/medium/tt0041113/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041113/img",
-      "cast": [
-        "Broderick Crawford",
-        "John Ireland",
-        "Joanne Dru"
-      ],
-      "description": "The rise and fall of a grass-roots rural politician who eventually becomes mired in the sort of political corruption he vehemently railed against on his way to the governor's mansion.",
-      "director": [
-        "Robert Rossen"
-      ],
-      "genres": [
-        "Drama",
-        "Film-Noir"
-      ],
-      "imdbRating": "7.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0041113/img",
-      "runtime": "109 min"
-    },
-    {
-      "id": "tt0112922",
-      "type": "movie",
-      "name": "The Day of the Beast",
-      "poster": "https://images.metahub.space/poster/medium/tt0112922/img",
-      "releaseInfo": "1995",
-      "background": "https://images.metahub.space/background/medium/tt0112922/img",
-      "cast": [
-        "Álex Angulo",
-        "Armando De Razza",
-        "Santiago Segura"
-      ],
-      "description": "Bent on committing as many sins as possible to avert the birth of the beast, a Catholic priest teams up with a Black Metal aficionado and an Italian connoisseur of the occult. Now, he must become an unrelenting sinner. Is there st...",
-      "director": [
-        "Álex de la Iglesia"
-      ],
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0112922/img",
-      "runtime": "104 min"
-    },
-    {
-      "id": "tt0069815",
-      "type": "movie",
-      "name": "Happy New Year",
-      "poster": "https://images.metahub.space/poster/medium/tt0069815/img",
-      "releaseInfo": "1973",
-      "background": "https://images.metahub.space/background/medium/tt0069815/img",
-      "cast": [
-        "Lino Ventura",
-        "Françoise Fabian",
-        "Charles Gérard"
-      ],
-      "description": "Released from prison apparently under a New Year amnesty, a criminal tries to pick up the threads of a life changed not only by his daring plan to rob a jewelry store in out-of-season Cannes, but also by a very special someone he ...",
-      "director": [
-        "Claude Lelouch"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0069815/img",
-      "runtime": "115 min"
-    },
-    {
-      "id": "tt0048801",
-      "type": "movie",
-      "name": "We're No Angels",
-      "poster": "https://images.metahub.space/poster/medium/tt0048801/img",
-      "releaseInfo": "1955",
-      "background": "https://images.metahub.space/background/medium/tt0048801/img",
-      "cast": [
-        "Humphrey Bogart",
-        "Peter Ustinov",
-        "Aldo Ray"
-      ],
-      "description": "Three Devil's Island escapees hide out in the house of a kindly merchant and repay his kindness by helping him and his family out of several crises.",
-      "director": [
-        "Michael Curtiz"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Romance"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0048801/img",
-      "runtime": "106 min"
     },
     {
       "id": "tt1232829",
@@ -740,127 +546,78 @@
       "runtime": "145 min"
     },
     {
-      "id": "tt0050839",
+      "id": "tt0112922",
       "type": "movie",
-      "name": "Peyton Place",
-      "poster": "https://images.metahub.space/poster/medium/tt0050839/img",
-      "releaseInfo": "1957",
-      "background": "https://images.metahub.space/background/medium/tt0050839/img",
+      "name": "The Day of the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt0112922/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0112922/img",
       "cast": [
-        "Lana Turner",
-        "Lee Philips",
-        "Lloyd Nolan"
+        "Álex Angulo",
+        "Armando De Razza",
+        "Santiago Segura"
       ],
-      "description": "A peaceful New England town hides secrets and scandals.",
+      "description": "Bent on committing as many sins as possible to avert the birth of the beast, a Catholic priest teams up with a Black Metal aficionado and an Italian connoisseur of the occult. Now, he must become an unrelenting sinner. Is there st...",
       "director": [
-        "Mark Robson"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0050839/img",
-      "runtime": "157 min"
-    },
-    {
-      "id": "tt0021079",
-      "type": "movie",
-      "name": "Little Caesar",
-      "poster": "https://images.metahub.space/poster/medium/tt0021079/img",
-      "releaseInfo": "1931",
-      "background": "https://images.metahub.space/background/medium/tt0021079/img",
-      "cast": [
-        "Edward G. Robinson",
-        "Douglas Fairbanks Jr.",
-        "Glenda Farrell"
-      ],
-      "description": "A small-time criminal moves to a big city to seek bigger fortune.",
-      "director": [
-        "Mervyn LeRoy"
+        "Álex de la Iglesia"
       ],
       "genres": [
         "Action",
-        "Crime",
-        "Drama"
+        "Comedy",
+        "Crime"
       ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0021079/img",
-      "runtime": "78 min"
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0112922/img",
+      "runtime": "104 min"
     },
     {
-      "id": "tt0037859",
+      "id": "tt0027260",
       "type": "movie",
-      "name": "Lady on a Train",
-      "poster": "https://images.metahub.space/poster/medium/tt0037859/img",
-      "releaseInfo": "1945",
-      "background": "https://images.metahub.space/background/medium/tt0037859/img",
+      "name": "After the Thin Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0027260/img",
+      "releaseInfo": "1936",
+      "background": "https://images.metahub.space/background/medium/tt0027260/img",
       "cast": [
-        "Deanna Durbin",
-        "Ralph Bellamy",
-        "Edward Everett Horton",
-        "Allen Jenkins"
+        "William Powell",
+        "Myrna Loy",
+        "James Stewart"
       ],
-      "description": "While waiting at a train station, Nikki Collins witnesses a murder from a nearby building. When she brings the police to the scene of the crime, they think she's crazy since there's no body. She then enlists a popular mystery writer to help with her sleuthing.",
+      "description": "Private detective Nick Charles and his wealthy wife Nora are back home at last and hoping for a quiet New Year when there is a murder. The obvious suspect is his wife, Nora's cousin, Selma.",
       "director": [
-        "Charles David"
+        "W.S. Van Dyke"
       ],
       "genres": [
-        "Crime",
-        "Film-Noir",
-        "Mystery"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0037859/img",
-      "runtime": "94 min"
-    },
-    {
-      "id": "tt33079160",
-      "type": "series",
-      "name": "American Murder: Laci Peterson",
-      "poster": "https://images.metahub.space/poster/medium/tt33079160/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt33079160/img",
-      "cast": [
-        "Laci Peterson",
-        "Scott Peterson",
-        "Sharon Rocha"
-      ],
-      "description": "The case of Laci Peterson's disappearance and murder shook the US in 2002. Her husband Scott was convicted, though he maintains innocence. Twenty years later, Laci's mother and friends speak out, revisiting this tragedy.",
-      "genres": [
-        "Documentary",
+        "Comedy",
         "Crime",
         "Mystery"
       ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt33079160/img",
-      "runtime": "53 min"
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0027260/img",
+      "runtime": "112 min"
     },
     {
-      "id": "tt0280477",
+      "id": "tt0041113",
       "type": "movie",
-      "name": "Better Luck Tomorrow",
-      "poster": "https://images.metahub.space/poster/medium/tt0280477/img",
-      "releaseInfo": "2002",
-      "background": "https://images.metahub.space/background/medium/tt0280477/img",
+      "name": "All the King's Men",
+      "poster": "https://images.metahub.space/poster/medium/tt0041113/img",
+      "releaseInfo": "1949",
+      "background": "https://images.metahub.space/background/medium/tt0041113/img",
       "cast": [
-        "Parry Shen",
-        "Jason Tobin",
-        "Sung Kang"
+        "Broderick Crawford",
+        "John Ireland",
+        "Joanne Dru"
       ],
-      "description": "A group of over-achieving East Asian American high school seniors enjoy a power trip when they dip into extracurricular criminal activities.",
+      "description": "The rise and fall of a grass-roots rural politician who eventually becomes mired in the sort of political corruption he vehemently railed against on his way to the governor's mansion.",
       "director": [
-        "Justin Lin"
+        "Robert Rossen"
       ],
       "genres": [
-        "Crime",
         "Drama",
-        "Romance"
+        "Film-Noir"
       ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0280477/img",
-      "runtime": "101 min"
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0041113/img",
+      "runtime": "109 min"
     },
     {
       "id": "tt0247745",
@@ -888,31 +645,6 @@
       "runtime": "100 min"
     },
     {
-      "id": "tt1967545",
-      "type": "movie",
-      "name": "Labor Day",
-      "poster": "https://images.metahub.space/poster/medium/tt1967545/img",
-      "releaseInfo": "2013",
-      "background": "https://images.metahub.space/background/medium/tt1967545/img",
-      "cast": [
-        "Kate Winslet",
-        "Josh Brolin",
-        "Gattlin Griffith"
-      ],
-      "description": "Depressed single mom Adele and her son Henry offer a wounded, fearsome man a ride. As police search town for the escaped convict, the mother and son gradually learn his true story as their options become increasingly limited.",
-      "director": [
-        "Jason Reitman"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt1967545/img",
-      "runtime": "111 min"
-    },
-    {
       "id": "tt0910936",
       "type": "movie",
       "name": "Pineapple Express",
@@ -938,54 +670,79 @@
       "runtime": "112 min"
     },
     {
-      "id": "tt0111127",
+      "id": "tt0021079",
       "type": "movie",
-      "name": "Serial Mom",
-      "poster": "https://images.metahub.space/poster/medium/tt0111127/img",
-      "releaseInfo": "1994",
-      "background": "https://images.metahub.space/background/medium/tt0111127/img",
+      "name": "Little Caesar",
+      "poster": "https://images.metahub.space/poster/medium/tt0021079/img",
+      "releaseInfo": "1931",
+      "background": "https://images.metahub.space/background/medium/tt0021079/img",
       "cast": [
-        "Kathleen Turner",
-        "Sam Waterston",
-        "Ricki Lake"
+        "Edward G. Robinson",
+        "Douglas Fairbanks Jr.",
+        "Glenda Farrell"
       ],
-      "description": "She's the perfect all-American parent: a great cook and homemaker, a devoted recycler, and a woman who'll literally kill to keep her children happy.",
+      "description": "A small-time criminal moves to a big city to seek bigger fortune.",
       "director": [
-        "John Waters"
+        "Mervyn LeRoy"
       ],
       "genres": [
-        "Comedy",
+        "Action",
         "Crime",
-        "Thriller"
+        "Drama"
       ],
-      "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0111127/img",
-      "runtime": "94 min"
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0021079/img",
+      "runtime": "78 min"
     },
     {
-      "id": "tt0027845",
+      "id": "tt1967545",
       "type": "movie",
-      "name": "Kind Lady",
-      "poster": "https://images.metahub.space/poster/medium/tt0027845/img",
-      "releaseInfo": "1935",
-      "background": "https://images.metahub.space/background/medium/tt0027845/img",
+      "name": "Labor Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1967545/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1967545/img",
       "cast": [
-        "Aline MacMahon",
-        "Basil Rathbone",
-        "Mary Carlisle"
+        "Kate Winslet",
+        "Josh Brolin",
+        "Gattlin Griffith"
       ],
-      "description": "Henry, a homeless artist, is invited in from the cold by Mary. Her kindness is exploited as Henry, his family and friends manipulate their way into living in her home. Mary tries to get rid of them, but they have their own scheme ...",
+      "description": "Depressed single mom Adele and her son Henry offer a wounded, fearsome man a ride. As police search town for the escaped convict, the mother and son gradually learn his true story as their options become increasingly limited.",
       "director": [
-        "George B. Seitz"
+        "Jason Reitman"
       ],
       "genres": [
         "Crime",
         "Drama",
-        "Mystery"
+        "Romance"
       ],
       "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0027845/img",
-      "runtime": "76 min"
+      "logo": "https://images.metahub.space/logo/medium/tt1967545/img",
+      "runtime": "111 min"
+    },
+    {
+      "id": "tt0048801",
+      "type": "movie",
+      "name": "We're No Angels",
+      "poster": "https://images.metahub.space/poster/medium/tt0048801/img",
+      "releaseInfo": "1955",
+      "background": "https://images.metahub.space/background/medium/tt0048801/img",
+      "cast": [
+        "Humphrey Bogart",
+        "Peter Ustinov",
+        "Aldo Ray"
+      ],
+      "description": "Three Devil's Island escapees hide out in the house of a kindly merchant and repay his kindness by helping him and his family out of several crises.",
+      "director": [
+        "Michael Curtiz"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0048801/img",
+      "runtime": "106 min"
     },
     {
       "id": "tt0478087",
@@ -1011,6 +768,31 @@
       "imdbRating": "6.8",
       "logo": "https://images.metahub.space/logo/medium/tt0478087/img",
       "runtime": "123 min"
+    },
+    {
+      "id": "tt0111127",
+      "type": "movie",
+      "name": "Serial Mom",
+      "poster": "https://images.metahub.space/poster/medium/tt0111127/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0111127/img",
+      "cast": [
+        "Kathleen Turner",
+        "Sam Waterston",
+        "Ricki Lake"
+      ],
+      "description": "She's the perfect all-American parent: a great cook and homemaker, a devoted recycler, and a woman who'll literally kill to keep her children happy.",
+      "director": [
+        "John Waters"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0111127/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0116361",
@@ -1063,130 +845,29 @@
       "runtime": "81 min"
     },
     {
-      "id": "tt0075765",
+      "id": "tt0118571",
       "type": "movie",
-      "name": "Black Sunday",
-      "poster": "https://images.metahub.space/poster/medium/tt0075765/img",
-      "releaseInfo": "1977",
-      "background": "https://images.metahub.space/background/medium/tt0075765/img",
+      "name": "Air Force One",
+      "poster": "https://images.metahub.space/poster/medium/tt0118571/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0118571/img",
       "cast": [
-        "Robert Shaw",
-        "Bruce Dern",
-        "Marthe Keller"
+        "Harrison Ford",
+        "Gary Oldman",
+        "Glenn Close"
       ],
-      "description": "When a Black September terrorist group begins a plot to carry out a massive terrorist attack in the United States, an Israeli commando works with the FBI to identify the target and conspirators, and prevent the plan from succeeding.",
+      "description": "The US President must save himself and his family when Air Force One is hijacked by communist radicals with them on board.",
       "director": [
-        "John Frankenheimer"
-      ],
-      "genres": [
-        "Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0075765/img",
-      "runtime": "143 min"
-    },
-    {
-      "id": "tt0039761",
-      "type": "movie",
-      "name": "Repeat Performance",
-      "poster": "https://images.metahub.space/poster/medium/tt0039761/img",
-      "releaseInfo": "1947",
-      "background": "https://live.metahub.space/background/medium/tt0039761/img",
-      "cast": [
-        "Louis Hayward",
-        "Joan Leslie",
-        "Virginia Field"
-      ],
-      "description": "On New Year's Eve 1946, Sheila Page kills her husband Barney. She wishes that she could relive 1946 and avoid the mistakes that she made throughout the year. Her wish comes true but cheating fate proves more difficult than she anticipated.",
-      "director": [
-        "Alfred L. Werker"
-      ],
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Crime"
-      ],
-      "imdbRating": "6.8",
-      "logo": "https://live.metahub.space/logo/medium/tt0039761/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0422091",
-      "type": "movie",
-      "name": "Dhoom",
-      "poster": "https://images.metahub.space/poster/medium/tt0422091/img",
-      "releaseInfo": "2004",
-      "background": "https://images.metahub.space/background/medium/tt0422091/img",
-      "cast": [
-        "Abhishek Bachchan",
-        "John Abraham",
-        "Uday Chopra"
-      ],
-      "description": "When a gang of suave, motorbike-riding robbers sweep through Mumbai, a no-nonsense detective teams up with a quirky mechanic to hunt them down.",
-      "director": [
-        "Sanjay Gadhvi"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Crime"
-      ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0422091/img",
-      "runtime": "129 min"
-    },
-    {
-      "id": "tt0221111",
-      "type": "movie",
-      "name": "Dead or Alive",
-      "poster": "https://images.metahub.space/poster/medium/tt0221111/img",
-      "releaseInfo": "1999",
-      "background": "https://images.metahub.space/background/medium/tt0221111/img",
-      "cast": [
-        "Shô Aikawa",
-        "Riki Takeuchi",
-        "Renji Ishibashi"
-      ],
-      "description": "A yakuza of Chinese descent and a Japanese cop each wage their own war against the Japanese mafia. But they are destined to meet. Their encounter will change the world.",
-      "director": [
-        "Takashi Miike"
+        "Wolfgang Petersen"
       ],
       "genres": [
         "Action",
         "Crime",
         "Drama"
       ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0221111/img",
-      "runtime": "105 min"
-    },
-    {
-      "id": "tt0038721",
-      "type": "movie",
-      "name": "The Man I Love",
-      "poster": "https://images.metahub.space/poster/medium/tt0038721/img",
-      "releaseInfo": "1946",
-      "background": "https://images.metahub.space/background/medium/tt0038721/img",
-      "cast": [
-        "Ida Lupino",
-        "Robert Alda",
-        "Andrea King",
-        "Martha Vickers"
-      ],
-      "description": "Visiting her two sisters and brother, singer Petey Brown lands a job at small-time-hood Nicky Toresca's nightclub. While evading the sleazy Toresca's heavy-handed passes at her, she falls in love with down-and-out ex-jazz pianist Sand Thomas, who has never quite recovered from an old divorce. While solving the problems of her sisters, brother and their next-door neighbor, the no-nonsense Petey must wait as Sand decides whether to start a new life with her or sign on with a merchant steamer.",
-      "director": [
-        "Raoul Walsh"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Film-Noir"
-      ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0038721/img",
-      "runtime": "96 min"
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0118571/img",
+      "runtime": "124 min"
     },
     {
       "id": "tt1791528",
@@ -1214,6 +895,31 @@
       "runtime": "149 min"
     },
     {
+      "id": "tt0054687",
+      "type": "movie",
+      "name": "Blast of Silence",
+      "poster": "https://images.metahub.space/poster/medium/tt0054687/img",
+      "releaseInfo": "1961",
+      "background": "https://images.metahub.space/background/medium/tt0054687/img",
+      "cast": [
+        "Allen Baron",
+        "Molly McCarthy",
+        "Larry Tucker"
+      ],
+      "description": "A hired killer from Cleveland has a job to do on a second-string mob boss in New York, but a special girl from his past and a gun dealer with pet rats get in his way.",
+      "director": [
+        "Allen Baron"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0054687/img",
+      "runtime": "77 min"
+    },
+    {
       "id": "tt1316536",
       "type": "movie",
       "name": "The Loved Ones",
@@ -1238,44 +944,45 @@
       "runtime": "84 min"
     },
     {
-      "id": "tt0120693",
+      "id": "tt0082247",
       "type": "movie",
-      "name": "Half Baked",
-      "poster": "https://images.metahub.space/poster/medium/tt0120693/img",
-      "releaseInfo": "1998",
-      "background": "https://images.metahub.space/background/medium/tt0120693/img",
+      "name": "Death Hunt",
+      "poster": "https://images.metahub.space/poster/medium/tt0082247/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082247/img",
       "cast": [
-        "Dave Chappelle",
-        "Guillermo Diaz",
-        "Jim Breuer"
+        "Charles Bronson",
+        "Lee Marvin",
+        "Andrew Stevens"
       ],
-      "description": "The story of three not so bright men who come up with a series of crazy schemes to get a friend out of jail.",
+      "description": "In 1931 Canada, Yukon trapper Albert Johnson has a feud with a dog owner who retaliates by publicly accusing Johnson of murder, triggering a police manhunt in the wilderness.",
       "director": [
-        "Tamra Davis"
+        "Peter R. Hunt"
       ],
       "genres": [
-        "Comedy",
+        "Action",
+        "Adventure",
         "Crime"
       ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0120693/img",
-      "runtime": "82 min"
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0082247/img",
+      "runtime": "97 min"
     },
     {
-      "id": "tt0118571",
+      "id": "tt10275534",
       "type": "movie",
-      "name": "Air Force One",
-      "poster": "https://images.metahub.space/poster/medium/tt0118571/img",
-      "releaseInfo": "1997",
-      "background": "https://images.metahub.space/background/medium/tt0118571/img",
+      "name": "To Catch a Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt10275534/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt10275534/img",
       "cast": [
-        "Harrison Ford",
-        "Gary Oldman",
-        "Glenn Close"
+        "Shailene Woodley",
+        "Ben Mendelsohn",
+        "Jovan Adepo"
       ],
-      "description": "The US President must save himself and his family when Air Force One is hijacked by communist radicals with them on board.",
+      "description": "An intuitive but troubled police officer is recruited by an FBI expert to stop a relentless shooter who is terrorizing Baltimore.",
       "director": [
-        "Wolfgang Petersen"
+        "Damián Szifron"
       ],
       "genres": [
         "Action",
@@ -1283,156 +990,8 @@
         "Drama"
       ],
       "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0118571/img",
-      "runtime": "124 min"
-    },
-    {
-      "id": "tt0067134",
-      "type": "movie",
-      "name": "The Fifth Cord",
-      "poster": "https://images.metahub.space/poster/medium/tt0067134/img",
-      "releaseInfo": "1971",
-      "background": "https://images.metahub.space/background/medium/tt0067134/img",
-      "cast": [
-        "Franco Nero",
-        "Silvia Monti",
-        "Wolfgang Preiss"
-      ],
-      "description": "A maverick, heavy-drinking journalist pursues a killer who is targeting acquaintances of his, prompting the police to brand him a suspect in their investigation.",
-      "director": [
-        "Luigi Bazzoni"
-      ],
-      "genres": [
-        "Crime",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0067134/img",
-      "runtime": "93 min"
-    },
-    {
-      "id": "tt0062301",
-      "type": "movie",
-      "name": "The St. Valentine's Day Massacre",
-      "poster": "https://images.metahub.space/poster/medium/tt0062301/img",
-      "releaseInfo": "1967",
-      "background": "https://images.metahub.space/background/medium/tt0062301/img",
-      "cast": [
-        "Jason Robards",
-        "George Segal",
-        "Ralph Meeker"
-      ],
-      "description": "Al Capone's Valentine's Day surprise for the rival Bugs Moran gang in 1929 Chicago.",
-      "director": [
-        "Roger Corman"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "History"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0062301/img",
-      "runtime": "100 min"
-    },
-    {
-      "id": "tt0043973",
-      "type": "movie",
-      "name": "Roadblock",
-      "poster": "https://images.metahub.space/poster/medium/tt0043973/img",
-      "releaseInfo": "1951",
-      "background": "https://live.metahub.space/background/medium/tt0043973/img",
-      "cast": [
-        "Charles McGraw",
-        "Joan Dixon",
-        "Lowell Gilmore"
-      ],
-      "description": "An insurance agent's greedy girlfriend with a taste for mink leads him to a life of crime.",
-      "director": [
-        "Harold Daniels"
-      ],
-      "genres": [
-        "Crime"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://live.metahub.space/logo/medium/tt0043973/img",
-      "runtime": "73 min"
-    },
-    {
-      "id": "tt0041263",
-      "type": "movie",
-      "name": "Cover Up",
-      "poster": "https://images.metahub.space/poster/medium/tt0041263/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041263/img",
-      "cast": [
-        "William Bendix",
-        "Dennis O'Keefe",
-        "Barbara Britton"
-      ],
-      "description": "An insurance company investigator goes to a small town to probe into a case of supposed suicide. The natives are not very cooperative and some turn hostile, leading to suspicion of foul play.",
-      "director": [
-        "Alfred E. Green"
-      ],
-      "genres": [
-        "Film-Noir",
-        "Mystery"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0041263/img",
-      "runtime": "82 min"
-    },
-    {
-      "id": "tt0041663",
-      "type": "movie",
-      "name": "Mr. Soft Touch",
-      "poster": "https://images.metahub.space/poster/medium/tt0041663/img",
-      "releaseInfo": "1949",
-      "background": "https://live.metahub.space/background/medium/tt0041663/img",
-      "cast": [
-        "Glenn Ford",
-        "Evelyn Keyes",
-        "John Ireland"
-      ],
-      "description": "When he learns that a gangster has taken over his nightclub and murdered his partner, returning WWII hero Joe Miracle steals the money from the club's safe and hides in a settlement home, while the mob is on his tail.",
-      "director": [
-        "Gordon Douglas",
-        "Henry Levin"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://live.metahub.space/logo/medium/tt0041663/img",
-      "runtime": "93 min"
-    },
-    {
-      "id": "tt23468450",
-      "type": "movie",
-      "name": "Longlegs",
-      "poster": "https://images.metahub.space/poster/medium/tt23468450/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt23468450/img",
-      "cast": [
-        "Maika Monroe",
-        "Nicolas Cage",
-        "Blair Underwood"
-      ],
-      "description": "In pursuit of a serial killer, an FBI agent uncovers a series of occult clues that she must solve to end his terrifying killing spree.",
-      "director": [
-        "Osgood Perkins"
-      ],
-      "genres": [
-        "Crime",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://images.metahub.space/logo/medium/tt23468450/img",
-      "runtime": "101 min"
+      "logo": "https://images.metahub.space/logo/medium/tt10275534/img",
+      "runtime": "119 min"
     },
     {
       "id": "tt1502407",
@@ -1460,6 +1019,30 @@
       "runtime": "106 min"
     },
     {
+      "id": "tt0120693",
+      "type": "movie",
+      "name": "Half Baked",
+      "poster": "https://images.metahub.space/poster/medium/tt0120693/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0120693/img",
+      "cast": [
+        "Dave Chappelle",
+        "Guillermo Diaz",
+        "Jim Breuer"
+      ],
+      "description": "The story of three not so bright men who come up with a series of crazy schemes to get a friend out of jail.",
+      "director": [
+        "Tamra Davis"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0120693/img",
+      "runtime": "82 min"
+    },
+    {
       "id": "tt0098627",
       "type": "movie",
       "name": "Weekend at Bernie's",
@@ -1483,6 +1066,156 @@
       "imdbRating": "6.5",
       "logo": "https://images.metahub.space/logo/medium/tt0098627/img",
       "runtime": "98 min"
+    },
+    {
+      "id": "tt0422091",
+      "type": "movie",
+      "name": "Dhoom",
+      "poster": "https://images.metahub.space/poster/medium/tt0422091/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0422091/img",
+      "cast": [
+        "Abhishek Bachchan",
+        "John Abraham",
+        "Uday Chopra"
+      ],
+      "description": "When a gang of suave, motorbike-riding robbers sweep through Mumbai, a no-nonsense detective teams up with a quirky mechanic to hunt them down.",
+      "director": [
+        "Sanjay Gadhvi"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0422091/img",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt0075765",
+      "type": "movie",
+      "name": "Black Sunday",
+      "poster": "https://images.metahub.space/poster/medium/tt0075765/img",
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0075765/img",
+      "cast": [
+        "Robert Shaw",
+        "Bruce Dern",
+        "Marthe Keller"
+      ],
+      "description": "When a Black September terrorist group begins a plot to carry out a massive terrorist attack in the United States, an Israeli commando works with the FBI to identify the target and conspirators, and prevent the plan from succeeding.",
+      "director": [
+        "John Frankenheimer"
+      ],
+      "genres": [
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0075765/img",
+      "runtime": "143 min"
+    },
+    {
+      "id": "tt0050839",
+      "type": "movie",
+      "name": "Peyton Place",
+      "poster": "https://images.metahub.space/poster/medium/tt0050839/img",
+      "releaseInfo": "1957",
+      "background": "https://images.metahub.space/background/medium/tt0050839/img",
+      "cast": [
+        "Lana Turner",
+        "Lee Philips",
+        "Lloyd Nolan"
+      ],
+      "description": "A peaceful New England town hides secrets and scandals.",
+      "director": [
+        "Mark Robson"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0050839/img",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt0280477",
+      "type": "movie",
+      "name": "Better Luck Tomorrow",
+      "poster": "https://images.metahub.space/poster/medium/tt0280477/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0280477/img",
+      "cast": [
+        "Parry Shen",
+        "Jason Tobin",
+        "Sung Kang"
+      ],
+      "description": "A group of over-achieving East Asian American high school seniors enjoy a power trip when they dip into extracurricular criminal activities.",
+      "director": [
+        "Justin Lin"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0280477/img",
+      "runtime": "101 min"
+    },
+    {
+      "id": "tt0069815",
+      "type": "movie",
+      "name": "Happy New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt0069815/img",
+      "releaseInfo": "1973",
+      "background": "https://images.metahub.space/background/medium/tt0069815/img",
+      "cast": [
+        "Lino Ventura",
+        "Françoise Fabian",
+        "Charles Gérard"
+      ],
+      "description": "Released from prison apparently under a New Year amnesty, a criminal tries to pick up the threads of a life changed not only by his daring plan to rob a jewelry store in out-of-season Cannes, but also by a very special someone he ...",
+      "director": [
+        "Claude Lelouch"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0069815/img",
+      "runtime": "115 min"
+    },
+    {
+      "id": "tt0221111",
+      "type": "movie",
+      "name": "Dead or Alive",
+      "poster": "https://images.metahub.space/poster/medium/tt0221111/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0221111/img",
+      "cast": [
+        "Shô Aikawa",
+        "Riki Takeuchi",
+        "Renji Ishibashi"
+      ],
+      "description": "A yakuza of Chinese descent and a Japanese cop each wage their own war against the Japanese mafia. But they are destined to meet. Their encounter will change the world.",
+      "director": [
+        "Takashi Miike"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0221111/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0054135",
@@ -1510,81 +1243,6 @@
       "runtime": "127 min"
     },
     {
-      "id": "tt0042219",
-      "type": "movie",
-      "name": "Backfire",
-      "poster": "https://images.metahub.space/poster/medium/tt0042219/img",
-      "releaseInfo": "1950",
-      "background": "https://live.metahub.space/background/medium/tt0042219/img",
-      "cast": [
-        "Viveca Lindfors",
-        "Dane Clark",
-        "Virginia Mayo"
-      ],
-      "description": "When he's discharged from a military hospital, ex-GI Bob Corey goes on a search for his army buddy Steve Connolly. A reformed crook, Connolly is on the lam from a trumped-up murder rap, and Corey hopes to clear his pal. Tagging along is Army nurse Julie Benson, who has fallen for Corey.",
-      "director": [
-        "Vincent Sherman"
-      ],
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://live.metahub.space/logo/medium/tt0042219/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0039545",
-      "type": "movie",
-      "name": "Lady in the Lake",
-      "poster": "https://images.metahub.space/poster/medium/tt0039545/img",
-      "releaseInfo": "1946",
-      "background": "https://images.metahub.space/background/medium/tt0039545/img",
-      "cast": [
-        "Robert Montgomery",
-        "Audrey Totter",
-        "Lloyd Nolan"
-      ],
-      "description": "The female editor of a crime magazine hires Phillip Marlowe to find the wife of her boss. The private detective soon finds himself involved in murder.",
-      "director": [
-        "Robert Montgomery"
-      ],
-      "genres": [
-        "Crime",
-        "Film-Noir",
-        "Mystery"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0039545/img",
-      "runtime": "105 min"
-    },
-    {
-      "id": "tt0036711",
-      "type": "movie",
-      "name": "Christmas Holiday",
-      "poster": "https://images.metahub.space/poster/medium/tt0036711/img",
-      "releaseInfo": "1944",
-      "background": "https://images.metahub.space/background/medium/tt0036711/img",
-      "cast": [
-        "Deanna Durbin",
-        "Gene Kelly",
-        "Richard Whorf"
-      ],
-      "description": "A young femme-fatale realizes that the man she married is an incorrigible wastrel.",
-      "director": [
-        "Robert Siodmak"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Film-Noir"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0036711/img",
-      "runtime": "93 min"
-    },
-    {
       "id": "tt0164212",
       "type": "movie",
       "name": "Under Suspicion",
@@ -1608,31 +1266,6 @@
       "imdbRating": "6.4",
       "logo": "https://images.metahub.space/logo/medium/tt0164212/img",
       "runtime": "110 min"
-    },
-    {
-      "id": "tt0398712",
-      "type": "movie",
-      "name": "Assault on Precinct 13",
-      "poster": "https://images.metahub.space/poster/medium/tt0398712/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0398712/img",
-      "cast": [
-        "Ethan Hawke",
-        "Laurence Fishburne",
-        "Gabriel Byrne"
-      ],
-      "description": "A police sergeant must rally the cops and prisoners together to protect themselves on New Year's Eve, just as corrupt policeman surround the station with the intent of killing all to keep their deception in the ranks.",
-      "director": [
-        "Jean-François Richet"
-      ],
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0398712/img",
-      "runtime": "109 min"
     },
     {
       "id": "tt0137494",
@@ -1660,54 +1293,29 @@
       "runtime": "112 min"
     },
     {
-      "id": "tt0115504",
+      "id": "tt0398712",
       "type": "movie",
-      "name": "Alien Nation: Millennium",
-      "poster": "https://images.metahub.space/poster/medium/tt0115504/img",
-      "releaseInfo": "1996",
-      "background": "https://images.metahub.space/background/medium/tt0115504/img",
+      "name": "Assault on Precinct 13",
+      "poster": "https://images.metahub.space/poster/medium/tt0398712/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0398712/img",
       "cast": [
-        "Gary Graham",
-        "Eric Pierpoint",
-        "Michele Scarabelli"
+        "Ethan Hawke",
+        "Laurence Fishburne",
+        "Gabriel Byrne"
       ],
-      "description": "It's December 1999 and as the end of the millennium approaches, people are attempting to find spiritual enlightenment. However, a few people want to skip all the work that entails. A holy Tenctonese relic in the hands of a heretic...",
+      "description": "A police sergeant must rally the cops and prisoners together to protect themselves on New Year's Eve, just as corrupt policeman surround the station with the intent of killing all to keep their deception in the ranks.",
       "director": [
-        "Kenneth Johnson"
+        "Jean-François Richet"
       ],
       "genres": [
+        "Action",
         "Crime",
-        "Drama",
-        "Sci-Fi"
+        "Drama"
       ],
       "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0115504/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt0088272",
-      "type": "movie",
-      "name": "Tightrope",
-      "poster": "https://images.metahub.space/poster/medium/tt0088272/img",
-      "releaseInfo": "1984",
-      "background": "https://images.metahub.space/background/medium/tt0088272/img",
-      "cast": [
-        "Clint Eastwood",
-        "Geneviève Bujold",
-        "Dan Hedaya"
-      ],
-      "description": "New Orleans single dad and cop Wes Block goes after a serial rapist-killer, but when he gets too close the hunter suddenly becomes the hunted.",
-      "director": [
-        "Richard Tuggle"
-      ],
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0088272/img",
-      "runtime": "115 min"
+      "logo": "https://images.metahub.space/logo/medium/tt0398712/img",
+      "runtime": "109 min"
     },
     {
       "id": "tt0081114",
@@ -1735,55 +1343,54 @@
       "runtime": "88 min"
     },
     {
-      "id": "tt0075930",
+      "id": "tt0062301",
       "type": "movie",
-      "name": "God Told Me To",
-      "poster": "https://images.metahub.space/poster/medium/tt0075930/img",
-      "releaseInfo": "1976",
-      "background": "https://images.metahub.space/background/medium/tt0075930/img",
+      "name": "The St. Valentine's Day Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt0062301/img",
+      "releaseInfo": "1967",
+      "background": "https://images.metahub.space/background/medium/tt0062301/img",
       "cast": [
-        "Tony Lo Bianco",
-        "Deborah Raffin",
-        "Sandy Dennis"
+        "Jason Robards",
+        "George Segal",
+        "Ralph Meeker"
       ],
-      "description": "A New York detective investigates a series of murders committed by random New Yorkers who claim that \"God told them to.\"",
+      "description": "Al Capone's Valentine's Day surprise for the rival Bugs Moran gang in 1929 Chicago.",
       "director": [
-        "Larry Cohen"
-      ],
-      "genres": [
-        "Crime",
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0075930/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt0039372",
-      "type": "movie",
-      "name": "Fear in the Night",
-      "poster": "https://images.metahub.space/poster/medium/tt0039372/img",
-      "releaseInfo": "1946",
-      "background": "https://live.metahub.space/background/medium/tt0039372/img",
-      "cast": [
-        "Paul Kelly",
-        "DeForest Kelley",
-        "Ann Doran"
-      ],
-      "description": "The dream is unusually vivid: Bank employee Vince Grayson finds himself murdering a man in a sinister octagonal-shaped room lined with mirrors while a mysterious woman breaks into a safe. It is so vivid that Vince suspects it may have really happened. To get the dream off his mind, he goes on a picnic with some relatives. When a thunderstorm forces his party into a nearby mansion, Vince discovers that the bizarre room does exist, and it means nothing but trouble.",
-      "director": [
-        "Maxwell Shane"
+        "Roger Corman"
       ],
       "genres": [
         "Crime",
         "Drama",
+        "History"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0062301/img",
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0088272",
+      "type": "movie",
+      "name": "Tightrope",
+      "poster": "https://images.metahub.space/poster/medium/tt0088272/img",
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0088272/img",
+      "cast": [
+        "Clint Eastwood",
+        "Geneviève Bujold",
+        "Dan Hedaya"
+      ],
+      "description": "New Orleans single dad and cop Wes Block goes after a serial rapist-killer, but when he gets too close the hunter suddenly becomes the hunted.",
+      "director": [
+        "Richard Tuggle"
+      ],
+      "genres": [
+        "Crime",
         "Mystery",
         "Thriller"
       ],
       "imdbRating": "6.3",
-      "logo": "https://live.metahub.space/logo/medium/tt0039372/img",
-      "runtime": "72 min"
+      "logo": "https://images.metahub.space/logo/medium/tt0088272/img",
+      "runtime": "115 min"
     },
     {
       "id": "tt0099422",
@@ -1811,79 +1418,130 @@
       "runtime": "105 min"
     },
     {
-      "id": "tt6333052",
+      "id": "tt0037859",
       "type": "movie",
-      "name": "Casting JonBenet",
-      "poster": "https://images.metahub.space/poster/medium/tt6333052/img",
-      "releaseInfo": "2017",
-      "background": "https://images.metahub.space/background/medium/tt6333052/img",
+      "name": "Lady on a Train",
+      "poster": "https://images.metahub.space/poster/medium/tt0037859/img",
+      "releaseInfo": "1945",
+      "background": "https://images.metahub.space/background/medium/tt0037859/img",
       "cast": [
-        "Hannah Cagwin",
-        "Aeona Cruz",
-        "Liv Bagley"
+        "Deanna Durbin",
+        "Ralph Bellamy",
+        "Edward Everett Horton",
+        "Allen Jenkins"
       ],
-      "description": "In the months following the unsolved murder of 6-year-old beauty queen JonBenet Ramsey, responses were elicited from her Colorado hometown community, creating a work of art from the collective memories and mythologies the crime in...",
+      "description": "While waiting at a train station, Nikki Collins witnesses a murder from a nearby building. When she brings the police to the scene of the crime, they think she's crazy since there's no body. She then enlists a popular mystery writer to help with her sleuthing.",
       "director": [
-        "Kitty Green"
-      ],
-      "genres": [
-        "Documentary",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.1",
-      "logo": "https://images.metahub.space/logo/medium/tt6333052/img",
-      "runtime": "81 min"
-    },
-    {
-      "id": "tt0142804",
-      "type": "movie",
-      "name": "Resurrection",
-      "poster": "https://images.metahub.space/poster/medium/tt0142804/img",
-      "releaseInfo": "1999",
-      "background": "https://images.metahub.space/background/medium/tt0142804/img",
-      "cast": [
-        "Christopher Lambert",
-        "Mike Anscombe",
-        "Jeff J.J. Authors"
-      ],
-      "description": "Chicago homicide detectives Prudhome and Hollingsworth are assigned to investigate a murder. Both become entangled in the plot of a serial killer whose goal is to recreate the body of Christ.",
-      "director": [
-        "Russell Mulcahy"
+        "Charles David"
       ],
       "genres": [
         "Crime",
-        "Drama",
-        "Horror"
+        "Film-Noir",
+        "Mystery"
       ],
-      "imdbRating": "6.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0142804/img",
-      "runtime": "108 min"
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0037859/img",
+      "runtime": "94 min"
     },
     {
-      "id": "tt3859272",
+      "id": "tt0034965",
       "type": "movie",
-      "name": "Tragedy Girls",
-      "poster": "https://images.metahub.space/poster/medium/tt3859272/img",
-      "releaseInfo": "2017",
-      "background": "https://images.metahub.space/background/medium/tt3859272/img",
+      "name": "Larceny, Inc",
+      "poster": "https://images.metahub.space/poster/medium/tt0034965/img",
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0034965/img",
       "cast": [
-        "Brianna Hildebrand",
-        "Alexandra Shipp",
-        "Jack Quaid"
+        "Edward G. Robinson",
+        "Jane Wyman",
+        "Broderick Crawford",
+        "Jack Carson"
       ],
-      "description": "A twist on the slasher genre, following two death-obsessed teenage girls who use their online show about real-life tragedies to send their small mid-western town into a frenzy, and cement their legacy as modern horror legends.",
+      "description": "Three bumbling crooks buy a store so that they can rob the bank next door. When they soon discover the money they can make as legitimate businessmen, they abandon their plan. Trouble is, one of their cohorts, who's escaped from jail, won't let them.",
       "director": [
-        "Tyler MacIntyre"
+        "Lloyd Bacon"
       ],
       "genres": [
         "Comedy",
-        "Crime",
-        "Horror"
+        "Crime"
       ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt3859272/img",
-      "runtime": "98 min"
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0034965/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0039545",
+      "type": "movie",
+      "name": "Lady in the Lake",
+      "poster": "https://images.metahub.space/poster/medium/tt0039545/img",
+      "releaseInfo": "1946",
+      "background": "https://images.metahub.space/background/medium/tt0039545/img",
+      "cast": [
+        "Robert Montgomery",
+        "Audrey Totter",
+        "Lloyd Nolan"
+      ],
+      "description": "The female editor of a crime magazine hires Phillip Marlowe to find the wife of her boss. The private detective soon finds himself involved in murder.",
+      "director": [
+        "Robert Montgomery"
+      ],
+      "genres": [
+        "Crime",
+        "Film-Noir",
+        "Mystery"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0039545/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0075930",
+      "type": "movie",
+      "name": "God Told Me To",
+      "poster": "https://images.metahub.space/poster/medium/tt0075930/img",
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0075930/img",
+      "cast": [
+        "Tony Lo Bianco",
+        "Deborah Raffin",
+        "Sandy Dennis"
+      ],
+      "description": "A New York detective investigates a series of murders committed by random New Yorkers who claim that \"God told them to.\"",
+      "director": [
+        "Larry Cohen"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0075930/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0067134",
+      "type": "movie",
+      "name": "The Fifth Cord",
+      "poster": "https://images.metahub.space/poster/medium/tt0067134/img",
+      "releaseInfo": "1971",
+      "background": "https://images.metahub.space/background/medium/tt0067134/img",
+      "cast": [
+        "Franco Nero",
+        "Silvia Monti",
+        "Wolfgang Preiss"
+      ],
+      "description": "A maverick, heavy-drinking journalist pursues a killer who is targeting acquaintances of his, prompting the police to brand him a suspect in their investigation.",
+      "director": [
+        "Luigi Bazzoni"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0067134/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt4094724",
@@ -1911,6 +1569,105 @@
       "runtime": "109 min"
     },
     {
+      "id": "tt0142804",
+      "type": "movie",
+      "name": "Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt0142804/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0142804/img",
+      "cast": [
+        "Christopher Lambert",
+        "Mike Anscombe",
+        "Jeff J.J. Authors"
+      ],
+      "description": "Chicago homicide detectives Prudhome and Hollingsworth are assigned to investigate a murder. Both become entangled in the plot of a serial killer whose goal is to recreate the body of Christ.",
+      "director": [
+        "Russell Mulcahy"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0142804/img",
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt0158493",
+      "type": "movie",
+      "name": "Belly",
+      "poster": "https://images.metahub.space/poster/medium/tt0158493/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0158493/img",
+      "cast": [
+        "Nas",
+        "DMX",
+        "Taral Hicks"
+      ],
+      "description": "Two young friends involved in organized crime and drug dealing find that their priorities differ.",
+      "director": [
+        "Hype Williams"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0158493/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt21445686",
+      "type": "movie",
+      "name": "Batman: The Long Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt21445686/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt21445686/img",
+      "cast": [
+        "Jensen Ackles",
+        "Laila Berzins",
+        "Frances Callier"
+      ],
+      "description": "Atrocious serial killings on holidays in Gotham City send The World's Greatest Detective into action - confronting both organized crime and a unified front of classic DC Super-Villains - while attempting to stop the mysterious mur...",
+      "director": [
+        "Chris Palmer"
+      ],
+      "genres": [
+        "Animation",
+        "Action",
+        "Crime"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt21445686/img",
+      "runtime": "169 min"
+    },
+    {
+      "id": "tt6333052",
+      "type": "movie",
+      "name": "Casting JonBenet",
+      "poster": "https://images.metahub.space/poster/medium/tt6333052/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt6333052/img",
+      "cast": [
+        "Hannah Cagwin",
+        "Aeona Cruz",
+        "Liv Bagley"
+      ],
+      "description": "In the months following the unsolved murder of 6-year-old beauty queen JonBenet Ramsey, responses were elicited from her Colorado hometown community, creating a work of art from the collective memories and mythologies the crime in...",
+      "director": [
+        "Kitty Green"
+      ],
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt6333052/img",
+      "runtime": "81 min"
+    },
+    {
       "id": "tt0095583",
       "type": "movie",
       "name": "Maniac Cop",
@@ -1934,6 +1691,81 @@
       "imdbRating": "6.0",
       "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
       "runtime": "85 min"
+    },
+    {
+      "id": "tt3859272",
+      "type": "movie",
+      "name": "Tragedy Girls",
+      "poster": "https://images.metahub.space/poster/medium/tt3859272/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt3859272/img",
+      "cast": [
+        "Brianna Hildebrand",
+        "Alexandra Shipp",
+        "Jack Quaid"
+      ],
+      "description": "A twist on the slasher genre, following two death-obsessed teenage girls who use their online show about real-life tragedies to send their small mid-western town into a frenzy, and cement their legacy as modern horror legends.",
+      "director": [
+        "Tyler MacIntyre"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt3859272/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0039761",
+      "type": "movie",
+      "name": "Repeat Performance",
+      "poster": "https://images.metahub.space/poster/medium/tt0039761/img",
+      "releaseInfo": "1947",
+      "background": "https://live.metahub.space/background/medium/tt0039761/img",
+      "cast": [
+        "Louis Hayward",
+        "Joan Leslie",
+        "Virginia Field"
+      ],
+      "description": "On New Year's Eve 1946, Sheila Page kills her husband Barney. She wishes that she could relive 1946 and avoid the mistakes that she made throughout the year. Her wish comes true but cheating fate proves more difficult than she anticipated.",
+      "director": [
+        "Alfred L. Werker"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Crime"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://live.metahub.space/logo/medium/tt0039761/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0804516",
+      "type": "movie",
+      "name": "P2",
+      "poster": "https://images.metahub.space/poster/medium/tt0804516/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0804516/img",
+      "cast": [
+        "Rachel Nichols",
+        "Wes Bentley",
+        "Simon Reynolds"
+      ],
+      "description": "A businesswoman is pursued by a psychopath after being locked in a parking garage on Christmas Eve.",
+      "director": [
+        "Franck Khalfoun"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0804516/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt0075342",
@@ -1986,29 +1818,29 @@
       "runtime": "95 min"
     },
     {
-      "id": "tt0804516",
+      "id": "tt0036711",
       "type": "movie",
-      "name": "P2",
-      "poster": "https://images.metahub.space/poster/medium/tt0804516/img",
-      "releaseInfo": "2007",
-      "background": "https://images.metahub.space/background/medium/tt0804516/img",
+      "name": "Christmas Holiday",
+      "poster": "https://images.metahub.space/poster/medium/tt0036711/img",
+      "releaseInfo": "1944",
+      "background": "https://images.metahub.space/background/medium/tt0036711/img",
       "cast": [
-        "Rachel Nichols",
-        "Wes Bentley",
-        "Simon Reynolds"
+        "Deanna Durbin",
+        "Gene Kelly",
+        "Richard Whorf"
       ],
-      "description": "A businesswoman is pursued by a psychopath after being locked in a parking garage on Christmas Eve.",
+      "description": "A young femme-fatale realizes that the man she married is an incorrigible wastrel.",
       "director": [
-        "Franck Khalfoun"
+        "Robert Siodmak"
       ],
       "genres": [
         "Crime",
-        "Horror",
-        "Thriller"
+        "Drama",
+        "Film-Noir"
       ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0804516/img",
-      "runtime": "98 min"
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0036711/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0100107",
@@ -2036,29 +1868,104 @@
       "runtime": "87 min"
     },
     {
-      "id": "tt0093145",
+      "id": "tt0041263",
       "type": "movie",
-      "name": "Happy New Year",
-      "poster": "https://images.metahub.space/poster/medium/tt0093145/img",
-      "releaseInfo": "1987",
-      "background": "https://images.metahub.space/background/medium/tt0093145/img",
+      "name": "Cover Up",
+      "poster": "https://images.metahub.space/poster/medium/tt0041263/img",
+      "releaseInfo": "1949",
+      "background": "https://images.metahub.space/background/medium/tt0041263/img",
       "cast": [
-        "Peter Falk",
-        "Charles Durning",
-        "Claude Lelouch"
+        "William Bendix",
+        "Dennis O'Keefe",
+        "Barbara Britton"
       ],
-      "description": "Nick and Charlie (Peter Falk and Charles Durning) are two crooks that rob Harry Winston's jewelry store. Nick portrays a rich elderly brother and sister by using prosthetics and make-up to con the manager.",
+      "description": "An insurance company investigator goes to a small town to probe into a case of supposed suicide. The natives are not very cooperative and some turn hostile, leading to suspicion of foul play.",
       "director": [
-        "John G. Avildsen"
+        "Alfred E. Green"
       ],
       "genres": [
-        "Comedy",
-        "Crime",
-        "Horror"
+        "Film-Noir",
+        "Mystery"
       ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0093145/img",
-      "runtime": "85 min"
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0041263/img",
+      "runtime": "82 min"
+    },
+    {
+      "id": "tt0027845",
+      "type": "movie",
+      "name": "Kind Lady",
+      "poster": "https://images.metahub.space/poster/medium/tt0027845/img",
+      "releaseInfo": "1935",
+      "background": "https://images.metahub.space/background/medium/tt0027845/img",
+      "cast": [
+        "Aline MacMahon",
+        "Basil Rathbone",
+        "Mary Carlisle"
+      ],
+      "description": "Henry, a homeless artist, is invited in from the cold by Mary. Her kindness is exploited as Henry, his family and friends manipulate their way into living in her home. Mary tries to get rid of them, but they have their own scheme ...",
+      "director": [
+        "George B. Seitz"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0027845/img",
+      "runtime": "76 min"
+    },
+    {
+      "id": "tt0042219",
+      "type": "movie",
+      "name": "Backfire",
+      "poster": "https://images.metahub.space/poster/medium/tt0042219/img",
+      "releaseInfo": "1950",
+      "background": "https://live.metahub.space/background/medium/tt0042219/img",
+      "cast": [
+        "Viveca Lindfors",
+        "Dane Clark",
+        "Virginia Mayo"
+      ],
+      "description": "When he's discharged from a military hospital, ex-GI Bob Corey goes on a search for his army buddy Steve Connolly. A reformed crook, Connolly is on the lam from a trumped-up murder rap, and Corey hopes to clear his pal. Tagging along is Army nurse Julie Benson, who has fallen for Corey.",
+      "director": [
+        "Vincent Sherman"
+      ],
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://live.metahub.space/logo/medium/tt0042219/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0038721",
+      "type": "movie",
+      "name": "The Man I Love",
+      "poster": "https://images.metahub.space/poster/medium/tt0038721/img",
+      "releaseInfo": "1946",
+      "background": "https://images.metahub.space/background/medium/tt0038721/img",
+      "cast": [
+        "Ida Lupino",
+        "Robert Alda",
+        "Andrea King",
+        "Martha Vickers"
+      ],
+      "description": "Visiting her two sisters and brother, singer Petey Brown lands a job at small-time-hood Nicky Toresca's nightclub. While evading the sleazy Toresca's heavy-handed passes at her, she falls in love with down-and-out ex-jazz pianist Sand Thomas, who has never quite recovered from an old divorce. While solving the problems of her sisters, brother and their next-door neighbor, the no-nonsense Petey must wait as Sand decides whether to start a new life with her or sign on with a merchant steamer.",
+      "director": [
+        "Raoul Walsh"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Film-Noir"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0038721/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0155776",
@@ -2086,29 +1993,53 @@
       "runtime": "87 min"
     },
     {
-      "id": "tt0086896",
+      "id": "tt0043973",
       "type": "movie",
-      "name": "Angel",
-      "poster": "https://images.metahub.space/poster/medium/tt0086896/img",
-      "releaseInfo": "1984",
-      "background": "https://images.metahub.space/background/medium/tt0086896/img",
+      "name": "Roadblock",
+      "poster": "https://images.metahub.space/poster/medium/tt0043973/img",
+      "releaseInfo": "1951",
+      "background": "https://live.metahub.space/background/medium/tt0043973/img",
       "cast": [
-        "Cliff Gorman",
-        "Susan Tyrrell",
-        "Dick Shawn"
+        "Charles McGraw",
+        "Joan Dixon",
+        "Lowell Gilmore"
       ],
-      "description": "Molly, a highschooler, secretly earns her living as Angel, a prostitute whose only family and friends are the ones she works with on the streets. She has to survive against a serial killer who is targeting people of her profession.",
+      "description": "An insurance agent's greedy girlfriend with a taste for mink leads him to a life of crime.",
       "director": [
-        "Robert Vincent O&apos;Neil"
+        "Harold Daniels"
       ],
       "genres": [
-        "Action",
+        "Crime"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://live.metahub.space/logo/medium/tt0043973/img",
+      "runtime": "73 min"
+    },
+    {
+      "id": "tt0039372",
+      "type": "movie",
+      "name": "Fear in the Night",
+      "poster": "https://images.metahub.space/poster/medium/tt0039372/img",
+      "releaseInfo": "1946",
+      "background": "https://live.metahub.space/background/medium/tt0039372/img",
+      "cast": [
+        "Paul Kelly",
+        "DeForest Kelley",
+        "Ann Doran"
+      ],
+      "description": "The dream is unusually vivid: Bank employee Vince Grayson finds himself murdering a man in a sinister octagonal-shaped room lined with mirrors while a mysterious woman breaks into a safe. It is so vivid that Vince suspects it may have really happened. To get the dream off his mind, he goes on a picnic with some relatives. When a thunderstorm forces his party into a nearby mansion, Vince discovers that the bizarre room does exist, and it means nothing but trouble.",
+      "director": [
+        "Maxwell Shane"
+      ],
+      "genres": [
         "Crime",
+        "Drama",
+        "Mystery",
         "Thriller"
       ],
-      "imdbRating": "5.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0086896/img",
-      "runtime": "93 min"
+      "imdbRating": "6.3",
+      "logo": "https://live.metahub.space/logo/medium/tt0039372/img",
+      "runtime": "72 min"
     },
     {
       "id": "tt3247714",
@@ -2161,6 +2092,273 @@
       "runtime": "110 min"
     },
     {
+      "id": "tt0086896",
+      "type": "movie",
+      "name": "Angel",
+      "poster": "https://images.metahub.space/poster/medium/tt0086896/img",
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0086896/img",
+      "cast": [
+        "Cliff Gorman",
+        "Susan Tyrrell",
+        "Dick Shawn"
+      ],
+      "description": "Molly, a highschooler, secretly earns her living as Angel, a prostitute whose only family and friends are the ones she works with on the streets. She has to survive against a serial killer who is targeting people of her profession.",
+      "director": [
+        "Robert Vincent O&apos;Neil"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0086896/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt0115504",
+      "type": "movie",
+      "name": "Alien Nation: Millennium",
+      "poster": "https://images.metahub.space/poster/medium/tt0115504/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0115504/img",
+      "cast": [
+        "Gary Graham",
+        "Eric Pierpoint",
+        "Michele Scarabelli"
+      ],
+      "description": "It's December 1999 and as the end of the millennium approaches, people are attempting to find spiritual enlightenment. However, a few people want to skip all the work that entails. A holy Tenctonese relic in the hands of a heretic...",
+      "director": [
+        "Kenneth Johnson"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0115504/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0029319",
+      "type": "movie",
+      "name": "Non-Stop New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0029319/img",
+      "releaseInfo": "1937",
+      "background": "https://images.metahub.space/background/medium/tt0029319/img",
+      "cast": [
+        "John Loder",
+        "Anna Lee",
+        "Francis L. Sullivan"
+      ],
+      "description": "A young woman finds herself as the intended victim of a murder plot on a transatlantic flight from London to New York.",
+      "director": [
+        "Robert Stevenson"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0029319/img",
+      "runtime": "69 min"
+    },
+    {
+      "id": "tt0052870",
+      "type": "movie",
+      "name": "Guns Girls and Gangsters",
+      "poster": "https://images.metahub.space/poster/medium/tt0052870/img",
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0052870/img",
+      "cast": [
+        "Mamie Van Doren",
+        "Gerald Mohr",
+        "Lee Van Cleef"
+      ],
+      "description": "In Las Vegas, a group of assorted criminals plans the robbery of an armored truck hauling casino money to the bank.",
+      "director": [
+        "Edward L. Cahn"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0052870/img",
+      "runtime": "70 min"
+    },
+    {
+      "id": "tt0041663",
+      "type": "movie",
+      "name": "Mr. Soft Touch",
+      "poster": "https://images.metahub.space/poster/medium/tt0041663/img",
+      "releaseInfo": "1949",
+      "background": "https://live.metahub.space/background/medium/tt0041663/img",
+      "cast": [
+        "Glenn Ford",
+        "Evelyn Keyes",
+        "John Ireland"
+      ],
+      "description": "When he learns that a gangster has taken over his nightclub and murdered his partner, returning WWII hero Joe Miracle steals the money from the club's safe and hides in a settlement home, while the mob is on his tail.",
+      "director": [
+        "Gordon Douglas",
+        "Henry Levin"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://live.metahub.space/logo/medium/tt0041663/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt0247645",
+      "type": "movie",
+      "name": "The Quickie",
+      "poster": "https://images.metahub.space/poster/medium/tt0247645/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0247645/img",
+      "cast": [
+        "Vladimir Mashkov",
+        "Jennifer Jason Leigh",
+        "Brenda Bakke"
+      ],
+      "description": "A crime soap opera about a Russian mobster retiring from \"the business\" on New Year's Eve, only to discover he has been targeted for death by a rival mobster.",
+      "director": [
+        "Sergei Bodrov"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0247645/img",
+      "runtime": "99 min"
+    },
+    {
+      "id": "tt0093145",
+      "type": "movie",
+      "name": "Happy New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt0093145/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093145/img",
+      "cast": [
+        "Peter Falk",
+        "Charles Durning",
+        "Claude Lelouch"
+      ],
+      "description": "Nick and Charlie (Peter Falk and Charles Durning) are two crooks that rob Harry Winston's jewelry store. Nick portrays a rich elderly brother and sister by using prosthetics and make-up to con the manager.",
+      "director": [
+        "John G. Avildsen"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0093145/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt13899250",
+      "type": "movie",
+      "name": "Bloodline Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt13899250/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt13899250/img",
+      "cast": [
+        "Shawnee Smith",
+        "Taryn Manning",
+        "Tyrese Gibson"
+      ],
+      "description": "Bloodline Killer is a terrifying horror-thriller that follows Moira Cole who endeavors to rebuild her shattered life after the murder of her family at the hands of her deranged and obsessed cousin.",
+      "director": [
+        "Ante Novakovic"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt13899250/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt23468450",
+      "type": "movie",
+      "name": "Longlegs",
+      "poster": "https://images.metahub.space/poster/medium/tt23468450/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt23468450/img",
+      "cast": [
+        "Maika Monroe",
+        "Nicolas Cage",
+        "Blair Underwood"
+      ],
+      "description": "In pursuit of a serial killer, an FBI agent uncovers a series of occult clues that she must solve to end his terrifying killing spree.",
+      "director": [
+        "Osgood Perkins"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt23468450/img",
+      "runtime": "101 min"
+    },
+    {
+      "id": "tt33079160",
+      "type": "series",
+      "name": "American Murder: Laci Peterson",
+      "poster": "https://images.metahub.space/poster/medium/tt33079160/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt33079160/img",
+      "cast": [
+        "Laci Peterson",
+        "Scott Peterson",
+        "Sharon Rocha"
+      ],
+      "description": "The case of Laci Peterson's disappearance and murder shook the US in 2002. Her husband Scott was convicted, though he maintains innocence. Twenty years later, Laci's mother and friends speak out, revisiting this tragedy.",
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt33079160/img",
+      "runtime": "53 min"
+    },
+    {
+      "id": "tt6463374",
+      "type": "series",
+      "name": "Homicide for the Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt6463374/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt6463374/img",
+      "cast": [
+        "Larry Lemanski",
+        "Micah Strange",
+        "James Zeiss"
+      ],
+      "description": "Stories of crimes committed during the vacation period, told by family and friends of the victims.",
+      "genres": [
+        "Crime"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt6463374/img",
+      "runtime": "51 min"
+    },
+    {
       "id": "tt1656186",
       "type": "movie",
       "name": "Stolen",
@@ -2184,6 +2382,81 @@
       "imdbRating": "5.5",
       "logo": "https://images.metahub.space/logo/medium/tt1656186/img",
       "runtime": "96 min"
+    },
+    {
+      "id": "tt0034777",
+      "type": "movie",
+      "name": "A Gentleman After Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt0034777/img",
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0034777/img",
+      "cast": [
+        "Brian Donlevy",
+        "Miriam Hopkins",
+        "Preston Foster",
+        "Harold Huber"
+      ],
+      "description": "A greedy woman turns in her husband, a jewel thief, for the reward. Her husband's friend, a detective, adopts the couple's child and raises her as his own. Eighteen years later the husband, still in prison, finds out that his ex-wife is now attempting to blackmail their daughter. He vows to break out and put a stop to her once and for all.",
+      "director": [
+        "Edwin L. Marin"
+      ],
+      "genres": [
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0034777/img",
+      "runtime": "74 min"
+    },
+    {
+      "id": "tt0113675",
+      "type": "movie",
+      "name": "The Real Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0113675/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0113675/img",
+      "cast": [
+        "James Russo",
+        "Jeremy Piven",
+        "Fabrizio Bentivoglio"
+      ],
+      "description": "Rupert is a small time crook trying to do the right thing. But when his younger brother gets in trouble and needs a new liver, Rupert gets together his old gang and they plan a heist on New Years Eve.",
+      "director": [
+        "James Merendino"
+      ],
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0113675/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0765460",
+      "type": "movie",
+      "name": "Cover",
+      "poster": "https://images.metahub.space/poster/medium/tt0765460/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0765460/img",
+      "cast": [
+        "Aunjanue Ellis-Taylor",
+        "Razaaq Adoti",
+        "Vivica A. Fox"
+      ],
+      "description": "They are married men that pass H.I.V. to their male or female partners. Many of the men hide behind the vow of marriage, but still desire men. The women know, but have grown accustomed to the extravagant lifestyle.",
+      "director": [
+        "Bill Duke"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0765460/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt1663143",
@@ -2211,29 +2484,53 @@
       "runtime": "87 min"
     },
     {
-      "id": "tt2101441",
+      "id": "tt22494914",
       "type": "movie",
-      "name": "Spring Breakers",
-      "poster": "https://images.metahub.space/poster/medium/tt2101441/img",
-      "releaseInfo": "2012",
-      "background": "https://images.metahub.space/background/medium/tt2101441/img",
+      "name": "The Apology",
+      "poster": "https://images.metahub.space/poster/medium/tt22494914/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt22494914/img",
       "cast": [
-        "Vanessa Hudgens",
-        "Selena Gomez",
-        "Ashley Benson"
+        "Anna Gunn",
+        "Linus Roache",
+        "Janeane Garofalo"
       ],
-      "description": "Four college girls hold up a restaurant in order to fund their spring break vacation. While partying, drinking, and taking drugs, they are arrested, only to be bailed out by a drug and arms dealer.",
+      "description": "Twenty years after the disappearance of her daughter, a recovering alcoholic is preparing to host her family's Christmas celebration when her estranged ex-brother-in-law arrives unannounced, bearing nostalgic gifts and a heavy sec...",
       "director": [
-        "Harmony Korine"
+        "Alison Locke"
       ],
       "genres": [
         "Crime",
-        "Drama",
-        "Thriller"
+        "Drama"
       ],
-      "imdbRating": "5.3",
-      "logo": "https://images.metahub.space/logo/medium/tt2101441/img",
-      "runtime": "94 min"
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt22494914/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt6228890",
+      "type": "movie",
+      "name": "Christmas Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt6228890/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt6228890/img",
+      "cast": [
+        "Jørgen Langhelle",
+        "Marte Sæteren",
+        "Sondre Krogtoft Larsen"
+      ],
+      "description": "A murderer is caught after terrorizing and killing people on Christmas night over the past 13 years in Norway.",
+      "director": [
+        "Reinert Kiil"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt6228890/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt1114740",
@@ -2261,27 +2558,103 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt22494914",
+      "id": "tt2101441",
       "type": "movie",
-      "name": "The Apology",
-      "poster": "https://images.metahub.space/poster/medium/tt22494914/img",
-      "releaseInfo": "2022",
-      "background": "https://images.metahub.space/background/medium/tt22494914/img",
+      "name": "Spring Breakers",
+      "poster": "https://images.metahub.space/poster/medium/tt2101441/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2101441/img",
       "cast": [
-        "Anna Gunn",
-        "Linus Roache",
-        "Janeane Garofalo"
+        "Vanessa Hudgens",
+        "Selena Gomez",
+        "Ashley Benson"
       ],
-      "description": "Twenty years after the disappearance of her daughter, a recovering alcoholic is preparing to host her family's Christmas celebration when her estranged ex-brother-in-law arrives unannounced, bearing nostalgic gifts and a heavy sec...",
+      "description": "Four college girls hold up a restaurant in order to fund their spring break vacation. While partying, drinking, and taking drugs, they are arrested, only to be bailed out by a drug and arms dealer.",
       "director": [
-        "Alison Locke"
+        "Harmony Korine"
       ],
       "genres": [
         "Crime",
-        "Drama"
+        "Drama",
+        "Thriller"
       ],
-      "imdbRating": "5.2",
-      "logo": "https://images.metahub.space/logo/medium/tt22494914/img",
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt2101441/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt3827684",
+      "type": "movie",
+      "name": "The Hollow",
+      "poster": "https://images.metahub.space/poster/medium/tt3827684/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3827684/img",
+      "cast": [
+        "Jeff Fahey",
+        "James Callis",
+        "William Sadler"
+      ],
+      "description": "When a U.S. congressman's daughter passing through a small town in Mississippi dies in a mysterious triple homicide, a team of F.B.I. agents descends to investigate, the team's brilliant but jaded lead agent battling demons both p...",
+      "director": [
+        "Miles Doleac"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt3827684/img",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt1581336",
+      "type": "movie",
+      "name": "President's Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1581336/img",
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt1581336/img",
+      "cast": [
+        "Bennie Mack McCoy IV",
+        "Lizzy Denning",
+        "Nicolette le Faye"
+      ],
+      "description": "A high school election turns deadly when a homicidal maniac dressed like Abe Lincoln starts killing off candidates.",
+      "director": [
+        "Chris LaMartina"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1581336/img",
+      "runtime": "82 min"
+    },
+    {
+      "id": "tt1865545",
+      "type": "movie",
+      "name": "Liars All",
+      "poster": "https://images.metahub.space/poster/medium/tt1865545/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1865545/img",
+      "cast": [
+        "Matt Lanter",
+        "Sara Paxton",
+        "Gillian Zinser"
+      ],
+      "description": "On New Year's Eve in London, a provocative game spins out of control and ends in murder, the true killer elusive amid conflicting testimony and hidden motives.",
+      "director": [
+        "Brian Brightly"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1865545/img",
       "runtime": "91 min"
     },
     {
@@ -2335,28 +2708,54 @@
       "runtime": "101 min"
     },
     {
-      "id": "tt3605418",
+      "id": "tt2988852",
       "type": "movie",
-      "name": "Knock Knock",
-      "poster": "https://images.metahub.space/poster/medium/tt3605418/img",
-      "releaseInfo": "2015",
-      "background": "https://images.metahub.space/background/medium/tt3605418/img",
+      "name": "The Scarehouse",
+      "poster": "https://images.metahub.space/poster/medium/tt2988852/img",
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2988852/img",
       "cast": [
-        "Keanu Reeves",
-        "Lorenza Izzo",
-        "Ana de Armas"
+        "Sarah Booth",
+        "Kimberly-Sue Murray",
+        "Katherine Barrell"
       ],
-      "description": "A devoted family man helps two stranded young women who knock on his door, but his kind gesture turns into a deadly game of cat-and-mouse.",
+      "description": "Two years after a tragic accident, six college girls are invited to a party inside an elaborate Halloween fun house. Once inside, the girls realize their hosts' intentions are not all fun and games.",
       "director": [
-        "Eli Roth"
+        "Gavin Michael Booth"
       ],
       "genres": [
         "Crime",
+        "Horror",
         "Thriller"
       ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt3605418/img",
-      "runtime": "99 min"
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2988852/img",
+      "runtime": "82 min"
+    },
+    {
+      "id": "tt3869392",
+      "type": "movie",
+      "name": "Abandoned Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt3869392/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3869392/img",
+      "cast": [
+        "Ivan Adame",
+        "Hannah Johnson",
+        "Sarah Nicklin"
+      ],
+      "description": "A security guard, trapped in a run-down inner-city medical clinic, is terrorized by supernatural forces which threaten to overtake her.",
+      "director": [
+        "Mark W. Curran"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "2.8",
+      "logo": "https://images.metahub.space/logo/medium/tt3869392/img",
+      "runtime": "77 min"
     },
     {
       "id": "tt0887971",
@@ -2384,129 +2783,28 @@
       "runtime": "82 min"
     },
     {
-      "id": "tt3827684",
+      "id": "tt3605418",
       "type": "movie",
-      "name": "The Hollow",
-      "poster": "https://images.metahub.space/poster/medium/tt3827684/img",
-      "releaseInfo": "2016",
-      "background": "https://images.metahub.space/background/medium/tt3827684/img",
+      "name": "Knock Knock",
+      "poster": "https://images.metahub.space/poster/medium/tt3605418/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3605418/img",
       "cast": [
-        "Jeff Fahey",
-        "James Callis",
-        "William Sadler"
+        "Keanu Reeves",
+        "Lorenza Izzo",
+        "Ana de Armas"
       ],
-      "description": "When a U.S. congressman's daughter passing through a small town in Mississippi dies in a mysterious triple homicide, a team of F.B.I. agents descends to investigate, the team's brilliant but jaded lead agent battling demons both p...",
+      "description": "A devoted family man helps two stranded young women who knock on his door, but his kind gesture turns into a deadly game of cat-and-mouse.",
       "director": [
-        "Miles Doleac"
+        "Eli Roth"
       ],
       "genres": [
         "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdbRating": "4.7",
-      "logo": "https://images.metahub.space/logo/medium/tt3827684/img",
-      "runtime": "128 min"
-    },
-    {
-      "id": "tt2988852",
-      "type": "movie",
-      "name": "The Scarehouse",
-      "poster": "https://images.metahub.space/poster/medium/tt2988852/img",
-      "releaseInfo": "2014",
-      "background": "https://images.metahub.space/background/medium/tt2988852/img",
-      "cast": [
-        "Sarah Booth",
-        "Kimberly-Sue Murray",
-        "Katherine Barrell"
-      ],
-      "description": "Two years after a tragic accident, six college girls are invited to a party inside an elaborate Halloween fun house. Once inside, the girls realize their hosts' intentions are not all fun and games.",
-      "director": [
-        "Gavin Michael Booth"
-      ],
-      "genres": [
-        "Crime",
-        "Horror",
         "Thriller"
       ],
-      "imdbRating": "4.5",
-      "logo": "https://images.metahub.space/logo/medium/tt2988852/img",
-      "runtime": "82 min"
-    },
-    {
-      "id": "tt6228890",
-      "type": "movie",
-      "name": "Christmas Blood",
-      "poster": "https://images.metahub.space/poster/medium/tt6228890/img",
-      "releaseInfo": "2017",
-      "background": "https://images.metahub.space/background/medium/tt6228890/img",
-      "cast": [
-        "Jørgen Langhelle",
-        "Marte Sæteren",
-        "Sondre Krogtoft Larsen"
-      ],
-      "description": "A murderer is caught after terrorizing and killing people on Christmas night over the past 13 years in Norway.",
-      "director": [
-        "Reinert Kiil"
-      ],
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "imdbRating": "4.2",
-      "logo": "https://images.metahub.space/logo/medium/tt6228890/img",
-      "runtime": "104 min"
-    },
-    {
-      "id": "tt1581336",
-      "type": "movie",
-      "name": "President's Day",
-      "poster": "https://images.metahub.space/poster/medium/tt1581336/img",
-      "releaseInfo": "2010",
-      "background": "https://images.metahub.space/background/medium/tt1581336/img",
-      "cast": [
-        "Bennie Mack McCoy IV",
-        "Lizzy Denning",
-        "Nicolette le Faye"
-      ],
-      "description": "A high school election turns deadly when a homicidal maniac dressed like Abe Lincoln starts killing off candidates.",
-      "director": [
-        "Chris LaMartina"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Horror"
-      ],
-      "imdbRating": "4.2",
-      "logo": "https://images.metahub.space/logo/medium/tt1581336/img",
-      "runtime": "82 min"
-    },
-    {
-      "id": "tt13899250",
-      "type": "movie",
-      "name": "Bloodline Killer",
-      "poster": "https://images.metahub.space/poster/medium/tt13899250/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt13899250/img",
-      "cast": [
-        "Shawnee Smith",
-        "Taryn Manning",
-        "Tyrese Gibson"
-      ],
-      "description": "Bloodline Killer is a terrifying horror-thriller that follows Moira Cole who endeavors to rebuild her shattered life after the murder of her family at the hands of her deranged and obsessed cousin.",
-      "director": [
-        "Ante Novakovic"
-      ],
-      "genres": [
-        "Crime",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "3.8",
-      "logo": "https://images.metahub.space/logo/medium/tt13899250/img",
-      "runtime": "90 min"
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt3605418/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt1861343",
@@ -2534,29 +2832,30 @@
       "runtime": "93 min"
     },
     {
-      "id": "tt3869392",
+      "id": "tt0043118",
       "type": "movie",
-      "name": "Abandoned Dead",
-      "poster": "https://images.metahub.space/poster/medium/tt3869392/img",
-      "releaseInfo": "2015",
-      "background": "https://images.metahub.space/background/medium/tt3869392/img",
-      "cast": [
-        "Ivan Adame",
-        "Hannah Johnson",
-        "Sarah Nicklin"
-      ],
-      "description": "A security guard, trapped in a run-down inner-city medical clinic, is terrorized by supernatural forces which threaten to overtake her.",
-      "director": [
-        "Mark W. Curran"
-      ],
+      "name": "Walk Softly, Stranger",
+      "poster": "https://images.metahub.space/poster/medium/tt0043118/img",
+      "releaseInfo": "1950",
+      "description": "A petty crook moves to an Ohio town and courts a factory owner's disabled daughter.",
       "genres": [
         "Crime",
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "2.8",
-      "logo": "https://images.metahub.space/logo/medium/tt3869392/img",
-      "runtime": "77 min"
+        "Drama",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt0031890",
+      "type": "movie",
+      "name": "The Saint Strikes Back",
+      "poster": "https://images.metahub.space/poster/medium/tt0031890/img",
+      "releaseInfo": "1939",
+      "description": "Suave private detective Simon \"The Saint\" Templar arrives in San Francisco and meets Val, a woman whose police inspector father killed himself after being accused of corruption and dismissed from the force. Convinced of the man's innocence, Templar takes it upon himself to vindicate the memory of Val's father. To do so he must take on the city's most dangerous criminal gang, while also battling hostile members of the police department.",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Romance"
+      ]
     }
   ]
 }

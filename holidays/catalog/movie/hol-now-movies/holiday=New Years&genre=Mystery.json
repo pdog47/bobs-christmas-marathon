@@ -1,6 +1,31 @@
 {
   "metas": [
     {
+      "id": "tt0092563",
+      "type": "movie",
+      "name": "Angel Heart",
+      "poster": "https://images.metahub.space/poster/medium/tt0092563/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0092563/img",
+      "cast": [
+        "Mickey Rourke",
+        "Robert De Niro",
+        "Lisa Bonet"
+      ],
+      "description": "In 1955 New Orleans, small-time private investigator Harry Angel is hired by a man who calls himself Louis Cypher to track down a singer named Johnny Favorite, but the investigation takes an unexpected and somber turn.",
+      "director": [
+        "Alan Parker"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0092563/img",
+      "runtime": "113 min"
+    },
+    {
       "id": "tt0027260",
       "type": "movie",
       "name": "After the Thin Man",
@@ -26,29 +51,29 @@
       "runtime": "112 min"
     },
     {
-      "id": "tt0092563",
+      "id": "tt1772264",
       "type": "movie",
-      "name": "Angel Heart",
-      "poster": "https://images.metahub.space/poster/medium/tt0092563/img",
-      "releaseInfo": "1987",
-      "background": "https://images.metahub.space/background/medium/tt0092563/img",
+      "name": "Stonehearst Asylum",
+      "poster": "https://images.metahub.space/poster/medium/tt1772264/img",
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt1772264/img",
       "cast": [
-        "Mickey Rourke",
-        "Robert De Niro",
-        "Lisa Bonet"
+        "Kate Beckinsale",
+        "Jim Sturgess",
+        "David Thewlis"
       ],
-      "description": "In 1955 New Orleans, small-time private investigator Harry Angel is hired by a man who calls himself Louis Cypher to track down a singer named Johnny Favorite, but the investigation takes an unexpected and somber turn.",
+      "description": "When Dr Edward Newgate arrives at the asylum to begin his residency, he finds the Dr in charge has adopted unusual methods of treatment, methods that give his patients a lot of freedom. But cracks appear in the hospital's cheerful...",
       "director": [
-        "Alan Parker"
+        "Brad Anderson"
       ],
       "genres": [
+        "Drama",
         "Horror",
-        "Mystery",
-        "Thriller"
+        "Mystery"
       ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0092563/img",
-      "runtime": "113 min"
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt1772264/img",
+      "runtime": "112 min"
     },
     {
       "id": "tt0024368",
@@ -76,6 +101,31 @@
       "runtime": "78 min"
     },
     {
+      "id": "tt5091014",
+      "type": "movie",
+      "name": "Jasper Jones",
+      "poster": "https://images.metahub.space/poster/medium/tt5091014/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5091014/img",
+      "cast": [
+        "Levi Miller",
+        "Kevin Long",
+        "Toni Collette"
+      ],
+      "description": "In the late '60s, two teenage boys join forces to solve a chilling mystery and navigate the prejudices and secrets of their small Australian town.",
+      "director": [
+        "Rachel Perkins"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt5091014/img",
+      "runtime": "105 min"
+    },
+    {
       "id": "tt0067134",
       "type": "movie",
       "name": "The Fifth Cord",
@@ -101,79 +151,53 @@
       "runtime": "93 min"
     },
     {
-      "id": "tt0042219",
+      "id": "tt0382077",
       "type": "movie",
-      "name": "Backfire",
-      "poster": "https://images.metahub.space/poster/medium/tt0042219/img",
-      "releaseInfo": "1950",
-      "background": "https://live.metahub.space/background/medium/tt0042219/img",
+      "name": "Hide and Seek",
+      "poster": "https://images.metahub.space/poster/medium/tt0382077/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0382077/img",
       "cast": [
-        "Viveca Lindfors",
-        "Dane Clark",
-        "Virginia Mayo"
+        "Robert De Niro",
+        "Dakota Fanning",
+        "Famke Janssen"
       ],
-      "description": "When he's discharged from a military hospital, ex-GI Bob Corey goes on a search for his army buddy Steve Connolly. A reformed crook, Connolly is on the lam from a trumped-up murder rap, and Corey hopes to clear his pal. Tagging along is Army nurse Julie Benson, who has fallen for Corey.",
+      "description": "As a widower tries to piece together his life in the wake of his wife's suicide, his daughter finds solace, at first, in her imaginary friend.",
       "director": [
-        "Vincent Sherman"
-      ],
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://live.metahub.space/logo/medium/tt0042219/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt2603308",
-      "type": "movie",
-      "name": "Countdown",
-      "poster": "https://images.metahub.space/poster/medium/tt2603308/img",
-      "releaseInfo": "2012",
-      "background": "https://images.metahub.space/background/medium/tt2603308/img",
-      "cast": [
-        "Pachara Chirathivat",
-        "Jarinporn Joonkiat",
-        "Pattarasaya Kreuasuwansri"
-      ],
-      "description": "Some young people invite a mysterious stranger to their home for a crazy night of fun on New Year's Eve. The drugs they take start to take effect, but the fun turns into real terror.",
-      "director": [
-        "Baz Poonpiriya"
+        "John Polson"
       ],
       "genres": [
         "Horror",
-        "Mystery",
-        "Thriller"
+        "Mystery"
       ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt2603308/img",
-      "runtime": "86 min"
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0382077/img",
+      "runtime": "101 min"
     },
     {
-      "id": "tt0067419",
+      "id": "tt2505294",
       "type": "movie",
-      "name": "The Mephisto Waltz",
-      "poster": "https://images.metahub.space/poster/medium/tt0067419/img",
-      "releaseInfo": "1971",
-      "background": "https://images.metahub.space/background/medium/tt0067419/img",
+      "name": "Ask Me Anything",
+      "poster": "https://images.metahub.space/poster/medium/tt2505294/img",
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2505294/img",
       "cast": [
-        "Alan Alda",
-        "Jacqueline Bisset",
-        "Barbara Parkins"
+        "Britt Robertson",
+        "Molly Hagan",
+        "Andy Buckley"
       ],
-      "description": "An old, dying satanist arranges to transfer his soul into the body of a young concert pianist.",
+      "description": "A confused teenager writes a blog revealing her daily activities and secrets, advised to do so by her high school guidance counselor in lieu of moving on to her first year in college.",
       "director": [
-        "Paul Wendkos"
+        "Allison Burnett"
       ],
       "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
+        "Comedy",
+        "Drama",
+        "Mystery"
       ],
-      "imdbRating": "6.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0067419/img",
-      "runtime": "115 min"
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt2505294/img",
+      "runtime": "100 min"
     },
     {
       "id": "tt1172571",
@@ -201,6 +225,56 @@
       "runtime": "85 min"
     },
     {
+      "id": "tt0067419",
+      "type": "movie",
+      "name": "The Mephisto Waltz",
+      "poster": "https://images.metahub.space/poster/medium/tt0067419/img",
+      "releaseInfo": "1971",
+      "background": "https://images.metahub.space/background/medium/tt0067419/img",
+      "cast": [
+        "Alan Alda",
+        "Jacqueline Bisset",
+        "Barbara Parkins"
+      ],
+      "description": "An old, dying satanist arranges to transfer his soul into the body of a young concert pianist.",
+      "director": [
+        "Paul Wendkos"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0067419/img",
+      "runtime": "115 min"
+    },
+    {
+      "id": "tt0042219",
+      "type": "movie",
+      "name": "Backfire",
+      "poster": "https://images.metahub.space/poster/medium/tt0042219/img",
+      "releaseInfo": "1950",
+      "background": "https://live.metahub.space/background/medium/tt0042219/img",
+      "cast": [
+        "Viveca Lindfors",
+        "Dane Clark",
+        "Virginia Mayo"
+      ],
+      "description": "When he's discharged from a military hospital, ex-GI Bob Corey goes on a search for his army buddy Steve Connolly. A reformed crook, Connolly is on the lam from a trumped-up murder rap, and Corey hopes to clear his pal. Tagging along is Army nurse Julie Benson, who has fallen for Corey.",
+      "director": [
+        "Vincent Sherman"
+      ],
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://live.metahub.space/logo/medium/tt0042219/img",
+      "runtime": "91 min"
+    },
+    {
       "id": "tt0081617",
       "type": "movie",
       "name": "Terror Train",
@@ -224,6 +298,56 @@
       "imdbRating": "5.8",
       "logo": "https://images.metahub.space/logo/medium/tt0081617/img",
       "runtime": "97 min"
+    },
+    {
+      "id": "tt2603308",
+      "type": "movie",
+      "name": "Countdown",
+      "poster": "https://images.metahub.space/poster/medium/tt2603308/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2603308/img",
+      "cast": [
+        "Pachara Chirathivat",
+        "Jarinporn Joonkiat",
+        "Pattarasaya Kreuasuwansri"
+      ],
+      "description": "Some young people invite a mysterious stranger to their home for a crazy night of fun on New Year's Eve. The drugs they take start to take effect, but the fun turns into real terror.",
+      "director": [
+        "Baz Poonpiriya"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2603308/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0044900",
+      "type": "movie",
+      "name": "The Merry Widow",
+      "poster": "https://images.metahub.space/poster/medium/tt0044900/img",
+      "releaseInfo": "1952",
+      "background": "https://images.metahub.space/background/medium/tt0044900/img",
+      "cast": [
+        "Lana Turner",
+        "Fernando Lamas",
+        "Una Merkel"
+      ],
+      "description": "Operating under royal orders, a count must woo a young and wealthy widow in order to save a kingdom from bankruptcy.",
+      "director": [
+        "Curtis Bernhardt"
+      ],
+      "genres": [
+        "Musical",
+        "Mystery",
+        "Romance"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0044900/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt6304610",
@@ -299,6 +423,30 @@
       "runtime": "88 min"
     },
     {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
+    },
+    {
       "id": "tt0092676",
       "type": "movie",
       "name": "Bloody New Year",
@@ -349,28 +497,41 @@
       "runtime": "80 min"
     },
     {
-      "id": "tt8456656",
+      "id": "tt2914760",
       "type": "movie",
-      "name": "Happy Horror Days",
-      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020",
-      "background": "https://live.metahub.space/background/medium/tt8456656/img",
-      "cast": [
-        "Brooke Bradshaw",
-        "Wesley Alley",
-        "Whitney Alley"
-      ],
-      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "name": "Malibu Road",
+      "poster": "https://images.metahub.space/poster/medium/tt2914760/img",
+      "releaseInfo": "2021",
+      "description": "Dr. Raymond Forrester, professor of psychology at UCLA, takes student and Hollywood starlet Dorothy Crowder to a Malibu hotel of questionable reputation. The two ingest LSD, sent in a mysterious package to Forrester, and become some of the first Americans to go on a psychedelic experience. The experience takes a turn for the deadly during New Year's Eve 1960 and now the duo must rediscover reality or be trapped in an endless cycle of sex, drugs and murder in 'paradise.'",
       "genres": [
-        "Horror",
-        "Science Fiction",
+        "Romance",
         "Mystery",
-        "Thriller",
-        "Fantasy"
-      ],
-      "imdbRating": "2.7",
-      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
-      "runtime": "87 min"
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt5625156",
+      "type": "movie",
+      "name": "The Return of Alan Strange",
+      "poster": "https://images.metahub.space/poster/medium/tt5625156/img",
+      "releaseInfo": "2016",
+      "description": "While a modern feature film remake of '60s time-travelling detective show \"Alan Strange\" is in the making, actor Peter Hennessey (who originated the role) receives an invitation to a mysterious New Year's Eve party.",
+      "genres": [
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tt0031890",
+      "type": "movie",
+      "name": "The Saint Strikes Back",
+      "poster": "https://images.metahub.space/poster/medium/tt0031890/img",
+      "releaseInfo": "1939",
+      "description": "Suave private detective Simon \"The Saint\" Templar arrives in San Francisco and meets Val, a woman whose police inspector father killed himself after being accused of corruption and dismissed from the force. Convinced of the man's innocence, Templar takes it upon himself to vindicate the memory of Val's father. To do so he must take on the city's most dangerous criminal gang, while also battling hostile members of the police department.",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Romance"
+      ]
     }
   ]
 }

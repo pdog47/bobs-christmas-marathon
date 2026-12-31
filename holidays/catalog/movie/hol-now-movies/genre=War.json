@@ -1,6 +1,31 @@
 {
   "metas": [
     {
+      "id": "tt0053143",
+      "type": "movie",
+      "name": "Operation Petticoat",
+      "poster": "https://images.metahub.space/poster/medium/tt0053143/img",
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0053143/img",
+      "cast": [
+        "Cary Grant",
+        "Tony Curtis",
+        "Joan O'Brien"
+      ],
+      "description": "During World War II, a commander finds himself stuck with a decrepit (and pink) submarine, a con man executive officer, and a group of army nurses.",
+      "director": [
+        "Blake Edwards"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0053143/img",
+      "runtime": "124 min"
+    },
+    {
       "id": "tt0114863",
       "type": "movie",
       "name": "Ulysses' Gaze",
@@ -25,29 +50,54 @@
       "runtime": "176 min"
     },
     {
-      "id": "tt0053143",
+      "id": "tt0052415",
       "type": "movie",
-      "name": "Operation Petticoat",
-      "poster": "https://images.metahub.space/poster/medium/tt0053143/img",
-      "releaseInfo": "1959",
-      "background": "https://images.metahub.space/background/medium/tt0053143/img",
+      "name": "The Young Lions",
+      "poster": "https://images.metahub.space/poster/medium/tt0052415/img",
+      "releaseInfo": "1958",
+      "background": "https://images.metahub.space/background/medium/tt0052415/img",
       "cast": [
-        "Cary Grant",
-        "Tony Curtis",
-        "Joan O'Brien"
+        "Marlon Brando",
+        "Montgomery Clift",
+        "Dean Martin"
       ],
-      "description": "During World War II, a commander finds himself stuck with a decrepit (and pink) submarine, a con man executive officer, and a group of army nurses.",
+      "description": "The lives of three young men, a German and two Americans, during WWII.",
       "director": [
-        "Blake Edwards"
+        "Edward Dmytryk"
       ],
       "genres": [
-        "Comedy",
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0052415/img",
+      "runtime": "167 min"
+    },
+    {
+      "id": "tt0099747",
+      "type": "movie",
+      "name": "Havana",
+      "poster": "https://images.metahub.space/poster/medium/tt0099747/img",
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0099747/img",
+      "cast": [
+        "Robert Redford",
+        "Lena Olin",
+        "Alan Arkin"
+      ],
+      "description": "In 1950s Cuba, a professional gambler falls for a woman heavily involved in the revolution movement.",
+      "director": [
+        "Sydney Pollack"
+      ],
+      "genres": [
+        "Drama",
         "Romance",
         "War"
       ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0053143/img",
-      "runtime": "124 min"
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0099747/img",
+      "runtime": "144 min"
     },
     {
       "id": "tt0080157",
@@ -97,6 +147,30 @@
       "imdbRating": "5.7",
       "logo": "https://images.metahub.space/logo/medium/tt0023876/img",
       "runtime": "112 min"
+    },
+    {
+      "id": "tt1226274",
+      "type": "movie",
+      "name": "Happy New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt1226274/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1226274/img",
+      "cast": [
+        "Michael Cuomo",
+        "J.D. Williams",
+        "Monique Gabriela Curnen"
+      ],
+      "description": "A war-torn Marine returns home to face his fiercest battle yet - the one against himself.",
+      "director": [
+        "K. Lorrel Manning"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1226274/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt0079576",

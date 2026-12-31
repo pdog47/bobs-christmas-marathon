@@ -75,6 +75,33 @@
       "runtime": "130 min"
     },
     {
+      "id": "tt0057546",
+      "type": "movie",
+      "name": "The Sword in the Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt0057546/img",
+      "releaseInfo": "1963",
+      "background": "https://images.metahub.space/background/medium/tt0057546/img",
+      "cast": [
+        "Rickie Sorensen",
+        "Sebastian Cabot",
+        "Karl Swenson"
+      ],
+      "description": "A poor boy named Arthur learns the power of love, kindness, knowledge and bravery with the help of a wizard called Merlin in the path to become one of the most beloved kings in English history.",
+      "director": [
+        "Wolfgang Reitherman",
+        "Clyde Geronimi",
+        "David Hand"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0057546/img",
+      "runtime": "79 min"
+    },
+    {
       "id": "tt0069113",
       "type": "movie",
       "name": "The Poseidon Adventure",
@@ -98,6 +125,81 @@
       "imdbRating": "7.1",
       "logo": "https://images.metahub.space/logo/medium/tt0069113/img",
       "runtime": "117 min"
+    },
+    {
+      "id": "tt0082247",
+      "type": "movie",
+      "name": "Death Hunt",
+      "poster": "https://images.metahub.space/poster/medium/tt0082247/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082247/img",
+      "cast": [
+        "Charles Bronson",
+        "Lee Marvin",
+        "Andrew Stevens"
+      ],
+      "description": "In 1931 Canada, Yukon trapper Albert Johnson has a feud with a dog owner who retaliates by publicly accusing Johnson of murder, triggering a police manhunt in the wilderness.",
+      "director": [
+        "Peter R. Hunt"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0082247/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt5884796",
+      "type": "movie",
+      "name": "Plane",
+      "poster": "https://images.metahub.space/poster/medium/tt5884796/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt5884796/img",
+      "cast": [
+        "Gerard Butler",
+        "Mike Colter",
+        "Tony Goldwyn"
+      ],
+      "description": "A commercial airline pilot and his passengers are caught in a war zone after he's forced to make an emergency landing on the nearest Pacific island during a vicious storm.",
+      "director": [
+        "Jean-François Richet"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt5884796/img",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt3110958",
+      "type": "movie",
+      "name": "Now You See Me 2",
+      "poster": "https://images.metahub.space/poster/medium/tt3110958/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3110958/img",
+      "cast": [
+        "Jesse Eisenberg",
+        "Mark Ruffalo",
+        "Woody Harrelson"
+      ],
+      "description": "The Four Horsemen resurface, and are forcibly recruited by a tech genius to pull off their most impossible heist yet.",
+      "director": [
+        "Jon M. Chu"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3110958/img",
+      "runtime": "129 min"
     },
     {
       "id": "tt0422091",
@@ -125,31 +227,6 @@
       "runtime": "129 min"
     },
     {
-      "id": "tt0135155",
-      "type": "movie",
-      "name": "Poor Sasha",
-      "poster": "https://images.metahub.space/poster/medium/tt0135155/img",
-      "releaseInfo": "1997",
-      "background": "https://images.metahub.space/background/medium/tt0135155/img",
-      "cast": [
-        "Aleksandr Zbruev",
-        "Vera Glagoleva",
-        "Yuliya Chernova"
-      ],
-      "description": "On New Year's Eve, a girl wants to rob her rich mother's bank so that she stops working so hard and starts spending time with her daughter. The girl lacks parental warmth, her mother feels uncomfortable without a loved one.",
-      "director": [
-        "Tigran Keosayan"
-      ],
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0135155/img",
-      "runtime": "95 min"
-    },
-    {
       "id": "tt0116118",
       "type": "movie",
       "name": "Doctor Who: The Movie",
@@ -173,6 +250,56 @@
       "imdbRating": "6.3",
       "logo": "https://images.metahub.space/logo/medium/tt0116118/img",
       "runtime": "86 min"
+    },
+    {
+      "id": "tt0337692",
+      "type": "movie",
+      "name": "On the Road",
+      "poster": "https://images.metahub.space/poster/medium/tt0337692/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt0337692/img",
+      "cast": [
+        "Sam Riley",
+        "Garrett Hedlund",
+        "Kristen Stewart"
+      ],
+      "description": "Young writer Sal Paradise has his life shaken by the arrival of free-spirited Dean Moriarty and his girl, Marylou. As they travel across the country, they encounter a mix of people who each impact their journey indelibly.",
+      "director": [
+        "Walter Salles"
+      ],
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0337692/img",
+      "runtime": "142 min"
+    },
+    {
+      "id": "tt0135155",
+      "type": "movie",
+      "name": "Poor Sasha",
+      "poster": "https://images.metahub.space/poster/medium/tt0135155/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0135155/img",
+      "cast": [
+        "Aleksandr Zbruev",
+        "Vera Glagoleva",
+        "Yuliya Chernova"
+      ],
+      "description": "On New Year's Eve, a girl wants to rob her rich mother's bank so that she stops working so hard and starts spending time with her daughter. The girl lacks parental warmth, her mother feels uncomfortable without a loved one.",
+      "director": [
+        "Tigran Keosayan"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0135155/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0409182",
@@ -225,29 +352,55 @@
       "runtime": "98 min"
     },
     {
-      "id": "tt0368578",
+      "id": "tt0034777",
       "type": "movie",
-      "name": "Are We There Yet?",
-      "poster": "https://images.metahub.space/poster/medium/tt0368578/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0368578/img",
+      "name": "A Gentleman After Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt0034777/img",
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0034777/img",
       "cast": [
-        "Ice Cube",
-        "Nia Long",
-        "Aleisha Allen"
+        "Brian Donlevy",
+        "Miriam Hopkins",
+        "Preston Foster",
+        "Harold Huber"
       ],
-      "description": "To impress a foxy divorcee, ladies' man Nick offers to take her kids on an extended road trip, unaware of the torture he's in for.",
+      "description": "A greedy woman turns in her husband, a jewel thief, for the reward. Her husband's friend, a detective, adopts the couple's child and raises her as his own. Eighteen years later the husband, still in prison, finds out that his ex-wife is now attempting to blackmail their daughter. He vows to break out and put a stop to her once and for all.",
       "director": [
-        "Brian Levant"
+        "Edwin L. Marin"
       ],
       "genres": [
         "Adventure",
-        "Comedy",
-        "Family"
+        "Crime",
+        "Drama"
       ],
-      "imdbRating": "4.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0368578/img",
-      "runtime": "95 min"
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0034777/img",
+      "runtime": "74 min"
+    },
+    {
+      "id": "tt11348164",
+      "type": "movie",
+      "name": "Iké Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt11348164/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11348164/img",
+      "cast": [
+        "Quinn Lord",
+        "Ronak Gandhi",
+        "Christina Higa"
+      ],
+      "description": "When a magical anime transforms two Japan-obsessed teenage friends and a shy foreign exchange student into its superpowered characters, the three underdogs must discover their inner heroes in time to save the world.",
+      "director": [
+        "Eric McEver"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt11348164/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0078856",
@@ -272,6 +425,31 @@
       "imdbRating": "4.7",
       "logo": "https://images.metahub.space/logo/medium/tt0078856/img",
       "runtime": "114 min"
+    },
+    {
+      "id": "tt0368578",
+      "type": "movie",
+      "name": "Are We There Yet?",
+      "poster": "https://images.metahub.space/poster/medium/tt0368578/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0368578/img",
+      "cast": [
+        "Ice Cube",
+        "Nia Long",
+        "Aleisha Allen"
+      ],
+      "description": "To impress a foxy divorcee, ladies' man Nick offers to take her kids on an extended road trip, unaware of the torture he's in for.",
+      "director": [
+        "Brian Levant"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0368578/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt9805504",
@@ -322,6 +500,18 @@
       "imdbRating": "4.4",
       "logo": "https://images.metahub.space/logo/medium/tt0419358/img",
       "runtime": "173 min"
+    },
+    {
+      "id": "tt0070093",
+      "type": "movie",
+      "name": "Gawain and the Green Knight",
+      "poster": "https://images.metahub.space/poster/medium/tt0070093/img",
+      "releaseInfo": "1973",
+      "description": "The medieval legend of a supernatural knight who challenges the king's men to kill him.",
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ]
     }
   ]
 }

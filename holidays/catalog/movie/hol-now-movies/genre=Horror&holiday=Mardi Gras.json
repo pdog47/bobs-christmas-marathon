@@ -52,28 +52,51 @@
       "runtime": "84 min"
     },
     {
-      "id": "tt0112625",
+      "id": "tt6843652",
       "type": "movie",
-      "name": "Candyman: Farewell to the Flesh",
-      "poster": "https://images.metahub.space/poster/medium/tt0112625/img",
-      "releaseInfo": "1995",
-      "background": "https://images.metahub.space/background/medium/tt0112625/img",
+      "name": "Fat Tuesday",
+      "poster": "https://images.metahub.space/poster/medium/tt6843652/img",
+      "releaseInfo": "2018",
+      "background": "https://live.metahub.space/background/medium/tt6843652/img",
       "cast": [
-        "Tony Todd",
-        "Kelly Rowan",
-        "Caroline Barclay"
+        "Hannah Gross",
+        "Dizzy Incirlioglu",
+        "Michelle Nicolette Kowalski"
       ],
-      "description": "The Candyman arrives in New Orleans and sets his sights on a young woman whose family was ruined by the immortal killer years before.",
+      "description": "Behind the mask of Mardi Gras, something sinister stalks the streets of New Orleans. Filmed on-location during the final days of Carnival, a group of friends is preyed upon by a mysterious killer.",
       "director": [
-        "Bill Condon"
+        "Jorge Torres-Torres"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://live.metahub.space/logo/medium/tt6843652/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0462341",
+      "type": "movie",
+      "name": "Hoodoo for Voodoo",
+      "poster": "https://images.metahub.space/poster/medium/tt0462341/img",
+      "releaseInfo": "2006",
+      "background": "https://live.metahub.space/background/medium/tt0462341/img",
+      "cast": [
+        "Linnea Quigley",
+        "Brunhilda Zekthi",
+        "Chris McDaniel"
+      ],
+      "description": "After winning an all-expenses-paid Mardis Gras vacation in New Orleans, a tight-knit group of college friends prepare for the time of their lives. But boobs, beads and debauchery get pushed to the back burner when murder bubbles up to the surface. A local tourist trap hawking voodoo trinkets seems to be the source of all the trouble, but no one's sure who's pulling the strings when it comes to orchestrating the killings.",
+      "director": [
+        "Steven Shea"
       ],
       "genres": [
         "Horror",
-        "Thriller"
+        "Comedy"
       ],
-      "imdbRating": "5.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0112625/img",
-      "runtime": "95 min"
+      "imdbRating": "5.0",
+      "logo": "https://live.metahub.space/logo/medium/tt0462341/img",
+      "runtime": "79 min"
     },
     {
       "id": "tt0075166",
@@ -101,101 +124,51 @@
       "runtime": "90 min"
     },
     {
-      "id": "tt6843652",
+      "id": "tt7657364",
       "type": "movie",
-      "name": "Fat Tuesday",
-      "poster": "https://images.metahub.space/poster/medium/tt6843652/img",
+      "name": "Gothic Harvest",
+      "poster": "https://images.metahub.space/poster/medium/tt7657364/img",
       "releaseInfo": "2018",
-      "background": "https://live.metahub.space/background/medium/tt6843652/img",
+      "background": "https://images.metahub.space/background/medium/tt7657364/img",
       "cast": [
-        "Hannah Gross",
-        "Dizzy Incirlioglu",
-        "Michelle Nicolette Kowalski"
+        "Bill Moseley",
+        "Lin Shaye",
+        "Sofia Mattsson"
       ],
-      "description": "Behind the mask of Mardi Gras, something sinister stalks the streets of New Orleans. Filmed on-location during the final days of Carnival, a group of friends is preyed upon by a mysterious killer.",
+      "description": "When a young woman disappears during Mardi Gras, her friends race to find her before she falls victim to a sadistic Southern family plagued by a centuries old voodoo curse.",
       "director": [
-        "Jorge Torres-Torres"
+        "Ashley Hamilton"
       ],
       "genres": [
         "Horror"
       ],
-      "imdbRating": "5.0",
-      "logo": "https://live.metahub.space/logo/medium/tt6843652/img",
-      "runtime": "89 min"
+      "imdbRating": "3.6",
+      "logo": "https://images.metahub.space/logo/medium/tt7657364/img",
+      "runtime": "82 min"
     },
     {
-      "id": "tt0443435",
+      "id": "tt0112625",
       "type": "movie",
-      "name": "Autopsy",
-      "poster": "https://images.metahub.space/poster/medium/tt0443435/img",
-      "releaseInfo": "2008",
-      "background": "https://images.metahub.space/background/medium/tt0443435/img",
+      "name": "Candyman: Farewell to the Flesh",
+      "poster": "https://images.metahub.space/poster/medium/tt0112625/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0112625/img",
       "cast": [
-        "Jessica Lowndes",
-        "Ross Kohn",
-        "Ross McCall"
+        "Tony Todd",
+        "Kelly Rowan",
+        "Caroline Barclay"
       ],
-      "description": "A young woman tries to find her injured boyfriend in a bizarre and dangerous hospital.",
+      "description": "The Candyman arrives in New Orleans and sets his sights on a young woman whose family was ruined by the immortal killer years before.",
       "director": [
-        "Adam Gierasch"
+        "Bill Condon"
       ],
       "genres": [
         "Horror",
-        "Mystery",
         "Thriller"
       ],
-      "imdbRating": "5.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0443435/img",
-      "runtime": "84 min"
-    },
-    {
-      "id": "tt0462341",
-      "type": "movie",
-      "name": "Hoodoo for Voodoo",
-      "poster": "https://images.metahub.space/poster/medium/tt0462341/img",
-      "releaseInfo": "2006",
-      "background": "https://live.metahub.space/background/medium/tt0462341/img",
-      "cast": [
-        "Linnea Quigley",
-        "Brunhilda Zekthi",
-        "Chris McDaniel"
-      ],
-      "description": "After winning an all-expenses-paid Mardis Gras vacation in New Orleans, a tight-knit group of college friends prepare for the time of their lives. But boobs, beads and debauchery get pushed to the back burner when murder bubbles up to the surface. A local tourist trap hawking voodoo trinkets seems to be the source of all the trouble, but no one's sure who's pulling the strings when it comes to orchestrating the killings.",
-      "director": [
-        "Steven Shea"
-      ],
-      "genres": [
-        "Horror",
-        "Comedy"
-      ],
-      "imdbRating": "5.0",
-      "logo": "https://live.metahub.space/logo/medium/tt0462341/img",
-      "runtime": "79 min"
-    },
-    {
-      "id": "tt0219653",
-      "type": "movie",
-      "name": "Dracula 2000",
-      "poster": "https://images.metahub.space/poster/medium/tt0219653/img",
-      "releaseInfo": "2000",
-      "background": "https://images.metahub.space/background/medium/tt0219653/img",
-      "cast": [
-        "Gerard Butler",
-        "Justine Waddell",
-        "Jonny Lee Miller"
-      ],
-      "description": "Dracula slakes his blood thirst and renews his search for love in New Orleans.",
-      "director": [
-        "Patrick Lussier"
-      ],
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0219653/img",
-      "runtime": "99 min"
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0112625/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt0107684",
@@ -245,27 +218,54 @@
       "runtime": "97 min"
     },
     {
-      "id": "tt7657364",
+      "id": "tt0443435",
       "type": "movie",
-      "name": "Gothic Harvest",
-      "poster": "https://images.metahub.space/poster/medium/tt7657364/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt7657364/img",
+      "name": "Autopsy",
+      "poster": "https://images.metahub.space/poster/medium/tt0443435/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt0443435/img",
       "cast": [
-        "Bill Moseley",
-        "Lin Shaye",
-        "Sofia Mattsson"
+        "Jessica Lowndes",
+        "Ross Kohn",
+        "Ross McCall"
       ],
-      "description": "When a young woman disappears during Mardi Gras, her friends race to find her before she falls victim to a sadistic Southern family plagued by a centuries old voodoo curse.",
+      "description": "A young woman tries to find her injured boyfriend in a bizarre and dangerous hospital.",
       "director": [
-        "Ashley Hamilton"
+        "Adam Gierasch"
       ],
       "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0443435/img",
+      "runtime": "84 min"
+    },
+    {
+      "id": "tt0219653",
+      "type": "movie",
+      "name": "Dracula 2000",
+      "poster": "https://images.metahub.space/poster/medium/tt0219653/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0219653/img",
+      "cast": [
+        "Gerard Butler",
+        "Justine Waddell",
+        "Jonny Lee Miller"
+      ],
+      "description": "Dracula slakes his blood thirst and renews his search for love in New Orleans.",
+      "director": [
+        "Patrick Lussier"
+      ],
+      "genres": [
+        "Action",
+        "Fantasy",
         "Horror"
       ],
-      "imdbRating": "3.6",
-      "logo": "https://images.metahub.space/logo/medium/tt7657364/img",
-      "runtime": "82 min"
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0219653/img",
+      "runtime": "99 min"
     }
   ]
 }

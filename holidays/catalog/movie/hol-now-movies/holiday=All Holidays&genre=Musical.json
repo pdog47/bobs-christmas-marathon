@@ -26,6 +26,32 @@
       "runtime": "123 min"
     },
     {
+      "id": "tt2077886",
+      "type": "movie",
+      "name": "The Phantom of the Opera at the Royal Albert Hall",
+      "poster": "https://images.metahub.space/poster/medium/tt2077886/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt2077886/img",
+      "cast": [
+        "Ramin Karimloo",
+        "Sierra Boggess",
+        "Hadley Fraser"
+      ],
+      "description": "A disfigured musical genius, hidden away in the Paris Opera House, terrorizes the opera company for the unwitting benefit of a young protégée whom he trains and loves.",
+      "director": [
+        "Laurence Connor",
+        "Nick Morris"
+      ],
+      "genres": [
+        "Drama",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "8.8",
+      "logo": "https://images.metahub.space/logo/medium/tt2077886/img",
+      "runtime": "160 min"
+    },
+    {
       "id": "tt3544112",
       "type": "movie",
       "name": "Sing Street",
@@ -76,56 +102,6 @@
       "runtime": "87 min"
     },
     {
-      "id": "tt0039502",
-      "type": "movie",
-      "name": "It Happened on Fifth Avenue",
-      "poster": "https://images.metahub.space/poster/medium/tt0039502/img",
-      "releaseInfo": "1947",
-      "background": "https://images.metahub.space/background/medium/tt0039502/img",
-      "cast": [
-        "Don DeFore",
-        "Ann Harding",
-        "Charles Ruggles"
-      ],
-      "description": "Two homeless men move into a mansion while its owners are wintering in the South.",
-      "director": [
-        "Roy Del Ruth"
-      ],
-      "genres": [
-        "Comedy",
-        "Music",
-        "Romance"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0039502/img",
-      "runtime": "115 min"
-    },
-    {
-      "id": "tt3229518",
-      "type": "movie",
-      "name": "The Irish Pub",
-      "poster": "https://images.metahub.space/poster/medium/tt3229518/img",
-      "releaseInfo": "2013",
-      "background": "https://images.metahub.space/background/medium/tt3229518/img",
-      "cast": [
-        "Liam Aherne",
-        "Willie Aherne",
-        "Bobby Blackwell"
-      ],
-      "description": "The tradition of the Irish pub. Speaking to pub owners all over Ireland, Alex Fegan gets into the heart of what makes \"the Irish pub\" the institution that it is.",
-      "director": [
-        "Alex Fegan"
-      ],
-      "genres": [
-        "Documentary",
-        "History",
-        "Music"
-      ],
-      "imdbRating": "7.4",
-      "logo": "https://images.metahub.space/logo/medium/tt3229518/img",
-      "runtime": "75 min"
-    },
-    {
       "id": "tt0070239",
       "type": "movie",
       "name": "Jesus Christ Superstar",
@@ -151,81 +127,6 @@
       "runtime": "108 min"
     },
     {
-      "id": "tt0049397",
-      "type": "movie",
-      "name": "Carnival Night",
-      "poster": "https://images.metahub.space/poster/medium/tt0049397/img",
-      "releaseInfo": "1956",
-      "background": "https://images.metahub.space/background/medium/tt0049397/img",
-      "cast": [
-        "Igor Ilyinsky",
-        "Lyudmila Gurchenko",
-        "Yuri Belov"
-      ],
-      "description": "A new chief of a \"Culture House\" is planning to hold a terribly boring New Year concert. A group of young amateur actors are doing their best to liven up the concert.",
-      "director": [
-        "Eldar Ryazanov"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Musical"
-      ],
-      "imdbRating": "7.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0049397/img",
-      "runtime": "78 min"
-    },
-    {
-      "id": "tt0040308",
-      "type": "movie",
-      "name": "Easter Parade",
-      "poster": "https://images.metahub.space/poster/medium/tt0040308/img",
-      "releaseInfo": "1948",
-      "background": "https://images.metahub.space/background/medium/tt0040308/img",
-      "cast": [
-        "Judy Garland",
-        "Fred Astaire",
-        "Peter Lawford"
-      ],
-      "description": "A nightclub performer hires a naive chorus girl to become his new dance partner to make his former partner jealous and to prove he can make any partner a star.",
-      "director": [
-        "Charles Walters"
-      ],
-      "genres": [
-        "Musical",
-        "Romance"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0040308/img",
-      "runtime": "103 min"
-    },
-    {
-      "id": "tt0034862",
-      "type": "movie",
-      "name": "Holiday Inn",
-      "poster": "https://images.metahub.space/poster/medium/tt0034862/img",
-      "releaseInfo": "1942",
-      "background": "https://images.metahub.space/background/medium/tt0034862/img",
-      "cast": [
-        "Bing Crosby",
-        "Fred Astaire",
-        "Marjorie Reynolds"
-      ],
-      "description": "At an inn which is open only on holidays, a crooner and a hoofer vie for the affections of a beautiful up-and-coming performer.",
-      "director": [
-        "Mark Sandrich",
-        "Robert Allen"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0034862/img",
-      "runtime": "101 min"
-    },
-    {
       "id": "tt0077631",
       "type": "movie",
       "name": "Grease",
@@ -249,6 +150,31 @@
       "imdbRating": "7.2",
       "logo": "https://images.metahub.space/logo/medium/tt0077631/img",
       "runtime": "110 min"
+    },
+    {
+      "id": "tt0293508",
+      "type": "movie",
+      "name": "The Phantom of the Opera",
+      "poster": "https://images.metahub.space/poster/medium/tt0293508/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0293508/img",
+      "cast": [
+        "Gerard Butler",
+        "Emmy Rossum",
+        "Patrick Wilson"
+      ],
+      "description": "A young soprano becomes the obsession of a disfigured and murderous musical genius who lives beneath the Paris Opéra House.",
+      "director": [
+        "Joel Schumacher"
+      ],
+      "genres": [
+        "Drama",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0293508/img",
+      "runtime": "141 min"
     },
     {
       "id": "tt0092890",
@@ -301,81 +227,6 @@
       "runtime": "113 min"
     },
     {
-      "id": "tt0041507",
-      "type": "movie",
-      "name": "In the Good Old Summertime",
-      "poster": "https://images.metahub.space/poster/medium/tt0041507/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041507/img",
-      "cast": [
-        "Judy Garland",
-        "Van Johnson",
-        "S.Z. Sakall"
-      ],
-      "description": "In turn-of-the century America, Andrew and Veronica are co-workers in a music shop who dislike one another during business hours but unwittingly carry on an anonymous romance through the mail.",
-      "director": [
-        "Robert Z. Leonard"
-      ],
-      "genres": [
-        "Comedy",
-        "Musical",
-        "Romance"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0041507/img",
-      "runtime": "102 min"
-    },
-    {
-      "id": "tt0036872",
-      "type": "movie",
-      "name": "Going My Way",
-      "poster": "https://images.metahub.space/poster/medium/tt0036872/img",
-      "releaseInfo": "1944",
-      "background": "https://images.metahub.space/background/medium/tt0036872/img",
-      "cast": [
-        "Bing Crosby",
-        "Barry Fitzgerald",
-        "Frank McHugh"
-      ],
-      "description": "When young Father O'Malley arrives at St. Dominic's, old Father Fitzgibbon doesn't think much of his new assistant.",
-      "director": [
-        "Leo McCarey"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
-      ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0036872/img",
-      "runtime": "126 min"
-    },
-    {
-      "id": "tt0294870",
-      "type": "movie",
-      "name": "Rent",
-      "poster": "https://images.metahub.space/poster/medium/tt0294870/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0294870/img",
-      "cast": [
-        "Taye Diggs",
-        "Wilson Jermaine Heredia",
-        "Rosario Dawson"
-      ],
-      "description": "In New York City's gritty East Village, a group of bohemians strive for success and acceptance while enduring the obstacles of poverty, illness and the AIDS epidemic.",
-      "director": [
-        "Chris Columbus"
-      ],
-      "genres": [
-        "Drama",
-        "Musical",
-        "Romance"
-      ],
-      "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0294870/img",
-      "runtime": "135 min"
-    },
-    {
       "id": "tt0120888",
       "type": "movie",
       "name": "The Wedding Singer",
@@ -399,6 +250,32 @@
       "imdbRating": "6.9",
       "logo": "https://images.metahub.space/logo/medium/tt0120888/img",
       "runtime": "97 min"
+    },
+    {
+      "id": "tt0034862",
+      "type": "movie",
+      "name": "Holiday Inn",
+      "poster": "https://images.metahub.space/poster/medium/tt0034862/img",
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0034862/img",
+      "cast": [
+        "Bing Crosby",
+        "Fred Astaire",
+        "Marjorie Reynolds"
+      ],
+      "description": "At an inn which is open only on holidays, a crooner and a hoofer vie for the affections of a beautiful up-and-coming performer.",
+      "director": [
+        "Mark Sandrich",
+        "Robert Allen"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0034862/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt0120094",
@@ -426,6 +303,31 @@
       "runtime": "127 min"
     },
     {
+      "id": "tt0294870",
+      "type": "movie",
+      "name": "Rent",
+      "poster": "https://images.metahub.space/poster/medium/tt0294870/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0294870/img",
+      "cast": [
+        "Taye Diggs",
+        "Wilson Jermaine Heredia",
+        "Rosario Dawson"
+      ],
+      "description": "In New York City's gritty East Village, a group of bohemians strive for success and acceptance while enduring the obstacles of poverty, illness and the AIDS epidemic.",
+      "director": [
+        "Chris Columbus"
+      ],
+      "genres": [
+        "Drama",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0294870/img",
+      "runtime": "135 min"
+    },
+    {
       "id": "tt0078446",
       "type": "movie",
       "name": "Up in Smoke",
@@ -451,79 +353,102 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt0043880",
+      "id": "tt0040308",
       "type": "movie",
-      "name": "On Moonlight Bay",
-      "poster": "https://images.metahub.space/poster/medium/tt0043880/img",
-      "releaseInfo": "1951",
-      "background": "https://images.metahub.space/background/medium/tt0043880/img",
+      "name": "Easter Parade",
+      "poster": "https://images.metahub.space/poster/medium/tt0040308/img",
+      "releaseInfo": "1948",
+      "background": "https://images.metahub.space/background/medium/tt0040308/img",
       "cast": [
-        "Doris Day",
-        "Gordon MacRae",
-        "Jack Smith"
+        "Judy Garland",
+        "Fred Astaire",
+        "Peter Lawford"
       ],
-      "description": "During World War I, a teenage girl begins a romance with a college student, but his unconventional attitudes cause friction with her father.",
+      "description": "A nightclub performer hires a naive chorus girl to become his new dance partner to make his former partner jealous and to prove he can make any partner a star.",
+      "director": [
+        "Charles Walters"
+      ],
+      "genres": [
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0040308/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt0036872",
+      "type": "movie",
+      "name": "Going My Way",
+      "poster": "https://images.metahub.space/poster/medium/tt0036872/img",
+      "releaseInfo": "1944",
+      "background": "https://images.metahub.space/background/medium/tt0036872/img",
+      "cast": [
+        "Bing Crosby",
+        "Barry Fitzgerald",
+        "Frank McHugh"
+      ],
+      "description": "When young Father O'Malley arrives at St. Dominic's, old Father Fitzgibbon doesn't think much of his new assistant.",
+      "director": [
+        "Leo McCarey"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0036872/img",
+      "runtime": "126 min"
+    },
+    {
+      "id": "tt0443489",
+      "type": "movie",
+      "name": "Dreamgirls",
+      "poster": "https://images.metahub.space/poster/medium/tt0443489/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0443489/img",
+      "cast": [
+        "Beyoncé",
+        "Jamie Foxx",
+        "Eddie Murphy"
+      ],
+      "description": "A trio of black female soul singers cross over to the pop charts in the early 1960s, facing their own personal struggles along the way.",
+      "director": [
+        "Bill Condon"
+      ],
+      "genres": [
+        "Drama",
+        "Musical"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0443489/img",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt0039502",
+      "type": "movie",
+      "name": "It Happened on Fifth Avenue",
+      "poster": "https://images.metahub.space/poster/medium/tt0039502/img",
+      "releaseInfo": "1947",
+      "background": "https://images.metahub.space/background/medium/tt0039502/img",
+      "cast": [
+        "Don DeFore",
+        "Ann Harding",
+        "Charles Ruggles"
+      ],
+      "description": "Two homeless men move into a mansion while its owners are wintering in the South.",
       "director": [
         "Roy Del Ruth"
       ],
       "genres": [
         "Comedy",
-        "Family",
-        "Musical"
+        "Music",
+        "Romance"
       ],
-      "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0043880/img",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt0756321",
-      "type": "movie",
-      "name": "New Year's Adventures of Masha and Vitia",
-      "poster": "https://images.metahub.space/poster/medium/tt0756321/img",
-      "releaseInfo": "1975",
-      "background": "https://images.metahub.space/background/medium/tt0756321/img",
-      "cast": [
-        "Irina Borisova",
-        "Mikhail Boyarskiy",
-        "Nikolay Boyarskiy"
-      ],
-      "description": "Inventive children save the Snow Maiden from Kashchey.",
-      "director": [
-        "Gennadiy Kazanskiy",
-        "Igor Usov"
-      ],
-      "genres": [
-        "Family",
-        "Fantasy",
-        "Music"
-      ],
-      "imdbRating": "6.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0756321/img",
-      "runtime": "71 min"
-    },
-    {
-      "id": "tt0085551",
-      "type": "movie",
-      "name": "Get Crazy",
-      "poster": "https://images.metahub.space/poster/medium/tt0085551/img",
-      "releaseInfo": "1983",
-      "background": "https://images.metahub.space/background/medium/tt0085551/img",
-      "cast": [
-        "Malcolm McDowell",
-        "Allen Garfield",
-        "Daniel Stern"
-      ],
-      "description": "Mega-promoter Colin Beverly plans to sabotage the New Year's 1983 concert of small-time operator Max Wolfe. Wolfe's assistants Neil Allen and Willie Loman find romance while trying to save the drugs, violence, and rock and roll fr...",
-      "director": [
-        "Allan Arkush"
-      ],
-      "genres": [
-        "Comedy",
-        "Music"
-      ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0085551/img",
-      "runtime": "92 min"
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0039502/img",
+      "runtime": "115 min"
     },
     {
       "id": "tt0795421",
@@ -551,6 +476,31 @@
       "runtime": "108 min"
     },
     {
+      "id": "tt0049397",
+      "type": "movie",
+      "name": "Carnival Night",
+      "poster": "https://images.metahub.space/poster/medium/tt0049397/img",
+      "releaseInfo": "1956",
+      "background": "https://images.metahub.space/background/medium/tt0049397/img",
+      "cast": [
+        "Igor Ilyinsky",
+        "Lyudmila Gurchenko",
+        "Yuri Belov"
+      ],
+      "description": "A new chief of a \"Culture House\" is planning to hold a terribly boring New Year concert. A group of young amateur actors are doing their best to liven up the concert.",
+      "director": [
+        "Eldar Ryazanov"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Musical"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0049397/img",
+      "runtime": "78 min"
+    },
+    {
       "id": "tt0054135",
       "type": "movie",
       "name": "Ocean's Eleven",
@@ -576,54 +526,153 @@
       "runtime": "127 min"
     },
     {
-      "id": "tt0087844",
+      "id": "tt0028216",
       "type": "movie",
-      "name": "One Night Stand",
-      "poster": "https://images.metahub.space/poster/medium/tt0087844/img",
-      "releaseInfo": "1984",
-      "background": "https://images.metahub.space/background/medium/tt0087844/img",
+      "name": "San Francisco",
+      "poster": "https://images.metahub.space/poster/medium/tt0028216/img",
+      "releaseInfo": "1936",
+      "background": "https://images.metahub.space/background/medium/tt0028216/img",
       "cast": [
-        "Tyler Coppin",
-        "Cassandra Delaney",
-        "Jay Hackett"
+        "Clark Gable",
+        "Jeanette MacDonald",
+        "Spencer Tracy"
       ],
-      "description": "In Australia, four teenagers in a Sydney theater are astounded to hear the news that a nuclear war has broken out in Eastern Europe. They try to figure out the best way they can survive the coming conflagration.",
+      "description": "A Barbary Coast saloonkeeper and a Nob Hill impresario are rivals for the affections of a beautiful singer, both personally and professionally, in 1906 San Francisco.",
       "director": [
-        "John Duigan"
+        "W.S. Van Dyke"
       ],
       "genres": [
-        "Comedy",
         "Drama",
-        "Music"
+        "Music",
+        "Romance"
       ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0087844/img",
-      "runtime": "94 min"
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0028216/img",
+      "runtime": "115 min"
     },
     {
-      "id": "tt0064002",
+      "id": "tt9827834",
       "type": "movie",
-      "name": "Alice's Restaurant",
-      "poster": "https://images.metahub.space/poster/medium/tt0064002/img",
-      "releaseInfo": "1969",
-      "background": "https://images.metahub.space/background/medium/tt0064002/img",
+      "name": "Sylvie's Love",
+      "poster": "https://images.metahub.space/poster/medium/tt9827834/img",
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt9827834/img",
       "cast": [
-        "Arlo Guthrie",
-        "Patricia Quinn",
-        "James Broderick"
+        "Tessa Thompson",
+        "Nnamdi Asomugha",
+        "Eva Longoria"
       ],
-      "description": "A cinematic adaption of Arlo Guthrie's classic story-song.",
+      "description": "When a young woman meets an aspiring saxophonist in her father's record shop in 1950s Harlem, their love ignites a sweeping romance that transcends changing times, geography, and professional success.",
       "director": [
-        "Arthur Penn"
+        "Eugene Ashe"
+      ],
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt9827834/img",
+      "runtime": "114 min"
+    },
+    {
+      "id": "tt0028249",
+      "type": "movie",
+      "name": "Show Boat",
+      "poster": "https://images.metahub.space/poster/medium/tt0028249/img",
+      "releaseInfo": "1936",
+      "background": "https://images.metahub.space/background/medium/tt0028249/img",
+      "cast": [
+        "Irene Dunne",
+        "Allan Jones",
+        "Charles Winninger"
+      ],
+      "description": "Despite her mother's objections, the naive young daughter of a show boat captain is thrust into the limelight as the company's new leading lady.",
+      "director": [
+        "James Whale"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Musical"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0028249/img",
+      "runtime": "113 min"
+    },
+    {
+      "id": "tt0297037",
+      "type": "movie",
+      "name": "Brown Sugar",
+      "poster": "https://images.metahub.space/poster/medium/tt0297037/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0297037/img",
+      "cast": [
+        "Taye Diggs",
+        "Sanaa Lathan",
+        "Yasiin Bey"
+      ],
+      "description": "Friends since childhood, a magazine editor and a hip-hop record executive stumble into romantic territory.",
+      "director": [
+        "Rick Famuyiwa"
       ],
       "genres": [
         "Comedy",
         "Drama",
         "Music"
       ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0064002/img",
-      "runtime": "111 min"
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0297037/img",
+      "runtime": "109 min"
+    },
+    {
+      "id": "tt0086946",
+      "type": "movie",
+      "name": "Beat Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0086946/img",
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0086946/img",
+      "cast": [
+        "Rae Dawn Chong",
+        "Guy Davis",
+        "Jon Chardiet"
+      ],
+      "description": "An aspiring DJ from the South Bronx, and his best friend, a promoter, try to get into show business by exposing people in New York to hip-hop music and culture.",
+      "director": [
+        "Stan Lathan"
+      ],
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0086946/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0041507",
+      "type": "movie",
+      "name": "In the Good Old Summertime",
+      "poster": "https://images.metahub.space/poster/medium/tt0041507/img",
+      "releaseInfo": "1949",
+      "background": "https://images.metahub.space/background/medium/tt0041507/img",
+      "cast": [
+        "Judy Garland",
+        "Van Johnson",
+        "S.Z. Sakall"
+      ],
+      "description": "In turn-of-the century America, Andrew and Veronica are co-workers in a music shop who dislike one another during business hours but unwittingly carry on an anonymous romance through the mail.",
+      "director": [
+        "Robert Z. Leonard"
+      ],
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0041507/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt6433880",
@@ -651,29 +700,54 @@
       "runtime": "98 min"
     },
     {
-      "id": "tt0049034",
+      "id": "tt0043880",
       "type": "movie",
-      "name": "Bundle of Joy",
-      "poster": "https://images.metahub.space/poster/medium/tt0049034/img",
-      "releaseInfo": "1956",
-      "background": "https://images.metahub.space/background/medium/tt0049034/img",
+      "name": "On Moonlight Bay",
+      "poster": "https://images.metahub.space/poster/medium/tt0043880/img",
+      "releaseInfo": "1951",
+      "background": "https://images.metahub.space/background/medium/tt0043880/img",
       "cast": [
-        "Eddie Fisher",
-        "Debbie Reynolds",
-        "Adolphe Menjou"
+        "Doris Day",
+        "Gordon MacRae",
+        "Jack Smith"
       ],
-      "description": "After finding a baby outside an orphanage, a salesgirl receives sympathy from those around her, including her boss' son, as they all assume the baby is hers.",
+      "description": "During World War I, a teenage girl begins a romance with a college student, but his unconventional attitudes cause friction with her father.",
       "director": [
-        "Norman Taurog"
+        "Roy Del Ruth"
       ],
       "genres": [
         "Comedy",
-        "Musical",
-        "Romance"
+        "Family",
+        "Musical"
       ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0049034/img",
-      "runtime": "98 min"
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0043880/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0064002",
+      "type": "movie",
+      "name": "Alice's Restaurant",
+      "poster": "https://images.metahub.space/poster/medium/tt0064002/img",
+      "releaseInfo": "1969",
+      "background": "https://images.metahub.space/background/medium/tt0064002/img",
+      "cast": [
+        "Arlo Guthrie",
+        "Patricia Quinn",
+        "James Broderick"
+      ],
+      "description": "A cinematic adaption of Arlo Guthrie's classic story-song.",
+      "director": [
+        "Arthur Penn"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0064002/img",
+      "runtime": "111 min"
     },
     {
       "id": "tt10161886",
@@ -725,6 +799,81 @@
       "runtime": "93 min"
     },
     {
+      "id": "tt3229518",
+      "type": "movie",
+      "name": "The Irish Pub",
+      "poster": "https://images.metahub.space/poster/medium/tt3229518/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt3229518/img",
+      "cast": [
+        "Liam Aherne",
+        "Willie Aherne",
+        "Bobby Blackwell"
+      ],
+      "description": "The tradition of the Irish pub. Speaking to pub owners all over Ireland, Alex Fegan gets into the heart of what makes \"the Irish pub\" the institution that it is.",
+      "director": [
+        "Alex Fegan"
+      ],
+      "genres": [
+        "Documentary",
+        "History",
+        "Music"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3229518/img",
+      "runtime": "75 min"
+    },
+    {
+      "id": "tt0085551",
+      "type": "movie",
+      "name": "Get Crazy",
+      "poster": "https://images.metahub.space/poster/medium/tt0085551/img",
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085551/img",
+      "cast": [
+        "Malcolm McDowell",
+        "Allen Garfield",
+        "Daniel Stern"
+      ],
+      "description": "Mega-promoter Colin Beverly plans to sabotage the New Year's 1983 concert of small-time operator Max Wolfe. Wolfe's assistants Neil Allen and Willie Loman find romance while trying to save the drugs, violence, and rock and roll fr...",
+      "director": [
+        "Allan Arkush"
+      ],
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0085551/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt3397754",
+      "type": "movie",
+      "name": "Ten Thousand Saints",
+      "poster": "https://images.metahub.space/poster/medium/tt3397754/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3397754/img",
+      "cast": [
+        "Ethan Hawke",
+        "Asa Butterfield",
+        "Hailee Steinfeld"
+      ],
+      "description": "Set in the 1980s, a teenager from Vermont moves to New York City to live with his father in East Village.",
+      "director": [
+        "Shari Springer Berman",
+        "Robert Pulcini"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt3397754/img",
+      "runtime": "113 min"
+    },
+    {
       "id": "tt0092112",
       "type": "movie",
       "name": "Trick or Treat",
@@ -750,6 +899,281 @@
       "runtime": "97 min"
     },
     {
+      "id": "tt2196053",
+      "type": "movie",
+      "name": "Something Like Summer",
+      "poster": "https://images.metahub.space/poster/medium/tt2196053/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt2196053/img",
+      "cast": [
+        "Grant Davis",
+        "Davi Santos",
+        "Ben Baur"
+      ],
+      "description": "Something Like Summer traces the tumultuous relationship of Ben and Tim, secret high school sweethearts who grow over the years into both adulthood enemies and complicated friends.",
+      "director": [
+        "David Berry"
+      ],
+      "genres": [
+        "Drama",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt2196053/img",
+      "runtime": "115 min"
+    },
+    {
+      "id": "tt0084728",
+      "type": "movie",
+      "name": "Starstruck",
+      "poster": "https://images.metahub.space/poster/medium/tt0084728/img",
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0084728/img",
+      "cast": [
+        "Jo Kennedy",
+        "Ross O'Donovan",
+        "Margo Lee"
+      ],
+      "description": "A teenage girl, with dreams of becoming a famous singer, tries to secure a spot on a local televised talent show.",
+      "director": [
+        "Gillian Armstrong"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Musical"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0084728/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt0756321",
+      "type": "movie",
+      "name": "New Year's Adventures of Masha and Vitia",
+      "poster": "https://images.metahub.space/poster/medium/tt0756321/img",
+      "releaseInfo": "1975",
+      "background": "https://images.metahub.space/background/medium/tt0756321/img",
+      "cast": [
+        "Irina Borisova",
+        "Mikhail Boyarskiy",
+        "Nikolay Boyarskiy"
+      ],
+      "description": "Inventive children save the Snow Maiden from Kashchey.",
+      "director": [
+        "Gennadiy Kazanskiy",
+        "Igor Usov"
+      ],
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Music"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0756321/img",
+      "runtime": "71 min"
+    },
+    {
+      "id": "tt0049034",
+      "type": "movie",
+      "name": "Bundle of Joy",
+      "poster": "https://images.metahub.space/poster/medium/tt0049034/img",
+      "releaseInfo": "1956",
+      "background": "https://images.metahub.space/background/medium/tt0049034/img",
+      "cast": [
+        "Eddie Fisher",
+        "Debbie Reynolds",
+        "Adolphe Menjou"
+      ],
+      "description": "After finding a baby outside an orphanage, a salesgirl receives sympathy from those around her, including her boss' son, as they all assume the baby is hers.",
+      "director": [
+        "Norman Taurog"
+      ],
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0049034/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0022000",
+      "type": "movie",
+      "name": "Indiscreet",
+      "poster": "https://images.metahub.space/poster/medium/tt0022000/img",
+      "releaseInfo": "1931",
+      "background": "https://images.metahub.space/background/medium/tt0022000/img",
+      "cast": [
+        "Gloria Swanson",
+        "Ben Lyon",
+        "Monroe Owsley"
+      ],
+      "description": "A young woman jeopardizes the relationship with the man she loves when a no-account from her past shows up.",
+      "director": [
+        "Leo McCarey"
+      ],
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0022000/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt1605803",
+      "type": "movie",
+      "name": "The Last Ride",
+      "poster": "https://images.metahub.space/poster/medium/tt1605803/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1605803/img",
+      "cast": [
+        "Henry Thomas",
+        "Jesse James",
+        "Fred Thompson"
+      ],
+      "description": "At the end of 1952, with the best years of his career behind him, Hank Williams hires a local youth to drive him through the Appalachian countryside for a pair of New Year's Day shows in West Virginia and Ohio.",
+      "director": [
+        "Harry Thomason"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt1605803/img",
+      "runtime": "102 min"
+    },
+    {
+      "id": "tt0087844",
+      "type": "movie",
+      "name": "One Night Stand",
+      "poster": "https://images.metahub.space/poster/medium/tt0087844/img",
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0087844/img",
+      "cast": [
+        "Tyler Coppin",
+        "Cassandra Delaney",
+        "Jay Hackett"
+      ],
+      "description": "In Australia, four teenagers in a Sydney theater are astounded to hear the news that a nuclear war has broken out in Eastern Europe. They try to figure out the best way they can survive the coming conflagration.",
+      "director": [
+        "John Duigan"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0087844/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0025219",
+      "type": "movie",
+      "name": "Happiness Ahead",
+      "poster": "https://images.metahub.space/poster/medium/tt0025219/img",
+      "releaseInfo": "1934",
+      "background": "https://images.metahub.space/background/medium/tt0025219/img",
+      "cast": [
+        "Dick Powell",
+        "Josephine Hutchinson",
+        "John Halliday"
+      ],
+      "description": "Society heiress Joan Bradford rebels against her mother's choice of a future husband by masquerading as a working class girl and dating a window washer.",
+      "director": [
+        "Mervyn LeRoy"
+      ],
+      "genres": [
+        "Musical",
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0025219/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0044900",
+      "type": "movie",
+      "name": "The Merry Widow",
+      "poster": "https://images.metahub.space/poster/medium/tt0044900/img",
+      "releaseInfo": "1952",
+      "background": "https://images.metahub.space/background/medium/tt0044900/img",
+      "cast": [
+        "Lana Turner",
+        "Fernando Lamas",
+        "Una Merkel"
+      ],
+      "description": "Operating under royal orders, a count must woo a young and wealthy widow in order to save a kingdom from bankruptcy.",
+      "director": [
+        "Curtis Bernhardt"
+      ],
+      "genres": [
+        "Musical",
+        "Mystery",
+        "Romance"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0044900/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0032730",
+      "type": "movie",
+      "name": "Love Thy Neighbor",
+      "poster": "https://images.metahub.space/poster/medium/tt0032730/img",
+      "releaseInfo": "1940",
+      "background": "https://images.metahub.space/background/medium/tt0032730/img",
+      "cast": [
+        "Jack Benny",
+        "Fred Allen",
+        "Mary Martin",
+        "Verree Teasdale"
+      ],
+      "description": "Jack Benny is preparing his New Year's Eve radio broadcast but takes time out to take his valet Rochester to meet his girlfriend Josephine arriving on a steamer. Fred Allen and his sister Barbara are also en route to the dock to meet Barbara's daughter Mary, returning from a personal appearance tour in South America. Josephine is her maid. Their cars get involved in an accident and, in a bumping contest, Fred reduces Jack's old Maxwell to junk, and is taken to jail. Mary loses her dress in an accident and Jack offers to get her another one, but winds up being arrested for stealing. Barbara tells Mary that Fred is a nervous wreck because of Jack's continual slander of him on Jack's radio program. Jack hires the Merry Macs away from Fred and Fred decides to go to Miami for a rest. Jack decides to open his radio program from Miami. They meet, have another brawl, and end up in jail again. The two are in a motorboat accident where both are knocked unconscious and Mary, in an effort to end the feud, tells Fred that Jack saved his life. They have dinner together at Fred's apartment and Rochester, whom Fred has hired away from Jack, appears and the feud is on again.",
+      "director": [
+        "Mark Sandrich"
+      ],
+      "genres": [
+        "Comedy",
+        "Musical"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0032730/img",
+      "runtime": "82 min"
+    },
+    {
+      "id": "tt0039245",
+      "type": "movie",
+      "name": "Carnival in Costa Rica",
+      "poster": "https://images.metahub.space/poster/medium/tt0039245/img",
+      "releaseInfo": "1947",
+      "background": "https://images.metahub.space/background/medium/tt0039245/img",
+      "cast": [
+        "Dick Haymes",
+        "Vera-Ellen",
+        "Cesar Romero"
+      ],
+      "description": "Two pairs of lovers try to thwart an arranged marriage at Costa Rican fiesta time.",
+      "director": [
+        "Gregory Ratoff"
+      ],
+      "genres": [
+        "Music",
+        "Romance"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0039245/img",
+      "runtime": "97 min"
+    },
+    {
       "id": "tt0051908",
       "type": "movie",
       "name": "Mardi Gras",
@@ -771,6 +1195,30 @@
       "imdbRating": "5.4",
       "logo": "https://images.metahub.space/logo/medium/tt0051908/img",
       "runtime": "107 min"
+    },
+    {
+      "id": "tt0094752",
+      "type": "movie",
+      "name": "Black Roses",
+      "poster": "https://images.metahub.space/poster/medium/tt0094752/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0094752/img",
+      "cast": [
+        "John Martin",
+        "Ken Swofford",
+        "Sal Viviano"
+      ],
+      "description": "Demons hypnotize the general public by posing as a rock and roll band.",
+      "director": [
+        "John Fasano"
+      ],
+      "genres": [
+        "Horror",
+        "Music"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0094752/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0271263",
@@ -823,28 +1271,30 @@
       "runtime": "89 min"
     },
     {
-      "id": "tt0094752",
+      "id": "tt26694622",
       "type": "movie",
-      "name": "Black Roses",
-      "poster": "https://images.metahub.space/poster/medium/tt0094752/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0094752/img",
-      "cast": [
-        "John Martin",
-        "Ken Swofford",
-        "Sal Viviano"
-      ],
-      "description": "Demons hypnotize the general public by posing as a rock and roll band.",
-      "director": [
-        "John Fasano"
-      ],
+      "name": "Tom Devil's New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt26694622/img",
+      "releaseInfo": "2007",
+      "description": "Calamity Menagerie and Devil Duck Productions' crazy comedy/musical in the tradition of Rocky Horror, Forbidden Zone, and Nightmare Before Christmas.",
       "genres": [
-        "Horror",
-        "Music"
-      ],
-      "imdbRating": "5.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0094752/img",
-      "runtime": "90 min"
+        "Music",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "tt0096953",
+      "type": "movie",
+      "name": "Bloodhounds of Broadway",
+      "poster": "https://images.metahub.space/poster/medium/tt0096953/img",
+      "releaseInfo": "1989",
+      "description": "This musical is based on four short stories by Damon Runyon. In one tale, gambler Feet Samuels sells his body to science just as he realizes that Hortense loves him and that he would rather live than die. In another story, Harriet's parrot is killed, and she has problems dealing with her loss. Then, there is a gambler, \"Regret\", who has bloodhounds on his trail when he becomes a murder suspect. Finally, \"The Brain\" is bleeding profusely, and his friends search for a way to save his life through a blood transfusion.",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Music",
+        "Romance"
+      ]
     }
   ]
 }

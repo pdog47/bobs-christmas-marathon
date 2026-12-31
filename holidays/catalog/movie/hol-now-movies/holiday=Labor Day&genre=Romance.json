@@ -50,30 +50,6 @@
       "runtime": "100 min"
     },
     {
-      "id": "tt0048491",
-      "type": "movie",
-      "name": "Picnic",
-      "poster": "https://images.metahub.space/poster/medium/tt0048491/img",
-      "releaseInfo": "1955",
-      "background": "https://images.metahub.space/background/medium/tt0048491/img",
-      "cast": [
-        "William Holden",
-        "Kim Novak",
-        "Betty Field"
-      ],
-      "description": "Emotions are ignited among the complacent townsfolk when a handsome drifter arrives in a small Kansas community on the morning of the Labor Day picnic.",
-      "director": [
-        "Joshua Logan"
-      ],
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0048491/img",
-      "runtime": "114 min"
-    },
-    {
       "id": "tt1967545",
       "type": "movie",
       "name": "Labor Day",
@@ -97,6 +73,30 @@
       "imdbRating": "6.9",
       "logo": "https://images.metahub.space/logo/medium/tt1967545/img",
       "runtime": "111 min"
+    },
+    {
+      "id": "tt0048491",
+      "type": "movie",
+      "name": "Picnic",
+      "poster": "https://images.metahub.space/poster/medium/tt0048491/img",
+      "releaseInfo": "1955",
+      "background": "https://images.metahub.space/background/medium/tt0048491/img",
+      "cast": [
+        "William Holden",
+        "Kim Novak",
+        "Betty Field"
+      ],
+      "description": "Emotions are ignited among the complacent townsfolk when a handsome drifter arrives in a small Kansas community on the morning of the Labor Day picnic.",
+      "director": [
+        "Joshua Logan"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0048491/img",
+      "runtime": "114 min"
     }
   ]
 }

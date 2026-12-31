@@ -216,7 +216,8 @@
   "name": "Whoever Slew Auntie Roo?",
   "year": 1972,
   "holidays": [
-   "christmas"
+   "christmas",
+   "newyear"
   ],
   "group": "horror",
   "src": "wiki-holiday-horror"
@@ -10222,7 +10223,7 @@
   "holidays": [
    "newyear"
   ],
-  "group": "movie",
+  "group": "horror",
   "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
  },
  {
@@ -10981,7 +10982,7 @@
   "holidays": [
    "newyear"
   ],
-  "group": "movie",
+  "group": "horror",
   "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
  },
  {
@@ -11115,5 +11116,1996 @@
   ],
   "group": "horror",
   "src": "https://en.wikipedia.org/wiki/List_of_films_set_around_New_Year"
+ },
+ {
+  "id": "tt0093044",
+  "type": "movie",
+  "name": "The Fourth Protocol",
+  "year": 1987,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Fourth_Protocol_(film)"
+ },
+ {
+  "id": "tt0126938",
+  "type": "movie",
+  "name": "Hav Plenty",
+  "year": 1997,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Hav_Plenty"
+ },
+ {
+  "id": "tt0084728",
+  "type": "movie",
+  "name": "Starstruck",
+  "year": 1982,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Starstruck_(1982_film)"
+ },
+ {
+  "id": "tt0047094",
+  "type": "movie",
+  "name": "Hobson's Choice",
+  "year": 1954,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Hobson's_Choice_(1954_film)"
+ },
+ {
+  "id": "tt0385567",
+  "type": "movie",
+  "name": "A Boyfriend for Christmas",
+  "year": 2004,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/A_Boyfriend_for_Christmas"
+ },
+ {
+  "id": "tt0349249",
+  "type": "movie",
+  "name": "Cosmopolitan",
+  "year": 2003,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Cosmopolitan_(film)"
+ },
+ {
+  "id": "tt0060533",
+  "type": "movie",
+  "name": "The Idol",
+  "year": 1966,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Idol_(1966_film)"
+ },
+ {
+  "id": "tt0083115",
+  "type": "movie",
+  "name": "Splendor in the Grass",
+  "year": 1981,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Splendor_in_the_Grass_(1981_film)"
+ },
+ {
+  "id": "tt1394211",
+  "type": "movie",
+  "name": "Helena from the Wedding",
+  "year": 2010,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Helena_from_the_Wedding"
+ },
+ {
+  "id": "tt1447504",
+  "type": "movie",
+  "name": "Matariki",
+  "year": 2010,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Matariki_(film)"
+ },
+ {
+  "id": "tt1645080",
+  "type": "movie",
+  "name": "The Art of Getting By",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Art_of_Getting_By"
+ },
+ {
+  "id": "tt0197465",
+  "type": "movie",
+  "name": "Find the Lady",
+  "year": 1956,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Find_the_Lady_(1956_film)"
+ },
+ {
+  "id": "tt0810913",
+  "type": "movie",
+  "name": "Jack and Jill",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Jack_and_Jill_(2011_film)"
+ },
+ {
+  "id": "tt0337692",
+  "type": "movie",
+  "name": "On the Road",
+  "year": 2012,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/On_the_Road_(2012_film)"
+ },
+ {
+  "id": "tt0146232",
+  "type": "movie",
+  "name": "Replacing Dad",
+  "year": 1999,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Replacing_Dad"
+ },
+ {
+  "id": "tt0032884",
+  "type": "movie",
+  "name": "The Outsider",
+  "year": 1939,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Outsider_(1939_film)"
+ },
+ {
+  "id": "tt0028216",
+  "type": "movie",
+  "name": "San Francisco",
+  "year": 1936,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/San_Francisco_(1936_film)"
+ },
+ {
+  "id": "tt0067328",
+  "type": "movie",
+  "name": "The Last Picture Show",
+  "year": 1971,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Last_Picture_Show"
+ },
+ {
+  "id": "tt1865545",
+  "type": "movie",
+  "name": "Liars All",
+  "year": 2013,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/Liars_All"
+ },
+ {
+  "id": "tt0048188",
+  "type": "movie",
+  "name": "I Am a Camera",
+  "year": 1955,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/I_Am_a_Camera_(film)"
+ },
+ {
+  "id": "tt1195478",
+  "type": "movie",
+  "name": "The Five-Year Engagement",
+  "year": 2012,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Five-Year_Engagement"
+ },
+ {
+  "id": "tt0174245",
+  "type": "movie",
+  "name": "Storm Damage",
+  "year": 2000,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Storm_Damage"
+ },
+ {
+  "id": "tt0118044",
+  "type": "movie",
+  "name": "Unhook the Stars",
+  "year": 1996,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Unhook_the_Stars"
+ },
+ {
+  "id": "tt2077886",
+  "type": "movie",
+  "name": "The Phantom of the Opera at the Royal Albert Hall",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_at_the_Royal_Albert_Hall"
+ },
+ {
+  "id": "tt2140619",
+  "type": "movie",
+  "name": "Two Night Stand",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Two_Night_Stand"
+ },
+ {
+  "id": "tt1587420",
+  "type": "movie",
+  "name": "Mixtape",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Mixtape_(film)"
+ },
+ {
+  "id": "tt5662802",
+  "type": "movie",
+  "name": "Penthouse North",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Penthouse_North"
+ },
+ {
+  "id": "tt1927067",
+  "type": "movie",
+  "name": "Jump",
+  "year": 2012,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Jump_(2012_film)"
+ },
+ {
+  "id": "tt3397754",
+  "type": "movie",
+  "name": "Ten Thousand Saints",
+  "year": 2015,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Ten_Thousand_Saints"
+ },
+ {
+  "id": "tt1655441",
+  "type": "movie",
+  "name": "The Age of Adaline",
+  "year": 2015,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Age_of_Adaline"
+ },
+ {
+  "id": "tt3110958",
+  "type": "movie",
+  "name": "Now You See Me 2",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Now_You_See_Me_2"
+ },
+ {
+  "id": "tt0010439",
+  "type": "movie",
+  "name": "The Market of Souls",
+  "year": 1919,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Market_of_Souls"
+ },
+ {
+  "id": "tt2505294",
+  "type": "movie",
+  "name": "Ask Me Anything",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Ask_Me_Anything_(film)"
+ },
+ {
+  "id": "tt4728386",
+  "type": "movie",
+  "name": "Killing Ground",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/Killing_Ground_(film)"
+ },
+ {
+  "id": "tt7608418",
+  "type": "movie",
+  "name": "A Christmas Prince",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/A_Christmas_Prince"
+ },
+ {
+  "id": "tt0403004",
+  "type": "movie",
+  "name": "Evel Knievel",
+  "year": 2004,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Evel_Knievel_(2004_film)"
+ },
+ {
+  "id": "tt0016315",
+  "type": "movie",
+  "name": "Scandal Proof",
+  "year": 1925,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Scandal_Proof"
+ },
+ {
+  "id": "tt1135985",
+  "type": "movie",
+  "name": "Sex Drive",
+  "year": 2008,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Sex_Drive_(film)"
+ },
+ {
+  "id": "tt0039245",
+  "type": "movie",
+  "name": "Carnival in Costa Rica",
+  "year": 1947,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Carnival_in_Costa_Rica"
+ },
+ {
+  "id": "tt9827834",
+  "type": "movie",
+  "name": "Sylvie's Love",
+  "year": 2020,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Sylvie's_Love"
+ },
+ {
+  "id": "tt10362466",
+  "type": "movie",
+  "name": "After We Collided",
+  "year": 2020,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/After_We_Collided"
+ },
+ {
+  "id": "tt10287376",
+  "type": "movie",
+  "name": "VHYes",
+  "year": 2019,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/VHYes"
+ },
+ {
+  "id": "tt10275534",
+  "type": "movie",
+  "name": "To Catch a Killer",
+  "year": 2023,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/To_Catch_a_Killer_(2023_film)"
+ },
+ {
+  "id": "tt10896634",
+  "type": "movie",
+  "name": "Long Story Short",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Long_Story_Short_(2021_film)"
+ },
+ {
+  "id": "tt14402146",
+  "type": "movie",
+  "name": "Empire of Light",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Empire_of_Light"
+ },
+ {
+  "id": "tt21445686",
+  "type": "movie",
+  "name": "Batman: The Long Halloween",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Batman:_The_Long_Halloween_(film)"
+ },
+ {
+  "id": "tt1695843",
+  "type": "movie",
+  "name": "Haunted Mansion",
+  "year": 2023,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Haunted_Mansion_(2023_film)"
+ },
+ {
+  "id": "tt11348164",
+  "type": "movie",
+  "name": "Iké Boys",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Iké_Boys"
+ },
+ {
+  "id": "tt11918288",
+  "type": "movie",
+  "name": "Pirates",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Pirates_(2021_film)"
+ },
+ {
+  "id": "tt10172266",
+  "type": "movie",
+  "name": "Red, White & Royal Blue",
+  "year": 2023,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Red,_White_&_Royal_Blue_(film)"
+ },
+ {
+  "id": "tt16233952",
+  "type": "movie",
+  "name": "Something from Tiffany's",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Something_from_Tiffany's"
+ },
+ {
+  "id": "tt7947604",
+  "type": "movie",
+  "name": "In from the Side",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/In_from_the_Side"
+ },
+ {
+  "id": "tt0021310",
+  "type": "movie",
+  "name": "Romance",
+  "year": 1930,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Romance_(1930_film)"
+ },
+ {
+  "id": "tt0086946",
+  "type": "movie",
+  "name": "Beat Street",
+  "year": 1984,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Beat_Street"
+ },
+ {
+  "id": "tt0382077",
+  "type": "movie",
+  "name": "Hide and Seek",
+  "year": 2005,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/Hide_and_Seek_(2005_film)"
+ },
+ {
+  "id": "tt0031890",
+  "type": "movie",
+  "name": "The Saint Strikes Back",
+  "year": 1939,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Saint_Strikes_Back"
+ },
+ {
+  "id": "tt0319524",
+  "type": "movie",
+  "name": "How to Deal",
+  "year": 2003,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/How_to_Deal"
+ },
+ {
+  "id": "tt0391304",
+  "type": "movie",
+  "name": "A Lot Like Love",
+  "year": 2005,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/A_Lot_like_Love"
+ },
+ {
+  "id": "tt0118055",
+  "type": "movie",
+  "name": "Up Close & Personal",
+  "year": 1996,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Up_Close_&_Personal_(film)"
+ },
+ {
+  "id": "tt0158493",
+  "type": "movie",
+  "name": "Belly",
+  "year": 1998,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Belly_(film)"
+ },
+ {
+  "id": "tt0263725",
+  "type": "movie",
+  "name": "Me Without You",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Me_Without_You_(film)"
+ },
+ {
+  "id": "tt0085282",
+  "type": "movie",
+  "name": "Bush Christmas",
+  "year": 1983,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Bush_Christmas"
+ },
+ {
+  "id": "tt0042285",
+  "type": "movie",
+  "name": "Bright Leaf",
+  "year": 1950,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Bright_Leaf"
+ },
+ {
+  "id": "tt0822819",
+  "type": "movie",
+  "name": "Kissing Cousins",
+  "year": 2008,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Kissing_Cousins_(film)"
+ },
+ {
+  "id": "tt0112844",
+  "type": "movie",
+  "name": "Denise Calls Up",
+  "year": 1995,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Denise_Calls_Up"
+ },
+ {
+  "id": "tt0475293",
+  "type": "movie",
+  "name": "High School Musical",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/High_School_Musical"
+ },
+ {
+  "id": "tt0057546",
+  "type": "movie",
+  "name": "The Sword in the Stone",
+  "year": 1963,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Sword_in_the_Stone_(1963_film)"
+ },
+ {
+  "id": "tt0052415",
+  "type": "movie",
+  "name": "The Young Lions",
+  "year": 1958,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Young_Lions_(film)"
+ },
+ {
+  "id": "tt0443489",
+  "type": "movie",
+  "name": "Dreamgirls",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Dreamgirls_(film)"
+ },
+ {
+  "id": "tt0460745",
+  "type": "movie",
+  "name": "Chaos Theory",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Chaos_Theory_(film)"
+ },
+ {
+  "id": "tt0955381",
+  "type": "movie",
+  "name": "Off the Ledge",
+  "year": 2009,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Off_the_Ledge"
+ },
+ {
+  "id": "tt0094846",
+  "type": "movie",
+  "name": "Casual Sex?",
+  "year": 1988,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Casual_Sex?"
+ },
+ {
+  "id": "tt0067377",
+  "type": "movie",
+  "name": "Made for Each Other",
+  "year": 1971,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Made_for_Each_Other_(1971_film)"
+ },
+ {
+  "id": "tt0044900",
+  "type": "movie",
+  "name": "The Merry Widow",
+  "year": 1952,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Merry_Widow_(1952_film)"
+ },
+ {
+  "id": "tt0070093",
+  "type": "movie",
+  "name": "Gawain and the Green Knight",
+  "year": 1973,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Gawain_and_the_Green_Knight_(film)"
+ },
+ {
+  "id": "tt0301390",
+  "type": "movie",
+  "name": "The Heart of Me",
+  "year": 2002,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Heart_of_Me_(film)"
+ },
+ {
+  "id": "tt0029319",
+  "type": "movie",
+  "name": "Non-Stop New York",
+  "year": 1937,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Non-Stop_New_York"
+ },
+ {
+  "id": "tt0040623",
+  "type": "movie",
+  "name": "My Brother Jonathan",
+  "year": 1948,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/My_Brother_Jonathan"
+ },
+ {
+  "id": "tt0056802",
+  "type": "movie",
+  "name": "80,000 Suspects",
+  "year": 1963,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/80,000_Suspects"
+ },
+ {
+  "id": "tt0033858",
+  "type": "movie",
+  "name": "Lydia",
+  "year": 1941,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Lydia_(film)"
+ },
+ {
+  "id": "tt0032730",
+  "type": "movie",
+  "name": "Love Thy Neighbor",
+  "year": 1940,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Love_Thy_Neighbor_(1940_film)"
+ },
+ {
+  "id": "tt0034777",
+  "type": "movie",
+  "name": "A Gentleman After Dark",
+  "year": 1942,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/A_Gentleman_After_Dark"
+ },
+ {
+  "id": "tt1174693",
+  "type": "movie",
+  "name": "The Four-Faced Liar",
+  "year": 2010,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Four-Faced_Liar"
+ },
+ {
+  "id": "tt0042790",
+  "type": "movie",
+  "name": "No Sad Songs for Me",
+  "year": 1950,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/No_Sad_Songs_for_Me"
+ },
+ {
+  "id": "tt1772264",
+  "type": "movie",
+  "name": "Stonehearst Asylum",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/Stonehearst_Asylum"
+ },
+ {
+  "id": "tt3339354",
+  "type": "movie",
+  "name": "A Year and Change",
+  "year": 2015,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/A_Year_and_Change"
+ },
+ {
+  "id": "tt5091014",
+  "type": "movie",
+  "name": "Jasper Jones",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Jasper_Jones_(film)"
+ },
+ {
+  "id": "tt1659192",
+  "type": "movie",
+  "name": "Bond of Silence",
+  "year": 2010,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Bond_of_Silence"
+ },
+ {
+  "id": "tt2196053",
+  "type": "movie",
+  "name": "Something Like Summer",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Something_Like_Summer_(film)"
+ },
+ {
+  "id": "tt0973790",
+  "type": "movie",
+  "name": "Steel Trap",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/Steel_Trap"
+ },
+ {
+  "id": "tt14456350",
+  "type": "movie",
+  "name": "About Fate",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/About_Fate"
+ },
+ {
+  "id": "tt5884796",
+  "type": "movie",
+  "name": "Plane",
+  "year": 2023,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Plane_(film)"
+ },
+ {
+  "id": "tt6402536",
+  "type": "movie",
+  "name": "Friends, Foes & Fireworks",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Friends,_Foes_&_Fireworks"
+ },
+ {
+  "id": "tt0293508",
+  "type": "movie",
+  "name": "The Phantom of the Opera",
+  "year": 2004,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(2004_film)"
+ },
+ {
+  "id": "tt0295925",
+  "type": "movie",
+  "name": "Death, Deceit & Destiny Aboard the Orient Express",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Death,_Deceit_and_Destiny_Aboard_the_Orient_Express"
+ },
+ {
+  "id": "tt0026134",
+  "type": "movie",
+  "name": "Break of Hearts",
+  "year": 1935,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Break_of_Hearts"
+ },
+ {
+  "id": "tt0473360",
+  "type": "movie",
+  "name": "Goal II: Living the Dream",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Goal_II:_Living_the_Dream"
+ },
+ {
+  "id": "tt2194499",
+  "type": "movie",
+  "name": "About Time",
+  "year": 2013,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/122906"
+ },
+ {
+  "id": "tt0082247",
+  "type": "movie",
+  "name": "Death Hunt",
+  "year": 1981,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/26444"
+ },
+ {
+  "id": "tt7531138",
+  "type": "movie",
+  "name": "Only You",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/513432"
+ },
+ {
+  "id": "tt21220612",
+  "type": "movie",
+  "name": "Hello",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/1027497"
+ },
+ {
+  "id": "tt0297037",
+  "type": "movie",
+  "name": "Brown Sugar",
+  "year": 2002,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/37964"
+ },
+ {
+  "id": "tt7654082",
+  "type": "movie",
+  "name": "Royal New Year's Eve",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/474979"
+ },
+ {
+  "id": "tt9887520",
+  "type": "movie",
+  "name": "Season of Love",
+  "year": 2019,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/606243"
+ },
+ {
+  "id": "tt0118851",
+  "type": "movie",
+  "name": "Chinese Box",
+  "year": 1998,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/30265"
+ },
+ {
+  "id": "tt3908634",
+  "type": "movie",
+  "name": "With This Ring",
+  "year": 2015,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/321160"
+ },
+ {
+  "id": "tt0028249",
+  "type": "movie",
+  "name": "Show Boat",
+  "year": 1936,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/31548"
+ },
+ {
+  "id": "tt0255321",
+  "type": "movie",
+  "name": "Liam",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/48834"
+ },
+ {
+  "id": "tt9028890",
+  "type": "movie",
+  "name": "A Midnight Kiss",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/550036"
+ },
+ {
+  "id": "tt0167059",
+  "type": "movie",
+  "name": "The Book of Life",
+  "year": 1998,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/23522"
+ },
+ {
+  "id": "tt7952920",
+  "type": "movie",
+  "name": "Relaxer",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://www.themoviedb.org/movie/502173"
+ },
+ {
+  "id": "tt6589292",
+  "type": "movie",
+  "name": "Mustang Island",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/422753"
+ },
+ {
+  "id": "tt0495042",
+  "type": "movie",
+  "name": "Lost Signal",
+  "year": 2006,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://www.themoviedb.org/movie/56860"
+ },
+ {
+  "id": "tt1043673",
+  "type": "movie",
+  "name": "Life Blood",
+  "year": 2009,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://www.themoviedb.org/movie/25543"
+ },
+ {
+  "id": "tt0247645",
+  "type": "movie",
+  "name": "The Quickie",
+  "year": 2001,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/18836"
+ },
+ {
+  "id": "tt0765460",
+  "type": "movie",
+  "name": "Cover",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/53529"
+ },
+ {
+  "id": "tt1992147",
+  "type": "movie",
+  "name": "Love Sick Love",
+  "year": 2012,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/182349"
+ },
+ {
+  "id": "tt0052870",
+  "type": "movie",
+  "name": "Guns Girls and Gangsters",
+  "year": 1959,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/87342"
+ },
+ {
+  "id": "tt1226274",
+  "type": "movie",
+  "name": "Happy New Year",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/330793"
+ },
+ {
+  "id": "tt0245341",
+  "type": "movie",
+  "name": "P.S. Your Cat Is Dead!",
+  "year": 2002,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/44233"
+ },
+ {
+  "id": "tt14661276",
+  "type": "movie",
+  "name": "Ask Me to Dance",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/1032124"
+ },
+ {
+  "id": "tt0022000",
+  "type": "movie",
+  "name": "Indiscreet",
+  "year": 1931,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/53797"
+ },
+ {
+  "id": "tt5979556",
+  "type": "movie",
+  "name": "Better Days",
+  "year": 2019,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/638841"
+ },
+ {
+  "id": "tt5307272",
+  "type": "movie",
+  "name": "9 Rides",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/381031"
+ },
+ {
+  "id": "tt0147802",
+  "type": "movie",
+  "name": "1999",
+  "year": 1997,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/130095"
+ },
+ {
+  "id": "tt0196221",
+  "type": "movie",
+  "name": "Y2K",
+  "year": 1999,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/17122"
+ },
+ {
+  "id": "tt0039281",
+  "type": "movie",
+  "name": "Kathy's Love Affair",
+  "year": 1947,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/253123"
+ },
+ {
+  "id": "tt0116544",
+  "type": "movie",
+  "name": "Holiday Affair",
+  "year": 1996,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/144307"
+ },
+ {
+  "id": "tt1740745",
+  "type": "movie",
+  "name": "Good Night Good Morning",
+  "year": 2010,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/84830"
+ },
+ {
+  "id": "tt0087729",
+  "type": "movie",
+  "name": "Mister Corbett's Ghost",
+  "year": 1987,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/438219"
+ },
+ {
+  "id": "tt0215370",
+  "type": "movie",
+  "name": "Y2K",
+  "year": 1999,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/243742"
+ },
+ {
+  "id": "tt0756347",
+  "type": "movie",
+  "name": "The Steamie",
+  "year": 1988,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/213991"
+ },
+ {
+  "id": "tt4779884",
+  "type": "movie",
+  "name": "Auld Lang Syne",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/426638"
+ },
+ {
+  "id": "tt0487057",
+  "type": "movie",
+  "name": "Tyrannical Love",
+  "year": 2005,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/363010"
+ },
+ {
+  "id": "tt0016871",
+  "type": "movie",
+  "name": "Fine Manners",
+  "year": 1926,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/269628"
+ },
+ {
+  "id": "tt0025219",
+  "type": "movie",
+  "name": "Happiness Ahead",
+  "year": 1934,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/145892"
+ },
+ {
+  "id": "tt10364336",
+  "type": "movie",
+  "name": "Spirit Animal",
+  "year": 2019,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://www.themoviedb.org/movie/751360"
+ },
+ {
+  "id": "tt1189350",
+  "type": "movie",
+  "name": "The New Year Parade",
+  "year": 2008,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/129483"
+ },
+ {
+  "id": "tt0905642",
+  "type": "movie",
+  "name": "Waiting for Dublin",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/20366"
+ },
+ {
+  "id": "tt6352592",
+  "type": "movie",
+  "name": "Happy New Year",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/495865"
+ },
+ {
+  "id": "tt5012620",
+  "type": "movie",
+  "name": "No Resolution",
+  "year": 2017,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/470945"
+ },
+ {
+  "id": "tt0113675",
+  "type": "movie",
+  "name": "The Real Thing",
+  "year": 1996,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/272357"
+ },
+ {
+  "id": "tt3238168",
+  "type": "movie",
+  "name": "Limo Ride",
+  "year": 2014,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/262164"
+ },
+ {
+  "id": "tt1594278",
+  "type": "movie",
+  "name": "Close-Up",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/716527"
+ },
+ {
+  "id": "tt2914760",
+  "type": "movie",
+  "name": "Malibu Road",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/413453"
+ },
+ {
+  "id": "tt18937782",
+  "type": "movie",
+  "name": "Followers",
+  "year": 2024,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://www.themoviedb.org/movie/1139111"
+ },
+ {
+  "id": "tt26694622",
+  "type": "movie",
+  "name": "Tom Devil's New Year",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/1085565"
+ },
+ {
+  "id": "tt13449566",
+  "type": "movie",
+  "name": "WJHC AM",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://www.themoviedb.org/movie/1033636"
+ },
+ {
+  "id": "tt15440562",
+  "type": "movie",
+  "name": "The New Years Baby",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/1026731"
+ },
+ {
+  "id": "tt31954861",
+  "type": "movie",
+  "name": "Blurred Lines",
+  "year": 2024,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/1396426"
+ },
+ {
+  "id": "tt0023060",
+  "type": "movie",
+  "name": "The Indiscretions of Eve",
+  "year": 1932,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/479233"
+ },
+ {
+  "id": "tt3889626",
+  "type": "movie",
+  "name": "Beyond the Rye",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/509451"
+ },
+ {
+  "id": "tt0018585",
+  "type": "movie",
+  "name": "Wolf's Clothing",
+  "year": 1927,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/595342"
+ },
+ {
+  "id": "tt7476856",
+  "type": "movie",
+  "name": "Pity Party",
+  "year": 2018,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/578554"
+ },
+ {
+  "id": "tt10555866",
+  "type": "movie",
+  "name": "Doubt: The Scott Watson Case",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/417899"
+ },
+ {
+  "id": "tt0094790",
+  "type": "movie",
+  "name": "Boundaries of the Heart",
+  "year": 1988,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/219104"
+ },
+ {
+  "id": "tt4887158",
+  "type": "movie",
+  "name": "Living After Midnight",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/376018"
+ },
+ {
+  "id": "tt10195722",
+  "type": "movie",
+  "name": "Highway One",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/845187"
+ },
+ {
+  "id": "tt0428983",
+  "type": "movie",
+  "name": "Powerless",
+  "year": 2004,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/855404"
+ },
+ {
+  "id": "tt1020940",
+  "type": "movie",
+  "name": "Between Christmas and New Year's",
+  "year": 2000,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/808453"
+ },
+ {
+  "id": "tt0414260",
+  "type": "movie",
+  "name": "Mando's Machine",
+  "year": 2004,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/821878"
+ },
+ {
+  "id": "tt0853127",
+  "type": "movie",
+  "name": "LA Blues",
+  "year": 2007,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/46485"
+ },
+ {
+  "id": "tt4152174",
+  "type": "movie",
+  "name": "New Year",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/912448"
+ },
+ {
+  "id": "tt15237900",
+  "type": "movie",
+  "name": "A Very Merry New Year",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/912765"
+ },
+ {
+  "id": "tt5625156",
+  "type": "movie",
+  "name": "The Return of Alan Strange",
+  "year": 2016,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/679799"
+ },
+ {
+  "id": "tt10596572",
+  "type": "movie",
+  "name": "New Year, New Us",
+  "year": 2019,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.themoviedb.org/movie/774038"
+ },
+ {
+  "id": "tt28607951",
+  "type": "movie",
+  "name": "Anora",
+  "year": 2024,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Anora"
+ },
+ {
+  "id": "tt27131358",
+  "type": "movie",
+  "name": "We Live in Time",
+  "year": 2024,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/We_Live_in_Time"
+ },
+ {
+  "id": "tt11363582",
+  "type": "movie",
+  "name": "A New Year's Resolution",
+  "year": 2021,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.thelist.com/2352003/hallmark-new-years-movies-post-christmas-blues/"
+ },
+ {
+  "id": "tt1272019",
+  "type": "movie",
+  "name": "A Kiss at Midnight",
+  "year": 2008,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.thelist.com/2352003/hallmark-new-years-movies-post-christmas-blues/"
+ },
+ {
+  "id": "tt29233395",
+  "type": "movie",
+  "name": "Sealed with a List",
+  "year": 2023,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.thelist.com/2352003/hallmark-new-years-movies-post-christmas-blues/"
+ },
+ {
+  "id": "tt31021863",
+  "type": "movie",
+  "name": "Boys Go to Jupiter",
+  "year": 2024,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.movieinsider.com/lists/new-years-eve-movies"
+ },
+ {
+  "id": "tt16301164",
+  "type": "movie",
+  "name": "This Time Next Year",
+  "year": 2024,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.movieinsider.com/lists/new-years-eve-movies"
+ },
+ {
+  "id": "tt1605803",
+  "type": "movie",
+  "name": "The Last Ride",
+  "year": 2011,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://www.movieinsider.com/lists/new-years-eve-movies"
+ },
+ {
+  "id": "tt13318052",
+  "type": "movie",
+  "name": "Midnight at the Magnolia",
+  "year": 2020,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://rissiwrites.com/2021/12/ring-in-the-new-year-with-these-12-romance-movies.html"
+ },
+ {
+  "id": "tt0099747",
+  "type": "movie",
+  "name": "Havana",
+  "year": 1990,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Havana_(film)"
+ },
+ {
+  "id": "tt14850544",
+  "type": "movie",
+  "name": "Sam & Kate",
+  "year": 2022,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Sam_%26_Kate"
+ },
+ {
+  "id": "tt6267600",
+  "type": "movie",
+  "name": "Butter",
+  "year": 2020,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Butter_(2020_film)"
+ },
+ {
+  "id": "tt0324572",
+  "type": "movie",
+  "name": "Winnie the Pooh: A Very Merry Pooh Year",
+  "year": 2002,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/A_Very_Merry_Pooh_Year"
+ },
+ {
+  "id": "tt0212579",
+  "type": "movie",
+  "name": "Blackadder Back & Forth",
+  "year": 1999,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "movie",
+  "src": "https://en.wikipedia.org/wiki/Blackadder:_Back_%26_Forth"
+ },
+ {
+  "id": "tt0258534",
+  "type": "movie",
+  "name": "Pact with the Devil",
+  "year": 2003,
+  "holidays": [
+   "newyear"
+  ],
+  "group": "horror",
+  "src": "https://en.wikipedia.org/wiki/Pact_with_the_Devil_(2004_film)"
  }
 ]

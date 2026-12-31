@@ -51,30 +51,6 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt0091080",
-      "type": "movie",
-      "name": "Friday the 13th Part VI: Jason Lives",
-      "poster": "https://images.metahub.space/poster/medium/tt0091080/img",
-      "releaseInfo": "1986",
-      "background": "https://images.metahub.space/background/medium/tt0091080/img",
-      "cast": [
-        "Thom Mathews",
-        "Jennifer Cooke",
-        "David Kagen"
-      ],
-      "description": "Tommy Jarvis exhumes Jason Voorhees to cremate his corpse, but inadvertently brings him back to life instead. The newly revived killer seeks revenge, and Tommy may be the only one who can stop him.",
-      "director": [
-        "Tom McLoughlin"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0091080/img",
-      "runtime": "86 min"
-    },
-    {
       "id": "tt0087298",
       "type": "movie",
       "name": "Friday the 13th: The Final Chapter",
@@ -97,6 +73,30 @@
       "imdbRating": "6.0",
       "logo": "https://images.metahub.space/logo/medium/tt0087298/img",
       "runtime": "91 min"
+    },
+    {
+      "id": "tt0091080",
+      "type": "movie",
+      "name": "Friday the 13th Part VI: Jason Lives",
+      "poster": "https://images.metahub.space/poster/medium/tt0091080/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091080/img",
+      "cast": [
+        "Thom Mathews",
+        "Jennifer Cooke",
+        "David Kagen"
+      ],
+      "description": "Tommy Jarvis exhumes Jason Voorhees to cremate his corpse, but inadvertently brings him back to life instead. The newly revived killer seeks revenge, and Tommy may be the only one who can stop him.",
+      "director": [
+        "Tom McLoughlin"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0091080/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt0083972",

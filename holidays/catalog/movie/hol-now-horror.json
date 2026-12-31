@@ -26,6 +26,18 @@
       "runtime": "142 min"
     },
     {
+      "id": "tt18937782",
+      "type": "movie",
+      "name": "Followers",
+      "poster": "https://images.metahub.space/poster/medium/tt18937782/img",
+      "releaseInfo": "2024",
+      "description": "As the clock strikes midnight on New Year's Eve, the past rises from the dead to claim its revenge. A year after surviving a brutal attack, a social media influencer and her friends find themselves once again in the crosshairs of a dangerous and relentless dark web cult, thirsting for retribution and willing to stop at nothing to get it.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt27218960",
       "type": "movie",
       "name": "Y2K",
@@ -118,6 +130,19 @@
       "imdbRating": "3.7",
       "logo": "https://live.metahub.space/logo/medium/tt12597710/img",
       "runtime": "83 min"
+    },
+    {
+      "id": "tt13449566",
+      "type": "movie",
+      "name": "WJHC AM",
+      "poster": "https://images.metahub.space/poster/medium/tt13449566/img",
+      "releaseInfo": "2022",
+      "description": "A smart a* DJ wants to start a career in radio, but the only place that will hire him is an old Southern Gospel Radio station. His first night shift happens during Y2K AND the rapture. Literally, all hell breaks loose.",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ]
     },
     {
       "id": "tt21651560",
@@ -218,6 +243,18 @@
       "runtime": "87 min"
     },
     {
+      "id": "tt10364336",
+      "type": "movie",
+      "name": "Spirit Animal",
+      "poster": "https://images.metahub.space/poster/medium/tt10364336/img",
+      "releaseInfo": "2019",
+      "description": "A group of twenty-something year old's rent a cabin for New Years weekend, ready to party. Little do they know a bloodthirsty killer stalks these woods, named Arrav Niktomi. He has many different animal personas as he kills the kids off one by one. The only way to survive is for them to unleash their true SPIRIT ANIMAL.",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ]
+    },
+    {
       "id": "tt9805504",
       "type": "movie",
       "name": "Break",
@@ -262,6 +299,31 @@
         "Horror"
       ],
       "logo": "https://images.metahub.space/logo/medium/tt3079568/img"
+    },
+    {
+      "id": "tt7952920",
+      "type": "movie",
+      "name": "Relaxer",
+      "poster": "https://images.metahub.space/poster/medium/tt7952920/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt7952920/img",
+      "cast": [
+        "Joshua Burge",
+        "David Dastmalchian",
+        "Andre Hyland"
+      ],
+      "description": "With the impending Y2K apocalypse fast approaching, Abbie is faced with the ultimate challenge - the unbeatable level 256 on Pac-Man - and he can't get off the couch until he conquers it. A survival story set in a living room.",
+      "director": [
+        "Joel Potrykus"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt7952920/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt4082644",
@@ -388,6 +450,30 @@
       "runtime": "104 min"
     },
     {
+      "id": "tt4728386",
+      "type": "movie",
+      "name": "Killing Ground",
+      "poster": "https://images.metahub.space/poster/medium/tt4728386/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4728386/img",
+      "cast": [
+        "Aaron Pedersen",
+        "Ian Meadows",
+        "Harriet Dyer"
+      ],
+      "description": "A couple's camping trip turns into a frightening ordeal when they stumble across the scene of a horrific crime.",
+      "director": [
+        "Damien Power"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt4728386/img",
+      "runtime": "88 min"
+    },
+    {
       "id": "tt4982166",
       "type": "movie",
       "name": "The Night of the Virgin",
@@ -435,6 +521,56 @@
       "imdbRating": "4.0",
       "logo": "https://images.metahub.space/logo/medium/tt1836953/img",
       "runtime": "79 min"
+    },
+    {
+      "id": "tt1772264",
+      "type": "movie",
+      "name": "Stonehearst Asylum",
+      "poster": "https://images.metahub.space/poster/medium/tt1772264/img",
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt1772264/img",
+      "cast": [
+        "Kate Beckinsale",
+        "Jim Sturgess",
+        "David Thewlis"
+      ],
+      "description": "When Dr Edward Newgate arrives at the asylum to begin his residency, he finds the Dr in charge has adopted unusual methods of treatment, methods that give his patients a lot of freedom. But cracks appear in the hospital's cheerful...",
+      "director": [
+        "Brad Anderson"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt1772264/img",
+      "runtime": "112 min"
+    },
+    {
+      "id": "tt1865545",
+      "type": "movie",
+      "name": "Liars All",
+      "poster": "https://images.metahub.space/poster/medium/tt1865545/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1865545/img",
+      "cast": [
+        "Matt Lanter",
+        "Sara Paxton",
+        "Gillian Zinser"
+      ],
+      "description": "On New Year's Eve in London, a provocative game spins out of control and ends in murder, the true killer elusive amid conflicting testimony and hidden motives.",
+      "director": [
+        "Brian Brightly"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1865545/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt2772092",
@@ -560,6 +696,30 @@
       "runtime": "88 min"
     },
     {
+      "id": "tt1043673",
+      "type": "movie",
+      "name": "Life Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt1043673/img",
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt1043673/img",
+      "cast": [
+        "Sophie Monk",
+        "Anya Lahiri",
+        "Scout Taylor-Compton",
+        "Justin Shilton"
+      ],
+      "description": "New Year's Eve, 1969: While driving on the Pearblossom Highway, a lesbian couple encounters the creator of the universe. Laid to rest for 40 years, the women wake up on New Year's Day as reborn creatures.",
+      "director": [
+        "Ron Carlson"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "3.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1043673/img",
+      "runtime": "82 min"
+    },
+    {
       "id": "tt1172571",
       "type": "movie",
       "name": "The Children",
@@ -612,6 +772,30 @@
       "runtime": "103 min"
     },
     {
+      "id": "tt0973790",
+      "type": "movie",
+      "name": "Steel Trap",
+      "poster": "https://images.metahub.space/poster/medium/tt0973790/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0973790/img",
+      "cast": [
+        "Georgia Mackenzie",
+        "Mark Wilson",
+        "Pascal Langdale"
+      ],
+      "description": "Seven guests are invited to an after party on the abandoned floor of an office building, handpicked to play a series sadistic and deadly puzzles.",
+      "director": [
+        "Luis Cámara"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0973790/img",
+      "runtime": "89 min"
+    },
+    {
       "id": "tt0409904",
       "type": "movie",
       "name": "Day Watch",
@@ -658,6 +842,103 @@
       "imdbRating": "1.9",
       "logo": "https://live.metahub.space/logo/medium/tt0489842/img",
       "runtime": "70 min"
+    },
+    {
+      "id": "tt0495042",
+      "type": "movie",
+      "name": "Lost Signal",
+      "poster": "https://images.metahub.space/poster/medium/tt0495042/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0495042/img",
+      "cast": [
+        "Al Santos",
+        "Sandra McCoy",
+        "Brian McNamara"
+      ],
+      "description": "After leaving a New Year's Eve party, Kevin (Al Santos) and Tiffany (Sandra McCoy) find themselves battling the elements as well as inner demons as they try to make their way out of the deep forest.",
+      "director": [
+        "Brian McNamara"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0495042/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt0382077",
+      "type": "movie",
+      "name": "Hide and Seek",
+      "poster": "https://images.metahub.space/poster/medium/tt0382077/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0382077/img",
+      "cast": [
+        "Robert De Niro",
+        "Dakota Fanning",
+        "Famke Janssen"
+      ],
+      "description": "As a widower tries to piece together his life in the wake of his wife's suicide, his daughter finds solace, at first, in her imaginary friend.",
+      "director": [
+        "John Polson"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0382077/img",
+      "runtime": "101 min"
+    },
+    {
+      "id": "tt0258534",
+      "type": "movie",
+      "name": "Pact with the Devil",
+      "poster": "https://images.metahub.space/poster/medium/tt0258534/img",
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0258534/img",
+      "cast": [
+        "Malcolm McDowell",
+        "Ethan Erickson",
+        "Victoria Sanchez"
+      ],
+      "description": "A modern retelling of the Oscar Wilde novel.",
+      "director": [
+        "Allan A. Goldstein"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0258534/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0288243",
+      "type": "movie",
+      "name": "Taboo",
+      "poster": "https://images.metahub.space/poster/medium/tt0288243/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0288243/img",
+      "cast": [
+        "Nick Stahl",
+        "Eddie Kaye Thomas",
+        "January Jones"
+      ],
+      "description": "While staying at a secluded mansion, six young adults reveal their personal demons during an innocent game called Taboo. They reunite a year later, only to realize that one of them wants them dead for their moral transgressions.",
+      "director": [
+        "Max Makowski"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "3.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0288243/img",
+      "runtime": "80 min"
     },
     {
       "id": "tt0298127",
@@ -857,6 +1138,31 @@
       "runtime": "100 min"
     },
     {
+      "id": "tt0093145",
+      "type": "movie",
+      "name": "Happy New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt0093145/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093145/img",
+      "cast": [
+        "Peter Falk",
+        "Charles Durning",
+        "Claude Lelouch"
+      ],
+      "description": "Nick and Charlie (Peter Falk and Charles Durning) are two crooks that rob Harry Winston's jewelry store. Nick portrays a rich elderly brother and sister by using prosthetics and make-up to con the manager.",
+      "director": [
+        "John G. Avildsen"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0093145/img",
+      "runtime": "85 min"
+    },
+    {
       "id": "tt0128232",
       "type": "movie",
       "name": "Ghost Keeper",
@@ -977,6 +1283,30 @@
       "imdbRating": "4.0",
       "logo": "https://images.metahub.space/logo/medium/tt0075620/img",
       "runtime": "92 min"
+    },
+    {
+      "id": "tt0067983",
+      "type": "movie",
+      "name": "Whoever Slew Auntie Roo?",
+      "poster": "https://images.metahub.space/poster/medium/tt0067983/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0067983/img",
+      "cast": [
+        "Shelley Winters",
+        "Mark Lester",
+        "Chloe Franks"
+      ],
+      "description": "A demented widow lures unsuspecting children into her mansion in a bizarre \"Hansel and Gretel\" twist.",
+      "director": [
+        "Curtis Harrington"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0067983/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0067134",

@@ -27,31 +27,6 @@
       "runtime": "87 min"
     },
     {
-      "id": "tt0021079",
-      "type": "movie",
-      "name": "Little Caesar",
-      "poster": "https://images.metahub.space/poster/medium/tt0021079/img",
-      "releaseInfo": "1931",
-      "background": "https://images.metahub.space/background/medium/tt0021079/img",
-      "cast": [
-        "Edward G. Robinson",
-        "Douglas Fairbanks Jr.",
-        "Glenda Farrell"
-      ],
-      "description": "A small-time criminal moves to a big city to seek bigger fortune.",
-      "director": [
-        "Mervyn LeRoy"
-      ],
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0021079/img",
-      "runtime": "78 min"
-    },
-    {
       "id": "tt1300854",
       "type": "movie",
       "name": "Iron Man 3",
@@ -126,29 +101,29 @@
       "runtime": "117 min"
     },
     {
-      "id": "tt0422091",
+      "id": "tt0021079",
       "type": "movie",
-      "name": "Dhoom",
-      "poster": "https://images.metahub.space/poster/medium/tt0422091/img",
-      "releaseInfo": "2004",
-      "background": "https://images.metahub.space/background/medium/tt0422091/img",
+      "name": "Little Caesar",
+      "poster": "https://images.metahub.space/poster/medium/tt0021079/img",
+      "releaseInfo": "1931",
+      "background": "https://images.metahub.space/background/medium/tt0021079/img",
       "cast": [
-        "Abhishek Bachchan",
-        "John Abraham",
-        "Uday Chopra"
+        "Edward G. Robinson",
+        "Douglas Fairbanks Jr.",
+        "Glenda Farrell"
       ],
-      "description": "When a gang of suave, motorbike-riding robbers sweep through Mumbai, a no-nonsense detective teams up with a quirky mechanic to hunt them down.",
+      "description": "A small-time criminal moves to a big city to seek bigger fortune.",
       "director": [
-        "Sanjay Gadhvi"
+        "Mervyn LeRoy"
       ],
       "genres": [
         "Action",
-        "Adventure",
-        "Crime"
+        "Crime",
+        "Drama"
       ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0422091/img",
-      "runtime": "129 min"
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0021079/img",
+      "runtime": "78 min"
     },
     {
       "id": "tt0097428",
@@ -176,6 +151,156 @@
       "runtime": "108 min"
     },
     {
+      "id": "tt0052415",
+      "type": "movie",
+      "name": "The Young Lions",
+      "poster": "https://images.metahub.space/poster/medium/tt0052415/img",
+      "releaseInfo": "1958",
+      "background": "https://images.metahub.space/background/medium/tt0052415/img",
+      "cast": [
+        "Marlon Brando",
+        "Montgomery Clift",
+        "Dean Martin"
+      ],
+      "description": "The lives of three young men, a German and two Americans, during WWII.",
+      "director": [
+        "Edward Dmytryk"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0052415/img",
+      "runtime": "167 min"
+    },
+    {
+      "id": "tt0082247",
+      "type": "movie",
+      "name": "Death Hunt",
+      "poster": "https://images.metahub.space/poster/medium/tt0082247/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082247/img",
+      "cast": [
+        "Charles Bronson",
+        "Lee Marvin",
+        "Andrew Stevens"
+      ],
+      "description": "In 1931 Canada, Yukon trapper Albert Johnson has a feud with a dog owner who retaliates by publicly accusing Johnson of murder, triggering a police manhunt in the wilderness.",
+      "director": [
+        "Peter R. Hunt"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0082247/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt10275534",
+      "type": "movie",
+      "name": "To Catch a Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt10275534/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt10275534/img",
+      "cast": [
+        "Shailene Woodley",
+        "Ben Mendelsohn",
+        "Jovan Adepo"
+      ],
+      "description": "An intuitive but troubled police officer is recruited by an FBI expert to stop a relentless shooter who is terrorizing Baltimore.",
+      "director": [
+        "Damián Szifron"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt10275534/img",
+      "runtime": "119 min"
+    },
+    {
+      "id": "tt5884796",
+      "type": "movie",
+      "name": "Plane",
+      "poster": "https://images.metahub.space/poster/medium/tt5884796/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt5884796/img",
+      "cast": [
+        "Gerard Butler",
+        "Mike Colter",
+        "Tony Goldwyn"
+      ],
+      "description": "A commercial airline pilot and his passengers are caught in a war zone after he's forced to make an emergency landing on the nearest Pacific island during a vicious storm.",
+      "director": [
+        "Jean-François Richet"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt5884796/img",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt3110958",
+      "type": "movie",
+      "name": "Now You See Me 2",
+      "poster": "https://images.metahub.space/poster/medium/tt3110958/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt3110958/img",
+      "cast": [
+        "Jesse Eisenberg",
+        "Mark Ruffalo",
+        "Woody Harrelson"
+      ],
+      "description": "The Four Horsemen resurface, and are forcibly recruited by a tech genius to pull off their most impossible heist yet.",
+      "director": [
+        "Jon M. Chu"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3110958/img",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt0422091",
+      "type": "movie",
+      "name": "Dhoom",
+      "poster": "https://images.metahub.space/poster/medium/tt0422091/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0422091/img",
+      "cast": [
+        "Abhishek Bachchan",
+        "John Abraham",
+        "Uday Chopra"
+      ],
+      "description": "When a gang of suave, motorbike-riding robbers sweep through Mumbai, a no-nonsense detective teams up with a quirky mechanic to hunt them down.",
+      "director": [
+        "Sanjay Gadhvi"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0422091/img",
+      "runtime": "129 min"
+    },
+    {
       "id": "tt0409904",
       "type": "movie",
       "name": "Day Watch",
@@ -199,31 +324,6 @@
       "imdbRating": "6.4",
       "logo": "https://images.metahub.space/logo/medium/tt0409904/img",
       "runtime": "146 min"
-    },
-    {
-      "id": "tt0398712",
-      "type": "movie",
-      "name": "Assault on Precinct 13",
-      "poster": "https://images.metahub.space/poster/medium/tt0398712/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0398712/img",
-      "cast": [
-        "Ethan Hawke",
-        "Laurence Fishburne",
-        "Gabriel Byrne"
-      ],
-      "description": "A police sergeant must rally the cops and prisoners together to protect themselves on New Year's Eve, just as corrupt policeman surround the station with the intent of killing all to keep their deception in the ranks.",
-      "director": [
-        "Jean-François Richet"
-      ],
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0398712/img",
-      "runtime": "109 min"
     },
     {
       "id": "tt0137494",
@@ -251,6 +351,31 @@
       "runtime": "112 min"
     },
     {
+      "id": "tt0398712",
+      "type": "movie",
+      "name": "Assault on Precinct 13",
+      "poster": "https://images.metahub.space/poster/medium/tt0398712/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0398712/img",
+      "cast": [
+        "Ethan Hawke",
+        "Laurence Fishburne",
+        "Gabriel Byrne"
+      ],
+      "description": "A police sergeant must rally the cops and prisoners together to protect themselves on New Year's Eve, just as corrupt policeman surround the station with the intent of killing all to keep their deception in the ranks.",
+      "director": [
+        "Jean-François Richet"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0398712/img",
+      "runtime": "109 min"
+    },
+    {
       "id": "tt0099422",
       "type": "movie",
       "name": "Dick Tracy",
@@ -276,27 +401,29 @@
       "runtime": "105 min"
     },
     {
-      "id": "tt0073019",
+      "id": "tt21445686",
       "type": "movie",
-      "name": "Friday Foster",
-      "poster": "https://images.metahub.space/poster/medium/tt0073019/img",
-      "releaseInfo": "1975",
-      "background": "https://images.metahub.space/background/medium/tt0073019/img",
+      "name": "Batman: The Long Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt21445686/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt21445686/img",
       "cast": [
-        "Pam Grier",
-        "Yaphet Kotto",
-        "Godfrey Cambridge"
+        "Jensen Ackles",
+        "Laila Berzins",
+        "Frances Callier"
       ],
-      "description": "While investigating a plot to assassinate politicians, magazine photographer Friday Foster becomes a target herself.",
+      "description": "Atrocious serial killings on holidays in Gotham City send The World's Greatest Detective into action - confronting both organized crime and a unified front of classic DC Super-Villains - while attempting to stop the mysterious mur...",
       "director": [
-        "Arthur Marks"
+        "Chris Palmer"
       ],
       "genres": [
-        "Action"
+        "Animation",
+        "Action",
+        "Crime"
       ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0073019/img",
-      "runtime": "90 min"
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt21445686/img",
+      "runtime": "169 min"
     },
     {
       "id": "tt0146675",
@@ -324,6 +451,54 @@
       "runtime": "122 min"
     },
     {
+      "id": "tt0073019",
+      "type": "movie",
+      "name": "Friday Foster",
+      "poster": "https://images.metahub.space/poster/medium/tt0073019/img",
+      "releaseInfo": "1975",
+      "background": "https://images.metahub.space/background/medium/tt0073019/img",
+      "cast": [
+        "Pam Grier",
+        "Yaphet Kotto",
+        "Godfrey Cambridge"
+      ],
+      "description": "While investigating a plot to assassinate politicians, magazine photographer Friday Foster becomes a target herself.",
+      "director": [
+        "Arthur Marks"
+      ],
+      "genres": [
+        "Action"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0073019/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0409182",
+      "type": "movie",
+      "name": "Poseidon",
+      "poster": "https://images.metahub.space/poster/medium/tt0409182/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0409182/img",
+      "cast": [
+        "Richard Dreyfuss",
+        "Kurt Russell",
+        "Emmy Rossum"
+      ],
+      "description": "On New Year's Eve, the luxury ocean liner Poseidon capsizes after being swamped by a rogue wave. The survivors are left to fight for their lives as they attempt to escape the sinking ship.",
+      "director": [
+        "Wolfgang Petersen"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0409182/img",
+      "runtime": "98 min"
+    },
+    {
       "id": "tt3247714",
       "type": "movie",
       "name": "Survivor",
@@ -347,6 +522,31 @@
       "imdbRating": "5.7",
       "logo": "https://images.metahub.space/logo/medium/tt3247714/img",
       "runtime": "96 min"
+    },
+    {
+      "id": "tt0113845",
+      "type": "movie",
+      "name": "Money Train",
+      "poster": "https://images.metahub.space/poster/medium/tt0113845/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113845/img",
+      "cast": [
+        "Wesley Snipes",
+        "Woody Harrelson",
+        "Jennifer Lopez"
+      ],
+      "description": "A vengeful New York City transit cop decides to steal a trainload of subway fares. His foster brother, a fellow cop, tries to protect him.",
+      "director": [
+        "Joseph Ruben"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0113845/img",
+      "runtime": "110 min"
     },
     {
       "id": "tt1569364",
@@ -375,31 +575,6 @@
       "runtime": "102 min"
     },
     {
-      "id": "tt0409182",
-      "type": "movie",
-      "name": "Poseidon",
-      "poster": "https://images.metahub.space/poster/medium/tt0409182/img",
-      "releaseInfo": "2006",
-      "background": "https://images.metahub.space/background/medium/tt0409182/img",
-      "cast": [
-        "Richard Dreyfuss",
-        "Kurt Russell",
-        "Emmy Rossum"
-      ],
-      "description": "On New Year's Eve, the luxury ocean liner Poseidon capsizes after being swamped by a rogue wave. The survivors are left to fight for their lives as they attempt to escape the sinking ship.",
-      "director": [
-        "Wolfgang Petersen"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Thriller"
-      ],
-      "imdbRating": "5.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0409182/img",
-      "runtime": "98 min"
-    },
-    {
       "id": "tt0137799",
       "type": "movie",
       "name": "Ground Control",
@@ -425,29 +600,77 @@
       "runtime": "98 min"
     },
     {
-      "id": "tt0113845",
+      "id": "tt0113675",
       "type": "movie",
-      "name": "Money Train",
-      "poster": "https://images.metahub.space/poster/medium/tt0113845/img",
-      "releaseInfo": "1995",
-      "background": "https://images.metahub.space/background/medium/tt0113845/img",
+      "name": "The Real Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0113675/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0113675/img",
       "cast": [
-        "Wesley Snipes",
-        "Woody Harrelson",
-        "Jennifer Lopez"
+        "James Russo",
+        "Jeremy Piven",
+        "Fabrizio Bentivoglio"
       ],
-      "description": "A vengeful New York City transit cop decides to steal a trainload of subway fares. His foster brother, a fellow cop, tries to protect him.",
+      "description": "Rupert is a small time crook trying to do the right thing. But when his younger brother gets in trouble and needs a new liver, Rupert gets together his old gang and they plan a heist on New Years Eve.",
       "director": [
-        "Joseph Ruben"
+        "James Merendino"
       ],
       "genres": [
         "Action",
-        "Comedy",
         "Crime"
       ],
-      "imdbRating": "5.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0113845/img",
-      "runtime": "110 min"
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0113675/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt11348164",
+      "type": "movie",
+      "name": "Iké Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt11348164/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11348164/img",
+      "cast": [
+        "Quinn Lord",
+        "Ronak Gandhi",
+        "Christina Higa"
+      ],
+      "description": "When a magical anime transforms two Japan-obsessed teenage friends and a shy foreign exchange student into its superpowered characters, the three underdogs must discover their inner heroes in time to save the world.",
+      "director": [
+        "Eric McEver"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt11348164/img",
+      "runtime": "88 min"
+    },
+    {
+      "id": "tt0295925",
+      "type": "movie",
+      "name": "Death, Deceit & Destiny Aboard the Orient Express",
+      "poster": "https://images.metahub.space/poster/medium/tt0295925/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0295925/img",
+      "cast": [
+        "Richard Grieco",
+        "Nicky Henson",
+        "Barry Flatman"
+      ],
+      "description": "On New Year's Eve, jaded action movie star Jack Chase is traveling on the Orient Express with the rich and famous. Terrorist leader Tarik and his gang take over the train forcing Chase to become the hero he always just pretended t...",
+      "director": [
+        "Mark Roper"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "imdbRating": "2.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0295925/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0078856",
@@ -497,6 +720,18 @@
       "imdbRating": "4.4",
       "logo": "https://images.metahub.space/logo/medium/tt0419358/img",
       "runtime": "173 min"
+    },
+    {
+      "id": "tt0196221",
+      "type": "movie",
+      "name": "Y2K",
+      "poster": "https://images.metahub.space/poster/medium/tt0196221/img",
+      "releaseInfo": "1999",
+      "description": "On the eve of the new millennium, a nervous military leader assembles a team to help him deal with an unforeseen problem, as they are being alerted of a long missing nuclear missile hidden somewhere deep in the jungle which is set to go off in January 2000, due to the millennium bug! It's up to them to race against time to stop it before it is too late and they are doomed!",
+      "genres": [
+        "Action",
+        "Thriller"
+      ]
     }
   ]
 }

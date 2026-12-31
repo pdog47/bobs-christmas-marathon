@@ -77,29 +77,6 @@
       "runtime": "105 min"
     },
     {
-      "id": "tt11436686",
-      "type": "movie",
-      "name": "St. Patrick's Day",
-      "poster": "https://images.metahub.space/poster/medium/tt11436686/img",
-      "releaseInfo": "2021",
-      "background": "https://live.metahub.space/background/medium/tt11436686/img",
-      "cast": [
-        "Isaac Yarborough",
-        "Hailey Jensen",
-        "Raven Stone"
-      ],
-      "description": "A group of teenagers are picked off one by one by an axe-wielding maniac during a perfectly normal St. Patrick’s Day party. A love letter to the terrible B-Grade horror you’d find on the video store shelf from your local Mom & Pop Shop, St. Patrick’s Day is a giallo-coated gore-fest that’ll satisfy all your holiday-horror needs!",
-      "director": [
-        "Jared Campbell"
-      ],
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "7.8",
-      "logo": "https://live.metahub.space/logo/medium/tt11436686/img",
-      "runtime": "45 min"
-    },
-    {
       "id": "tt0907657",
       "type": "movie",
       "name": "Once",
@@ -123,78 +100,6 @@
       "imdbRating": "7.8",
       "logo": "https://images.metahub.space/logo/medium/tt0907657/img",
       "runtime": "87 min"
-    },
-    {
-      "id": "tt15109082",
-      "type": "movie",
-      "name": "The Quiet Girl",
-      "poster": "https://images.metahub.space/poster/medium/tt15109082/img",
-      "releaseInfo": "2022",
-      "background": "https://images.metahub.space/background/medium/tt15109082/img",
-      "cast": [
-        "Carrie Crowley",
-        "Andrew Bennett",
-        "Catherine Clinch"
-      ],
-      "description": "In rural Ireland, a quiet, neglected girl is sent away from her dysfunctional family to live with relatives for the summer where she blossoms and learns what it is to be loved.",
-      "director": [
-        "Colm Bairéad"
-      ],
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": "7.7",
-      "logo": "https://images.metahub.space/logo/medium/tt15109082/img",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt0045061",
-      "type": "movie",
-      "name": "The Quiet Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0045061/img",
-      "releaseInfo": "1952",
-      "background": "https://images.metahub.space/background/medium/tt0045061/img",
-      "cast": [
-        "John Wayne",
-        "Maureen O&apos;Hara",
-        "Barry Fitzgerald"
-      ],
-      "description": "An Irish-born boxer returns to his homeland to reclaim his family's farm and begins a turbulent romance with a beautiful spitfire.",
-      "director": [
-        "John Ford"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0045061/img",
-      "runtime": "129 min"
-    },
-    {
-      "id": "tt11813216",
-      "type": "movie",
-      "name": "The Banshees of Inisherin",
-      "poster": "https://images.metahub.space/poster/medium/tt11813216/img",
-      "releaseInfo": "2022",
-      "background": "https://images.metahub.space/background/medium/tt11813216/img",
-      "cast": [
-        "Colin Farrell",
-        "Brendan Gleeson",
-        "Kerry Condon"
-      ],
-      "description": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them.",
-      "director": [
-        "Martin McDonagh"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt11813216/img",
-      "runtime": "114 min"
     },
     {
       "id": "tt0144117",
@@ -222,28 +127,28 @@
       "runtime": "108 min"
     },
     {
-      "id": "tt2381111",
+      "id": "tt11813216",
       "type": "movie",
-      "name": "Brooklyn",
-      "poster": "https://images.metahub.space/poster/medium/tt2381111/img",
-      "releaseInfo": "2015",
-      "background": "https://images.metahub.space/background/medium/tt2381111/img",
+      "name": "The Banshees of Inisherin",
+      "poster": "https://images.metahub.space/poster/medium/tt11813216/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11813216/img",
       "cast": [
-        "Saoirse Ronan",
-        "Emory Cohen",
-        "Domhnall Gleeson"
+        "Colin Farrell",
+        "Brendan Gleeson",
+        "Kerry Condon"
       ],
-      "description": "An Irish immigrant lands in 1950s Brooklyn, where she quickly falls into a romance with a local. When her past catches up with her, however, she must choose between two countries and the lives that exist within.",
+      "description": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them.",
       "director": [
-        "John Crowley"
+        "Martin McDonagh"
       ],
       "genres": [
-        "Drama",
-        "Romance"
+        "Comedy",
+        "Drama"
       ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt2381111/img",
-      "runtime": "111 min"
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt11813216/img",
+      "runtime": "114 min"
     },
     {
       "id": "tt0217505",
@@ -270,52 +175,76 @@
       "runtime": "168 min"
     },
     {
-      "id": "tt3229518",
+      "id": "tt2381111",
       "type": "movie",
-      "name": "The Irish Pub",
-      "poster": "https://images.metahub.space/poster/medium/tt3229518/img",
-      "releaseInfo": "2013",
-      "background": "https://images.metahub.space/background/medium/tt3229518/img",
+      "name": "Brooklyn",
+      "poster": "https://images.metahub.space/poster/medium/tt2381111/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2381111/img",
       "cast": [
-        "Liam Aherne",
-        "Willie Aherne",
-        "Bobby Blackwell"
+        "Saoirse Ronan",
+        "Emory Cohen",
+        "Domhnall Gleeson"
       ],
-      "description": "The tradition of the Irish pub. Speaking to pub owners all over Ireland, Alex Fegan gets into the heart of what makes \"the Irish pub\" the institution that it is.",
+      "description": "An Irish immigrant lands in 1950s Brooklyn, where she quickly falls into a romance with a local. When her past catches up with her, however, she must choose between two countries and the lives that exist within.",
       "director": [
-        "Alex Fegan"
+        "John Crowley"
       ],
       "genres": [
-        "Documentary",
-        "History",
-        "Music"
+        "Drama",
+        "Romance"
       ],
-      "imdbRating": "7.4",
-      "logo": "https://images.metahub.space/logo/medium/tt3229518/img",
-      "runtime": "75 min"
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2381111/img",
+      "runtime": "111 min"
     },
     {
-      "id": "tt0166396",
+      "id": "tt0045061",
       "type": "movie",
-      "name": "Waking Ned Devine",
-      "poster": "https://images.metahub.space/poster/medium/tt0166396/img",
-      "releaseInfo": "1998",
-      "background": "https://images.metahub.space/background/medium/tt0166396/img",
+      "name": "The Quiet Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0045061/img",
+      "releaseInfo": "1952",
+      "background": "https://images.metahub.space/background/medium/tt0045061/img",
       "cast": [
-        "Ian Bannen",
-        "David Kelly",
-        "Fionnula Flanagan"
+        "John Wayne",
+        "Maureen O&apos;Hara",
+        "Barry Fitzgerald"
       ],
-      "description": "When a lottery winner dies of shock, his fellow townsfolk attempt to claim the money.",
+      "description": "An Irish-born boxer returns to his homeland to reclaim his family's farm and begins a turbulent romance with a beautiful spitfire.",
       "director": [
-        "Kirk Jones"
+        "John Ford"
       ],
       "genres": [
-        "Comedy"
+        "Comedy",
+        "Drama",
+        "Romance"
       ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0166396/img",
-      "runtime": "91 min"
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0045061/img",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt15109082",
+      "type": "movie",
+      "name": "The Quiet Girl",
+      "poster": "https://images.metahub.space/poster/medium/tt15109082/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt15109082/img",
+      "cast": [
+        "Carrie Crowley",
+        "Andrew Bennett",
+        "Catherine Clinch"
+      ],
+      "description": "In rural Ireland, a quiet, neglected girl is sent away from her dysfunctional family to live with relatives for the summer where she blossoms and learns what it is to be loved.",
+      "director": [
+        "Colm Bairéad"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt15109082/img",
+      "runtime": "95 min"
     },
     {
       "id": "tt12789558",
@@ -342,27 +271,27 @@
       "runtime": "98 min"
     },
     {
-      "id": "tt27196021",
+      "id": "tt0166396",
       "type": "movie",
-      "name": "Small Things Like These",
-      "poster": "https://images.metahub.space/poster/medium/tt27196021/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt27196021/img",
+      "name": "Waking Ned Devine",
+      "poster": "https://images.metahub.space/poster/medium/tt0166396/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0166396/img",
       "cast": [
-        "Cillian Murphy",
-        "Eileen Walsh",
-        "Emily Watson"
+        "Ian Bannen",
+        "David Kelly",
+        "Fionnula Flanagan"
       ],
-      "description": "In 1985 devoted father Bill Furlong discovers disturbing secrets kept by the local convent and uncovers shocking truths of his own.",
+      "description": "When a lottery winner dies of shock, his fellow townsfolk attempt to claim the money.",
       "director": [
-        "Tim Mielants"
+        "Kirk Jones"
       ],
       "genres": [
-        "Drama"
+        "Comedy"
       ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt27196021/img",
-      "runtime": "99 min"
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0166396/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt1525366",
@@ -415,6 +344,31 @@
       "runtime": "90 min"
     },
     {
+      "id": "tt0095583",
+      "type": "movie",
+      "name": "Maniac Cop",
+      "poster": "https://images.metahub.space/poster/medium/tt0095583/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095583/img",
+      "cast": [
+        "Tom Atkins",
+        "Bruce Campbell",
+        "Laurene Landon"
+      ],
+      "description": "A killer dressed in a police uniform begins murdering innocent people on the streets of New York City.",
+      "director": [
+        "William Lustig"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
+      "runtime": "85 min"
+    },
+    {
       "id": "tt0274636",
       "type": "movie",
       "name": "The Luck of the Irish",
@@ -440,29 +394,123 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt0095583",
+      "id": "tt3229518",
       "type": "movie",
-      "name": "Maniac Cop",
-      "poster": "https://images.metahub.space/poster/medium/tt0095583/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0095583/img",
+      "name": "The Irish Pub",
+      "poster": "https://images.metahub.space/poster/medium/tt3229518/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt3229518/img",
       "cast": [
-        "Tom Atkins",
-        "Bruce Campbell",
-        "Laurene Landon"
+        "Liam Aherne",
+        "Willie Aherne",
+        "Bobby Blackwell"
       ],
-      "description": "A killer dressed in a police uniform begins murdering innocent people on the streets of New York City.",
+      "description": "The tradition of the Irish pub. Speaking to pub owners all over Ireland, Alex Fegan gets into the heart of what makes \"the Irish pub\" the institution that it is.",
       "director": [
-        "William Lustig"
+        "Alex Fegan"
       ],
       "genres": [
-        "Action",
-        "Crime",
+        "Documentary",
+        "History",
+        "Music"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt3229518/img",
+      "runtime": "75 min"
+    },
+    {
+      "id": "tt33834350",
+      "type": "movie",
+      "name": "St. Patrick's Day Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt33834350/img",
+      "releaseInfo": "2025",
+      "background": "https://live.metahub.space/background/medium/tt33834350/img",
+      "cast": [
+        "Marta Svetek",
+        "Ayvianna Snow",
+        "Ben Manning"
+      ],
+      "description": "On a trip to Dublin to celebrate St. Patrick's Day, four friends agree to spend the night in an abandoned tavern, where they are stalked by an undead killer in search of revenge for a tragedy that occurred centuries before.",
+      "director": [
+        "Steve Lawson"
+      ],
+      "genres": [
         "Horror"
       ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
-      "runtime": "85 min"
+      "imdbRating": "3.7",
+      "logo": "https://live.metahub.space/logo/medium/tt33834350/img",
+      "runtime": "83 min"
+    },
+    {
+      "id": "tt21957774",
+      "type": "movie",
+      "name": "Irish Wish",
+      "poster": "https://images.metahub.space/poster/medium/tt21957774/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt21957774/img",
+      "cast": [
+        "Lindsay Lohan",
+        "Ed Speleers",
+        "Alexander Vlahos"
+      ],
+      "description": "When the love of Maddie's life gets engaged to her best friend, she puts her feelings aside to be a bridesmaid at their wedding in Ireland.",
+      "director": [
+        "Janeen Damian"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt21957774/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt27196021",
+      "type": "movie",
+      "name": "Small Things Like These",
+      "poster": "https://images.metahub.space/poster/medium/tt27196021/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt27196021/img",
+      "cast": [
+        "Cillian Murphy",
+        "Eileen Walsh",
+        "Emily Watson"
+      ],
+      "description": "In 1985 devoted father Bill Furlong discovers disturbing secrets kept by the local convent and uncovers shocking truths of his own.",
+      "director": [
+        "Tim Mielants"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt27196021/img",
+      "runtime": "99 min"
+    },
+    {
+      "id": "tt11436686",
+      "type": "movie",
+      "name": "St. Patrick's Day",
+      "poster": "https://images.metahub.space/poster/medium/tt11436686/img",
+      "releaseInfo": "2021",
+      "background": "https://live.metahub.space/background/medium/tt11436686/img",
+      "cast": [
+        "Isaac Yarborough",
+        "Hailey Jensen",
+        "Raven Stone"
+      ],
+      "description": "A group of teenagers are picked off one by one by an axe-wielding maniac during a perfectly normal St. Patrick’s Day party. A love letter to the terrible B-Grade horror you’d find on the video store shelf from your local Mom & Pop Shop, St. Patrick’s Day is a giallo-coated gore-fest that’ll satisfy all your holiday-horror needs!",
+      "director": [
+        "Jared Campbell"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "7.8",
+      "logo": "https://live.metahub.space/logo/medium/tt11436686/img",
+      "runtime": "45 min"
     },
     {
       "id": "tt0397078",
@@ -490,29 +538,28 @@
       "runtime": "103 min"
     },
     {
-      "id": "tt21957774",
+      "id": "tt8456656",
       "type": "movie",
-      "name": "Irish Wish",
-      "poster": "https://images.metahub.space/poster/medium/tt21957774/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt21957774/img",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
       "cast": [
-        "Lindsay Lohan",
-        "Ed Speleers",
-        "Alexander Vlahos"
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
       ],
-      "description": "When the love of Maddie's life gets engaged to her best friend, she puts her feelings aside to be a bridesmaid at their wedding in Ireland.",
-      "director": [
-        "Janeen Damian"
-      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
       "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance"
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
       ],
-      "imdbRating": "5.3",
-      "logo": "https://images.metahub.space/logo/medium/tt21957774/img",
-      "runtime": "94 min"
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt4419364",
@@ -542,31 +589,6 @@
       "runtime": "104 min"
     },
     {
-      "id": "tt0110329",
-      "type": "movie",
-      "name": "Leprechaun 2",
-      "poster": "https://images.metahub.space/poster/medium/tt0110329/img",
-      "releaseInfo": "1994",
-      "background": "https://images.metahub.space/background/medium/tt0110329/img",
-      "cast": [
-        "Warwick Davis",
-        "Charlie Heath",
-        "Shevonne Durkin"
-      ],
-      "description": "On his one thousandth birthday, an evil leprechaun selects the descendant of one of his slaves to have as his bride, leaving it up to the girl's boyfriend to save her.",
-      "director": [
-        "Rodman Flender"
-      ],
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "4.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0110329/img",
-      "runtime": "85 min"
-    },
-    {
       "id": "tt1876454",
       "type": "movie",
       "name": "Red Clover",
@@ -592,51 +614,29 @@
       "runtime": "88 min"
     },
     {
-      "id": "tt33834350",
+      "id": "tt0110329",
       "type": "movie",
-      "name": "St. Patrick's Day Massacre",
-      "poster": "https://images.metahub.space/poster/medium/tt33834350/img",
-      "releaseInfo": "2025",
-      "background": "https://live.metahub.space/background/medium/tt33834350/img",
+      "name": "Leprechaun 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0110329/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0110329/img",
       "cast": [
-        "Marta Svetek",
-        "Ayvianna Snow",
-        "Ben Manning"
+        "Warwick Davis",
+        "Charlie Heath",
+        "Shevonne Durkin"
       ],
-      "description": "On a trip to Dublin to celebrate St. Patrick's Day, four friends agree to spend the night in an abandoned tavern, where they are stalked by an undead killer in search of revenge for a tragedy that occurred centuries before.",
+      "description": "On his one thousandth birthday, an evil leprechaun selects the descendant of one of his slaves to have as his bride, leaving it up to the girl's boyfriend to save her.",
       "director": [
-        "Steve Lawson"
+        "Rodman Flender"
       ],
       "genres": [
+        "Comedy",
+        "Fantasy",
         "Horror"
       ],
-      "imdbRating": "3.7",
-      "logo": "https://live.metahub.space/logo/medium/tt33834350/img",
-      "runtime": "83 min"
-    },
-    {
-      "id": "tt8456656",
-      "type": "movie",
-      "name": "Happy Horror Days",
-      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020",
-      "background": "https://live.metahub.space/background/medium/tt8456656/img",
-      "cast": [
-        "Brooke Bradshaw",
-        "Wesley Alley",
-        "Whitney Alley"
-      ],
-      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Mystery",
-        "Thriller",
-        "Fantasy"
-      ],
-      "imdbRating": "2.7",
-      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
-      "runtime": "87 min"
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0110329/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt2207484",

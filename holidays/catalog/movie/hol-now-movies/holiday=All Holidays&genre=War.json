@@ -74,6 +74,30 @@
       "runtime": "117 min"
     },
     {
+      "id": "tt0091763",
+      "type": "movie",
+      "name": "Platoon",
+      "poster": "https://images.metahub.space/poster/medium/tt0091763/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0091763/img",
+      "cast": [
+        "Charlie Sheen",
+        "Tom Berenger",
+        "Willem Dafoe"
+      ],
+      "description": "Chris Taylor, a naive American, volunteers for Vietnam combat. He feels insignificant among experienced soldiers. Two sergeants, harsh Barnes and cooperative Elias, clash over an illegal killing during a raid. Chris faces meltdown.",
+      "director": [
+        "Oliver Stone"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0091763/img",
+      "runtime": "120 min"
+    },
+    {
       "id": "tt0036868",
       "type": "movie",
       "name": "The Best Years of Our Lives",
@@ -99,30 +123,6 @@
       "runtime": "171 min"
     },
     {
-      "id": "tt0091763",
-      "type": "movie",
-      "name": "Platoon",
-      "poster": "https://images.metahub.space/poster/medium/tt0091763/img",
-      "releaseInfo": "1986",
-      "background": "https://images.metahub.space/background/medium/tt0091763/img",
-      "cast": [
-        "Charlie Sheen",
-        "Tom Berenger",
-        "Willem Dafoe"
-      ],
-      "description": "Chris Taylor, a naive American, volunteers for Vietnam combat. He feels insignificant among experienced soldiers. Two sergeants, harsh Barnes and cooperative Elias, clash over an illegal killing during a raid. Chris faces meltdown.",
-      "director": [
-        "Oliver Stone"
-      ],
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "imdbRating": "8.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0091763/img",
-      "runtime": "120 min"
-    },
-    {
       "id": "tt0066206",
       "type": "movie",
       "name": "Patton",
@@ -146,30 +146,6 @@
       "imdbRating": "7.9",
       "logo": "https://images.metahub.space/logo/medium/tt0066206/img",
       "runtime": "172 min"
-    },
-    {
-      "id": "tt0114863",
-      "type": "movie",
-      "name": "Ulysses' Gaze",
-      "poster": "https://images.metahub.space/poster/medium/tt0114863/img",
-      "releaseInfo": "1995",
-      "background": "https://images.metahub.space/background/medium/tt0114863/img",
-      "cast": [
-        "Harvey Keitel",
-        "Maia Morgenstern",
-        "Erland Josephson"
-      ],
-      "description": "An exiled filmmaker finally returns to his home country where former mysteries and afflictions of his early life come back to haunt him once more.",
-      "director": [
-        "Theodoros Angelopoulos"
-      ],
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0114863/img",
-      "runtime": "176 min"
     },
     {
       "id": "tt0887912",
@@ -272,31 +248,6 @@
       "runtime": "145 min"
     },
     {
-      "id": "tt0053143",
-      "type": "movie",
-      "name": "Operation Petticoat",
-      "poster": "https://images.metahub.space/poster/medium/tt0053143/img",
-      "releaseInfo": "1959",
-      "background": "https://images.metahub.space/background/medium/tt0053143/img",
-      "cast": [
-        "Cary Grant",
-        "Tony Curtis",
-        "Joan O'Brien"
-      ],
-      "description": "During World War II, a commander finds himself stuck with a decrepit (and pink) submarine, a con man executive officer, and a group of army nurses.",
-      "director": [
-        "Blake Edwards"
-      ],
-      "genres": [
-        "Comedy",
-        "Romance",
-        "War"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0053143/img",
-      "runtime": "124 min"
-    },
-    {
       "id": "tt0942385",
       "type": "movie",
       "name": "Tropic Thunder",
@@ -322,6 +273,55 @@
       "runtime": "107 min"
     },
     {
+      "id": "tt0053143",
+      "type": "movie",
+      "name": "Operation Petticoat",
+      "poster": "https://images.metahub.space/poster/medium/tt0053143/img",
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0053143/img",
+      "cast": [
+        "Cary Grant",
+        "Tony Curtis",
+        "Joan O'Brien"
+      ],
+      "description": "During World War II, a commander finds himself stuck with a decrepit (and pink) submarine, a con man executive officer, and a group of army nurses.",
+      "director": [
+        "Blake Edwards"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0053143/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt0114863",
+      "type": "movie",
+      "name": "Ulysses' Gaze",
+      "poster": "https://images.metahub.space/poster/medium/tt0114863/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0114863/img",
+      "cast": [
+        "Harvey Keitel",
+        "Maia Morgenstern",
+        "Erland Josephson"
+      ],
+      "description": "An exiled filmmaker finally returns to his home country where former mysteries and afflictions of his early life come back to haunt him once more.",
+      "director": [
+        "Theodoros Angelopoulos"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0114863/img",
+      "runtime": "176 min"
+    },
+    {
       "id": "tt0100133",
       "type": "movie",
       "name": "Memphis Belle",
@@ -345,6 +345,56 @@
       "imdbRating": "6.9",
       "logo": "https://images.metahub.space/logo/medium/tt0100133/img",
       "runtime": "107 min"
+    },
+    {
+      "id": "tt0052415",
+      "type": "movie",
+      "name": "The Young Lions",
+      "poster": "https://images.metahub.space/poster/medium/tt0052415/img",
+      "releaseInfo": "1958",
+      "background": "https://images.metahub.space/background/medium/tt0052415/img",
+      "cast": [
+        "Marlon Brando",
+        "Montgomery Clift",
+        "Dean Martin"
+      ],
+      "description": "The lives of three young men, a German and two Americans, during WWII.",
+      "director": [
+        "Edward Dmytryk"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0052415/img",
+      "runtime": "167 min"
+    },
+    {
+      "id": "tt0099747",
+      "type": "movie",
+      "name": "Havana",
+      "poster": "https://images.metahub.space/poster/medium/tt0099747/img",
+      "releaseInfo": "1990",
+      "background": "https://images.metahub.space/background/medium/tt0099747/img",
+      "cast": [
+        "Robert Redford",
+        "Lena Olin",
+        "Alan Arkin"
+      ],
+      "description": "In 1950s Cuba, a professional gambler falls for a woman heavily involved in the revolution movement.",
+      "director": [
+        "Sydney Pollack"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0099747/img",
+      "runtime": "144 min"
     },
     {
       "id": "tt0080157",
@@ -394,6 +444,30 @@
       "imdbRating": "5.7",
       "logo": "https://images.metahub.space/logo/medium/tt0023876/img",
       "runtime": "112 min"
+    },
+    {
+      "id": "tt1226274",
+      "type": "movie",
+      "name": "Happy New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt1226274/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1226274/img",
+      "cast": [
+        "Michael Cuomo",
+        "J.D. Williams",
+        "Monique Gabriela Curnen"
+      ],
+      "description": "A war-torn Marine returns home to face his fiercest battle yet - the one against himself.",
+      "director": [
+        "K. Lorrel Manning"
+      ],
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1226274/img",
+      "runtime": "104 min"
     },
     {
       "id": "tt0079576",

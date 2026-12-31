@@ -175,30 +175,6 @@
       "runtime": "89 min"
     },
     {
-      "id": "tt11525390",
-      "type": "movie",
-      "name": "Hellblazers",
-      "poster": "https://images.metahub.space/poster/medium/tt11525390/img",
-      "releaseInfo": "2022",
-      "background": "https://images.metahub.space/background/medium/tt11525390/img",
-      "cast": [
-        "Ed Morrone",
-        "Crash Buist",
-        "Tony Todd"
-      ],
-      "description": "A satanic cult focused on unleashing hell on Earth conjure a demon and set to the task of feeding it the populous of a nearby southwestern town.",
-      "director": [
-        "Justin Lee"
-      ],
-      "genres": [
-        "Action",
-        "Horror"
-      ],
-      "imdbRating": "4.5",
-      "logo": "https://images.metahub.space/logo/medium/tt11525390/img",
-      "runtime": "84 min"
-    },
-    {
       "id": "tt6228890",
       "type": "movie",
       "name": "Christmas Blood",
@@ -222,6 +198,30 @@
       "imdbRating": "4.2",
       "logo": "https://images.metahub.space/logo/medium/tt6228890/img",
       "runtime": "104 min"
+    },
+    {
+      "id": "tt11525390",
+      "type": "movie",
+      "name": "Hellblazers",
+      "poster": "https://images.metahub.space/poster/medium/tt11525390/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt11525390/img",
+      "cast": [
+        "Ed Morrone",
+        "Crash Buist",
+        "Tony Todd"
+      ],
+      "description": "A satanic cult focused on unleashing hell on Earth conjure a demon and set to the task of feeding it the populous of a nearby southwestern town.",
+      "director": [
+        "Justin Lee"
+      ],
+      "genres": [
+        "Action",
+        "Horror"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt11525390/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt8305692",

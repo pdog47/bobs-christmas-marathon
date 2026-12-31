@@ -100,6 +100,30 @@
       "runtime": "93 min"
     },
     {
+      "id": "tt3397992",
+      "type": "movie",
+      "name": "Prom Ride",
+      "poster": "https://images.metahub.space/poster/medium/tt3397992/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3397992/img",
+      "cast": [
+        "Heather Paige Cohn",
+        "Greg Gilardi",
+        "Omar Gooding"
+      ],
+      "description": "High-school seniors on their way to prom are hijacked by a psychotic killer. As he tortures the teens, they turn on each other to survive.",
+      "director": [
+        "Kazeem Molake"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.2",
+      "logo": "https://images.metahub.space/logo/medium/tt3397992/img",
+      "runtime": "86 min"
+    },
+    {
       "id": "tt0105179",
       "type": "movie",
       "name": "Prom Night IV: Deliver Us from Evil",
@@ -147,30 +171,6 @@
       "imdbRating": "3.4",
       "logo": "https://images.metahub.space/logo/medium/tt0110978/img",
       "runtime": "95 min"
-    },
-    {
-      "id": "tt3397992",
-      "type": "movie",
-      "name": "Prom Ride",
-      "poster": "https://images.metahub.space/poster/medium/tt3397992/img",
-      "releaseInfo": "2015",
-      "background": "https://images.metahub.space/background/medium/tt3397992/img",
-      "cast": [
-        "Heather Paige Cohn",
-        "Greg Gilardi",
-        "Omar Gooding"
-      ],
-      "description": "High-school seniors on their way to prom are hijacked by a psychotic killer. As he tortures the teens, they turn on each other to survive.",
-      "director": [
-        "Kazeem Molake"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "3.2",
-      "logo": "https://images.metahub.space/logo/medium/tt3397992/img",
-      "runtime": "86 min"
     }
   ]
 }

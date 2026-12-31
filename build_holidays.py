@@ -389,6 +389,11 @@ def main():
                 preview[key] = value
         return preview
 
+    try:
+        votes = read_json(SOURCE / "votes.json")
+    except FileNotFoundError:
+        votes = {}
+
     def movie_genres(movie):
         found = set(movie_meta.get(movie["id"], {}).get("genres", []))
         names = {name for name, tags in MOVIE_GENRES.items() if tags & found}
@@ -400,9 +405,12 @@ def main():
 
     def rating(movie):
         try:
-            return float(movie_meta.get(movie["id"], {}).get("imdbRating"))
+            score = float(movie_meta.get(movie["id"], {}).get("imdbRating"))
         except (TypeError, ValueError):
             return 0.0
+        # Pull barely-voted films toward 5.5 so an 8.4 from a handful of people does not lead.
+        count = votes.get(movie["id"], 0)
+        return (score * count + 5.5 * 60) / (count + 60)
 
     def best_first(movies):
         unique = {movie["id"]: movie for movie in movies}

@@ -18,7 +18,7 @@ Install URL: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.
 - The old split rows (hol-now-horror, hol-next-horror, hol-all-movies, hol-all-nonhorror) left the manifest in 1.2.0 but their files still build, for installs that have the old manifest. New rows need a remove and reinstall in Stremio.
 - Rotation: `.github/workflows/holidays.yml` runs `build_holidays.py` daily (10:17 UTC) and commits only when output changes. Catalog names in the manifest never change (Stremio caches the manifest); only contents rotate.
 - Holiday table and date rules live in `build_holidays.py` (`HOLIDAY`). Hanukkah uses a Hebrew calendar calc (`--selftest`). Test any date with `--date YYYY-MM-DD`, then rebuild with no flag before committing.
-- New Year's movies: Wikipedia "List of films set around New Year", matched to Cinemeta by title and year (2026-12-31).
+- New Year's movies: Wikipedia "List of films set around New Year", matched to Cinemeta by title and year (2026-12-31). Second pass the same day: every US/UK/Australia/New Zealand film whose Wikipedia plot (Nov 2023 dump) has a New Year's scene, plus TMDB titles tagged or described as New Year's (Dec 2024 dump), read by hand. Films after 2024 are the thin spot. Missing Cinemeta genres are filled from TMDB.
 - Rows without a `skip` extra send the full list (no 100 cap). Rows with `skip` are paged by 100.
 
 ## holiday cable
@@ -35,6 +35,7 @@ Install URL: https://pdog47.github.io/bobs-christmas-marathon/holidays/manifest.
 - `episodes.json`: `shows_imdb` {show: tt} and `episodes` {holidayKey: {show: [{id "tt:S:E", s, e, title, released, how}]}}.
 - `movies.json`: [{id, type, name, year, holidays[], group horror|movie|classic|truecrime, src}].
 - `movie-meta.json`: Cinemeta description/rating/genres per movie (refresh: `python fetch_movie_meta.py`).
+- `votes.json`: TMDB vote count per movie, only used to keep barely-voted films from topping Holiday Movies Now. New films without a count sort lower.
 - `runtimes.json` (optional): minutes per movie id / episode id, used by Holiday Cable.
 - `thumbs.json`: working thumbnail per episode (metahub, else TVmaze; refresh: `python fetch_thumbs.py`).
 After editing episodes or movies: run the two fetch scripts, then `python build_holidays.py`, then commit and push.

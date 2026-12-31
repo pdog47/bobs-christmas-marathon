@@ -98,29 +98,6 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt0082118",
-      "type": "movie",
-      "name": "The Burning",
-      "poster": "https://images.metahub.space/poster/medium/tt0082118/img",
-      "releaseInfo": "1981",
-      "background": "https://images.metahub.space/background/medium/tt0082118/img",
-      "cast": [
-        "Brian Matthews",
-        "Leah Ayres",
-        "Brian Backer"
-      ],
-      "description": "Abusive former summer camp caretaker Cropsy, horribly burned from a prank gone wrong five years earlier, lurks around upstate NY summer Camp Stonewater with garden shears and bent on killing the teenagers responsible for his disfi...",
-      "director": [
-        "Tony Maylam"
-      ],
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0082118/img",
-      "runtime": "91 min"
-    },
-    {
       "id": "tt0080761",
       "type": "movie",
       "name": "Friday the 13th",
@@ -144,6 +121,29 @@
       "imdbRating": "6.3",
       "logo": "https://images.metahub.space/logo/medium/tt0080761/img",
       "runtime": "95 min"
+    },
+    {
+      "id": "tt0082118",
+      "type": "movie",
+      "name": "The Burning",
+      "poster": "https://images.metahub.space/poster/medium/tt0082118/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082118/img",
+      "cast": [
+        "Brian Matthews",
+        "Leah Ayres",
+        "Brian Backer"
+      ],
+      "description": "Abusive former summer camp caretaker Cropsy, horribly burned from a prank gone wrong five years earlier, lurks around upstate NY summer Camp Stonewater with garden shears and bent on killing the teenagers responsible for his disfi...",
+      "director": [
+        "Tony Maylam"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0082118/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0086320",
@@ -292,6 +292,29 @@
       "runtime": "89 min"
     },
     {
+      "id": "tt0134167",
+      "type": "movie",
+      "name": "Twisted Nightmare",
+      "poster": "https://images.metahub.space/poster/medium/tt0134167/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0134167/img",
+      "cast": [
+        "Rhonda Gray",
+        "Cleve Hall",
+        "Robert Padilla"
+      ],
+      "description": "Group of teens visits childhood summer camp. Members start vanishing mysteriously. Survivors suspect link to prior death of disabled child. Hunt for truth as disappearances escalate.",
+      "director": [
+        "Paul Hunt"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0134167/img",
+      "runtime": "94 min"
+    },
+    {
       "id": "tt0082696",
       "type": "movie",
       "name": "Madman",
@@ -339,29 +362,6 @@
       "imdbRating": "4.7",
       "logo": "https://images.metahub.space/logo/medium/tt0092744/img",
       "runtime": "89 min"
-    },
-    {
-      "id": "tt0134167",
-      "type": "movie",
-      "name": "Twisted Nightmare",
-      "poster": "https://images.metahub.space/poster/medium/tt0134167/img",
-      "releaseInfo": "1987",
-      "background": "https://images.metahub.space/background/medium/tt0134167/img",
-      "cast": [
-        "Rhonda Gray",
-        "Cleve Hall",
-        "Robert Padilla"
-      ],
-      "description": "Group of teens visits childhood summer camp. Members start vanishing mysteriously. Survivors suspect link to prior death of disabled child. Hunt for truth as disappearances escalate.",
-      "director": [
-        "Paul Hunt"
-      ],
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "4.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0134167/img",
-      "runtime": "94 min"
     }
   ]
 }

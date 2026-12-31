@@ -51,32 +51,6 @@
       "runtime": "83 min"
     },
     {
-      "id": "tt0198033",
-      "type": "movie",
-      "name": "Yogi the Easter Bear",
-      "poster": "https://images.metahub.space/poster/medium/tt0198033/img",
-      "releaseInfo": "1994",
-      "background": "https://images.metahub.space/background/medium/tt0198033/img",
-      "cast": [
-        "Charlie Adler",
-        "Gregg Berger",
-        "Greg Burson"
-      ],
-      "description": "When Yogi eats all of the candy for Jellystone's Easter Jamboree, Ranger Smith threatens to send him to a Siberian Circus. The only way for Yogi to save the day is to find the real Easter Bunny and bring him to the Jamboree.",
-      "director": [
-        "Robert Alvarez",
-        "Hawley Pratt"
-      ],
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0198033/img",
-      "runtime": "46 min"
-    },
-    {
       "id": "tt5480340",
       "type": "movie",
       "name": "Ice Age: The Great Egg-Scapade",
@@ -104,6 +78,32 @@
       "imdbRating": "5.9",
       "logo": "https://images.metahub.space/logo/medium/tt5480340/img",
       "runtime": "25 min"
+    },
+    {
+      "id": "tt0198033",
+      "type": "movie",
+      "name": "Yogi the Easter Bear",
+      "poster": "https://images.metahub.space/poster/medium/tt0198033/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0198033/img",
+      "cast": [
+        "Charlie Adler",
+        "Gregg Berger",
+        "Greg Burson"
+      ],
+      "description": "When Yogi eats all of the candy for Jellystone's Easter Jamboree, Ranger Smith threatens to send him to a Siberian Circus. The only way for Yogi to save the day is to find the real Easter Bunny and bring him to the Jamboree.",
+      "director": [
+        "Robert Alvarez",
+        "Hawley Pratt"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0198033/img",
+      "runtime": "46 min"
     },
     {
       "id": "tt1411704",

@@ -51,55 +51,6 @@
       "runtime": "98 min"
     },
     {
-      "id": "tt0060550",
-      "type": "movie",
-      "name": "It's the Great Pumpkin, Charlie Brown",
-      "poster": "https://images.metahub.space/poster/medium/tt0060550/img",
-      "releaseInfo": "1966",
-      "background": "https://images.metahub.space/background/medium/tt0060550/img",
-      "cast": [
-        "Peter Robbins",
-        "Christopher Shea",
-        "Sally Dryer"
-      ],
-      "description": "The Peanuts gang celebrates Halloween while Linus waits for the Great Pumpkin.",
-      "director": [
-        "Bill Melendez"
-      ],
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "8.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0060550/img",
-      "runtime": "25 min"
-    },
-    {
-      "id": "tt8969332",
-      "type": "movie",
-      "name": "The Biggest Little Farm",
-      "poster": "https://images.metahub.space/poster/medium/tt8969332/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt8969332/img",
-      "cast": [
-        "John Chester",
-        "Molly Chester",
-        "Todd"
-      ],
-      "description": "Documentarian John Chester and his wife Molly work to develop a sustainable farm on 200 acres outside of Los Angeles.",
-      "director": [
-        "John Chester"
-      ],
-      "genres": [
-        "Documentary",
-        "Family"
-      ],
-      "imdbRating": "8.0",
-      "logo": "https://images.metahub.space/logo/medium/tt8969332/img",
-      "runtime": "91 min"
-    },
-    {
       "id": "tt0107688",
       "type": "movie",
       "name": "The Nightmare Before Christmas",
@@ -123,31 +74,6 @@
       "imdbRating": "7.9",
       "logo": "https://images.metahub.space/logo/medium/tt0107688/img",
       "runtime": "76 min"
-    },
-    {
-      "id": "tt0039628",
-      "type": "movie",
-      "name": "Miracle on 34th Street",
-      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
-      "releaseInfo": "1947",
-      "background": "https://images.metahub.space/background/medium/tt0039628/img",
-      "cast": [
-        "Edmund Gwenn",
-        "Maureen O&apos;Hara",
-        "John Payne"
-      ],
-      "description": "After a divorced New York mother hires a nice old man to play Santa Claus at Macy's, she is startled by his claim to be the genuine article. When his sanity is questioned, a lawyer defends him in court by arguing that he's not mis...",
-      "director": [
-        "George Seaton"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0039628/img",
-      "runtime": "96 min"
     },
     {
       "id": "tt0327597",
@@ -175,29 +101,54 @@
       "runtime": "100 min"
     },
     {
-      "id": "tt0108037",
+      "id": "tt0060550",
       "type": "movie",
-      "name": "The Sandlot",
-      "poster": "https://images.metahub.space/poster/medium/tt0108037/img",
-      "releaseInfo": "1993",
-      "background": "https://images.metahub.space/background/medium/tt0108037/img",
+      "name": "It's the Great Pumpkin, Charlie Brown",
+      "poster": "https://images.metahub.space/poster/medium/tt0060550/img",
+      "releaseInfo": "1966",
+      "background": "https://images.metahub.space/background/medium/tt0060550/img",
       "cast": [
-        "Tom Guiry",
-        "Mike Vitar",
-        "Art LaFleur"
+        "Peter Robbins",
+        "Christopher Shea",
+        "Sally Dryer"
       ],
-      "description": "In the summer of 1962, a new kid in town is taken under the wing of a young baseball prodigy and his rowdy team, resulting in many adventures.",
+      "description": "The Peanuts gang celebrates Halloween while Linus waits for the Great Pumpkin.",
       "director": [
-        "David Mickey Evans"
+        "Bill Melendez"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0060550/img",
+      "runtime": "25 min"
+    },
+    {
+      "id": "tt0039628",
+      "type": "movie",
+      "name": "Miracle on 34th Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
+      "releaseInfo": "1947",
+      "background": "https://images.metahub.space/background/medium/tt0039628/img",
+      "cast": [
+        "Edmund Gwenn",
+        "Maureen O&apos;Hara",
+        "John Payne"
+      ],
+      "description": "After a divorced New York mother hires a nice old man to play Santa Claus at Macy's, she is startled by his claim to be the genuine article. When his sanity is questioned, a lawyer defends him in court by arguing that he's not mis...",
+      "director": [
+        "George Seaton"
       ],
       "genres": [
         "Comedy",
         "Drama",
         "Family"
       ],
-      "imdbRating": "7.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0108037/img",
-      "runtime": "101 min"
+      "imdbRating": "7.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0039628/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0241527",
@@ -225,103 +176,29 @@
       "runtime": "152 min"
     },
     {
-      "id": "tt0191173",
+      "id": "tt0108037",
       "type": "movie",
-      "name": "The Halloween Tree",
-      "poster": "https://images.metahub.space/poster/medium/tt0191173/img",
+      "name": "The Sandlot",
+      "poster": "https://images.metahub.space/poster/medium/tt0108037/img",
       "releaseInfo": "1993",
-      "background": "https://images.metahub.space/background/medium/tt0191173/img",
+      "background": "https://images.metahub.space/background/medium/tt0108037/img",
       "cast": [
-        "Ray Bradbury",
-        "Leonard Nimoy",
-        "Annie Barker"
+        "Tom Guiry",
+        "Mike Vitar",
+        "Art LaFleur"
       ],
-      "description": "Four children learn the origins of Halloween customs while trying to save the life of their friend.",
+      "description": "In the summer of 1962, a new kid in town is taken under the wing of a young baseball prodigy and his rowdy team, resulting in many adventures.",
       "director": [
-        "Mario Piluso"
+        "David Mickey Evans"
       ],
       "genres": [
-        "Animation",
         "Comedy",
-        "Family"
-      ],
-      "imdbRating": "7.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0191173/img",
-      "runtime": "69 min"
-    },
-    {
-      "id": "tt0068156",
-      "type": "movie",
-      "name": "1776",
-      "poster": "https://images.metahub.space/poster/medium/tt0068156/img",
-      "releaseInfo": "1972",
-      "background": "https://images.metahub.space/background/medium/tt0068156/img",
-      "cast": [
-        "William Daniels",
-        "Howard Da Silva",
-        "Ken Howard"
-      ],
-      "description": "A musical retelling of the American Revolution's political struggle in the Continental Congress to declare independence.",
-      "director": [
-        "Peter H. Hunt"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "History"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0068156/img",
-      "runtime": "141 min"
-    },
-    {
-      "id": "tt0037963",
-      "type": "movie",
-      "name": "Our Vines Have Tender Grapes",
-      "poster": "https://images.metahub.space/poster/medium/tt0037963/img",
-      "releaseInfo": "1945",
-      "background": "https://live.metahub.space/background/medium/tt0037963/img",
-      "cast": [
-        "Edward G. Robinson",
-        "Margaret O'Brien",
-        "James Craig"
-      ],
-      "description": "Welcome to Fuller Junction, Wisconsin, a friendly small town settled by Norwegian farmers.  Here we see the exploits of two young cousins, Selma and Arnold, who learn about their world and experience the ups and downs of life as the season pass.",
-      "director": [
-        "Roy Rowland"
-      ],
-      "genres": [
         "Drama",
         "Family"
       ],
-      "imdbRating": "7.6",
-      "logo": "https://live.metahub.space/logo/medium/tt0037963/img",
-      "runtime": "105 min"
-    },
-    {
-      "id": "tt0035575",
-      "type": "movie",
-      "name": "Yankee Doodle Dandy",
-      "poster": "https://images.metahub.space/poster/medium/tt0035575/img",
-      "releaseInfo": "1942",
-      "background": "https://images.metahub.space/background/medium/tt0035575/img",
-      "cast": [
-        "James Cagney",
-        "Joan Leslie",
-        "Walter Huston"
-      ],
-      "description": "The life of the renowned musical composer, playwright, actor, dancer, and singer George M. Cohan.",
-      "director": [
-        "Michael Curtiz"
-      ],
-      "genres": [
-        "Biography",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0035575/img",
-      "runtime": "126 min"
+      "imdbRating": "7.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0108037/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt0097351",
@@ -349,54 +226,28 @@
       "runtime": "105 min"
     },
     {
-      "id": "tt0037059",
+      "id": "tt8969332",
       "type": "movie",
-      "name": "Meet Me in St. Louis",
-      "poster": "https://images.metahub.space/poster/medium/tt0037059/img",
-      "releaseInfo": "1944",
-      "background": "https://images.metahub.space/background/medium/tt0037059/img",
+      "name": "The Biggest Little Farm",
+      "poster": "https://images.metahub.space/poster/medium/tt8969332/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8969332/img",
       "cast": [
-        "Judy Garland",
-        "Margaret O&apos;Brien",
-        "Mary Astor"
+        "John Chester",
+        "Molly Chester",
+        "Todd"
       ],
-      "description": "Young love and childish fears highlight a year in the life of a turn-of-the-century family in St. Louis, and their pending move to New York.",
+      "description": "Documentarian John Chester and his wife Molly work to develop a sustainable farm on 200 acres outside of Los Angeles.",
       "director": [
-        "Vincente Minnelli"
+        "John Chester"
       ],
       "genres": [
-        "Comedy",
-        "Drama",
+        "Documentary",
         "Family"
       ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0037059/img",
-      "runtime": "114 min"
-    },
-    {
-      "id": "tt0029992",
-      "type": "movie",
-      "name": "A Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0029992/img",
-      "releaseInfo": "1938",
-      "background": "https://images.metahub.space/background/medium/tt0029992/img",
-      "cast": [
-        "Reginald Owen",
-        "Gene Lockhart",
-        "Kathleen Lockhart"
-      ],
-      "description": "An elderly miser learns the error of his ways on Christmas Eve.",
-      "director": [
-        "Edwin L. Marin"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0029992/img",
-      "runtime": "69 min"
+      "imdbRating": "8.0",
+      "logo": "https://images.metahub.space/logo/medium/tt8969332/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0110367",
@@ -424,203 +275,54 @@
       "runtime": "115 min"
     },
     {
-      "id": "tt0061122",
+      "id": "tt0037059",
       "type": "movie",
-      "name": "The Trouble with Angels",
-      "poster": "https://images.metahub.space/poster/medium/tt0061122/img",
-      "releaseInfo": "1966",
-      "background": "https://images.metahub.space/background/medium/tt0061122/img",
+      "name": "Meet Me in St. Louis",
+      "poster": "https://images.metahub.space/poster/medium/tt0037059/img",
+      "releaseInfo": "1944",
+      "background": "https://images.metahub.space/background/medium/tt0037059/img",
       "cast": [
-        "Rosalind Russell",
-        "Hayley Mills",
-        "Binnie Barnes"
+        "Judy Garland",
+        "Margaret O&apos;Brien",
+        "Mary Astor"
       ],
-      "description": "Two high-spirited young students at St. Francis Academy keep things hopping for the challenged Mother Superior and her staff of bewildered Sisters.",
+      "description": "Young love and childish fears highlight a year in the life of a turn-of-the-century family in St. Louis, and their pending move to New York.",
       "director": [
-        "Ida Lupino"
+        "Vincente Minnelli"
       ],
       "genres": [
         "Comedy",
+        "Drama",
         "Family"
       ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0061122/img",
-      "runtime": "112 min"
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0037059/img",
+      "runtime": "114 min"
     },
     {
-      "id": "tt0050112",
+      "id": "tt0035575",
       "type": "movie",
-      "name": "All Mine to Give",
-      "poster": "https://images.metahub.space/poster/medium/tt0050112/img",
-      "releaseInfo": "1957",
-      "background": "https://images.metahub.space/background/medium/tt0050112/img",
+      "name": "Yankee Doodle Dandy",
+      "poster": "https://images.metahub.space/poster/medium/tt0035575/img",
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0035575/img",
       "cast": [
-        "Glynis Johns",
-        "Cameron Mitchell",
-        "Rex Thompson"
+        "James Cagney",
+        "Joan Leslie",
+        "Walter Huston"
       ],
-      "description": "An immigrant family in 1850's Wisconsin prospers until tragedy strikes.",
+      "description": "The life of the renowned musical composer, playwright, actor, dancer, and singer George M. Cohan.",
       "director": [
-        "Allen Reisner"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0050112/img",
-      "runtime": "103 min"
-    },
-    {
-      "id": "tt0045102",
-      "type": "movie",
-      "name": "Room for One More",
-      "poster": "https://images.metahub.space/poster/medium/tt0045102/img",
-      "releaseInfo": "1952",
-      "background": "https://live.metahub.space/background/medium/tt0045102/img",
-      "cast": [
-        "Cary Grant",
-        "Betsy Drake",
-        "Lurene Tuttle"
-      ],
-      "description": "Anne and \"Poppy\" Rose have three quirky kids. Anne has a generous heart and the belief in the innocence of children. To the unhappy surprise of her husband she takes in the orphan Jane, a problem child who already tried to kill herself once.",
-      "director": [
-        "Norman Taurog"
-      ],
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://live.metahub.space/logo/medium/tt0045102/img",
-      "runtime": "98 min"
-    },
-    {
-      "id": "tt0041594",
-      "type": "movie",
-      "name": "Little Women",
-      "poster": "https://images.metahub.space/poster/medium/tt0041594/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041594/img",
-      "cast": [
-        "June Allyson",
-        "Peter Lawford",
-        "Margaret O'Brien"
-      ],
-      "description": "The four daughters of a New England family fight for happiness during and after the Civil War.",
-      "director": [
-        "Mervyn LeRoy"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0041594/img",
-      "runtime": "121 min"
-    },
-    {
-      "id": "tt0029942",
-      "type": "movie",
-      "name": "Boys Town",
-      "poster": "https://images.metahub.space/poster/medium/tt0029942/img",
-      "releaseInfo": "1938",
-      "background": "https://images.metahub.space/background/medium/tt0029942/img",
-      "cast": [
-        "Spencer Tracy",
-        "Mickey Rooney",
-        "Henry Hull"
-      ],
-      "description": "When a death row prisoner tells him he wouldn't have led a life of crime if only he had had one friend as a child, Father Edward Flanagan decides to start a home for young boys.",
-      "director": [
-        "Norman Taurog"
+        "Michael Curtiz"
       ],
       "genres": [
         "Biography",
         "Drama",
         "Family"
       ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0029942/img",
-      "runtime": "96 min"
-    },
-    {
-      "id": "tt0041473",
-      "type": "movie",
-      "name": "Holiday Affair",
-      "poster": "https://images.metahub.space/poster/medium/tt0041473/img",
-      "releaseInfo": "1949",
-      "background": "https://images.metahub.space/background/medium/tt0041473/img",
-      "cast": [
-        "Robert Mitchum",
-        "Janet Leigh",
-        "Wendell Corey"
-      ],
-      "description": "A young widow is torn between a boring attorney and a romantic ne'er-do-well.",
-      "director": [
-        "Don Hartman"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0041473/img",
-      "runtime": "87 min"
-    },
-    {
-      "id": "tt0036940",
-      "type": "movie",
-      "name": "I'll Be Seeing You",
-      "poster": "https://images.metahub.space/poster/medium/tt0036940/img",
-      "releaseInfo": "1944",
-      "background": "https://images.metahub.space/background/medium/tt0036940/img",
-      "cast": [
-        "Ginger Rogers",
-        "Joseph Cotten",
-        "Shirley Temple"
-      ],
-      "description": "A soldier suffering from combat fatigue meets a young woman on Christmas furlough from prison and their mutual loneliness blossoms into romance.",
-      "director": [
-        "William Dieterle",
-        "George Cukor"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0036940/img",
-      "runtime": "85 min"
-    },
-    {
-      "id": "tt0024264",
-      "type": "movie",
-      "name": "Little Women",
-      "poster": "https://images.metahub.space/poster/medium/tt0024264/img",
-      "releaseInfo": "1933",
-      "background": "https://images.metahub.space/background/medium/tt0024264/img",
-      "cast": [
-        "Katharine Hepburn",
-        "Joan Bennett",
-        "Paul Lukas"
-      ],
-      "description": "A chronicle of the lives of sisters growing up in 19th-century New England. Four sisters fight to keep their family together and find love while their father is off fighting in the Civil War.",
-      "director": [
-        "George Cukor"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Romance"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0024264/img",
-      "runtime": "115 min"
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0035575/img",
+      "runtime": "126 min"
     },
     {
       "id": "tt1389137",
@@ -673,55 +375,54 @@
       "runtime": "96 min"
     },
     {
-      "id": "tt0043880",
+      "id": "tt0029992",
       "type": "movie",
-      "name": "On Moonlight Bay",
-      "poster": "https://images.metahub.space/poster/medium/tt0043880/img",
-      "releaseInfo": "1951",
-      "background": "https://images.metahub.space/background/medium/tt0043880/img",
+      "name": "A Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0029992/img",
+      "releaseInfo": "1938",
+      "background": "https://images.metahub.space/background/medium/tt0029992/img",
       "cast": [
-        "Doris Day",
-        "Gordon MacRae",
-        "Jack Smith"
+        "Reginald Owen",
+        "Gene Lockhart",
+        "Kathleen Lockhart"
       ],
-      "description": "During World War I, a teenage girl begins a romance with a college student, but his unconventional attitudes cause friction with her father.",
+      "description": "An elderly miser learns the error of his ways on Christmas Eve.",
       "director": [
-        "Roy Del Ruth"
+        "Edwin L. Marin"
       ],
       "genres": [
-        "Comedy",
+        "Drama",
         "Family",
-        "Musical"
+        "Fantasy"
       ],
-      "imdbRating": "6.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0043880/img",
-      "runtime": "95 min"
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0029992/img",
+      "runtime": "69 min"
     },
     {
-      "id": "tt0756321",
+      "id": "tt0041594",
       "type": "movie",
-      "name": "New Year's Adventures of Masha and Vitia",
-      "poster": "https://images.metahub.space/poster/medium/tt0756321/img",
-      "releaseInfo": "1975",
-      "background": "https://images.metahub.space/background/medium/tt0756321/img",
+      "name": "Little Women",
+      "poster": "https://images.metahub.space/poster/medium/tt0041594/img",
+      "releaseInfo": "1949",
+      "background": "https://images.metahub.space/background/medium/tt0041594/img",
       "cast": [
-        "Irina Borisova",
-        "Mikhail Boyarskiy",
-        "Nikolay Boyarskiy"
+        "June Allyson",
+        "Peter Lawford",
+        "Margaret O'Brien"
       ],
-      "description": "Inventive children save the Snow Maiden from Kashchey.",
+      "description": "The four daughters of a New England family fight for happiness during and after the Civil War.",
       "director": [
-        "Gennadiy Kazanskiy",
-        "Igor Usov"
+        "Mervyn LeRoy"
       ],
       "genres": [
+        "Drama",
         "Family",
-        "Fantasy",
-        "Music"
+        "Romance"
       ],
-      "imdbRating": "6.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0756321/img",
-      "runtime": "71 min"
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0041594/img",
+      "runtime": "121 min"
     },
     {
       "id": "tt0385880",
@@ -749,29 +450,54 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt0135155",
+      "id": "tt0068156",
       "type": "movie",
-      "name": "Poor Sasha",
-      "poster": "https://images.metahub.space/poster/medium/tt0135155/img",
-      "releaseInfo": "1997",
-      "background": "https://images.metahub.space/background/medium/tt0135155/img",
+      "name": "1776",
+      "poster": "https://images.metahub.space/poster/medium/tt0068156/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0068156/img",
       "cast": [
-        "Aleksandr Zbruev",
-        "Vera Glagoleva",
-        "Yuliya Chernova"
+        "William Daniels",
+        "Howard Da Silva",
+        "Ken Howard"
       ],
-      "description": "On New Year's Eve, a girl wants to rob her rich mother's bank so that she stops working so hard and starts spending time with her daughter. The girl lacks parental warmth, her mother feels uncomfortable without a loved one.",
+      "description": "A musical retelling of the American Revolution's political struggle in the Continental Congress to declare independence.",
       "director": [
-        "Tigran Keosayan"
+        "Peter H. Hunt"
       ],
       "genres": [
-        "Adventure",
-        "Comedy",
-        "Family"
+        "Drama",
+        "Family",
+        "History"
       ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0135155/img",
-      "runtime": "95 min"
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0068156/img",
+      "runtime": "141 min"
+    },
+    {
+      "id": "tt0024264",
+      "type": "movie",
+      "name": "Little Women",
+      "poster": "https://images.metahub.space/poster/medium/tt0024264/img",
+      "releaseInfo": "1933",
+      "background": "https://images.metahub.space/background/medium/tt0024264/img",
+      "cast": [
+        "Katharine Hepburn",
+        "Joan Bennett",
+        "Paul Lukas"
+      ],
+      "description": "A chronicle of the lives of sisters growing up in 19th-century New England. Four sisters fight to keep their family together and find love while their father is off fighting in the Civil War.",
+      "director": [
+        "George Cukor"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0024264/img",
+      "runtime": "115 min"
     },
     {
       "id": "tt0101862",
@@ -799,6 +525,56 @@
       "runtime": "105 min"
     },
     {
+      "id": "tt0029942",
+      "type": "movie",
+      "name": "Boys Town",
+      "poster": "https://images.metahub.space/poster/medium/tt0029942/img",
+      "releaseInfo": "1938",
+      "background": "https://images.metahub.space/background/medium/tt0029942/img",
+      "cast": [
+        "Spencer Tracy",
+        "Mickey Rooney",
+        "Henry Hull"
+      ],
+      "description": "When a death row prisoner tells him he wouldn't have led a life of crime if only he had had one friend as a child, Father Edward Flanagan decides to start a home for young boys.",
+      "director": [
+        "Norman Taurog"
+      ],
+      "genres": [
+        "Biography",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0029942/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt1645080",
+      "type": "movie",
+      "name": "The Art of Getting By",
+      "poster": "https://images.metahub.space/poster/medium/tt1645080/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1645080/img",
+      "cast": [
+        "Freddie Highmore",
+        "Emma Roberts",
+        "Michael Angarano"
+      ],
+      "description": "George, a lonely and fatalistic teen who has made it all the way to his senior year without ever having done a real day of work, is befriended by Sally, a popular but complicated girl who recognizes in him a kindred spirit.",
+      "director": [
+        "Gavin Wiesen"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1645080/img",
+      "runtime": "83 min"
+    },
+    {
       "id": "tt0173886",
       "type": "movie",
       "name": "Halloweentown",
@@ -822,31 +598,6 @@
       "imdbRating": "6.5",
       "logo": "https://images.metahub.space/logo/medium/tt0173886/img",
       "runtime": "84 min"
-    },
-    {
-      "id": "tt0098115",
-      "type": "movie",
-      "name": "Prancer",
-      "poster": "https://images.metahub.space/poster/medium/tt0098115/img",
-      "releaseInfo": "1989",
-      "background": "https://images.metahub.space/background/medium/tt0098115/img",
-      "cast": [
-        "Sam Elliott",
-        "Cloris Leachman",
-        "Rutanya Alda"
-      ],
-      "description": "A farm girl nurses a wounded reindeer she believes is one of Santa's, hoping to bring it back to health in time for Christmas. Her holiday spirit inspires those around her, something her disheartened father is having trouble under...",
-      "director": [
-        "John D. Hancock"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0098115/img",
-      "runtime": "99 min"
     },
     {
       "id": "tt0322330",
@@ -874,78 +625,78 @@
       "runtime": "97 min"
     },
     {
-      "id": "tt0128801",
+      "id": "tt0061122",
       "type": "movie",
-      "name": "Under Wraps",
-      "poster": "https://images.metahub.space/poster/medium/tt0128801/img",
-      "releaseInfo": "1997",
-      "background": "https://images.metahub.space/background/medium/tt0128801/img",
+      "name": "The Trouble with Angels",
+      "poster": "https://images.metahub.space/poster/medium/tt0061122/img",
+      "releaseInfo": "1966",
+      "background": "https://images.metahub.space/background/medium/tt0061122/img",
       "cast": [
-        "Adam Wylie",
-        "Mario Yedidia",
-        "Clara Bryant"
+        "Rosalind Russell",
+        "Hayley Mills",
+        "Binnie Barnes"
       ],
-      "description": "Three curious teenagers and one very confused mummy collaborate through some risky adventures, with a race against time to reunite the mummy with his lover from 4,500 years ago.",
+      "description": "Two high-spirited young students at St. Francis Academy keep things hopping for the challenged Mother Superior and her staff of bewildered Sisters.",
       "director": [
-        "Greg Beeman"
-      ],
-      "genres": [
-        "Comedy",
-        "Family",
-        "Horror"
-      ],
-      "imdbRating": "6.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0128801/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0042524",
-      "type": "movie",
-      "name": "The Great Rupert",
-      "poster": "https://images.metahub.space/poster/medium/tt0042524/img",
-      "releaseInfo": "1950",
-      "background": "https://images.metahub.space/background/medium/tt0042524/img",
-      "cast": [
-        "Jimmy Durante",
-        "Terry Moore",
-        "Tom Drake"
-      ],
-      "description": "A little squirrel with lots of charm accidentally helps two poor, down-but-NOT-out families overcome their obstacles.",
-      "director": [
-        "Irving Pichel"
+        "Ida Lupino"
       ],
       "genres": [
         "Comedy",
         "Family"
       ],
-      "imdbRating": "6.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0042524/img",
-      "runtime": "88 min"
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0061122/img",
+      "runtime": "112 min"
     },
     {
-      "id": "tt4902904",
+      "id": "tt0041473",
       "type": "movie",
-      "name": "The Resurrection of Gavin Stone",
-      "poster": "https://images.metahub.space/poster/medium/tt4902904/img",
-      "releaseInfo": "2017",
-      "background": "https://images.metahub.space/background/medium/tt4902904/img",
+      "name": "Holiday Affair",
+      "poster": "https://images.metahub.space/poster/medium/tt0041473/img",
+      "releaseInfo": "1949",
+      "background": "https://images.metahub.space/background/medium/tt0041473/img",
       "cast": [
-        "Brett Dalton",
-        "Anjelah Johnson-Reyes",
-        "Neil Flynn"
+        "Robert Mitchum",
+        "Janet Leigh",
+        "Wendell Corey"
       ],
-      "description": "A washed-up former child star, forced to do community service at a local megachurch, pretends to be a Christian to land the part of Jesus in their annual Passion Play, only to discover that the most important role of his life is f...",
+      "description": "A young widow is torn between a boring attorney and a romantic ne'er-do-well.",
       "director": [
-        "Dallas Jenkins"
+        "Don Hartman"
       ],
       "genres": [
         "Comedy",
         "Drama",
         "Family"
       ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt4902904/img",
-      "runtime": "91 min"
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0041473/img",
+      "runtime": "87 min"
+    },
+    {
+      "id": "tt0191173",
+      "type": "movie",
+      "name": "The Halloween Tree",
+      "poster": "https://images.metahub.space/poster/medium/tt0191173/img",
+      "releaseInfo": "1993",
+      "background": "https://images.metahub.space/background/medium/tt0191173/img",
+      "cast": [
+        "Ray Bradbury",
+        "Leonard Nimoy",
+        "Annie Barker"
+      ],
+      "description": "Four children learn the origins of Halloween customs while trying to save the life of their friend.",
+      "director": [
+        "Mario Piluso"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0191173/img",
+      "runtime": "69 min"
     },
     {
       "id": "tt1196141",
@@ -973,109 +724,29 @@
       "runtime": "92 min"
     },
     {
-      "id": "tt0198033",
+      "id": "tt1587420",
       "type": "movie",
-      "name": "Yogi the Easter Bear",
-      "poster": "https://images.metahub.space/poster/medium/tt0198033/img",
-      "releaseInfo": "1994",
-      "background": "https://images.metahub.space/background/medium/tt0198033/img",
+      "name": "Mixtape",
+      "poster": "https://images.metahub.space/poster/medium/tt1587420/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt1587420/img",
       "cast": [
-        "Charlie Adler",
-        "Gregg Berger",
-        "Greg Burson"
+        "Gemma Brooke Allen",
+        "Julie Bowen",
+        "Audrey Hsieh"
       ],
-      "description": "When Yogi eats all of the candy for Jellystone's Easter Jamboree, Ranger Smith threatens to send him to a Siberian Circus. The only way for Yogi to save the day is to find the real Easter Bunny and bring him to the Jamboree.",
+      "description": "When a young girl accidentally destroys the mixtape that belonged to her mother, she sets out to track down each of the obscure songs on the cassette.",
       "director": [
-        "Robert Alvarez",
-        "Hawley Pratt"
-      ],
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0198033/img",
-      "runtime": "46 min"
-    },
-    {
-      "id": "tt2124096",
-      "type": "movie",
-      "name": "Yolki 2",
-      "poster": "https://images.metahub.space/poster/medium/tt2124096/img",
-      "releaseInfo": "2011",
-      "background": "https://images.metahub.space/background/medium/tt2124096/img",
-      "cast": [
-        "Sergey Svetlakov",
-        "Ivan Urgant",
-        "Evgeniya Abramova"
-      ],
-      "description": "Shortly before the New Year, Borya loses his memory, and the only clue that can help is the inscription Z.G. which he discovers on his hand. At the same time, the police captain is trying to solve personal problems.",
-      "director": [
-        "Aleksandr Kott",
-        "Aleksandr Baranov",
-        "Levan Gabriadze"
+        "Valerie Weiss"
       ],
       "genres": [
         "Comedy",
         "Drama",
         "Family"
       ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt2124096/img",
-      "runtime": "106 min"
-    },
-    {
-      "id": "tt1782568",
-      "type": "movie",
-      "name": "Six Degrees of Celebration",
-      "poster": "https://images.metahub.space/poster/medium/tt1782568/img",
-      "releaseInfo": "2010",
-      "background": "https://images.metahub.space/background/medium/tt1782568/img",
-      "cast": [
-        "Dmitry Medvedev",
-        "Alina Bulynko",
-        "Sergey Pokhodaev"
-      ],
-      "description": "New Year's events take place in 11 cities: Kaliningrad, Kazan, Perm, Ufa, Bavlakh, Yekaterinburg, Krasnoyarsk, Yakutsk, Novosibirsk, St. Petersburg and Moscow.",
-      "director": [
-        "Timur Bekmambetov",
-        "Yaroslav Chevazhevskiy",
-        "Ignas Jonynas"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt1782568/img",
-      "runtime": "89 min"
-    },
-    {
-      "id": "tt0313634",
-      "type": "movie",
-      "name": "The Scream Team",
-      "poster": "https://images.metahub.space/poster/medium/tt0313634/img",
-      "releaseInfo": "2002",
-      "background": "https://images.metahub.space/background/medium/tt0313634/img",
-      "cast": [
-        "Mark Rendall",
-        "Kat Dennings",
-        "Robert Bockstael"
-      ],
-      "description": "Richard Carlyle returns to Steeple Falls with his two kids, Claire and Ian, after his father dies. Not having a good relationship with his dad, Richard wants to sell the hardware business and the house before returning to Boston. ...",
-      "director": [
-        "Stuart Gillard"
-      ],
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0313634/img",
-      "runtime": "88 min"
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1587420/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt0112642",
@@ -1102,6 +773,106 @@
       "imdbRating": "6.2",
       "logo": "https://images.metahub.space/logo/medium/tt0112642/img",
       "runtime": "100 min"
+    },
+    {
+      "id": "tt0045102",
+      "type": "movie",
+      "name": "Room for One More",
+      "poster": "https://images.metahub.space/poster/medium/tt0045102/img",
+      "releaseInfo": "1952",
+      "background": "https://live.metahub.space/background/medium/tt0045102/img",
+      "cast": [
+        "Cary Grant",
+        "Betsy Drake",
+        "Lurene Tuttle"
+      ],
+      "description": "Anne and \"Poppy\" Rose have three quirky kids. Anne has a generous heart and the belief in the innocence of children. To the unhappy surprise of her husband she takes in the orphan Jane, a problem child who already tried to kill herself once.",
+      "director": [
+        "Norman Taurog"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://live.metahub.space/logo/medium/tt0045102/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt16233952",
+      "type": "movie",
+      "name": "Something from Tiffany's",
+      "poster": "https://images.metahub.space/poster/medium/tt16233952/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt16233952/img",
+      "cast": [
+        "Zoey Deutch",
+        "Kendrick Sampson",
+        "Ray Nicholson"
+      ],
+      "description": "Follows a woman as her life gets upended when an engagement ring that was for someone else leads her to the person she's meant to be with.",
+      "director": [
+        "Daryl Wein"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt16233952/img",
+      "runtime": "88 min"
+    },
+    {
+      "id": "tt0098115",
+      "type": "movie",
+      "name": "Prancer",
+      "poster": "https://images.metahub.space/poster/medium/tt0098115/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0098115/img",
+      "cast": [
+        "Sam Elliott",
+        "Cloris Leachman",
+        "Rutanya Alda"
+      ],
+      "description": "A farm girl nurses a wounded reindeer she believes is one of Santa's, hoping to bring it back to health in time for Christmas. Her holiday spirit inspires those around her, something her disheartened father is having trouble under...",
+      "director": [
+        "John D. Hancock"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0098115/img",
+      "runtime": "99 min"
+    },
+    {
+      "id": "tt0036940",
+      "type": "movie",
+      "name": "I'll Be Seeing You",
+      "poster": "https://images.metahub.space/poster/medium/tt0036940/img",
+      "releaseInfo": "1944",
+      "background": "https://images.metahub.space/background/medium/tt0036940/img",
+      "cast": [
+        "Ginger Rogers",
+        "Joseph Cotten",
+        "Shirley Temple"
+      ],
+      "description": "A soldier suffering from combat fatigue meets a young woman on Christmas furlough from prison and their mutual loneliness blossoms into romance.",
+      "director": [
+        "William Dieterle",
+        "George Cukor"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0036940/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt11909878",
@@ -1154,29 +925,257 @@
       "runtime": "92 min"
     },
     {
-      "id": "tt0045468",
+      "id": "tt0128801",
       "type": "movie",
-      "name": "Abbott and Costello Go to Mars",
-      "poster": "https://images.metahub.space/poster/medium/tt0045468/img",
-      "releaseInfo": "1953",
-      "background": "https://images.metahub.space/background/medium/tt0045468/img",
+      "name": "Under Wraps",
+      "poster": "https://images.metahub.space/poster/medium/tt0128801/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0128801/img",
       "cast": [
-        "Bud Abbott",
-        "Lou Costello",
-        "Robert Paige"
+        "Adam Wylie",
+        "Mario Yedidia",
+        "Clara Bryant"
       ],
-      "description": "Two workmen accidentally launch a space rocket intended for Mars, and find mistakenly landing in New Orleans just the beginning of their misadventures.",
+      "description": "Three curious teenagers and one very confused mummy collaborate through some risky adventures, with a race against time to reunite the mummy with his lover from 4,500 years ago.",
       "director": [
-        "Charles Lamont"
+        "Greg Beeman"
       ],
       "genres": [
         "Comedy",
         "Family",
-        "Fantasy"
+        "Horror"
       ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0045468/img",
-      "runtime": "77 min"
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0128801/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0037963",
+      "type": "movie",
+      "name": "Our Vines Have Tender Grapes",
+      "poster": "https://images.metahub.space/poster/medium/tt0037963/img",
+      "releaseInfo": "1945",
+      "background": "https://live.metahub.space/background/medium/tt0037963/img",
+      "cast": [
+        "Edward G. Robinson",
+        "Margaret O'Brien",
+        "James Craig"
+      ],
+      "description": "Welcome to Fuller Junction, Wisconsin, a friendly small town settled by Norwegian farmers.  Here we see the exploits of two young cousins, Selma and Arnold, who learn about their world and experience the ups and downs of life as the season pass.",
+      "director": [
+        "Roy Rowland"
+      ],
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://live.metahub.space/logo/medium/tt0037963/img",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt0050112",
+      "type": "movie",
+      "name": "All Mine to Give",
+      "poster": "https://images.metahub.space/poster/medium/tt0050112/img",
+      "releaseInfo": "1957",
+      "background": "https://images.metahub.space/background/medium/tt0050112/img",
+      "cast": [
+        "Glynis Johns",
+        "Cameron Mitchell",
+        "Rex Thompson"
+      ],
+      "description": "An immigrant family in 1850's Wisconsin prospers until tragedy strikes.",
+      "director": [
+        "Allen Reisner"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0050112/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt0385567",
+      "type": "movie",
+      "name": "A Boyfriend for Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0385567/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0385567/img",
+      "cast": [
+        "Kelli Williams",
+        "Patrick Muldoon",
+        "Charles Durning"
+      ],
+      "description": "On Christmas Day, Santa brings two lonely people together. But can love overcome deception?",
+      "director": [
+        "Kevin Connor"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0385567/img",
+      "runtime": "83 min"
+    },
+    {
+      "id": "tt1782568",
+      "type": "movie",
+      "name": "Six Degrees of Celebration",
+      "poster": "https://images.metahub.space/poster/medium/tt1782568/img",
+      "releaseInfo": "2010",
+      "background": "https://images.metahub.space/background/medium/tt1782568/img",
+      "cast": [
+        "Dmitry Medvedev",
+        "Alina Bulynko",
+        "Sergey Pokhodaev"
+      ],
+      "description": "New Year's events take place in 11 cities: Kaliningrad, Kazan, Perm, Ufa, Bavlakh, Yekaterinburg, Krasnoyarsk, Yakutsk, Novosibirsk, St. Petersburg and Moscow.",
+      "director": [
+        "Timur Bekmambetov",
+        "Yaroslav Chevazhevskiy",
+        "Ignas Jonynas"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1782568/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0043880",
+      "type": "movie",
+      "name": "On Moonlight Bay",
+      "poster": "https://images.metahub.space/poster/medium/tt0043880/img",
+      "releaseInfo": "1951",
+      "background": "https://images.metahub.space/background/medium/tt0043880/img",
+      "cast": [
+        "Doris Day",
+        "Gordon MacRae",
+        "Jack Smith"
+      ],
+      "description": "During World War I, a teenage girl begins a romance with a college student, but his unconventional attitudes cause friction with her father.",
+      "director": [
+        "Roy Del Ruth"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Musical"
+      ],
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0043880/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt1695843",
+      "type": "movie",
+      "name": "Haunted Mansion",
+      "poster": "https://images.metahub.space/poster/medium/tt1695843/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt1695843/img",
+      "cast": [
+        "LaKeith Stanfield",
+        "Rosario Dawson",
+        "Owen Wilson"
+      ],
+      "description": "A single mom named Gabbie hires a tour guide, a psychic, a priest and a historian to help exorcise her newly bought mansion after discovering it is inhabited by ghosts.",
+      "director": [
+        "Justin Simien"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1695843/img",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt2124096",
+      "type": "movie",
+      "name": "Yolki 2",
+      "poster": "https://images.metahub.space/poster/medium/tt2124096/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt2124096/img",
+      "cast": [
+        "Sergey Svetlakov",
+        "Ivan Urgant",
+        "Evgeniya Abramova"
+      ],
+      "description": "Shortly before the New Year, Borya loses his memory, and the only clue that can help is the inscription Z.G. which he discovers on his hand. At the same time, the police captain is trying to solve personal problems.",
+      "director": [
+        "Aleksandr Kott",
+        "Aleksandr Baranov",
+        "Levan Gabriadze"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2124096/img",
+      "runtime": "106 min"
+    },
+    {
+      "id": "tt0135155",
+      "type": "movie",
+      "name": "Poor Sasha",
+      "poster": "https://images.metahub.space/poster/medium/tt0135155/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0135155/img",
+      "cast": [
+        "Aleksandr Zbruev",
+        "Vera Glagoleva",
+        "Yuliya Chernova"
+      ],
+      "description": "On New Year's Eve, a girl wants to rob her rich mother's bank so that she stops working so hard and starts spending time with her daughter. The girl lacks parental warmth, her mother feels uncomfortable without a loved one.",
+      "director": [
+        "Tigran Keosayan"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0135155/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt7608418",
+      "type": "movie",
+      "name": "A Christmas Prince",
+      "poster": "https://images.metahub.space/poster/medium/tt7608418/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt7608418/img",
+      "cast": [
+        "Rose McIver",
+        "Ben Lamb",
+        "Alice Krige"
+      ],
+      "description": "When a reporter goes undercover as a tutor to get the inside scoop on a playboy prince, she gets tangled in some royal intrigue and ends up finding love - but will she be able to keep up her lie?",
+      "director": [
+        "Alex Zamm"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt7608418/img",
+      "runtime": "92 min"
     },
     {
       "id": "tt0467421",
@@ -1204,6 +1203,131 @@
       "runtime": "86 min"
     },
     {
+      "id": "tt0042524",
+      "type": "movie",
+      "name": "The Great Rupert",
+      "poster": "https://images.metahub.space/poster/medium/tt0042524/img",
+      "releaseInfo": "1950",
+      "background": "https://images.metahub.space/background/medium/tt0042524/img",
+      "cast": [
+        "Jimmy Durante",
+        "Terry Moore",
+        "Tom Drake"
+      ],
+      "description": "A little squirrel with lots of charm accidentally helps two poor, down-but-NOT-out families overcome their obstacles.",
+      "director": [
+        "Irving Pichel"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0042524/img",
+      "runtime": "88 min"
+    },
+    {
+      "id": "tt0313634",
+      "type": "movie",
+      "name": "The Scream Team",
+      "poster": "https://images.metahub.space/poster/medium/tt0313634/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0313634/img",
+      "cast": [
+        "Mark Rendall",
+        "Kat Dennings",
+        "Robert Bockstael"
+      ],
+      "description": "Richard Carlyle returns to Steeple Falls with his two kids, Claire and Ian, after his father dies. Not having a good relationship with his dad, Richard wants to sell the hardware business and the house before returning to Boston. ...",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0313634/img",
+      "runtime": "88 min"
+    },
+    {
+      "id": "tt4902904",
+      "type": "movie",
+      "name": "The Resurrection of Gavin Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt4902904/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4902904/img",
+      "cast": [
+        "Brett Dalton",
+        "Anjelah Johnson-Reyes",
+        "Neil Flynn"
+      ],
+      "description": "A washed-up former child star, forced to do community service at a local megachurch, pretends to be a Christian to land the part of Jesus in their annual Passion Play, only to discover that the most important role of his life is f...",
+      "director": [
+        "Dallas Jenkins"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt4902904/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0475293",
+      "type": "movie",
+      "name": "High School Musical",
+      "poster": "https://images.metahub.space/poster/medium/tt0475293/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0475293/img",
+      "cast": [
+        "Zac Efron",
+        "Vanessa Hudgens",
+        "Ashley French"
+      ],
+      "description": "A popular high school athlete and an academically gifted girl get roles in the school musical and develop a friendship that threatens East High's social order.",
+      "director": [
+        "Kenny Ortega"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0475293/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0198033",
+      "type": "movie",
+      "name": "Yogi the Easter Bear",
+      "poster": "https://images.metahub.space/poster/medium/tt0198033/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0198033/img",
+      "cast": [
+        "Charlie Adler",
+        "Gregg Berger",
+        "Greg Burson"
+      ],
+      "description": "When Yogi eats all of the candy for Jellystone's Easter Jamboree, Ranger Smith threatens to send him to a Siberian Circus. The only way for Yogi to save the day is to find the real Easter Bunny and bring him to the Jamboree.",
+      "director": [
+        "Robert Alvarez",
+        "Hawley Pratt"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0198033/img",
+      "runtime": "46 min"
+    },
+    {
       "id": "tt8521876",
       "type": "movie",
       "name": "Yes Day",
@@ -1228,53 +1352,55 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt0382142",
+      "id": "tt0045468",
       "type": "movie",
-      "name": "Full-Court Miracle",
-      "poster": "https://images.metahub.space/poster/medium/tt0382142/img",
-      "releaseInfo": "2003",
-      "background": "https://live.metahub.space/background/medium/tt0382142/img",
+      "name": "Abbott and Costello Go to Mars",
+      "poster": "https://images.metahub.space/poster/medium/tt0045468/img",
+      "releaseInfo": "1953",
+      "background": "https://images.metahub.space/background/medium/tt0045468/img",
       "cast": [
-        "Alex D. Linz",
-        "Richard T. Jones",
-        "R.H. Thomson"
+        "Bud Abbott",
+        "Lou Costello",
+        "Robert Paige"
       ],
-      "description": "Inspired by the true story of University of Virginia basketball star Lamont Carr, the film centers on a group of young Jewish basketball players who search for a coach to help them out of a slump. The main character Alex Schlotsky is inspired by the true story of Alex Barbag and Chad Korpeck.",
+      "description": "Two workmen accidentally launch a space rocket intended for Mars, and find mistakenly landing in New Orleans just the beginning of their misadventures.",
       "director": [
-        "Stuart Gillard"
+        "Charles Lamont"
       ],
       "genres": [
-        "TV Movie",
-        "Family"
+        "Comedy",
+        "Family",
+        "Fantasy"
       ],
-      "imdbRating": "5.7",
-      "logo": "https://live.metahub.space/logo/medium/tt0382142/img",
-      "runtime": "90 min"
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0045468/img",
+      "runtime": "77 min"
     },
     {
-      "id": "tt15289240",
+      "id": "tt0756321",
       "type": "movie",
-      "name": "The Curse of Bridge Hollow",
-      "poster": "https://images.metahub.space/poster/medium/tt15289240/img",
-      "releaseInfo": "2022",
-      "background": "https://images.metahub.space/background/medium/tt15289240/img",
+      "name": "New Year's Adventures of Masha and Vitia",
+      "poster": "https://images.metahub.space/poster/medium/tt0756321/img",
+      "releaseInfo": "1975",
+      "background": "https://images.metahub.space/background/medium/tt0756321/img",
       "cast": [
-        "Marlon Wayans",
-        "Priah Ferguson",
-        "Kelly Rowland"
+        "Irina Borisova",
+        "Mikhail Boyarskiy",
+        "Nikolay Boyarskiy"
       ],
-      "description": "A teenage girl, who accidentally releases an ancient and mischievous spirit on Halloween which causes decorations to come alive and wreak havoc, must team up with the last person she'd want to in order to save their town - her fat...",
+      "description": "Inventive children save the Snow Maiden from Kashchey.",
       "director": [
-        "Jeff Wadlow"
+        "Gennadiy Kazanskiy",
+        "Igor Usov"
       ],
       "genres": [
-        "Adventure",
-        "Comedy",
-        "Family"
+        "Family",
+        "Fantasy",
+        "Music"
       ],
-      "imdbRating": "5.6",
-      "logo": "https://images.metahub.space/logo/medium/tt15289240/img",
-      "runtime": "90 min"
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0756321/img",
+      "runtime": "71 min"
     },
     {
       "id": "tt0306841",
@@ -1302,6 +1428,55 @@
       "runtime": "94 min"
     },
     {
+      "id": "tt15289240",
+      "type": "movie",
+      "name": "The Curse of Bridge Hollow",
+      "poster": "https://images.metahub.space/poster/medium/tt15289240/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt15289240/img",
+      "cast": [
+        "Marlon Wayans",
+        "Priah Ferguson",
+        "Kelly Rowland"
+      ],
+      "description": "A teenage girl, who accidentally releases an ancient and mischievous spirit on Halloween which causes decorations to come alive and wreak havoc, must team up with the last person she'd want to in order to save their town - her fat...",
+      "director": [
+        "Jeff Wadlow"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "5.6",
+      "logo": "https://images.metahub.space/logo/medium/tt15289240/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0382142",
+      "type": "movie",
+      "name": "Full-Court Miracle",
+      "poster": "https://images.metahub.space/poster/medium/tt0382142/img",
+      "releaseInfo": "2003",
+      "background": "https://live.metahub.space/background/medium/tt0382142/img",
+      "cast": [
+        "Alex D. Linz",
+        "Richard T. Jones",
+        "R.H. Thomson"
+      ],
+      "description": "Inspired by the true story of University of Virginia basketball star Lamont Carr, the film centers on a group of young Jewish basketball players who search for a coach to help them out of a slump. The main character Alex Schlotsky is inspired by the true story of Alex Barbag and Chad Korpeck.",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "TV Movie",
+        "Family"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://live.metahub.space/logo/medium/tt0382142/img",
+      "runtime": "90 min"
+    },
+    {
       "id": "tt0141109",
       "type": "movie",
       "name": "Jack Frost",
@@ -1327,29 +1502,28 @@
       "runtime": "101 min"
     },
     {
-      "id": "tt4844150",
+      "id": "tt0085282",
       "type": "movie",
-      "name": "A Babysitter's Guide to Monster Hunting",
-      "poster": "https://images.metahub.space/poster/medium/tt4844150/img",
-      "releaseInfo": "2020",
-      "background": "https://images.metahub.space/background/medium/tt4844150/img",
+      "name": "Bush Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0085282/img",
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085282/img",
       "cast": [
-        "Tamara Smart",
-        "Oona Laurence",
-        "Tom Felton"
+        "John Ewart",
+        "John Howard",
+        "Mark Spain"
       ],
-      "description": "A babysitter embarks on a mission to save a child who's been abducted by monsters.",
+      "description": "Struggling to save their outback farm from foreclosure, an Australian family pins hopes on their horse, Prince, winning a New Year's race. But when Prince goes missing the determined children brave a dangerous adventure to retriev...",
       "director": [
-        "Rachel Talalay"
+        "Henri Safran"
       ],
       "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
+        "Drama",
+        "Family"
       ],
-      "imdbRating": "5.4",
-      "logo": "https://images.metahub.space/logo/medium/tt4844150/img",
-      "runtime": "95 min"
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0085282/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt3121434",
@@ -1379,28 +1553,28 @@
       "runtime": "97 min"
     },
     {
-      "id": "tt0368578",
+      "id": "tt4844150",
       "type": "movie",
-      "name": "Are We There Yet?",
-      "poster": "https://images.metahub.space/poster/medium/tt0368578/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0368578/img",
+      "name": "A Babysitter's Guide to Monster Hunting",
+      "poster": "https://images.metahub.space/poster/medium/tt4844150/img",
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt4844150/img",
       "cast": [
-        "Ice Cube",
-        "Nia Long",
-        "Aleisha Allen"
+        "Tamara Smart",
+        "Oona Laurence",
+        "Tom Felton"
       ],
-      "description": "To impress a foxy divorcee, ladies' man Nick offers to take her kids on an extended road trip, unaware of the torture he's in for.",
+      "description": "A babysitter embarks on a mission to save a child who's been abducted by monsters.",
       "director": [
-        "Brian Levant"
+        "Rachel Talalay"
       ],
       "genres": [
-        "Adventure",
         "Comedy",
-        "Family"
+        "Family",
+        "Fantasy"
       ],
-      "imdbRating": "4.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0368578/img",
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt4844150/img",
       "runtime": "95 min"
     },
     {
@@ -1456,6 +1630,67 @@
       "imdbRating": "3.6",
       "logo": "https://images.metahub.space/logo/medium/tt5840988/img",
       "runtime": "88 min"
+    },
+    {
+      "id": "tt0368578",
+      "type": "movie",
+      "name": "Are We There Yet?",
+      "poster": "https://images.metahub.space/poster/medium/tt0368578/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0368578/img",
+      "cast": [
+        "Ice Cube",
+        "Nia Long",
+        "Aleisha Allen"
+      ],
+      "description": "To impress a foxy divorcee, ladies' man Nick offers to take her kids on an extended road trip, unaware of the torture he's in for.",
+      "director": [
+        "Brian Levant"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0368578/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0810913",
+      "type": "movie",
+      "name": "Jack and Jill",
+      "poster": "https://images.metahub.space/poster/medium/tt0810913/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt0810913/img",
+      "cast": [
+        "Adam Sandler",
+        "Katie Holmes",
+        "Al Pacino"
+      ],
+      "description": "Family guy, Jack Sadelstein, prepares for the annual event he always dreads--the Thanksgiving visit of his fraternal twin sister, the needy, and passive-aggressive Jill, who then refuses to leave.",
+      "director": [
+        "Dennis Dugan"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "3.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0810913/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt15440562",
+      "type": "movie",
+      "name": "The New Years Baby",
+      "poster": "https://images.metahub.space/poster/medium/tt15440562/img",
+      "releaseInfo": "2021",
+      "description": "When smart-talking baby, Benny has a play date with his bestie Becca, Benny introduces her to his new invention: a dimension-hopping space console. The duo takes off on an incredible interstellar journey. Meanwhile, Santa Claus is looking for a Holiday hero to rise as the New Years mascot. Hearing this, several Holiday baddies like Frankenstein, Dracula and even the Baby Reaper all have plans to take over the holiday. But Benny is about to change everything.",
+      "genres": [
+        "Family",
+        "Animation"
+      ]
     }
   ]
 }

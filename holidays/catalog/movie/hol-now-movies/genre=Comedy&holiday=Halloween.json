@@ -50,6 +50,30 @@
       "runtime": "92 min"
     },
     {
+      "id": "tt0101272",
+      "type": "movie",
+      "name": "The Addams Family",
+      "poster": "https://images.metahub.space/poster/medium/tt0101272/img",
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0101272/img",
+      "cast": [
+        "Anjelica Huston",
+        "Raul Julia",
+        "Christopher Lloyd"
+      ],
+      "description": "Con artists plan to fleece an eccentric family using an accomplice who claims to be their long-lost uncle.",
+      "director": [
+        "Barry Sonnenfeld"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0101272/img",
+      "runtime": "100 min"
+    },
+    {
       "id": "tt1623288",
       "type": "movie",
       "name": "ParaNorman",
@@ -74,30 +98,6 @@
       "imdbRating": "7.0",
       "logo": "https://images.metahub.space/logo/medium/tt1623288/img",
       "runtime": "93 min"
-    },
-    {
-      "id": "tt0101272",
-      "type": "movie",
-      "name": "The Addams Family",
-      "poster": "https://images.metahub.space/poster/medium/tt0101272/img",
-      "releaseInfo": "1991",
-      "background": "https://images.metahub.space/background/medium/tt0101272/img",
-      "cast": [
-        "Anjelica Huston",
-        "Raul Julia",
-        "Christopher Lloyd"
-      ],
-      "description": "Con artists plan to fleece an eccentric family using an accomplice who claims to be their long-lost uncle.",
-      "director": [
-        "Barry Sonnenfeld"
-      ],
-      "genres": [
-        "Comedy",
-        "Fantasy"
-      ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0101272/img",
-      "runtime": "100 min"
     },
     {
       "id": "tt0107120",
@@ -150,30 +150,6 @@
       "runtime": "120 min"
     },
     {
-      "id": "tt0862856",
-      "type": "movie",
-      "name": "Trick 'r Treat",
-      "poster": "https://images.metahub.space/poster/medium/tt0862856/img",
-      "releaseInfo": "2007",
-      "background": "https://images.metahub.space/background/medium/tt0862856/img",
-      "cast": [
-        "Anna Paquin",
-        "Brian Cox",
-        "Dylan Baker"
-      ],
-      "description": "Five Halloween stories: A principal has a secret life, a virgin is looking for her first time, a group of kids pull a prank, a woman who loathes Halloween does not respect the rules and a mean old man meets a demonic trick-or-trea...",
-      "director": [
-        "Michael Dougherty"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0862856/img",
-      "runtime": "82 min"
-    },
-    {
       "id": "tt0385880",
       "type": "movie",
       "name": "Monster House",
@@ -199,29 +175,28 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt11426232",
+      "id": "tt0862856",
       "type": "movie",
-      "name": "Totally Killer",
-      "poster": "https://images.metahub.space/poster/medium/tt11426232/img",
-      "releaseInfo": "2023",
-      "background": "https://images.metahub.space/background/medium/tt11426232/img",
+      "name": "Trick 'r Treat",
+      "poster": "https://images.metahub.space/poster/medium/tt0862856/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0862856/img",
       "cast": [
-        "Kiernan Shipka",
-        "Olivia Holt",
-        "Charlie Gillespie"
+        "Anna Paquin",
+        "Brian Cox",
+        "Dylan Baker"
       ],
-      "description": "When the infamous \"Sweet Sixteen Killer\" returns 35 years after his first murder spree to claim another victim, 17-year-old Jamie accidentally travels back in time to 1987, determined to stop the killer before he can start.",
+      "description": "Five Halloween stories: A principal has a secret life, a virgin is looking for her first time, a group of kids pull a prank, a woman who loathes Halloween does not respect the rules and a mean old man meets a demonic trick-or-trea...",
       "director": [
-        "Nahnatchka Khan"
+        "Michael Dougherty"
       ],
       "genres": [
         "Comedy",
-        "Horror",
-        "Mystery"
+        "Horror"
       ],
-      "imdbRating": "6.5",
-      "logo": "https://images.metahub.space/logo/medium/tt11426232/img",
-      "runtime": "104 min"
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0862856/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt0173886",
@@ -274,82 +249,6 @@
       "runtime": "104 min"
     },
     {
-      "id": "tt0128801",
-      "type": "movie",
-      "name": "Under Wraps",
-      "poster": "https://images.metahub.space/poster/medium/tt0128801/img",
-      "releaseInfo": "1997",
-      "background": "https://images.metahub.space/background/medium/tt0128801/img",
-      "cast": [
-        "Adam Wylie",
-        "Mario Yedidia",
-        "Clara Bryant"
-      ],
-      "description": "Three curious teenagers and one very confused mummy collaborate through some risky adventures, with a race against time to reunite the mummy with his lover from 4,500 years ago.",
-      "director": [
-        "Greg Beeman"
-      ],
-      "genres": [
-        "Comedy",
-        "Family",
-        "Horror"
-      ],
-      "imdbRating": "6.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0128801/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0089593",
-      "type": "movie",
-      "name": "The Midnight Hour",
-      "poster": "https://images.metahub.space/poster/medium/tt0089593/img",
-      "releaseInfo": "1985",
-      "background": "https://images.metahub.space/background/medium/tt0089593/img",
-      "cast": [
-        "Jonelle Allen",
-        "Shari Belafonte",
-        "LeVar Burton"
-      ],
-      "description": "Phil, Melissa, Mitch, Mary, and Vinnie are high school friends, who unwittingly raise the dead on Halloween night. Once the dead have returned, Pitchford Cove will never be the same again....or will it?",
-      "director": [
-        "Jack Bender"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror",
-        "Romance"
-      ],
-      "imdbRating": "6.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0089593/img",
-      "runtime": "94 min"
-    },
-    {
-      "id": "tt3104078",
-      "type": "movie",
-      "name": "WNUF Halloween Special",
-      "poster": "https://images.metahub.space/poster/medium/tt3104078/img",
-      "releaseInfo": "2013",
-      "background": "https://images.metahub.space/background/medium/tt3104078/img",
-      "cast": [
-        "Paul Fahrenkopf",
-        "Aaron Henkin",
-        "Nicolette le Faye"
-      ],
-      "description": "Fake news and commercials, filmed on old video cameras to make it look like a real VHS recording of a commercial television station's Halloween special from 1987.",
-      "director": [
-        "James Branscome",
-        "Shawn Jones",
-        "Chris LaMartina"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt3104078/img",
-      "runtime": "83 min"
-    },
-    {
       "id": "tt0138510",
       "type": "movie",
       "name": "Idle Hands",
@@ -373,31 +272,6 @@
       "imdbRating": "6.3",
       "logo": "https://images.metahub.space/logo/medium/tt0138510/img",
       "runtime": "92 min"
-    },
-    {
-      "id": "tt0313634",
-      "type": "movie",
-      "name": "The Scream Team",
-      "poster": "https://images.metahub.space/poster/medium/tt0313634/img",
-      "releaseInfo": "2002",
-      "background": "https://images.metahub.space/background/medium/tt0313634/img",
-      "cast": [
-        "Mark Rendall",
-        "Kat Dennings",
-        "Robert Bockstael"
-      ],
-      "description": "Richard Carlyle returns to Steeple Falls with his two kids, Claire and Ian, after his father dies. Not having a good relationship with his dad, Richard wants to sell the hardware business and the house before returning to Boston. ...",
-      "director": [
-        "Stuart Gillard"
-      ],
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0313634/img",
-      "runtime": "88 min"
     },
     {
       "id": "tt0112642",
@@ -503,54 +377,80 @@
       "runtime": "104 min"
     },
     {
-      "id": "tt0110667",
+      "id": "tt0128801",
       "type": "movie",
-      "name": "Night of the Demons 2",
-      "poster": "https://images.metahub.space/poster/medium/tt0110667/img",
-      "releaseInfo": "1994",
-      "background": "https://images.metahub.space/background/medium/tt0110667/img",
+      "name": "Under Wraps",
+      "poster": "https://images.metahub.space/poster/medium/tt0128801/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0128801/img",
       "cast": [
-        "Cristi Harris",
-        "Darin Heames",
-        "Bobby Jacoby"
+        "Adam Wylie",
+        "Mario Yedidia",
+        "Clara Bryant"
       ],
-      "description": "High school students throw a Halloween party in a mansion haunted by a young demon.",
+      "description": "Three curious teenagers and one very confused mummy collaborate through some risky adventures, with a race against time to reunite the mummy with his lover from 4,500 years ago.",
       "director": [
-        "Brian Trenchard-Smith"
+        "Greg Beeman"
       ],
       "genres": [
         "Comedy",
-        "Fantasy",
+        "Family",
         "Horror"
       ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0110667/img",
-      "runtime": "96 min"
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0128801/img",
+      "runtime": "91 min"
     },
     {
-      "id": "tt0102690",
+      "id": "tt0089593",
       "type": "movie",
-      "name": "Popcorn",
-      "poster": "https://images.metahub.space/poster/medium/tt0102690/img",
-      "releaseInfo": "1991",
-      "background": "https://images.metahub.space/background/medium/tt0102690/img",
+      "name": "The Midnight Hour",
+      "poster": "https://images.metahub.space/poster/medium/tt0089593/img",
+      "releaseInfo": "1985",
+      "background": "https://images.metahub.space/background/medium/tt0089593/img",
       "cast": [
-        "Jill Schoelen",
-        "Tom Villard",
-        "Dee Wallace"
+        "Jonelle Allen",
+        "Shari Belafonte",
+        "LeVar Burton"
       ],
-      "description": "A master of disguise deranged killer begins killing off the college students who are organizing a horror-movie marathon in an abandoned theater.",
+      "description": "Phil, Melissa, Mitch, Mary, and Vinnie are high school friends, who unwittingly raise the dead on Halloween night. Once the dead have returned, Pitchford Cove will never be the same again....or will it?",
       "director": [
-        "Mark Herrier",
-        "Alan Ormsby"
+        "Jack Bender"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0089593/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt3104078",
+      "type": "movie",
+      "name": "WNUF Halloween Special",
+      "poster": "https://images.metahub.space/poster/medium/tt3104078/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt3104078/img",
+      "cast": [
+        "Paul Fahrenkopf",
+        "Aaron Henkin",
+        "Nicolette le Faye"
+      ],
+      "description": "Fake news and commercials, filmed on old video cameras to make it look like a real VHS recording of a commercial television station's Halloween special from 1987.",
+      "director": [
+        "James Branscome",
+        "Shawn Jones",
+        "Chris LaMartina"
       ],
       "genres": [
         "Comedy",
         "Horror"
       ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0102690/img",
-      "runtime": "91 min"
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt3104078/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt0092112",
@@ -578,28 +478,29 @@
       "runtime": "97 min"
     },
     {
-      "id": "tt0878695",
+      "id": "tt0110667",
       "type": "movie",
-      "name": "Murder Party",
-      "poster": "https://images.metahub.space/poster/medium/tt0878695/img",
-      "releaseInfo": "2007",
-      "background": "https://images.metahub.space/background/medium/tt0878695/img",
+      "name": "Night of the Demons 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0110667/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0110667/img",
       "cast": [
-        "Chris Sharp",
-        "Kate Porterfield",
-        "Tess Porterfield Lovell"
+        "Cristi Harris",
+        "Darin Heames",
+        "Bobby Jacoby"
       ],
-      "description": "A random invitation to a Halloween party leads a man into the hands of a rogue collective intent on murdering him for the sake of their art, sparking a bloodbath of mishap, mayhem and hilarity.",
+      "description": "High school students throw a Halloween party in a mansion haunted by a young demon.",
       "director": [
-        "Jeremy Saulnier"
+        "Brian Trenchard-Smith"
       ],
       "genres": [
         "Comedy",
+        "Fantasy",
         "Horror"
       ],
-      "imdbRating": "5.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0878695/img",
-      "runtime": "79 min"
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0110667/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0467421",
@@ -625,6 +526,80 @@
       "imdbRating": "5.8",
       "logo": "https://images.metahub.space/logo/medium/tt0467421/img",
       "runtime": "86 min"
+    },
+    {
+      "id": "tt0102690",
+      "type": "movie",
+      "name": "Popcorn",
+      "poster": "https://images.metahub.space/poster/medium/tt0102690/img",
+      "releaseInfo": "1991",
+      "background": "https://images.metahub.space/background/medium/tt0102690/img",
+      "cast": [
+        "Jill Schoelen",
+        "Tom Villard",
+        "Dee Wallace"
+      ],
+      "description": "A master of disguise deranged killer begins killing off the college students who are organizing a horror-movie marathon in an abandoned theater.",
+      "director": [
+        "Mark Herrier",
+        "Alan Ormsby"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0102690/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0878695",
+      "type": "movie",
+      "name": "Murder Party",
+      "poster": "https://images.metahub.space/poster/medium/tt0878695/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0878695/img",
+      "cast": [
+        "Chris Sharp",
+        "Kate Porterfield",
+        "Tess Porterfield Lovell"
+      ],
+      "description": "A random invitation to a Halloween party leads a man into the hands of a rogue collective intent on murdering him for the sake of their art, sparking a bloodbath of mishap, mayhem and hilarity.",
+      "director": [
+        "Jeremy Saulnier"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0878695/img",
+      "runtime": "79 min"
+    },
+    {
+      "id": "tt0313634",
+      "type": "movie",
+      "name": "The Scream Team",
+      "poster": "https://images.metahub.space/poster/medium/tt0313634/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0313634/img",
+      "cast": [
+        "Mark Rendall",
+        "Kat Dennings",
+        "Robert Bockstael"
+      ],
+      "description": "Richard Carlyle returns to Steeple Falls with his two kids, Claire and Ian, after his father dies. Not having a good relationship with his dad, Richard wants to sell the hardware business and the house before returning to Boston. ...",
+      "director": [
+        "Stuart Gillard"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0313634/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0422401",
@@ -677,6 +652,80 @@
       "runtime": "90 min"
     },
     {
+      "id": "tt24071398",
+      "type": "movie",
+      "name": "Haunt Season",
+      "poster": "https://images.metahub.space/poster/medium/tt24071398/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt24071398/img",
+      "cast": [
+        "Ana Dragovich",
+        "Adam Hinkle",
+        "Tyra Renee"
+      ],
+      "description": "A masked maniac targets cast members at a suburban Halloween haunt attraction, turning their staged injuries into gruesome real-life horrors. As the terror escalates, the lines between performance and reality blur.",
+      "director": [
+        "Jake Jarvi"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt24071398/img",
+      "runtime": "81 min"
+    },
+    {
+      "id": "tt32743167",
+      "type": "movie",
+      "name": "Carved",
+      "poster": "https://images.metahub.space/poster/medium/tt32743167/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt32743167/img",
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Corey Fogelmanis",
+        "Carla Jimenez"
+      ],
+      "description": "A group of survivors finds themselves trapped in a historical reenactment village on Halloween, where they must unite to battle a sentient, vengeful pumpkin.",
+      "director": [
+        "Justin Harding"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "4.4",
+      "logo": "https://images.metahub.space/logo/medium/tt32743167/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt11426232",
+      "type": "movie",
+      "name": "Totally Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt11426232/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt11426232/img",
+      "cast": [
+        "Kiernan Shipka",
+        "Olivia Holt",
+        "Charlie Gillespie"
+      ],
+      "description": "When the infamous \"Sweet Sixteen Killer\" returns 35 years after his first murder spree to claim another victim, 17-year-old Jamie accidentally travels back in time to 1987, determined to stop the killer before he can start.",
+      "director": [
+        "Nahnatchka Khan"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt11426232/img",
+      "runtime": "104 min"
+    },
+    {
       "id": "tt4163020",
       "type": "movie",
       "name": "Tales of Halloween",
@@ -704,29 +753,30 @@
       "runtime": "97 min"
     },
     {
-      "id": "tt4844150",
+      "id": "tt0013223",
       "type": "movie",
-      "name": "A Babysitter's Guide to Monster Hunting",
-      "poster": "https://images.metahub.space/poster/medium/tt4844150/img",
-      "releaseInfo": "2020",
-      "background": "https://images.metahub.space/background/medium/tt4844150/img",
+      "name": "The Headless Horseman",
+      "poster": "https://images.metahub.space/poster/medium/tt0013223/img",
+      "releaseInfo": "1922",
+      "background": "https://images.metahub.space/background/medium/tt0013223/img",
       "cast": [
-        "Tamara Smart",
-        "Oona Laurence",
-        "Tom Felton"
+        "Will Rogers",
+        "Lois Meredith",
+        "Ben Hendricks Jr.",
+        "Charles Graham"
       ],
-      "description": "A babysitter embarks on a mission to save a child who's been abducted by monsters.",
+      "description": "The village of Sleepy Hollow is getting ready to greet the new schoolteacher, Ichabod Crane, who is coming from New York. Crane has already heard of the village's legendary ghost, a headless horseman who is said to be searching for the head that he lost in battle. The schoolteacher has barely arrived when he begins to pursue the beautiful young heiress Katrina Van Tassel, angering Abraham Van Brunt, who is courting her. Crane's harsh, small-minded approach to teaching also turns some of the villagers against him. Soon there many who would like to see him leave the village altogether.",
       "director": [
-        "Rachel Talalay"
+        "Edward D. Venturini"
       ],
       "genres": [
         "Comedy",
-        "Family",
-        "Fantasy"
+        "Drama",
+        "Horror"
       ],
-      "imdbRating": "5.4",
-      "logo": "https://images.metahub.space/logo/medium/tt4844150/img",
-      "runtime": "95 min"
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0013223/img",
+      "runtime": "68 min"
     },
     {
       "id": "tt7208564",
@@ -751,31 +801,6 @@
       "imdbRating": "5.4",
       "logo": "https://images.metahub.space/logo/medium/tt7208564/img",
       "runtime": "93 min"
-    },
-    {
-      "id": "tt1663143",
-      "type": "movie",
-      "name": "Fun Size",
-      "poster": "https://images.metahub.space/poster/medium/tt1663143/img",
-      "releaseInfo": "2012",
-      "background": "https://images.metahub.space/background/medium/tt1663143/img",
-      "cast": [
-        "Victoria Justice",
-        "Johnny Knoxville",
-        "Chelsea Handler"
-      ],
-      "description": "Wren's Halloween plans go awry when she's made to babysit her brother, who disappears into a sea of trick-or-treaters. With her best friend and two nerds at her side, she needs to find her brother before her mom finds out he's mis...",
-      "director": [
-        "Josh Schwartz"
-      ],
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Crime"
-      ],
-      "imdbRating": "5.4",
-      "logo": "https://images.metahub.space/logo/medium/tt1663143/img",
-      "runtime": "87 min"
     },
     {
       "id": "tt2326087",
@@ -803,29 +828,54 @@
       "runtime": "88 min"
     },
     {
-      "id": "tt10682266",
+      "id": "tt4844150",
       "type": "movie",
-      "name": "Hubie Halloween",
-      "poster": "https://images.metahub.space/poster/medium/tt10682266/img",
+      "name": "A Babysitter's Guide to Monster Hunting",
+      "poster": "https://images.metahub.space/poster/medium/tt4844150/img",
       "releaseInfo": "2020",
-      "background": "https://images.metahub.space/background/medium/tt10682266/img",
+      "background": "https://images.metahub.space/background/medium/tt4844150/img",
       "cast": [
-        "Adam Sandler",
-        "Kevin James",
-        "Julie Bowen"
+        "Tamara Smart",
+        "Oona Laurence",
+        "Tom Felton"
       ],
-      "description": "Despite his devotion to his hometown of Salem (and its Halloween celebration), Hubie Dubois is a figure of mockery for kids and adults alike. But this year, something is going bump in the night, and it's up to Hubie to save Hallow...",
+      "description": "A babysitter embarks on a mission to save a child who's been abducted by monsters.",
       "director": [
-        "Steven Brill"
+        "Rachel Talalay"
       ],
       "genres": [
         "Comedy",
-        "Horror",
-        "Mystery"
+        "Family",
+        "Fantasy"
       ],
-      "imdbRating": "5.3",
-      "logo": "https://images.metahub.space/logo/medium/tt10682266/img",
-      "runtime": "102 min"
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt4844150/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt1663143",
+      "type": "movie",
+      "name": "Fun Size",
+      "poster": "https://images.metahub.space/poster/medium/tt1663143/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1663143/img",
+      "cast": [
+        "Victoria Justice",
+        "Johnny Knoxville",
+        "Chelsea Handler"
+      ],
+      "description": "Wren's Halloween plans go awry when she's made to babysit her brother, who disappears into a sea of trick-or-treaters. With her best friend and two nerds at her side, she needs to find her brother before her mom finds out he's mis...",
+      "director": [
+        "Josh Schwartz"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt1663143/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt0380687",
@@ -850,6 +900,56 @@
       "imdbRating": "5.3",
       "logo": "https://images.metahub.space/logo/medium/tt0380687/img",
       "runtime": "100 min"
+    },
+    {
+      "id": "tt0083310",
+      "type": "movie",
+      "name": "Wacko",
+      "poster": "https://images.metahub.space/poster/medium/tt0083310/img",
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0083310/img",
+      "cast": [
+        "Joe Don Baker",
+        "Stella Stevens",
+        "George Kennedy"
+      ],
+      "description": "Thirteen years after the \"Lawnmower Killer\" killed her sister, high school student Mary Graves and obsessed detective Dick Harbinger are on the lookout for the killer to reappear during the annual Halloween Pumpkin Prom.",
+      "director": [
+        "Greydon Clark"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0083310/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt10682266",
+      "type": "movie",
+      "name": "Hubie Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt10682266/img",
+      "releaseInfo": "2020",
+      "background": "https://images.metahub.space/background/medium/tt10682266/img",
+      "cast": [
+        "Adam Sandler",
+        "Kevin James",
+        "Julie Bowen"
+      ],
+      "description": "Despite his devotion to his hometown of Salem (and its Halloween celebration), Hubie Dubois is a figure of mockery for kids and adults alike. But this year, something is going bump in the night, and it's up to Hubie to save Hallow...",
+      "director": [
+        "Steven Brill"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt10682266/img",
+      "runtime": "102 min"
     },
     {
       "id": "tt4483220",
@@ -903,131 +1003,6 @@
       "runtime": "104 min"
     },
     {
-      "id": "tt24071398",
-      "type": "movie",
-      "name": "Haunt Season",
-      "poster": "https://images.metahub.space/poster/medium/tt24071398/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt24071398/img",
-      "cast": [
-        "Ana Dragovich",
-        "Adam Hinkle",
-        "Tyra Renee"
-      ],
-      "description": "A masked maniac targets cast members at a suburban Halloween haunt attraction, turning their staged injuries into gruesome real-life horrors. As the terror escalates, the lines between performance and reality blur.",
-      "director": [
-        "Jake Jarvi"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "5.0",
-      "logo": "https://images.metahub.space/logo/medium/tt24071398/img",
-      "runtime": "81 min"
-    },
-    {
-      "id": "tt0013223",
-      "type": "movie",
-      "name": "The Headless Horseman",
-      "poster": "https://images.metahub.space/poster/medium/tt0013223/img",
-      "releaseInfo": "1922",
-      "background": "https://images.metahub.space/background/medium/tt0013223/img",
-      "cast": [
-        "Will Rogers",
-        "Lois Meredith",
-        "Ben Hendricks Jr.",
-        "Charles Graham"
-      ],
-      "description": "The village of Sleepy Hollow is getting ready to greet the new schoolteacher, Ichabod Crane, who is coming from New York. Crane has already heard of the village's legendary ghost, a headless horseman who is said to be searching for the head that he lost in battle. The schoolteacher has barely arrived when he begins to pursue the beautiful young heiress Katrina Van Tassel, angering Abraham Van Brunt, who is courting her. Crane's harsh, small-minded approach to teaching also turns some of the villagers against him. Soon there many who would like to see him leave the village altogether.",
-      "director": [
-        "Edward D. Venturini"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Horror"
-      ],
-      "imdbRating": "5.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0013223/img",
-      "runtime": "68 min"
-    },
-    {
-      "id": "tt0083310",
-      "type": "movie",
-      "name": "Wacko",
-      "poster": "https://images.metahub.space/poster/medium/tt0083310/img",
-      "releaseInfo": "1982",
-      "background": "https://images.metahub.space/background/medium/tt0083310/img",
-      "cast": [
-        "Joe Don Baker",
-        "Stella Stevens",
-        "George Kennedy"
-      ],
-      "description": "Thirteen years after the \"Lawnmower Killer\" killed her sister, high school student Mary Graves and obsessed detective Dick Harbinger are on the lookout for the killer to reappear during the annual Halloween Pumpkin Prom.",
-      "director": [
-        "Greydon Clark"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0083310/img",
-      "runtime": "85 min"
-    },
-    {
-      "id": "tt1268809",
-      "type": "movie",
-      "name": "Night of the Demons",
-      "poster": "https://images.metahub.space/poster/medium/tt1268809/img",
-      "releaseInfo": "2009",
-      "background": "https://images.metahub.space/background/medium/tt1268809/img",
-      "cast": [
-        "Tatyana Kanavka",
-        "Michael Arata",
-        "Shannon Elizabeth"
-      ],
-      "description": "A group of kids go to a Halloween party, only to have to face down a group of demons.",
-      "director": [
-        "Adam Gierasch"
-      ],
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy"
-      ],
-      "imdbRating": "4.7",
-      "logo": "https://images.metahub.space/logo/medium/tt1268809/img",
-      "runtime": "93 min"
-    },
-    {
-      "id": "tt32743167",
-      "type": "movie",
-      "name": "Carved",
-      "poster": "https://images.metahub.space/poster/medium/tt32743167/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt32743167/img",
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Corey Fogelmanis",
-        "Carla Jimenez"
-      ],
-      "description": "A group of survivors finds themselves trapped in a historical reenactment village on Halloween, where they must unite to battle a sentient, vengeful pumpkin.",
-      "director": [
-        "Justin Harding"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "4.4",
-      "logo": "https://images.metahub.space/logo/medium/tt32743167/img",
-      "runtime": "94 min"
-    },
-    {
       "id": "tt3635788",
       "type": "movie",
       "name": "Halloweed",
@@ -1075,6 +1050,31 @@
       "imdbRating": "3.2",
       "logo": "https://images.metahub.space/logo/medium/tt0318040/img",
       "runtime": "78 min"
+    },
+    {
+      "id": "tt1268809",
+      "type": "movie",
+      "name": "Night of the Demons",
+      "poster": "https://images.metahub.space/poster/medium/tt1268809/img",
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt1268809/img",
+      "cast": [
+        "Tatyana Kanavka",
+        "Michael Arata",
+        "Shannon Elizabeth"
+      ],
+      "description": "A group of kids go to a Halloween party, only to have to face down a group of demons.",
+      "director": [
+        "Adam Gierasch"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1268809/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt3161254",

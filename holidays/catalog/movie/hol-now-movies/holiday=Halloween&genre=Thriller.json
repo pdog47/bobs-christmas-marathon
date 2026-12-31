@@ -151,29 +151,28 @@
       "runtime": "88 min"
     },
     {
-      "id": "tt0067977",
+      "id": "tt0095271",
       "type": "movie",
-      "name": "When Michael Calls",
-      "poster": "https://images.metahub.space/poster/medium/tt0067977/img",
-      "releaseInfo": "1972",
-      "background": "https://live.metahub.space/background/medium/tt0067977/img",
+      "name": "Halloween 4: The Return of Michael Myers",
+      "poster": "https://images.metahub.space/poster/medium/tt0095271/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095271/img",
       "cast": [
-        "Ben Gazzara",
-        "Elizabeth Ashley",
-        "Michael Douglas"
+        "Donald Pleasence",
+        "Ellie Cornell",
+        "Danielle Harris"
       ],
-      "description": "A woman begins to receive ominous phone calls from her nephew, who died 15 years earlier. With each phone call, a family member dies. Will she be the next in line?",
+      "description": "Ten years after his original massacre, the invalid Michael Myers awakens on Halloween Eve and returns to Haddonfield to kill his seven-year-old niece. Can Dr. Loomis stop him?",
       "director": [
-        "Philip Leacock"
+        "Dwight H. Little"
       ],
       "genres": [
         "Horror",
-        "Thriller",
-        "TV Movie"
+        "Thriller"
       ],
-      "imdbRating": "5.9",
-      "logo": "https://live.metahub.space/logo/medium/tt0067977/img",
-      "runtime": "73 min"
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0095271/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0120694",
@@ -200,28 +199,29 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt0095271",
+      "id": "tt0422401",
       "type": "movie",
-      "name": "Halloween 4: The Return of Michael Myers",
-      "poster": "https://images.metahub.space/poster/medium/tt0095271/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0095271/img",
+      "name": "Hatchet",
+      "poster": "https://images.metahub.space/poster/medium/tt0422401/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0422401/img",
       "cast": [
-        "Donald Pleasence",
-        "Ellie Cornell",
-        "Danielle Harris"
+        "Kane Hodder",
+        "Joel David Moore",
+        "Deon Richmond"
       ],
-      "description": "Ten years after his original massacre, the invalid Michael Myers awakens on Halloween Eve and returns to Haddonfield to kill his seven-year-old niece. Can Dr. Loomis stop him?",
+      "description": "When a group of tourists in a New Orleans haunted swamp tour find themselves stranded in the wilderness, their evening of fun and spooks turns into a horrific nightmare.",
       "director": [
-        "Dwight H. Little"
+        "Adam Green"
       ],
       "genres": [
+        "Comedy",
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "5.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0095271/img",
-      "runtime": "88 min"
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0422401/img",
+      "runtime": "84 min"
     },
     {
       "id": "tt0086896",
@@ -249,29 +249,110 @@
       "runtime": "93 min"
     },
     {
-      "id": "tt0422401",
+      "id": "tt0067977",
       "type": "movie",
-      "name": "Hatchet",
-      "poster": "https://images.metahub.space/poster/medium/tt0422401/img",
-      "releaseInfo": "2006",
-      "background": "https://images.metahub.space/background/medium/tt0422401/img",
+      "name": "When Michael Calls",
+      "poster": "https://images.metahub.space/poster/medium/tt0067977/img",
+      "releaseInfo": "1972",
+      "background": "https://live.metahub.space/background/medium/tt0067977/img",
       "cast": [
-        "Kane Hodder",
-        "Joel David Moore",
-        "Deon Richmond"
+        "Ben Gazzara",
+        "Elizabeth Ashley",
+        "Michael Douglas"
       ],
-      "description": "When a group of tourists in a New Orleans haunted swamp tour find themselves stranded in the wilderness, their evening of fun and spooks turns into a horrific nightmare.",
+      "description": "A woman begins to receive ominous phone calls from her nephew, who died 15 years earlier. With each phone call, a family member dies. Will she be the next in line?",
       "director": [
-        "Adam Green"
+        "Philip Leacock"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller",
+        "TV Movie"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://live.metahub.space/logo/medium/tt0067977/img",
+      "runtime": "73 min"
+    },
+    {
+      "id": "tt24071398",
+      "type": "movie",
+      "name": "Haunt Season",
+      "poster": "https://images.metahub.space/poster/medium/tt24071398/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt24071398/img",
+      "cast": [
+        "Ana Dragovich",
+        "Adam Hinkle",
+        "Tyra Renee"
+      ],
+      "description": "A masked maniac targets cast members at a suburban Halloween haunt attraction, turning their staged injuries into gruesome real-life horrors. As the terror escalates, the lines between performance and reality blur.",
+      "director": [
+        "Jake Jarvi"
       ],
       "genres": [
         "Comedy",
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "5.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0422401/img",
-      "runtime": "84 min"
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt24071398/img",
+      "runtime": "81 min"
+    },
+    {
+      "id": "tt26533869",
+      "type": "movie",
+      "name": "The Jester",
+      "poster": "https://images.metahub.space/poster/medium/tt26533869/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt26533869/img",
+      "cast": [
+        "Michael Sheffield",
+        "Lelia Symington",
+        "Delaney White"
+      ],
+      "description": "A malevolent being known as The Jester terrorizes the inhabitants of a small town on Halloween night, including two estranged sisters who must come together to find a way to defeat this evil entity.",
+      "director": [
+        "Colin Krawchuk"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "3.9",
+      "logo": "https://images.metahub.space/logo/medium/tt26533869/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt29607860",
+      "type": "movie",
+      "name": "All Hallows' Eve: Trickster",
+      "poster": "https://images.metahub.space/poster/medium/tt29607860/img",
+      "releaseInfo": "2023",
+      "background": "https://live.metahub.space/background/medium/tt29607860/img",
+      "cast": [
+        "Tyler Steelman",
+        "Alen Kolenovic",
+        "Ronnie Gene Blevins"
+      ],
+      "description": "When a lost traveler on Halloween night comes across an isolated rural gas station, she thinks she's found her way home. Unbeknownst to her, the eerie gas station is the residence of a family of degenerate, devilish creatures.",
+      "director": [
+        "Jean-Paul DiSciscio",
+        "Evan Tramel",
+        "Mike Hickey",
+        "Dan Lazarovits",
+        "Francisco Lacerda",
+        "Evan Gorski",
+        "Fay Emmolo-Johnson",
+        "Francesco DePinto"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "3.9",
+      "logo": "https://live.metahub.space/logo/medium/tt29607860/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt1999890",
@@ -348,6 +429,29 @@
       "runtime": "85 min"
     },
     {
+      "id": "tt7606636",
+      "type": "movie",
+      "name": "Trick or Treat",
+      "poster": "https://images.metahub.space/poster/medium/tt7606636/img",
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt7606636/img",
+      "cast": [
+        "Frances Barber",
+        "Jessamine-Bliss Bell",
+        "Richard Carter"
+      ],
+      "description": "Greg Kielty's life is turned upside down when his estranged brother Dan turns up, claiming to have drunkenly run someone over. But has Dan just murdered a gangster's son? Or maybe there's an even more sinister explanation.",
+      "director": [
+        "Edward Boase"
+      ],
+      "genres": [
+        "Thriller"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt7606636/img",
+      "runtime": "84 min"
+    },
+    {
       "id": "tt0218088",
       "type": "movie",
       "name": "Cemetery of Terror",
@@ -370,6 +474,80 @@
       "imdbRating": "5.4",
       "logo": "https://images.metahub.space/logo/medium/tt0218088/img",
       "runtime": "91 min"
+    },
+    {
+      "id": "tt5183500",
+      "type": "movie",
+      "name": "The Terror of Hallow's Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt5183500/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5183500/img",
+      "cast": [
+        "Caleb Thomas",
+        "Sarah Lancaster",
+        "Annie Read"
+      ],
+      "description": "After a fifteen-year-old is brutally beaten up by High School bullies, his wish for revenge unknowingly unleashes the Terror of Halloween.",
+      "director": [
+        "Todd Tucker"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt5183500/img",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
+    },
+    {
+      "id": "tt6473542",
+      "type": "movie",
+      "name": "Ring Ring",
+      "poster": "https://images.metahub.space/poster/medium/tt6473542/img",
+      "releaseInfo": "2019",
+      "background": "https://images.metahub.space/background/medium/tt6473542/img",
+      "cast": [
+        "Kirby Bliss Blanton",
+        "Malcolm Goodwin",
+        "Tommy Kijas"
+      ],
+      "description": "After a group of telemarketers gets fired by their penny-pinching boss, they take revenge by stealing the company's list of clients to start up their own firm. In the heat of celebration and a few drinks in, they lose the phone wh...",
+      "director": [
+        "Adam Marino"
+      ],
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt6473542/img",
+      "runtime": "72 min"
     },
     {
       "id": "tt1958043",
@@ -420,29 +598,28 @@
       "runtime": "82 min"
     },
     {
-      "id": "tt5183500",
+      "id": "tt1002992",
       "type": "movie",
-      "name": "The Terror of Hallow's Eve",
-      "poster": "https://images.metahub.space/poster/medium/tt5183500/img",
-      "releaseInfo": "2017",
-      "background": "https://images.metahub.space/background/medium/tt5183500/img",
+      "name": "House of Fears",
+      "poster": "https://images.metahub.space/poster/medium/tt1002992/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt1002992/img",
       "cast": [
-        "Caleb Thomas",
-        "Sarah Lancaster",
-        "Annie Read"
+        "K. Danor Gerald",
+        "Cydney Neil",
+        "Kelvin Clayton"
       ],
-      "description": "After a fifteen-year-old is brutally beaten up by High School bullies, his wish for revenge unknowingly unleashes the Terror of Halloween.",
+      "description": "The night before a local haunted house opens for Halloween, six friends sneak in for a few hours of fun. Soon after entering, they find themselves trapped inside with no way out. Their evening of fun rapidly turns into their worst...",
       "director": [
-        "Todd Tucker"
+        "Ryan Little"
       ],
       "genres": [
-        "Drama",
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "5.1",
-      "logo": "https://images.metahub.space/logo/medium/tt5183500/img",
-      "runtime": "80 min"
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1002992/img",
+      "runtime": "86 min"
     },
     {
       "id": "tt3835080",
@@ -467,55 +644,6 @@
       "imdbRating": "5.1",
       "logo": "https://images.metahub.space/logo/medium/tt3835080/img",
       "runtime": "102 min"
-    },
-    {
-      "id": "tt24071398",
-      "type": "movie",
-      "name": "Haunt Season",
-      "poster": "https://images.metahub.space/poster/medium/tt24071398/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt24071398/img",
-      "cast": [
-        "Ana Dragovich",
-        "Adam Hinkle",
-        "Tyra Renee"
-      ],
-      "description": "A masked maniac targets cast members at a suburban Halloween haunt attraction, turning their staged injuries into gruesome real-life horrors. As the terror escalates, the lines between performance and reality blur.",
-      "director": [
-        "Jake Jarvi"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "5.0",
-      "logo": "https://images.metahub.space/logo/medium/tt24071398/img",
-      "runtime": "81 min"
-    },
-    {
-      "id": "tt0097474",
-      "type": "movie",
-      "name": "Halloween 5: The Revenge of Michael Myers",
-      "poster": "https://images.metahub.space/poster/medium/tt0097474/img",
-      "releaseInfo": "1989",
-      "background": "https://images.metahub.space/background/medium/tt0097474/img",
-      "cast": [
-        "Donald Pleasence",
-        "Ellie Cornell",
-        "Beau Starr"
-      ],
-      "description": "One year after the events of Halloween 4: The Return of Michael Myers (1988), the Shape returns to Haddonfield once again in an attempt to kill his now-mute niece.",
-      "director": [
-        "Dominique Othenin-Girard"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0097474/img",
-      "runtime": "98 min"
     },
     {
       "id": "tt2036376",
@@ -543,102 +671,6 @@
       "runtime": "87 min"
     },
     {
-      "id": "tt7606636",
-      "type": "movie",
-      "name": "Trick or Treat",
-      "poster": "https://images.metahub.space/poster/medium/tt7606636/img",
-      "releaseInfo": "2019",
-      "background": "https://images.metahub.space/background/medium/tt7606636/img",
-      "cast": [
-        "Frances Barber",
-        "Jessamine-Bliss Bell",
-        "Richard Carter"
-      ],
-      "description": "Greg Kielty's life is turned upside down when his estranged brother Dan turns up, claiming to have drunkenly run someone over. But has Dan just murdered a gangster's son? Or maybe there's an even more sinister explanation.",
-      "director": [
-        "Edward Boase"
-      ],
-      "genres": [
-        "Thriller"
-      ],
-      "imdbRating": "4.7",
-      "logo": "https://images.metahub.space/logo/medium/tt7606636/img",
-      "runtime": "84 min"
-    },
-    {
-      "id": "tt2872810",
-      "type": "movie",
-      "name": "Mischief Night",
-      "poster": "https://images.metahub.space/poster/medium/tt2872810/img",
-      "releaseInfo": "2013",
-      "background": "https://images.metahub.space/background/medium/tt2872810/img",
-      "cast": [
-        "Noell Coet",
-        "Daniel Hugh Kelly",
-        "Charlie O'Connell"
-      ],
-      "description": "Young Emily Walton, who has suffered from psychosomatic blindness ever since the car accident that took her mother's life, must summon every instinct at her disposal to protect herself and her loved ones from a mysterious intruder.",
-      "director": [
-        "Richard Schenkman"
-      ],
-      "genres": [
-        "Drama",
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.6",
-      "logo": "https://images.metahub.space/logo/medium/tt2872810/img",
-      "runtime": "86 min"
-    },
-    {
-      "id": "tt1002992",
-      "type": "movie",
-      "name": "House of Fears",
-      "poster": "https://images.metahub.space/poster/medium/tt1002992/img",
-      "releaseInfo": "2007",
-      "background": "https://images.metahub.space/background/medium/tt1002992/img",
-      "cast": [
-        "K. Danor Gerald",
-        "Cydney Neil",
-        "Kelvin Clayton"
-      ],
-      "description": "The night before a local haunted house opens for Halloween, six friends sneak in for a few hours of fun. Soon after entering, they find themselves trapped inside with no way out. Their evening of fun rapidly turns into their worst...",
-      "director": [
-        "Ryan Little"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.6",
-      "logo": "https://images.metahub.space/logo/medium/tt1002992/img",
-      "runtime": "86 min"
-    },
-    {
-      "id": "tt0113253",
-      "type": "movie",
-      "name": "Halloween: The Curse of Michael Myers",
-      "poster": "https://images.metahub.space/poster/medium/tt0113253/img",
-      "releaseInfo": "1995",
-      "background": "https://images.metahub.space/background/medium/tt0113253/img",
-      "cast": [
-        "Donald Pleasence",
-        "Paul Rudd",
-        "Marianne Hagan"
-      ],
-      "description": "Six years after Michael Myers last terrorized Haddonfield, he returns there in pursuit of his niece, Jamie Lloyd, who has escaped with her newborn child, for which Michael and a mysterious cult have sinister plans.",
-      "director": [
-        "Joe Chappelle"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0113253/img",
-      "runtime": "88 min"
-    },
-    {
       "id": "tt2988852",
       "type": "movie",
       "name": "The Scarehouse",
@@ -664,54 +696,28 @@
       "runtime": "82 min"
     },
     {
-      "id": "tt6473542",
+      "id": "tt6264182",
       "type": "movie",
-      "name": "Ring Ring",
-      "poster": "https://images.metahub.space/poster/medium/tt6473542/img",
+      "name": "Candy Corn",
+      "poster": "https://images.metahub.space/poster/medium/tt6264182/img",
       "releaseInfo": "2019",
-      "background": "https://images.metahub.space/background/medium/tt6473542/img",
+      "background": "https://images.metahub.space/background/medium/tt6264182/img",
       "cast": [
-        "Kirby Bliss Blanton",
-        "Malcolm Goodwin",
-        "Tommy Kijas"
+        "Courtney Gains",
+        "Pancho Moler",
+        "P.J. Soles"
       ],
-      "description": "After a group of telemarketers gets fired by their penny-pinching boss, they take revenge by stealing the company's list of clients to start up their own firm. In the heat of celebration and a few drinks in, they lose the phone wh...",
+      "description": "It's Halloween weekend and a group of bullies are planning their annual hazing on local outcast, Jacob Atkins. When they take things too far, he's resurrected to seek revenge against those that wronged him.",
       "director": [
-        "Adam Marino"
+        "Josh Hasty"
       ],
       "genres": [
-        "Action",
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "4.2",
-      "logo": "https://images.metahub.space/logo/medium/tt6473542/img",
-      "runtime": "72 min"
-    },
-    {
-      "id": "tt3305844",
-      "type": "movie",
-      "name": "Hellions",
-      "poster": "https://images.metahub.space/poster/medium/tt3305844/img",
-      "releaseInfo": "2015",
-      "background": "https://images.metahub.space/background/medium/tt3305844/img",
-      "cast": [
-        "Chloe Rose",
-        "Rachel Wilson",
-        "Rossif Sutherland"
-      ],
-      "description": "A teenager must survive a Halloween night from Hell when malevolent trick-or-treaters come knocking at her door.",
-      "director": [
-        "Bruce McDonald"
-      ],
-      "genres": [
-        "Drama",
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.2",
-      "logo": "https://images.metahub.space/logo/medium/tt3305844/img",
-      "runtime": "80 min"
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt6264182/img",
+      "runtime": "85 min"
     },
     {
       "id": "tt6561576",
@@ -739,108 +745,28 @@
       "runtime": "104 min"
     },
     {
-      "id": "tt6264182",
+      "id": "tt0428212",
       "type": "movie",
-      "name": "Candy Corn",
-      "poster": "https://images.metahub.space/poster/medium/tt6264182/img",
-      "releaseInfo": "2019",
-      "background": "https://images.metahub.space/background/medium/tt6264182/img",
+      "name": "All Souls Day: Dia de los Muertos",
+      "poster": "https://images.metahub.space/poster/medium/tt0428212/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0428212/img",
       "cast": [
-        "Courtney Gains",
-        "Pancho Moler",
-        "P.J. Soles"
+        "Marisa Ramirez",
+        "Travis Wester",
+        "Nichole Hiltz"
       ],
-      "description": "It's Halloween weekend and a group of bullies are planning their annual hazing on local outcast, Jacob Atkins. When they take things too far, he's resurrected to seek revenge against those that wronged him.",
+      "description": "During a Day of the Dead celebration, the dead come to life to prey upon the living.",
       "director": [
-        "Josh Hasty"
+        "Jeremy Kasten"
       ],
       "genres": [
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "4.1",
-      "logo": "https://images.metahub.space/logo/medium/tt6264182/img",
-      "runtime": "85 min"
-    },
-    {
-      "id": "tt26533869",
-      "type": "movie",
-      "name": "The Jester",
-      "poster": "https://images.metahub.space/poster/medium/tt26533869/img",
-      "releaseInfo": "2023",
-      "background": "https://images.metahub.space/background/medium/tt26533869/img",
-      "cast": [
-        "Michael Sheffield",
-        "Lelia Symington",
-        "Delaney White"
-      ],
-      "description": "A malevolent being known as The Jester terrorizes the inhabitants of a small town on Halloween night, including two estranged sisters who must come together to find a way to defeat this evil entity.",
-      "director": [
-        "Colin Krawchuk"
-      ],
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "3.9",
-      "logo": "https://images.metahub.space/logo/medium/tt26533869/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt29607860",
-      "type": "movie",
-      "name": "All Hallows' Eve: Trickster",
-      "poster": "https://images.metahub.space/poster/medium/tt29607860/img",
-      "releaseInfo": "2023",
-      "background": "https://live.metahub.space/background/medium/tt29607860/img",
-      "cast": [
-        "Tyler Steelman",
-        "Alen Kolenovic",
-        "Ronnie Gene Blevins"
-      ],
-      "description": "When a lost traveler on Halloween night comes across an isolated rural gas station, she thinks she's found her way home. Unbeknownst to her, the eerie gas station is the residence of a family of degenerate, devilish creatures.",
-      "director": [
-        "Jean-Paul DiSciscio",
-        "Evan Tramel",
-        "Mike Hickey",
-        "Dan Lazarovits",
-        "Francisco Lacerda",
-        "Evan Gorski",
-        "Fay Emmolo-Johnson",
-        "Francesco DePinto"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "3.9",
-      "logo": "https://live.metahub.space/logo/medium/tt29607860/img",
-      "runtime": "89 min"
-    },
-    {
-      "id": "tt0220506",
-      "type": "movie",
-      "name": "Halloween: Resurrection",
-      "poster": "https://images.metahub.space/poster/medium/tt0220506/img",
-      "releaseInfo": "2002",
-      "background": "https://images.metahub.space/background/medium/tt0220506/img",
-      "cast": [
-        "Jamie Lee Curtis",
-        "Busta Rhymes",
-        "Brad Loree"
-      ],
-      "description": "Three years after he last terrorized his sister, Michael Myers confronts her again, before traveling to Haddonfield to deal with the cast and crew of a reality show which is being broadcast from his old home.",
-      "director": [
-        "Rick Rosenthal"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "3.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0220506/img",
-      "runtime": "89 min"
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0428212/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt3635788",
@@ -868,52 +794,126 @@
       "runtime": "101 min"
     },
     {
-      "id": "tt0428212",
+      "id": "tt2872810",
       "type": "movie",
-      "name": "All Souls Day: Dia de los Muertos",
-      "poster": "https://images.metahub.space/poster/medium/tt0428212/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0428212/img",
+      "name": "Mischief Night",
+      "poster": "https://images.metahub.space/poster/medium/tt2872810/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt2872810/img",
       "cast": [
-        "Marisa Ramirez",
-        "Travis Wester",
-        "Nichole Hiltz"
+        "Noell Coet",
+        "Daniel Hugh Kelly",
+        "Charlie O'Connell"
       ],
-      "description": "During a Day of the Dead celebration, the dead come to life to prey upon the living.",
+      "description": "Young Emily Walton, who has suffered from psychosomatic blindness ever since the car accident that took her mother's life, must summon every instinct at her disposal to protect herself and her loved ones from a mysterious intruder.",
       "director": [
-        "Jeremy Kasten"
+        "Richard Schenkman"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt2872810/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0097474",
+      "type": "movie",
+      "name": "Halloween 5: The Revenge of Michael Myers",
+      "poster": "https://images.metahub.space/poster/medium/tt0097474/img",
+      "releaseInfo": "1989",
+      "background": "https://images.metahub.space/background/medium/tt0097474/img",
+      "cast": [
+        "Donald Pleasence",
+        "Ellie Cornell",
+        "Beau Starr"
+      ],
+      "description": "One year after the events of Halloween 4: The Return of Michael Myers (1988), the Shape returns to Haddonfield once again in an attempt to kill his now-mute niece.",
+      "director": [
+        "Dominique Othenin-Girard"
       ],
       "genres": [
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "3.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0428212/img",
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0097474/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0113253",
+      "type": "movie",
+      "name": "Halloween: The Curse of Michael Myers",
+      "poster": "https://images.metahub.space/poster/medium/tt0113253/img",
+      "releaseInfo": "1995",
+      "background": "https://images.metahub.space/background/medium/tt0113253/img",
+      "cast": [
+        "Donald Pleasence",
+        "Paul Rudd",
+        "Marianne Hagan"
+      ],
+      "description": "Six years after Michael Myers last terrorized Haddonfield, he returns there in pursuit of his niece, Jamie Lloyd, who has escaped with her newborn child, for which Michael and a mysterious cult have sinister plans.",
+      "director": [
+        "Joe Chappelle"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0113253/img",
       "runtime": "88 min"
     },
     {
-      "id": "tt8456656",
+      "id": "tt3305844",
       "type": "movie",
-      "name": "Happy Horror Days",
-      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020",
-      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "name": "Hellions",
+      "poster": "https://images.metahub.space/poster/medium/tt3305844/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3305844/img",
       "cast": [
-        "Brooke Bradshaw",
-        "Wesley Alley",
-        "Whitney Alley"
+        "Chloe Rose",
+        "Rachel Wilson",
+        "Rossif Sutherland"
       ],
-      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "description": "A teenager must survive a Halloween night from Hell when malevolent trick-or-treaters come knocking at her door.",
+      "director": [
+        "Bruce McDonald"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt3305844/img",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt0220506",
+      "type": "movie",
+      "name": "Halloween: Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt0220506/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0220506/img",
+      "cast": [
+        "Jamie Lee Curtis",
+        "Busta Rhymes",
+        "Brad Loree"
+      ],
+      "description": "Three years after he last terrorized his sister, Michael Myers confronts her again, before traveling to Haddonfield to deal with the cast and crew of a reality show which is being broadcast from his old home.",
+      "director": [
+        "Rick Rosenthal"
+      ],
       "genres": [
         "Horror",
-        "Science Fiction",
-        "Mystery",
-        "Thriller",
-        "Fantasy"
+        "Thriller"
       ],
-      "imdbRating": "2.7",
-      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
-      "runtime": "87 min"
+      "imdbRating": "3.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0220506/img",
+      "runtime": "89 min"
     }
   ]
 }

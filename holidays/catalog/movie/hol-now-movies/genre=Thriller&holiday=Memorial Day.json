@@ -26,30 +26,6 @@
       "runtime": "131 min"
     },
     {
-      "id": "tt0095611",
-      "type": "movie",
-      "name": "Memorial Valley Massacre",
-      "poster": "https://images.metahub.space/poster/medium/tt0095611/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0095611/img",
-      "cast": [
-        "John Kerry",
-        "Mark Mears",
-        "Mark Caso"
-      ],
-      "description": "A newly opened campsite is terrorized by a primitive young man who begins killing campers to defend his territory.",
-      "director": [
-        "Robert Hughes"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0095611/img",
-      "runtime": "93 min"
-    },
-    {
       "id": "tt26899693",
       "type": "movie",
       "name": "Attack of the Meth Gator",
@@ -73,6 +49,30 @@
       "imdbRating": "3.3",
       "logo": "https://images.metahub.space/logo/medium/tt26899693/img",
       "runtime": "85 min"
+    },
+    {
+      "id": "tt0095611",
+      "type": "movie",
+      "name": "Memorial Valley Massacre",
+      "poster": "https://images.metahub.space/poster/medium/tt0095611/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095611/img",
+      "cast": [
+        "John Kerry",
+        "Mark Mears",
+        "Mark Caso"
+      ],
+      "description": "A newly opened campsite is terrorized by a primitive young man who begins killing campers to defend his territory.",
+      "director": [
+        "Robert Hughes"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0095611/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt3869392",

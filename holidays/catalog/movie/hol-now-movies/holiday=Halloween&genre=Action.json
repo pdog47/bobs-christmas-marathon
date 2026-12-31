@@ -76,31 +76,6 @@
       "runtime": "88 min"
     },
     {
-      "id": "tt1268809",
-      "type": "movie",
-      "name": "Night of the Demons",
-      "poster": "https://images.metahub.space/poster/medium/tt1268809/img",
-      "releaseInfo": "2009",
-      "background": "https://images.metahub.space/background/medium/tt1268809/img",
-      "cast": [
-        "Tatyana Kanavka",
-        "Michael Arata",
-        "Shannon Elizabeth"
-      ],
-      "description": "A group of kids go to a Halloween party, only to have to face down a group of demons.",
-      "director": [
-        "Adam Gierasch"
-      ],
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy"
-      ],
-      "imdbRating": "4.7",
-      "logo": "https://images.metahub.space/logo/medium/tt1268809/img",
-      "runtime": "93 min"
-    },
-    {
       "id": "tt6473542",
       "type": "movie",
       "name": "Ring Ring",
@@ -124,6 +99,31 @@
       "imdbRating": "4.2",
       "logo": "https://images.metahub.space/logo/medium/tt6473542/img",
       "runtime": "72 min"
+    },
+    {
+      "id": "tt1268809",
+      "type": "movie",
+      "name": "Night of the Demons",
+      "poster": "https://images.metahub.space/poster/medium/tt1268809/img",
+      "releaseInfo": "2009",
+      "background": "https://images.metahub.space/background/medium/tt1268809/img",
+      "cast": [
+        "Tatyana Kanavka",
+        "Michael Arata",
+        "Shannon Elizabeth"
+      ],
+      "description": "A group of kids go to a Halloween party, only to have to face down a group of demons.",
+      "director": [
+        "Adam Gierasch"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt1268809/img",
+      "runtime": "93 min"
     }
   ]
 }

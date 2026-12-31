@@ -51,31 +51,6 @@
       "runtime": "75 min"
     },
     {
-      "id": "tt0054387",
-      "type": "movie",
-      "name": "The Time Machine",
-      "poster": "https://images.metahub.space/poster/medium/tt0054387/img",
-      "releaseInfo": "1960",
-      "background": "https://images.metahub.space/background/medium/tt0054387/img",
-      "cast": [
-        "Rod Taylor",
-        "Alan Young",
-        "Yvette Mimieux"
-      ],
-      "description": "A turn-of-the-century inventor's vision for a utopian society is disillusioned when travelling forward in time reveals a dark and dangerous fate for humanity.",
-      "director": [
-        "George Pal"
-      ],
-      "genres": [
-        "Adventure",
-        "Romance",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0054387/img",
-      "runtime": "103 min"
-    },
-    {
       "id": "tt0145487",
       "type": "movie",
       "name": "Spider-Man",
@@ -99,6 +74,31 @@
       "imdbRating": "7.4",
       "logo": "https://images.metahub.space/logo/medium/tt0145487/img",
       "runtime": "121 min"
+    },
+    {
+      "id": "tt0054387",
+      "type": "movie",
+      "name": "The Time Machine",
+      "poster": "https://images.metahub.space/poster/medium/tt0054387/img",
+      "releaseInfo": "1960",
+      "background": "https://images.metahub.space/background/medium/tt0054387/img",
+      "cast": [
+        "Rod Taylor",
+        "Alan Young",
+        "Yvette Mimieux"
+      ],
+      "description": "A turn-of-the-century inventor's vision for a utopian society is disillusioned when travelling forward in time reveals a dark and dangerous fate for humanity.",
+      "director": [
+        "George Pal"
+      ],
+      "genres": [
+        "Adventure",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0054387/img",
+      "runtime": "103 min"
     },
     {
       "id": "tt0089907",
@@ -126,31 +126,6 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt17526714",
-      "type": "movie",
-      "name": "The Substance",
-      "poster": "https://images.metahub.space/poster/medium/tt17526714/img",
-      "releaseInfo": "2024",
-      "background": "https://images.metahub.space/background/medium/tt17526714/img",
-      "cast": [
-        "Demi Moore",
-        "Margaret Qualley",
-        "Dennis Quaid"
-      ],
-      "description": "A fading celebrity takes a black-market drug: a cell-replicating substance that helps her create a younger, better version of herself.",
-      "director": [
-        "Coralie Fargeat"
-      ],
-      "genres": [
-        "Drama",
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt17526714/img",
-      "runtime": "142 min"
-    },
-    {
       "id": "tt0114558",
       "type": "movie",
       "name": "Strange Days",
@@ -174,31 +149,6 @@
       "imdbRating": "7.2",
       "logo": "https://images.metahub.space/logo/medium/tt0114558/img",
       "runtime": "145 min"
-    },
-    {
-      "id": "tt11286314",
-      "type": "movie",
-      "name": "Don't Look Up",
-      "poster": "https://images.metahub.space/poster/medium/tt11286314/img",
-      "releaseInfo": "2021",
-      "background": "https://images.metahub.space/background/medium/tt11286314/img",
-      "cast": [
-        "Leonardo DiCaprio",
-        "Jennifer Lawrence",
-        "Meryl Streep"
-      ],
-      "description": "Two low-level astronomers must go on a giant media tour to warn humankind of an approaching comet that will destroy planet Earth.",
-      "director": [
-        "Adam McKay"
-      ],
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.1",
-      "logo": "https://images.metahub.space/logo/medium/tt11286314/img",
-      "runtime": "138 min"
     },
     {
       "id": "tt1706620",
@@ -226,6 +176,31 @@
       "runtime": "127 min"
     },
     {
+      "id": "tt11286314",
+      "type": "movie",
+      "name": "Don't Look Up",
+      "poster": "https://images.metahub.space/poster/medium/tt11286314/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt11286314/img",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Jennifer Lawrence",
+        "Meryl Streep"
+      ],
+      "description": "Two low-level astronomers must go on a giant media tour to warn humankind of an approaching comet that will destroy planet Earth.",
+      "director": [
+        "Adam McKay"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt11286314/img",
+      "runtime": "138 min"
+    },
+    {
       "id": "tt0116629",
       "type": "movie",
       "name": "Independence Day",
@@ -249,31 +224,6 @@
       "imdbRating": "7.0",
       "logo": "https://images.metahub.space/logo/medium/tt0116629/img",
       "runtime": "145 min"
-    },
-    {
-      "id": "tt0027521",
-      "type": "movie",
-      "name": "The Devil-Doll",
-      "poster": "https://images.metahub.space/poster/medium/tt0027521/img",
-      "releaseInfo": "1936",
-      "background": "https://images.metahub.space/background/medium/tt0027521/img",
-      "cast": [
-        "Lionel Barrymore",
-        "Maureen O&apos;Sullivan",
-        "Frank Lawton"
-      ],
-      "description": "A Devil's Island escaped convict uses miniaturized humans to wreak vengeance on those who framed him.",
-      "director": [
-        "Tod Browning"
-      ],
-      "genres": [
-        "Drama",
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0027521/img",
-      "runtime": "78 min"
     },
     {
       "id": "tt0458339",
@@ -325,6 +275,31 @@
       "runtime": "96 min"
     },
     {
+      "id": "tt0027521",
+      "type": "movie",
+      "name": "The Devil-Doll",
+      "poster": "https://images.metahub.space/poster/medium/tt0027521/img",
+      "releaseInfo": "1936",
+      "background": "https://images.metahub.space/background/medium/tt0027521/img",
+      "cast": [
+        "Lionel Barrymore",
+        "Maureen O&apos;Sullivan",
+        "Frank Lawton"
+      ],
+      "description": "A Devil's Island escaped convict uses miniaturized humans to wreak vengeance on those who framed him.",
+      "director": [
+        "Tod Browning"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0027521/img",
+      "runtime": "78 min"
+    },
+    {
       "id": "tt0116996",
       "type": "movie",
       "name": "Mars Attacks!",
@@ -349,54 +324,28 @@
       "runtime": "106 min"
     },
     {
-      "id": "tt0115504",
+      "id": "tt0076590",
       "type": "movie",
-      "name": "Alien Nation: Millennium",
-      "poster": "https://images.metahub.space/poster/medium/tt0115504/img",
-      "releaseInfo": "1996",
-      "background": "https://images.metahub.space/background/medium/tt0115504/img",
+      "name": "Rabid",
+      "poster": "https://images.metahub.space/poster/medium/tt0076590/img",
+      "releaseInfo": "1977",
+      "background": "https://images.metahub.space/background/medium/tt0076590/img",
       "cast": [
-        "Gary Graham",
-        "Eric Pierpoint",
-        "Michele Scarabelli"
+        "Marilyn Chambers",
+        "Frank Moore",
+        "Terri Hanauer"
       ],
-      "description": "It's December 1999 and as the end of the millennium approaches, people are attempting to find spiritual enlightenment. However, a few people want to skip all the work that entails. A holy Tenctonese relic in the hands of a heretic...",
+      "description": "A young woman develops a taste for human blood after experimental plastic surgery, and her victims turn into blood-thirsty zombies, leading into a city-wide epidemic.",
       "director": [
-        "Kenneth Johnson"
+        "David Cronenberg"
       ],
       "genres": [
-        "Crime",
-        "Drama",
+        "Horror",
         "Sci-Fi"
       ],
       "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0115504/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt0116118",
-      "type": "movie",
-      "name": "Doctor Who: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt0116118/img",
-      "releaseInfo": "1996",
-      "background": "https://images.metahub.space/background/medium/tt0116118/img",
-      "cast": [
-        "Paul McGann",
-        "Eric Roberts",
-        "Daphne Ashbrook"
-      ],
-      "description": "The newly-regenerated Doctor takes on the Master on the turn of the millennium, 31 December 1999.",
-      "director": [
-        "Geoffrey Sax"
-      ],
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0116118/img",
-      "runtime": "86 min"
+      "logo": "https://images.metahub.space/logo/medium/tt0076590/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0087799",
@@ -424,78 +373,54 @@
       "runtime": "95 min"
     },
     {
-      "id": "tt0076590",
+      "id": "tt0116118",
       "type": "movie",
-      "name": "Rabid",
-      "poster": "https://images.metahub.space/poster/medium/tt0076590/img",
-      "releaseInfo": "1977",
-      "background": "https://images.metahub.space/background/medium/tt0076590/img",
+      "name": "Doctor Who: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0116118/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0116118/img",
       "cast": [
-        "Marilyn Chambers",
-        "Frank Moore",
-        "Terri Hanauer"
+        "Paul McGann",
+        "Eric Roberts",
+        "Daphne Ashbrook"
       ],
-      "description": "A young woman develops a taste for human blood after experimental plastic surgery, and her victims turn into blood-thirsty zombies, leading into a city-wide epidemic.",
+      "description": "The newly-regenerated Doctor takes on the Master on the turn of the millennium, 31 December 1999.",
       "director": [
-        "David Cronenberg"
+        "Geoffrey Sax"
       ],
       "genres": [
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0076590/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0075930",
-      "type": "movie",
-      "name": "God Told Me To",
-      "poster": "https://images.metahub.space/poster/medium/tt0075930/img",
-      "releaseInfo": "1976",
-      "background": "https://images.metahub.space/background/medium/tt0075930/img",
-      "cast": [
-        "Tony Lo Bianco",
-        "Deborah Raffin",
-        "Sandy Dennis"
-      ],
-      "description": "A New York detective investigates a series of murders committed by random New Yorkers who claim that \"God told them to.\"",
-      "director": [
-        "Larry Cohen"
-      ],
-      "genres": [
-        "Crime",
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0075930/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt0142074",
-      "type": "movie",
-      "name": "Alien Abduction: Incident in Lake County",
-      "poster": "https://images.metahub.space/poster/medium/tt0142074/img",
-      "releaseInfo": "1998",
-      "background": "https://images.metahub.space/background/medium/tt0142074/img",
-      "cast": [
-        "Benz Antoine",
-        "Kristian Ayre",
-        "Gillian Barber"
-      ],
-      "description": "After a mysterious blackout, a son goes out to investigate and captures footage of actual aliens. When the aliens follow him and his brothers back to their home, all hell breaks loose.",
-      "director": [
-        "Dean Alioto"
-      ],
-      "genres": [
+        "Adventure",
         "Drama",
-        "Horror",
         "Sci-Fi"
       ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0142074/img",
-      "runtime": "93 min"
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0116118/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt3316948",
+      "type": "movie",
+      "name": "American Ultra",
+      "poster": "https://images.metahub.space/poster/medium/tt3316948/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt3316948/img",
+      "cast": [
+        "Jesse Eisenberg",
+        "Kristen Stewart",
+        "Connie Britton"
+      ],
+      "description": "A stoner - who is in fact a government agent - is marked as a liability and targeted for extermination. But he's too well-trained and too high for them to handle.",
+      "director": [
+        "Nima Nourizadeh"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt3316948/img",
+      "runtime": "96 min"
     },
     {
       "id": "tt0106449",
@@ -550,29 +475,54 @@
       "runtime": "85 min"
     },
     {
-      "id": "tt3316948",
+      "id": "tt0075930",
       "type": "movie",
-      "name": "American Ultra",
-      "poster": "https://images.metahub.space/poster/medium/tt3316948/img",
-      "releaseInfo": "2015",
-      "background": "https://images.metahub.space/background/medium/tt3316948/img",
+      "name": "God Told Me To",
+      "poster": "https://images.metahub.space/poster/medium/tt0075930/img",
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0075930/img",
       "cast": [
-        "Jesse Eisenberg",
-        "Kristen Stewart",
-        "Connie Britton"
+        "Tony Lo Bianco",
+        "Deborah Raffin",
+        "Sandy Dennis"
       ],
-      "description": "A stoner - who is in fact a government agent - is marked as a liability and targeted for extermination. But he's too well-trained and too high for them to handle.",
+      "description": "A New York detective investigates a series of murders committed by random New Yorkers who claim that \"God told them to.\"",
       "director": [
-        "Nima Nourizadeh"
+        "Larry Cohen"
       ],
       "genres": [
-        "Action",
-        "Comedy",
+        "Crime",
+        "Horror",
         "Sci-Fi"
       ],
-      "imdbRating": "6.1",
-      "logo": "https://images.metahub.space/logo/medium/tt3316948/img",
-      "runtime": "96 min"
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0075930/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0142074",
+      "type": "movie",
+      "name": "Alien Abduction: Incident in Lake County",
+      "poster": "https://images.metahub.space/poster/medium/tt0142074/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0142074/img",
+      "cast": [
+        "Benz Antoine",
+        "Kristian Ayre",
+        "Gillian Barber"
+      ],
+      "description": "After a mysterious blackout, a son goes out to investigate and captures footage of actual aliens. When the aliens follow him and his brothers back to their home, all hell breaks loose.",
+      "director": [
+        "Dean Alioto"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0142074/img",
+      "runtime": "93 min"
     },
     {
       "id": "tt0780607",
@@ -701,6 +651,31 @@
       "runtime": "85 min"
     },
     {
+      "id": "tt0115504",
+      "type": "movie",
+      "name": "Alien Nation: Millennium",
+      "poster": "https://images.metahub.space/poster/medium/tt0115504/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0115504/img",
+      "cast": [
+        "Gary Graham",
+        "Eric Pierpoint",
+        "Michele Scarabelli"
+      ],
+      "description": "It's December 1999 and as the end of the millennium approaches, people are attempting to find spiritual enlightenment. However, a few people want to skip all the work that entails. A holy Tenctonese relic in the hands of a heretic...",
+      "director": [
+        "Kenneth Johnson"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0115504/img",
+      "runtime": "90 min"
+    },
+    {
       "id": "tt1569364",
       "type": "movie",
       "name": "Black Lightning",
@@ -777,226 +752,29 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt0242423",
+      "id": "tt17526714",
       "type": "movie",
-      "name": "Dude, Where's My Car?",
-      "poster": "https://images.metahub.space/poster/medium/tt0242423/img",
-      "releaseInfo": "2000",
-      "background": "https://images.metahub.space/background/medium/tt0242423/img",
+      "name": "The Substance",
+      "poster": "https://images.metahub.space/poster/medium/tt17526714/img",
+      "releaseInfo": "2024",
+      "background": "https://images.metahub.space/background/medium/tt17526714/img",
       "cast": [
-        "Ashton Kutcher",
-        "Seann William Scott",
-        "Jennifer Garner"
+        "Demi Moore",
+        "Margaret Qualley",
+        "Dennis Quaid"
       ],
-      "description": "Two potheads wake up after a night of partying and cannot remember where they parked their car.",
+      "description": "A fading celebrity takes a black-market drug: a cell-replicating substance that helps her create a younger, better version of herself.",
       "director": [
-        "Danny Leiner"
+        "Coralie Fargeat"
       ],
       "genres": [
-        "Comedy",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "5.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0242423/img",
-      "runtime": "83 min"
-    },
-    {
-      "id": "tt0111361",
-      "type": "movie",
-      "name": "Tammy and the T-Rex",
-      "poster": "https://images.metahub.space/poster/medium/tt0111361/img",
-      "releaseInfo": "1994",
-      "background": "https://images.metahub.space/background/medium/tt0111361/img",
-      "cast": [
-        "Denise Richards",
-        "Theo Forsett",
-        "Paul Walker"
-      ],
-      "description": "An evil scientist implants the brain of murdered high-school student Michael into a Tyrannosaurus. He escapes, wreaks vengeance on his high-school tormentors, and reunites with his sweetheart Tammy.",
-      "director": [
-        "Stewart Raffill"
-      ],
-      "genres": [
-        "Comedy",
-        "Sci-Fi"
-      ],
-      "imdbRating": "5.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0111361/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt0070423",
-      "type": "movie",
-      "name": "The Mutations",
-      "poster": "https://images.metahub.space/poster/medium/tt0070423/img",
-      "releaseInfo": "1974",
-      "background": "https://images.metahub.space/background/medium/tt0070423/img",
-      "cast": [
-        "Donald Pleasence",
-        "Tom Baker",
-        "Brad Harris"
-      ],
-      "description": "A rogue biologist abducts students to accelerate evolution through genetic hybridization. He grafts botanical traits onto human subjects within a secluded laboratory while employing a disfigured assistant to procure fresh biologic...",
-      "director": [
-        "Jack Cardiff"
-      ],
-      "genres": [
+        "Drama",
         "Horror",
         "Sci-Fi"
       ],
-      "imdbRating": "5.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0070423/img",
-      "runtime": "92 min"
-    },
-    {
-      "id": "tt1628841",
-      "type": "movie",
-      "name": "Independence Day: Resurgence",
-      "poster": "https://images.metahub.space/poster/medium/tt1628841/img",
-      "releaseInfo": "2016",
-      "background": "https://images.metahub.space/background/medium/tt1628841/img",
-      "cast": [
-        "Liam Hemsworth",
-        "Jeff Goldblum",
-        "Bill Pullman"
-      ],
-      "description": "Two decades after the first Independence Day invasion, Earth is faced with a new extra-Solar threat. But will mankind's new space defenses be enough?",
-      "director": [
-        "Roland Emmerich"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
-      ],
-      "imdbRating": "5.2",
-      "logo": "https://images.metahub.space/logo/medium/tt1628841/img",
-      "runtime": "120 min"
-    },
-    {
-      "id": "tt0094794",
-      "type": "movie",
-      "name": "The Brain",
-      "poster": "https://images.metahub.space/poster/medium/tt0094794/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0094794/img",
-      "cast": [
-        "Tom Bresnahan",
-        "Cynthia Preston",
-        "David Gale"
-      ],
-      "description": "A psychologist with an increasingly popular TV show brainwashes his audiences using a giant living brain. A mischievous high school student is sent to the psychologist's institute, and becomes determined to expose him.",
-      "director": [
-        "Ed Hunt"
-      ],
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "5.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0094794/img",
-      "runtime": "92 min"
-    },
-    {
-      "id": "tt0085636",
-      "type": "movie",
-      "name": "Halloween III: Season of the Witch",
-      "poster": "https://images.metahub.space/poster/medium/tt0085636/img",
-      "releaseInfo": "1982",
-      "background": "https://images.metahub.space/background/medium/tt0085636/img",
-      "cast": [
-        "Tom Atkins",
-        "Stacey Nelkin",
-        "Dan O&apos;Herlihy"
-      ],
-      "description": "Kids all over America want Silver Shamrock masks for Halloween. Doctor Daniel Challis seeks to uncover a plot by Silver Shamrock owner Conal Cochran.",
-      "director": [
-        "Tommy Lee Wallace"
-      ],
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "5.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0085636/img",
-      "runtime": "98 min"
-    },
-    {
-      "id": "tt0075166",
-      "type": "movie",
-      "name": "The Savage Bees",
-      "poster": "https://images.metahub.space/poster/medium/tt0075166/img",
-      "releaseInfo": "1976",
-      "background": "https://images.metahub.space/background/medium/tt0075166/img",
-      "cast": [
-        "Ben Johnson",
-        "Michael Parks",
-        "Paul Hecht"
-      ],
-      "description": "Sheriff McKew and experts face killer bees at Mardi Gras.",
-      "director": [
-        "Bruce Geller"
-      ],
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "5.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0075166/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt4971408",
-      "type": "movie",
-      "name": "Await Further Instructions",
-      "poster": "https://images.metahub.space/poster/medium/tt4971408/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt4971408/img",
-      "cast": [
-        "Sam Gittins",
-        "Neerja Naik",
-        "Abigail Cruttenden"
-      ],
-      "description": "A family's Christmas takes a strange turn when they awake to find themselves trapped inside and begin receiving mysterious instructions through the television.",
-      "director": [
-        "Johnny Kevorkian"
-      ],
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt4971408/img",
-      "runtime": "91 min"
-    },
-    {
-      "id": "tt5273720",
-      "type": "movie",
-      "name": "All the Creatures Were Stirring",
-      "poster": "https://images.metahub.space/poster/medium/tt5273720/img",
-      "releaseInfo": "2018",
-      "background": "https://images.metahub.space/background/medium/tt5273720/img",
-      "cast": [
-        "Constance Wu",
-        "Jonathan Kite",
-        "Jocelin Donahue"
-      ],
-      "description": "When an awkward date on Christmas Eve leads a couple into a strange theater, they're treated to a bizarre and frightening collection of Christmas stories, featuring a wide ensemble of characters doing their best to avoid the horro...",
-      "director": [
-        "David Ian McKendry",
-        "Rebekah McKendry"
-      ],
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ],
-      "imdbRating": "4.9",
-      "logo": "https://images.metahub.space/logo/medium/tt5273720/img",
-      "runtime": "80 min"
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt17526714/img",
+      "runtime": "142 min"
     },
     {
       "id": "tt27218960",
@@ -1024,79 +802,274 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt2772092",
+      "id": "tt26899693",
       "type": "movie",
-      "name": "Antisocial",
-      "poster": "https://images.metahub.space/poster/medium/tt2772092/img",
-      "releaseInfo": "2013",
-      "background": "https://images.metahub.space/background/medium/tt2772092/img",
+      "name": "Attack of the Meth Gator",
+      "poster": "https://images.metahub.space/poster/medium/tt26899693/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt26899693/img",
       "cast": [
-        "Michelle Mylett",
-        "Cody Ray Thompson",
-        "Adam Christie"
+        "LaRonn Marzett",
+        "Ray Acevedo",
+        "Vanesa Tamayo"
       ],
-      "description": "Five university friends gather at a house party to ring in the New Year. Unbeknownst to them, an epidemic has erupted outside, causing outbreaks around the world.",
+      "description": "When an alligator eats a load of drugs all hell breaks loose in Florida.",
       "director": [
-        "Cody Calahan"
+        "Christopher Ray"
       ],
       "genres": [
         "Horror",
         "Sci-Fi",
         "Thriller"
       ],
-      "imdbRating": "4.5",
-      "logo": "https://images.metahub.space/logo/medium/tt2772092/img",
-      "runtime": "89 min"
+      "imdbRating": "3.3",
+      "logo": "https://images.metahub.space/logo/medium/tt26899693/img",
+      "runtime": "85 min"
     },
     {
-      "id": "tt0211443",
+      "id": "tt0242423",
       "type": "movie",
-      "name": "Jason X",
-      "poster": "https://images.metahub.space/poster/medium/tt0211443/img",
-      "releaseInfo": "2001",
-      "background": "https://images.metahub.space/background/medium/tt0211443/img",
+      "name": "Dude, Where's My Car?",
+      "poster": "https://images.metahub.space/poster/medium/tt0242423/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0242423/img",
       "cast": [
-        "Kane Hodder",
-        "Lexa Doig",
-        "Jeff Geddis"
+        "Ashton Kutcher",
+        "Seann William Scott",
+        "Jennifer Garner"
       ],
-      "description": "Jason Voorhees is cryogenically frozen at the beginning of the 21st century, and is discovered in the 25th century and taken to space. He gets thawed, and begins stalking and killing the crew of the spaceship that's transporting him.",
+      "description": "Two potheads wake up after a night of partying and cannot remember where they parked their car.",
       "director": [
-        "James Isaac"
+        "Danny Leiner"
       ],
       "genres": [
-        "Action",
+        "Comedy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0242423/img",
+      "runtime": "83 min"
+    },
+    {
+      "id": "tt0070423",
+      "type": "movie",
+      "name": "The Mutations",
+      "poster": "https://images.metahub.space/poster/medium/tt0070423/img",
+      "releaseInfo": "1974",
+      "background": "https://images.metahub.space/background/medium/tt0070423/img",
+      "cast": [
+        "Donald Pleasence",
+        "Tom Baker",
+        "Brad Harris"
+      ],
+      "description": "A rogue biologist abducts students to accelerate evolution through genetic hybridization. He grafts botanical traits onto human subjects within a secluded laboratory while employing a disfigured assistant to procure fresh biologic...",
+      "director": [
+        "Jack Cardiff"
+      ],
+      "genres": [
         "Horror",
         "Sci-Fi"
       ],
-      "imdbRating": "4.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0211443/img",
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0070423/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt0075166",
+      "type": "movie",
+      "name": "The Savage Bees",
+      "poster": "https://images.metahub.space/poster/medium/tt0075166/img",
+      "releaseInfo": "1976",
+      "background": "https://images.metahub.space/background/medium/tt0075166/img",
+      "cast": [
+        "Ben Johnson",
+        "Michael Parks",
+        "Paul Hecht"
+      ],
+      "description": "Sheriff McKew and experts face killer bees at Mardi Gras.",
+      "director": [
+        "Bruce Geller"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0075166/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0111361",
+      "type": "movie",
+      "name": "Tammy and the T-Rex",
+      "poster": "https://images.metahub.space/poster/medium/tt0111361/img",
+      "releaseInfo": "1994",
+      "background": "https://images.metahub.space/background/medium/tt0111361/img",
+      "cast": [
+        "Denise Richards",
+        "Theo Forsett",
+        "Paul Walker"
+      ],
+      "description": "An evil scientist implants the brain of murdered high-school student Michael into a Tyrannosaurus. He escapes, wreaks vengeance on his high-school tormentors, and reunites with his sweetheart Tammy.",
+      "director": [
+        "Stewart Raffill"
+      ],
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0111361/img",
       "runtime": "91 min"
     },
     {
-      "id": "tt0068615",
+      "id": "tt0215370",
       "type": "movie",
-      "name": "Frogs",
-      "poster": "https://images.metahub.space/poster/medium/tt0068615/img",
-      "releaseInfo": "1972",
-      "background": "https://images.metahub.space/background/medium/tt0068615/img",
+      "name": "Y2K",
+      "poster": "https://images.metahub.space/poster/medium/tt0215370/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0215370/img",
       "cast": [
-        "Ray Milland",
-        "Sam Elliott",
-        "Joan Van Ark"
+        "Ken Olin",
+        "Joe Morton",
+        "Kate Vernon"
       ],
-      "description": "A group of helpless victims celebrate a birthday on an island estate crawling with killer amphibians, birds, insects, and reptiles.",
+      "description": "It's millennium eve. At the stroke of midnight the Y2K computer bug kicks in, causing widespread chaos in the US.",
       "director": [
-        "George McCowan"
+        "Dick Lowry"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "3.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0215370/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt0094794",
+      "type": "movie",
+      "name": "The Brain",
+      "poster": "https://images.metahub.space/poster/medium/tt0094794/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0094794/img",
+      "cast": [
+        "Tom Bresnahan",
+        "Cynthia Preston",
+        "David Gale"
+      ],
+      "description": "A psychologist with an increasingly popular TV show brainwashes his audiences using a giant living brain. A mischievous high school student is sent to the psychologist's institute, and becomes determined to expose him.",
+      "director": [
+        "Ed Hunt"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0094794/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
+    },
+    {
+      "id": "tt0085636",
+      "type": "movie",
+      "name": "Halloween III: Season of the Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt0085636/img",
+      "releaseInfo": "1982",
+      "background": "https://images.metahub.space/background/medium/tt0085636/img",
+      "cast": [
+        "Tom Atkins",
+        "Stacey Nelkin",
+        "Dan O&apos;Herlihy"
+      ],
+      "description": "Kids all over America want Silver Shamrock masks for Halloween. Doctor Daniel Challis seeks to uncover a plot by Silver Shamrock owner Conal Cochran.",
+      "director": [
+        "Tommy Lee Wallace"
       ],
       "genres": [
         "Horror",
         "Mystery",
         "Sci-Fi"
       ],
-      "imdbRating": "4.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0068615/img",
-      "runtime": "90 min"
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0085636/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt5273720",
+      "type": "movie",
+      "name": "All the Creatures Were Stirring",
+      "poster": "https://images.metahub.space/poster/medium/tt5273720/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt5273720/img",
+      "cast": [
+        "Constance Wu",
+        "Jonathan Kite",
+        "Jocelin Donahue"
+      ],
+      "description": "When an awkward date on Christmas Eve leads a couple into a strange theater, they're treated to a bizarre and frightening collection of Christmas stories, featuring a wide ensemble of characters doing their best to avoid the horro...",
+      "director": [
+        "David Ian McKendry",
+        "Rebekah McKendry"
+      ],
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt5273720/img",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt1628841",
+      "type": "movie",
+      "name": "Independence Day: Resurgence",
+      "poster": "https://images.metahub.space/poster/medium/tt1628841/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt1628841/img",
+      "cast": [
+        "Liam Hemsworth",
+        "Jeff Goldblum",
+        "Bill Pullman"
+      ],
+      "description": "Two decades after the first Independence Day invasion, Earth is faced with a new extra-Solar threat. But will mankind's new space defenses be enough?",
+      "director": [
+        "Roland Emmerich"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1628841/img",
+      "runtime": "120 min"
     },
     {
       "id": "tt1762358",
@@ -1148,6 +1121,56 @@
       "runtime": "83 min"
     },
     {
+      "id": "tt4082644",
+      "type": "movie",
+      "name": "Canaries",
+      "poster": "https://images.metahub.space/poster/medium/tt4082644/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt4082644/img",
+      "cast": [
+        "Robert Pugh",
+        "Sophie Melville",
+        "Hannah Daniel"
+      ],
+      "description": "The first wave of an alien invasion coincides with a New Years Eve party in a Welsh valley.",
+      "director": [
+        "Peter Stray"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt4082644/img",
+      "runtime": "84 min"
+    },
+    {
+      "id": "tt4971408",
+      "type": "movie",
+      "name": "Await Further Instructions",
+      "poster": "https://images.metahub.space/poster/medium/tt4971408/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt4971408/img",
+      "cast": [
+        "Sam Gittins",
+        "Neerja Naik",
+        "Abigail Cruttenden"
+      ],
+      "description": "A family's Christmas takes a strange turn when they awake to find themselves trapped inside and begin receiving mysterious instructions through the television.",
+      "director": [
+        "Johnny Kevorkian"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt4971408/img",
+      "runtime": "91 min"
+    },
+    {
       "id": "tt0075620",
       "type": "movie",
       "name": "The Bees",
@@ -1173,29 +1196,54 @@
       "runtime": "92 min"
     },
     {
-      "id": "tt4082644",
+      "id": "tt2772092",
       "type": "movie",
-      "name": "Canaries",
-      "poster": "https://images.metahub.space/poster/medium/tt4082644/img",
-      "releaseInfo": "2017",
-      "background": "https://images.metahub.space/background/medium/tt4082644/img",
+      "name": "Antisocial",
+      "poster": "https://images.metahub.space/poster/medium/tt2772092/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt2772092/img",
       "cast": [
-        "Robert Pugh",
-        "Sophie Melville",
-        "Hannah Daniel"
+        "Michelle Mylett",
+        "Cody Ray Thompson",
+        "Adam Christie"
       ],
-      "description": "The first wave of an alien invasion coincides with a New Years Eve party in a Welsh valley.",
+      "description": "Five university friends gather at a house party to ring in the New Year. Unbeknownst to them, an epidemic has erupted outside, causing outbreaks around the world.",
       "director": [
-        "Peter Stray"
+        "Cody Calahan"
       ],
       "genres": [
-        "Comedy",
         "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2772092/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0068615",
+      "type": "movie",
+      "name": "Frogs",
+      "poster": "https://images.metahub.space/poster/medium/tt0068615/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0068615/img",
+      "cast": [
+        "Ray Milland",
+        "Sam Elliott",
+        "Joan Van Ark"
+      ],
+      "description": "A group of helpless victims celebrate a birthday on an island estate crawling with killer amphibians, birds, insects, and reptiles.",
+      "director": [
+        "George McCowan"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
         "Sci-Fi"
       ],
-      "imdbRating": "3.7",
-      "logo": "https://images.metahub.space/logo/medium/tt4082644/img",
-      "runtime": "84 min"
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0068615/img",
+      "runtime": "90 min"
     },
     {
       "id": "tt0132888",
@@ -1223,55 +1271,6 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt26899693",
-      "type": "movie",
-      "name": "Attack of the Meth Gator",
-      "poster": "https://images.metahub.space/poster/medium/tt26899693/img",
-      "releaseInfo": "2023",
-      "background": "https://images.metahub.space/background/medium/tt26899693/img",
-      "cast": [
-        "LaRonn Marzett",
-        "Ray Acevedo",
-        "Vanesa Tamayo"
-      ],
-      "description": "When an alligator eats a load of drugs all hell breaks loose in Florida.",
-      "director": [
-        "Christopher Ray"
-      ],
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "imdbRating": "3.3",
-      "logo": "https://images.metahub.space/logo/medium/tt26899693/img",
-      "runtime": "85 min"
-    },
-    {
-      "id": "tt8456656",
-      "type": "movie",
-      "name": "Happy Horror Days",
-      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020",
-      "background": "https://live.metahub.space/background/medium/tt8456656/img",
-      "cast": [
-        "Brooke Bradshaw",
-        "Wesley Alley",
-        "Whitney Alley"
-      ],
-      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Mystery",
-        "Thriller",
-        "Fantasy"
-      ],
-      "imdbRating": "2.7",
-      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
-      "runtime": "87 min"
-    },
-    {
       "id": "tt2106675",
       "type": "movie",
       "name": "ThanksKilling 3",
@@ -1295,6 +1294,31 @@
       "imdbRating": "2.7",
       "logo": "https://images.metahub.space/logo/medium/tt2106675/img",
       "runtime": "99 min"
+    },
+    {
+      "id": "tt0211443",
+      "type": "movie",
+      "name": "Jason X",
+      "poster": "https://images.metahub.space/poster/medium/tt0211443/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0211443/img",
+      "cast": [
+        "Kane Hodder",
+        "Lexa Doig",
+        "Jeff Geddis"
+      ],
+      "description": "Jason Voorhees is cryogenically frozen at the beginning of the 21st century, and is discovered in the 25th century and taken to space. He gets thawed, and begins stalking and killing the crew of the spaceship that's transporting him.",
+      "director": [
+        "James Isaac"
+      ],
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0211443/img",
+      "runtime": "91 min"
     }
   ]
 }

@@ -97,31 +97,6 @@
       "runtime": "116 min"
     },
     {
-      "id": "tt0027260",
-      "type": "movie",
-      "name": "After the Thin Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0027260/img",
-      "releaseInfo": "1936",
-      "background": "https://images.metahub.space/background/medium/tt0027260/img",
-      "cast": [
-        "William Powell",
-        "Myrna Loy",
-        "James Stewart"
-      ],
-      "description": "Private detective Nick Charles and his wealthy wife Nora are back home at last and hoping for a quiet New Year when there is a murder. The obvious suspect is his wife, Nora's cousin, Selma.",
-      "director": [
-        "W.S. Van Dyke"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0027260/img",
-      "runtime": "112 min"
-    },
-    {
       "id": "tt2334649",
       "type": "movie",
       "name": "Fruitvale Station",
@@ -172,31 +147,6 @@
       "runtime": "121 min"
     },
     {
-      "id": "tt0069815",
-      "type": "movie",
-      "name": "Happy New Year",
-      "poster": "https://images.metahub.space/poster/medium/tt0069815/img",
-      "releaseInfo": "1973",
-      "background": "https://images.metahub.space/background/medium/tt0069815/img",
-      "cast": [
-        "Lino Ventura",
-        "Françoise Fabian",
-        "Charles Gérard"
-      ],
-      "description": "Released from prison apparently under a New Year amnesty, a criminal tries to pick up the threads of a life changed not only by his daring plan to rob a jewelry store in out-of-season Cannes, but also by a very special someone he ...",
-      "director": [
-        "Claude Lelouch"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "7.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0069815/img",
-      "runtime": "115 min"
-    },
-    {
       "id": "tt0114558",
       "type": "movie",
       "name": "Strange Days",
@@ -220,6 +170,31 @@
       "imdbRating": "7.2",
       "logo": "https://images.metahub.space/logo/medium/tt0114558/img",
       "runtime": "145 min"
+    },
+    {
+      "id": "tt0027260",
+      "type": "movie",
+      "name": "After the Thin Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0027260/img",
+      "releaseInfo": "1936",
+      "background": "https://images.metahub.space/background/medium/tt0027260/img",
+      "cast": [
+        "William Powell",
+        "Myrna Loy",
+        "James Stewart"
+      ],
+      "description": "Private detective Nick Charles and his wealthy wife Nora are back home at last and hoping for a quiet New Year when there is a murder. The obvious suspect is his wife, Nora's cousin, Selma.",
+      "director": [
+        "W.S. Van Dyke"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0027260/img",
+      "runtime": "112 min"
     },
     {
       "id": "tt0021079",
@@ -247,54 +222,54 @@
       "runtime": "78 min"
     },
     {
-      "id": "tt0280477",
+      "id": "tt0082247",
       "type": "movie",
-      "name": "Better Luck Tomorrow",
-      "poster": "https://images.metahub.space/poster/medium/tt0280477/img",
-      "releaseInfo": "2002",
-      "background": "https://images.metahub.space/background/medium/tt0280477/img",
+      "name": "Death Hunt",
+      "poster": "https://images.metahub.space/poster/medium/tt0082247/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082247/img",
       "cast": [
-        "Parry Shen",
-        "Jason Tobin",
-        "Sung Kang"
+        "Charles Bronson",
+        "Lee Marvin",
+        "Andrew Stevens"
       ],
-      "description": "A group of over-achieving East Asian American high school seniors enjoy a power trip when they dip into extracurricular criminal activities.",
+      "description": "In 1931 Canada, Yukon trapper Albert Johnson has a feud with a dog owner who retaliates by publicly accusing Johnson of murder, triggering a police manhunt in the wilderness.",
       "director": [
-        "Justin Lin"
+        "Peter R. Hunt"
       ],
       "genres": [
-        "Crime",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": "7.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0280477/img",
-      "runtime": "101 min"
-    },
-    {
-      "id": "tt0039761",
-      "type": "movie",
-      "name": "Repeat Performance",
-      "poster": "https://images.metahub.space/poster/medium/tt0039761/img",
-      "releaseInfo": "1947",
-      "background": "https://live.metahub.space/background/medium/tt0039761/img",
-      "cast": [
-        "Louis Hayward",
-        "Joan Leslie",
-        "Virginia Field"
-      ],
-      "description": "On New Year's Eve 1946, Sheila Page kills her husband Barney. She wishes that she could relive 1946 and avoid the mistakes that she made throughout the year. Her wish comes true but cheating fate proves more difficult than she anticipated.",
-      "director": [
-        "Alfred L. Werker"
-      ],
-      "genres": [
-        "Drama",
-        "Fantasy",
+        "Action",
+        "Adventure",
         "Crime"
       ],
-      "imdbRating": "6.8",
-      "logo": "https://live.metahub.space/logo/medium/tt0039761/img",
-      "runtime": "91 min"
+      "imdbRating": "6.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0082247/img",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt10275534",
+      "type": "movie",
+      "name": "To Catch a Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt10275534/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt10275534/img",
+      "cast": [
+        "Shailene Woodley",
+        "Ben Mendelsohn",
+        "Jovan Adepo"
+      ],
+      "description": "An intuitive but troubled police officer is recruited by an FBI expert to stop a relentless shooter who is terrorizing Baltimore.",
+      "director": [
+        "Damián Szifron"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt10275534/img",
+      "runtime": "119 min"
     },
     {
       "id": "tt0422091",
@@ -322,29 +297,54 @@
       "runtime": "129 min"
     },
     {
-      "id": "tt0067134",
+      "id": "tt0280477",
       "type": "movie",
-      "name": "The Fifth Cord",
-      "poster": "https://images.metahub.space/poster/medium/tt0067134/img",
-      "releaseInfo": "1971",
-      "background": "https://images.metahub.space/background/medium/tt0067134/img",
+      "name": "Better Luck Tomorrow",
+      "poster": "https://images.metahub.space/poster/medium/tt0280477/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0280477/img",
       "cast": [
-        "Franco Nero",
-        "Silvia Monti",
-        "Wolfgang Preiss"
+        "Parry Shen",
+        "Jason Tobin",
+        "Sung Kang"
       ],
-      "description": "A maverick, heavy-drinking journalist pursues a killer who is targeting acquaintances of his, prompting the police to brand him a suspect in their investigation.",
+      "description": "A group of over-achieving East Asian American high school seniors enjoy a power trip when they dip into extracurricular criminal activities.",
       "director": [
-        "Luigi Bazzoni"
+        "Justin Lin"
       ],
       "genres": [
         "Crime",
-        "Horror",
-        "Mystery"
+        "Drama",
+        "Romance"
       ],
-      "imdbRating": "6.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0067134/img",
-      "runtime": "93 min"
+      "imdbRating": "7.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0280477/img",
+      "runtime": "101 min"
+    },
+    {
+      "id": "tt0069815",
+      "type": "movie",
+      "name": "Happy New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt0069815/img",
+      "releaseInfo": "1973",
+      "background": "https://images.metahub.space/background/medium/tt0069815/img",
+      "cast": [
+        "Lino Ventura",
+        "Françoise Fabian",
+        "Charles Gérard"
+      ],
+      "description": "Released from prison apparently under a New Year amnesty, a criminal tries to pick up the threads of a life changed not only by his daring plan to rob a jewelry store in out-of-season Cannes, but also by a very special someone he ...",
+      "director": [
+        "Claude Lelouch"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "7.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0069815/img",
+      "runtime": "115 min"
     },
     {
       "id": "tt0054135",
@@ -372,31 +372,6 @@
       "runtime": "127 min"
     },
     {
-      "id": "tt0042219",
-      "type": "movie",
-      "name": "Backfire",
-      "poster": "https://images.metahub.space/poster/medium/tt0042219/img",
-      "releaseInfo": "1950",
-      "background": "https://live.metahub.space/background/medium/tt0042219/img",
-      "cast": [
-        "Viveca Lindfors",
-        "Dane Clark",
-        "Virginia Mayo"
-      ],
-      "description": "When he's discharged from a military hospital, ex-GI Bob Corey goes on a search for his army buddy Steve Connolly. A reformed crook, Connolly is on the lam from a trumped-up murder rap, and Corey hopes to clear his pal. Tagging along is Army nurse Julie Benson, who has fallen for Corey.",
-      "director": [
-        "Vincent Sherman"
-      ],
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.5",
-      "logo": "https://live.metahub.space/logo/medium/tt0042219/img",
-      "runtime": "91 min"
-    },
-    {
       "id": "tt0164212",
       "type": "movie",
       "name": "Under Suspicion",
@@ -420,31 +395,6 @@
       "imdbRating": "6.4",
       "logo": "https://images.metahub.space/logo/medium/tt0164212/img",
       "runtime": "110 min"
-    },
-    {
-      "id": "tt0398712",
-      "type": "movie",
-      "name": "Assault on Precinct 13",
-      "poster": "https://images.metahub.space/poster/medium/tt0398712/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0398712/img",
-      "cast": [
-        "Ethan Hawke",
-        "Laurence Fishburne",
-        "Gabriel Byrne"
-      ],
-      "description": "A police sergeant must rally the cops and prisoners together to protect themselves on New Year's Eve, just as corrupt policeman surround the station with the intent of killing all to keep their deception in the ranks.",
-      "director": [
-        "Jean-François Richet"
-      ],
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0398712/img",
-      "runtime": "109 min"
     },
     {
       "id": "tt0137494",
@@ -472,29 +422,29 @@
       "runtime": "112 min"
     },
     {
-      "id": "tt0115504",
+      "id": "tt0398712",
       "type": "movie",
-      "name": "Alien Nation: Millennium",
-      "poster": "https://images.metahub.space/poster/medium/tt0115504/img",
-      "releaseInfo": "1996",
-      "background": "https://images.metahub.space/background/medium/tt0115504/img",
+      "name": "Assault on Precinct 13",
+      "poster": "https://images.metahub.space/poster/medium/tt0398712/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0398712/img",
       "cast": [
-        "Gary Graham",
-        "Eric Pierpoint",
-        "Michele Scarabelli"
+        "Ethan Hawke",
+        "Laurence Fishburne",
+        "Gabriel Byrne"
       ],
-      "description": "It's December 1999 and as the end of the millennium approaches, people are attempting to find spiritual enlightenment. However, a few people want to skip all the work that entails. A holy Tenctonese relic in the hands of a heretic...",
+      "description": "A police sergeant must rally the cops and prisoners together to protect themselves on New Year's Eve, just as corrupt policeman surround the station with the intent of killing all to keep their deception in the ranks.",
       "director": [
-        "Kenneth Johnson"
+        "Jean-François Richet"
       ],
       "genres": [
+        "Action",
         "Crime",
-        "Drama",
-        "Sci-Fi"
+        "Drama"
       ],
       "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0115504/img",
-      "runtime": "90 min"
+      "logo": "https://images.metahub.space/logo/medium/tt0398712/img",
+      "runtime": "109 min"
     },
     {
       "id": "tt0099422",
@@ -522,6 +472,105 @@
       "runtime": "105 min"
     },
     {
+      "id": "tt0067134",
+      "type": "movie",
+      "name": "The Fifth Cord",
+      "poster": "https://images.metahub.space/poster/medium/tt0067134/img",
+      "releaseInfo": "1971",
+      "background": "https://images.metahub.space/background/medium/tt0067134/img",
+      "cast": [
+        "Franco Nero",
+        "Silvia Monti",
+        "Wolfgang Preiss"
+      ],
+      "description": "A maverick, heavy-drinking journalist pursues a killer who is targeting acquaintances of his, prompting the police to brand him a suspect in their investigation.",
+      "director": [
+        "Luigi Bazzoni"
+      ],
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0067134/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt0158493",
+      "type": "movie",
+      "name": "Belly",
+      "poster": "https://images.metahub.space/poster/medium/tt0158493/img",
+      "releaseInfo": "1998",
+      "background": "https://images.metahub.space/background/medium/tt0158493/img",
+      "cast": [
+        "Nas",
+        "DMX",
+        "Taral Hicks"
+      ],
+      "description": "Two young friends involved in organized crime and drug dealing find that their priorities differ.",
+      "director": [
+        "Hype Williams"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0158493/img",
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt21445686",
+      "type": "movie",
+      "name": "Batman: The Long Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt21445686/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt21445686/img",
+      "cast": [
+        "Jensen Ackles",
+        "Laila Berzins",
+        "Frances Callier"
+      ],
+      "description": "Atrocious serial killings on holidays in Gotham City send The World's Greatest Detective into action - confronting both organized crime and a unified front of classic DC Super-Villains - while attempting to stop the mysterious mur...",
+      "director": [
+        "Chris Palmer"
+      ],
+      "genres": [
+        "Animation",
+        "Action",
+        "Crime"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt21445686/img",
+      "runtime": "169 min"
+    },
+    {
+      "id": "tt0039761",
+      "type": "movie",
+      "name": "Repeat Performance",
+      "poster": "https://images.metahub.space/poster/medium/tt0039761/img",
+      "releaseInfo": "1947",
+      "background": "https://live.metahub.space/background/medium/tt0039761/img",
+      "cast": [
+        "Louis Hayward",
+        "Joan Leslie",
+        "Virginia Field"
+      ],
+      "description": "On New Year's Eve 1946, Sheila Page kills her husband Barney. She wishes that she could relive 1946 and avoid the mistakes that she made throughout the year. Her wish comes true but cheating fate proves more difficult than she anticipated.",
+      "director": [
+        "Alfred L. Werker"
+      ],
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Crime"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://live.metahub.space/logo/medium/tt0039761/img",
+      "runtime": "91 min"
+    },
+    {
       "id": "tt13723064",
       "type": "movie",
       "name": "All My Friends Are Dead",
@@ -547,29 +596,29 @@
       "runtime": "95 min"
     },
     {
-      "id": "tt0093145",
+      "id": "tt0042219",
       "type": "movie",
-      "name": "Happy New Year",
-      "poster": "https://images.metahub.space/poster/medium/tt0093145/img",
-      "releaseInfo": "1987",
-      "background": "https://images.metahub.space/background/medium/tt0093145/img",
+      "name": "Backfire",
+      "poster": "https://images.metahub.space/poster/medium/tt0042219/img",
+      "releaseInfo": "1950",
+      "background": "https://live.metahub.space/background/medium/tt0042219/img",
       "cast": [
-        "Peter Falk",
-        "Charles Durning",
-        "Claude Lelouch"
+        "Viveca Lindfors",
+        "Dane Clark",
+        "Virginia Mayo"
       ],
-      "description": "Nick and Charlie (Peter Falk and Charles Durning) are two crooks that rob Harry Winston's jewelry store. Nick portrays a rich elderly brother and sister by using prosthetics and make-up to con the manager.",
+      "description": "When he's discharged from a military hospital, ex-GI Bob Corey goes on a search for his army buddy Steve Connolly. A reformed crook, Connolly is on the lam from a trumped-up murder rap, and Corey hopes to clear his pal. Tagging along is Army nurse Julie Benson, who has fallen for Corey.",
       "director": [
-        "John G. Avildsen"
+        "Vincent Sherman"
       ],
       "genres": [
-        "Comedy",
+        "Mystery",
         "Crime",
-        "Horror"
+        "Drama"
       ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0093145/img",
-      "runtime": "85 min"
+      "imdbRating": "6.5",
+      "logo": "https://live.metahub.space/logo/medium/tt0042219/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt3247714",
@@ -620,6 +669,256 @@
       "imdbRating": "5.7",
       "logo": "https://images.metahub.space/logo/medium/tt0113845/img",
       "runtime": "110 min"
+    },
+    {
+      "id": "tt0115504",
+      "type": "movie",
+      "name": "Alien Nation: Millennium",
+      "poster": "https://images.metahub.space/poster/medium/tt0115504/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0115504/img",
+      "cast": [
+        "Gary Graham",
+        "Eric Pierpoint",
+        "Michele Scarabelli"
+      ],
+      "description": "It's December 1999 and as the end of the millennium approaches, people are attempting to find spiritual enlightenment. However, a few people want to skip all the work that entails. A holy Tenctonese relic in the hands of a heretic...",
+      "director": [
+        "Kenneth Johnson"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0115504/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0029319",
+      "type": "movie",
+      "name": "Non-Stop New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0029319/img",
+      "releaseInfo": "1937",
+      "background": "https://images.metahub.space/background/medium/tt0029319/img",
+      "cast": [
+        "John Loder",
+        "Anna Lee",
+        "Francis L. Sullivan"
+      ],
+      "description": "A young woman finds herself as the intended victim of a murder plot on a transatlantic flight from London to New York.",
+      "director": [
+        "Robert Stevenson"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0029319/img",
+      "runtime": "69 min"
+    },
+    {
+      "id": "tt0052870",
+      "type": "movie",
+      "name": "Guns Girls and Gangsters",
+      "poster": "https://images.metahub.space/poster/medium/tt0052870/img",
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0052870/img",
+      "cast": [
+        "Mamie Van Doren",
+        "Gerald Mohr",
+        "Lee Van Cleef"
+      ],
+      "description": "In Las Vegas, a group of assorted criminals plans the robbery of an armored truck hauling casino money to the bank.",
+      "director": [
+        "Edward L. Cahn"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0052870/img",
+      "runtime": "70 min"
+    },
+    {
+      "id": "tt0247645",
+      "type": "movie",
+      "name": "The Quickie",
+      "poster": "https://images.metahub.space/poster/medium/tt0247645/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0247645/img",
+      "cast": [
+        "Vladimir Mashkov",
+        "Jennifer Jason Leigh",
+        "Brenda Bakke"
+      ],
+      "description": "A crime soap opera about a Russian mobster retiring from \"the business\" on New Year's Eve, only to discover he has been targeted for death by a rival mobster.",
+      "director": [
+        "Sergei Bodrov"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0247645/img",
+      "runtime": "99 min"
+    },
+    {
+      "id": "tt0093145",
+      "type": "movie",
+      "name": "Happy New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt0093145/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093145/img",
+      "cast": [
+        "Peter Falk",
+        "Charles Durning",
+        "Claude Lelouch"
+      ],
+      "description": "Nick and Charlie (Peter Falk and Charles Durning) are two crooks that rob Harry Winston's jewelry store. Nick portrays a rich elderly brother and sister by using prosthetics and make-up to con the manager.",
+      "director": [
+        "John G. Avildsen"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0093145/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt0034777",
+      "type": "movie",
+      "name": "A Gentleman After Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt0034777/img",
+      "releaseInfo": "1942",
+      "background": "https://images.metahub.space/background/medium/tt0034777/img",
+      "cast": [
+        "Brian Donlevy",
+        "Miriam Hopkins",
+        "Preston Foster",
+        "Harold Huber"
+      ],
+      "description": "A greedy woman turns in her husband, a jewel thief, for the reward. Her husband's friend, a detective, adopts the couple's child and raises her as his own. Eighteen years later the husband, still in prison, finds out that his ex-wife is now attempting to blackmail their daughter. He vows to break out and put a stop to her once and for all.",
+      "director": [
+        "Edwin L. Marin"
+      ],
+      "genres": [
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0034777/img",
+      "runtime": "74 min"
+    },
+    {
+      "id": "tt0113675",
+      "type": "movie",
+      "name": "The Real Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0113675/img",
+      "releaseInfo": "1996",
+      "background": "https://images.metahub.space/background/medium/tt0113675/img",
+      "cast": [
+        "James Russo",
+        "Jeremy Piven",
+        "Fabrizio Bentivoglio"
+      ],
+      "description": "Rupert is a small time crook trying to do the right thing. But when his younger brother gets in trouble and needs a new liver, Rupert gets together his old gang and they plan a heist on New Years Eve.",
+      "director": [
+        "James Merendino"
+      ],
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "imdbRating": "4.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0113675/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0765460",
+      "type": "movie",
+      "name": "Cover",
+      "poster": "https://images.metahub.space/poster/medium/tt0765460/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0765460/img",
+      "cast": [
+        "Aunjanue Ellis-Taylor",
+        "Razaaq Adoti",
+        "Vivica A. Fox"
+      ],
+      "description": "They are married men that pass H.I.V. to their male or female partners. Many of the men hide behind the vow of marriage, but still desire men. The women know, but have grown accustomed to the extravagant lifestyle.",
+      "director": [
+        "Bill Duke"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0765460/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt1865545",
+      "type": "movie",
+      "name": "Liars All",
+      "poster": "https://images.metahub.space/poster/medium/tt1865545/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt1865545/img",
+      "cast": [
+        "Matt Lanter",
+        "Sara Paxton",
+        "Gillian Zinser"
+      ],
+      "description": "On New Year's Eve in London, a provocative game spins out of control and ends in murder, the true killer elusive amid conflicting testimony and hidden motives.",
+      "director": [
+        "Brian Brightly"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://images.metahub.space/logo/medium/tt1865545/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0043118",
+      "type": "movie",
+      "name": "Walk Softly, Stranger",
+      "poster": "https://images.metahub.space/poster/medium/tt0043118/img",
+      "releaseInfo": "1950",
+      "description": "A petty crook moves to an Ohio town and courts a factory owner's disabled daughter.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ]
+    },
+    {
+      "id": "tt0031890",
+      "type": "movie",
+      "name": "The Saint Strikes Back",
+      "poster": "https://images.metahub.space/poster/medium/tt0031890/img",
+      "releaseInfo": "1939",
+      "description": "Suave private detective Simon \"The Saint\" Templar arrives in San Francisco and meets Val, a woman whose police inspector father killed himself after being accused of corruption and dismissed from the force. Convinced of the man's innocence, Templar takes it upon himself to vindicate the memory of Val's father. To do so he must take on the city's most dangerous criminal gang, while also battling hostile members of the police department.",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Romance"
+      ]
     }
   ]
 }

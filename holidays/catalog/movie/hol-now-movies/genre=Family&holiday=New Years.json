@@ -1,28 +1,29 @@
 {
   "metas": [
     {
-      "id": "tt0045102",
+      "id": "tt1645080",
       "type": "movie",
-      "name": "Room for One More",
-      "poster": "https://images.metahub.space/poster/medium/tt0045102/img",
-      "releaseInfo": "1952",
-      "background": "https://live.metahub.space/background/medium/tt0045102/img",
+      "name": "The Art of Getting By",
+      "poster": "https://images.metahub.space/poster/medium/tt1645080/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt1645080/img",
       "cast": [
-        "Cary Grant",
-        "Betsy Drake",
-        "Lurene Tuttle"
+        "Freddie Highmore",
+        "Emma Roberts",
+        "Michael Angarano"
       ],
-      "description": "Anne and \"Poppy\" Rose have three quirky kids. Anne has a generous heart and the belief in the innocence of children. To the unhappy surprise of her husband she takes in the orphan Jane, a problem child who already tried to kill herself once.",
+      "description": "George, a lonely and fatalistic teen who has made it all the way to his senior year without ever having done a real day of work, is befriended by Sally, a popular but complicated girl who recognizes in him a kindred spirit.",
       "director": [
-        "Norman Taurog"
+        "Gavin Wiesen"
       ],
       "genres": [
         "Comedy",
+        "Drama",
         "Family"
       ],
-      "imdbRating": "7.2",
-      "logo": "https://live.metahub.space/logo/medium/tt0045102/img",
-      "runtime": "98 min"
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt1645080/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt0041473",
@@ -48,6 +49,80 @@
       "imdbRating": "7.1",
       "logo": "https://images.metahub.space/logo/medium/tt0041473/img",
       "runtime": "87 min"
+    },
+    {
+      "id": "tt1587420",
+      "type": "movie",
+      "name": "Mixtape",
+      "poster": "https://images.metahub.space/poster/medium/tt1587420/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt1587420/img",
+      "cast": [
+        "Gemma Brooke Allen",
+        "Julie Bowen",
+        "Audrey Hsieh"
+      ],
+      "description": "When a young girl accidentally destroys the mixtape that belonged to her mother, she sets out to track down each of the obscure songs on the cassette.",
+      "director": [
+        "Valerie Weiss"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt1587420/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0045102",
+      "type": "movie",
+      "name": "Room for One More",
+      "poster": "https://images.metahub.space/poster/medium/tt0045102/img",
+      "releaseInfo": "1952",
+      "background": "https://live.metahub.space/background/medium/tt0045102/img",
+      "cast": [
+        "Cary Grant",
+        "Betsy Drake",
+        "Lurene Tuttle"
+      ],
+      "description": "Anne and \"Poppy\" Rose have three quirky kids. Anne has a generous heart and the belief in the innocence of children. To the unhappy surprise of her husband she takes in the orphan Jane, a problem child who already tried to kill herself once.",
+      "director": [
+        "Norman Taurog"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://live.metahub.space/logo/medium/tt0045102/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt16233952",
+      "type": "movie",
+      "name": "Something from Tiffany's",
+      "poster": "https://images.metahub.space/poster/medium/tt16233952/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt16233952/img",
+      "cast": [
+        "Zoey Deutch",
+        "Kendrick Sampson",
+        "Ray Nicholson"
+      ],
+      "description": "Follows a woman as her life gets upended when an engagement ring that was for someone else leads her to the person she's meant to be with.",
+      "director": [
+        "Daryl Wein"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt16233952/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0036940",
@@ -76,82 +151,29 @@
       "runtime": "85 min"
     },
     {
-      "id": "tt0756321",
+      "id": "tt0385567",
       "type": "movie",
-      "name": "New Year's Adventures of Masha and Vitia",
-      "poster": "https://images.metahub.space/poster/medium/tt0756321/img",
-      "releaseInfo": "1975",
-      "background": "https://images.metahub.space/background/medium/tt0756321/img",
+      "name": "A Boyfriend for Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0385567/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0385567/img",
       "cast": [
-        "Irina Borisova",
-        "Mikhail Boyarskiy",
-        "Nikolay Boyarskiy"
+        "Kelli Williams",
+        "Patrick Muldoon",
+        "Charles Durning"
       ],
-      "description": "Inventive children save the Snow Maiden from Kashchey.",
+      "description": "On Christmas Day, Santa brings two lonely people together. But can love overcome deception?",
       "director": [
-        "Gennadiy Kazanskiy",
-        "Igor Usov"
-      ],
-      "genres": [
-        "Family",
-        "Fantasy",
-        "Music"
-      ],
-      "imdbRating": "6.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0756321/img",
-      "runtime": "71 min"
-    },
-    {
-      "id": "tt0135155",
-      "type": "movie",
-      "name": "Poor Sasha",
-      "poster": "https://images.metahub.space/poster/medium/tt0135155/img",
-      "releaseInfo": "1997",
-      "background": "https://images.metahub.space/background/medium/tt0135155/img",
-      "cast": [
-        "Aleksandr Zbruev",
-        "Vera Glagoleva",
-        "Yuliya Chernova"
-      ],
-      "description": "On New Year's Eve, a girl wants to rob her rich mother's bank so that she stops working so hard and starts spending time with her daughter. The girl lacks parental warmth, her mother feels uncomfortable without a loved one.",
-      "director": [
-        "Tigran Keosayan"
-      ],
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "6.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0135155/img",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt2124096",
-      "type": "movie",
-      "name": "Yolki 2",
-      "poster": "https://images.metahub.space/poster/medium/tt2124096/img",
-      "releaseInfo": "2011",
-      "background": "https://images.metahub.space/background/medium/tt2124096/img",
-      "cast": [
-        "Sergey Svetlakov",
-        "Ivan Urgant",
-        "Evgeniya Abramova"
-      ],
-      "description": "Shortly before the New Year, Borya loses his memory, and the only clue that can help is the inscription Z.G. which he discovers on his hand. At the same time, the police captain is trying to solve personal problems.",
-      "director": [
-        "Aleksandr Kott",
-        "Aleksandr Baranov",
-        "Levan Gabriadze"
+        "Kevin Connor"
       ],
       "genres": [
         "Comedy",
         "Drama",
         "Family"
       ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt2124096/img",
-      "runtime": "106 min"
+      "imdbRating": "6.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0385567/img",
+      "runtime": "83 min"
     },
     {
       "id": "tt1782568",
@@ -181,6 +203,183 @@
       "runtime": "89 min"
     },
     {
+      "id": "tt1695843",
+      "type": "movie",
+      "name": "Haunted Mansion",
+      "poster": "https://images.metahub.space/poster/medium/tt1695843/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt1695843/img",
+      "cast": [
+        "LaKeith Stanfield",
+        "Rosario Dawson",
+        "Owen Wilson"
+      ],
+      "description": "A single mom named Gabbie hires a tour guide, a psychic, a priest and a historian to help exorcise her newly bought mansion after discovering it is inhabited by ghosts.",
+      "director": [
+        "Justin Simien"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1695843/img",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt2124096",
+      "type": "movie",
+      "name": "Yolki 2",
+      "poster": "https://images.metahub.space/poster/medium/tt2124096/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt2124096/img",
+      "cast": [
+        "Sergey Svetlakov",
+        "Ivan Urgant",
+        "Evgeniya Abramova"
+      ],
+      "description": "Shortly before the New Year, Borya loses his memory, and the only clue that can help is the inscription Z.G. which he discovers on his hand. At the same time, the police captain is trying to solve personal problems.",
+      "director": [
+        "Aleksandr Kott",
+        "Aleksandr Baranov",
+        "Levan Gabriadze"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2124096/img",
+      "runtime": "106 min"
+    },
+    {
+      "id": "tt0135155",
+      "type": "movie",
+      "name": "Poor Sasha",
+      "poster": "https://images.metahub.space/poster/medium/tt0135155/img",
+      "releaseInfo": "1997",
+      "background": "https://images.metahub.space/background/medium/tt0135155/img",
+      "cast": [
+        "Aleksandr Zbruev",
+        "Vera Glagoleva",
+        "Yuliya Chernova"
+      ],
+      "description": "On New Year's Eve, a girl wants to rob her rich mother's bank so that she stops working so hard and starts spending time with her daughter. The girl lacks parental warmth, her mother feels uncomfortable without a loved one.",
+      "director": [
+        "Tigran Keosayan"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "6.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0135155/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt7608418",
+      "type": "movie",
+      "name": "A Christmas Prince",
+      "poster": "https://images.metahub.space/poster/medium/tt7608418/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt7608418/img",
+      "cast": [
+        "Rose McIver",
+        "Ben Lamb",
+        "Alice Krige"
+      ],
+      "description": "When a reporter goes undercover as a tutor to get the inside scoop on a playboy prince, she gets tangled in some royal intrigue and ends up finding love - but will she be able to keep up her lie?",
+      "director": [
+        "Alex Zamm"
+      ],
+      "genres": [
+        "Comedy",
+        "Family",
+        "Romance"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt7608418/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt0475293",
+      "type": "movie",
+      "name": "High School Musical",
+      "poster": "https://images.metahub.space/poster/medium/tt0475293/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0475293/img",
+      "cast": [
+        "Zac Efron",
+        "Vanessa Hudgens",
+        "Ashley French"
+      ],
+      "description": "A popular high school athlete and an academically gifted girl get roles in the school musical and develop a friendship that threatens East High's social order.",
+      "director": [
+        "Kenny Ortega"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0475293/img",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0756321",
+      "type": "movie",
+      "name": "New Year's Adventures of Masha and Vitia",
+      "poster": "https://images.metahub.space/poster/medium/tt0756321/img",
+      "releaseInfo": "1975",
+      "background": "https://images.metahub.space/background/medium/tt0756321/img",
+      "cast": [
+        "Irina Borisova",
+        "Mikhail Boyarskiy",
+        "Nikolay Boyarskiy"
+      ],
+      "description": "Inventive children save the Snow Maiden from Kashchey.",
+      "director": [
+        "Gennadiy Kazanskiy",
+        "Igor Usov"
+      ],
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Music"
+      ],
+      "imdbRating": "6.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0756321/img",
+      "runtime": "71 min"
+    },
+    {
+      "id": "tt0085282",
+      "type": "movie",
+      "name": "Bush Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0085282/img",
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0085282/img",
+      "cast": [
+        "John Ewart",
+        "John Howard",
+        "Mark Spain"
+      ],
+      "description": "Struggling to save their outback farm from foreclosure, an Australian family pins hopes on their horse, Prince, winning a New Year's race. But when Prince goes missing the determined children brave a dangerous adventure to retriev...",
+      "director": [
+        "Henri Safran"
+      ],
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0085282/img",
+      "runtime": "91 min"
+    },
+    {
       "id": "tt3121434",
       "type": "movie",
       "name": "Yolki 3",
@@ -206,31 +405,6 @@
       "imdbRating": "5.4",
       "logo": "https://images.metahub.space/logo/medium/tt3121434/img",
       "runtime": "97 min"
-    },
-    {
-      "id": "tt0368578",
-      "type": "movie",
-      "name": "Are We There Yet?",
-      "poster": "https://images.metahub.space/poster/medium/tt0368578/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0368578/img",
-      "cast": [
-        "Ice Cube",
-        "Nia Long",
-        "Aleisha Allen"
-      ],
-      "description": "To impress a foxy divorcee, ladies' man Nick offers to take her kids on an extended road trip, unaware of the torture he's in for.",
-      "director": [
-        "Brian Levant"
-      ],
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "4.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0368578/img",
-      "runtime": "95 min"
     },
     {
       "id": "tt3877844",
@@ -285,6 +459,67 @@
       "imdbRating": "3.6",
       "logo": "https://images.metahub.space/logo/medium/tt5840988/img",
       "runtime": "88 min"
+    },
+    {
+      "id": "tt0368578",
+      "type": "movie",
+      "name": "Are We There Yet?",
+      "poster": "https://images.metahub.space/poster/medium/tt0368578/img",
+      "releaseInfo": "2005",
+      "background": "https://images.metahub.space/background/medium/tt0368578/img",
+      "cast": [
+        "Ice Cube",
+        "Nia Long",
+        "Aleisha Allen"
+      ],
+      "description": "To impress a foxy divorcee, ladies' man Nick offers to take her kids on an extended road trip, unaware of the torture he's in for.",
+      "director": [
+        "Brian Levant"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0368578/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt0810913",
+      "type": "movie",
+      "name": "Jack and Jill",
+      "poster": "https://images.metahub.space/poster/medium/tt0810913/img",
+      "releaseInfo": "2011",
+      "background": "https://images.metahub.space/background/medium/tt0810913/img",
+      "cast": [
+        "Adam Sandler",
+        "Katie Holmes",
+        "Al Pacino"
+      ],
+      "description": "Family guy, Jack Sadelstein, prepares for the annual event he always dreads--the Thanksgiving visit of his fraternal twin sister, the needy, and passive-aggressive Jill, who then refuses to leave.",
+      "director": [
+        "Dennis Dugan"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "3.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0810913/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt15440562",
+      "type": "movie",
+      "name": "The New Years Baby",
+      "poster": "https://images.metahub.space/poster/medium/tt15440562/img",
+      "releaseInfo": "2021",
+      "description": "When smart-talking baby, Benny has a play date with his bestie Becca, Benny introduces her to his new invention: a dimension-hopping space console. The duo takes off on an incredible interstellar journey. Meanwhile, Santa Claus is looking for a Holiday hero to rise as the New Years mascot. Hearing this, several Holiday baddies like Frankenstein, Dracula and even the Baby Reaper all have plans to take over the holiday. But Benny is about to change everything.",
+      "genres": [
+        "Family",
+        "Animation"
+      ]
     }
   ]
 }

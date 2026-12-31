@@ -50,31 +50,6 @@
       "runtime": "121 min"
     },
     {
-      "id": "tt0104779",
-      "type": "movie",
-      "name": "Bitter Moon",
-      "poster": "https://images.metahub.space/poster/medium/tt0104779/img",
-      "releaseInfo": "1992",
-      "background": "https://images.metahub.space/background/medium/tt0104779/img",
-      "cast": [
-        "Hugh Grant",
-        "Kristin Scott Thomas",
-        "Emmanuelle Seigner"
-      ],
-      "description": "After hearing stories of her, a passenger on a cruise ship develops an irresistible infatuation with an eccentric paraplegic's wife.",
-      "director": [
-        "Roman Polanski"
-      ],
-      "genres": [
-        "Drama",
-        "Romance",
-        "Thriller"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0104779/img",
-      "runtime": "139 min"
-    },
-    {
       "id": "tt0092563",
       "type": "movie",
       "name": "Angel Heart",
@@ -98,6 +73,31 @@
       "imdbRating": "7.2",
       "logo": "https://images.metahub.space/logo/medium/tt0092563/img",
       "runtime": "113 min"
+    },
+    {
+      "id": "tt0104779",
+      "type": "movie",
+      "name": "Bitter Moon",
+      "poster": "https://images.metahub.space/poster/medium/tt0104779/img",
+      "releaseInfo": "1992",
+      "background": "https://images.metahub.space/background/medium/tt0104779/img",
+      "cast": [
+        "Hugh Grant",
+        "Kristin Scott Thomas",
+        "Emmanuelle Seigner"
+      ],
+      "description": "After hearing stories of her, a passenger on a cruise ship develops an irresistible infatuation with an eccentric paraplegic's wife.",
+      "director": [
+        "Roman Polanski"
+      ],
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0104779/img",
+      "runtime": "139 min"
     },
     {
       "id": "tt0024368",
@@ -150,29 +150,52 @@
       "runtime": "110 min"
     },
     {
-      "id": "tt2603308",
+      "id": "tt0093044",
       "type": "movie",
-      "name": "Countdown",
-      "poster": "https://images.metahub.space/poster/medium/tt2603308/img",
-      "releaseInfo": "2012",
-      "background": "https://images.metahub.space/background/medium/tt2603308/img",
+      "name": "The Fourth Protocol",
+      "poster": "https://images.metahub.space/poster/medium/tt0093044/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093044/img",
       "cast": [
-        "Pachara Chirathivat",
-        "Jarinporn Joonkiat",
-        "Pattarasaya Kreuasuwansri"
+        "Michael Caine",
+        "Pierce Brosnan",
+        "Ned Beatty"
       ],
-      "description": "Some young people invite a mysterious stranger to their home for a crazy night of fun on New Year's Eve. The drugs they take start to take effect, but the fun turns into real terror.",
+      "description": "John Preston is a British Agent with the task of preventing the Russians detonating a nuclear explosion next to an American base in the UK. The Russians are hoping this will shatter the \"special relationship\" between the two count...",
       "director": [
-        "Baz Poonpiriya"
+        "John Mackenzie"
       ],
       "genres": [
-        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0093044/img",
+      "runtime": "119 min"
+    },
+    {
+      "id": "tt5091014",
+      "type": "movie",
+      "name": "Jasper Jones",
+      "poster": "https://images.metahub.space/poster/medium/tt5091014/img",
+      "releaseInfo": "2017",
+      "background": "https://images.metahub.space/background/medium/tt5091014/img",
+      "cast": [
+        "Levi Miller",
+        "Kevin Long",
+        "Toni Collette"
+      ],
+      "description": "In the late '60s, two teenage boys join forces to solve a chilling mystery and navigate the prejudices and secrets of their small Australian town.",
+      "director": [
+        "Rachel Perkins"
+      ],
+      "genres": [
+        "Drama",
         "Mystery",
         "Thriller"
       ],
-      "imdbRating": "6.2",
-      "logo": "https://images.metahub.space/logo/medium/tt2603308/img",
-      "runtime": "86 min"
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt5091014/img",
+      "runtime": "105 min"
     },
     {
       "id": "tt0092842",
@@ -198,31 +221,6 @@
       "imdbRating": "6.2",
       "logo": "https://images.metahub.space/logo/medium/tt0092842/img",
       "runtime": "100 min"
-    },
-    {
-      "id": "tt0067419",
-      "type": "movie",
-      "name": "The Mephisto Waltz",
-      "poster": "https://images.metahub.space/poster/medium/tt0067419/img",
-      "releaseInfo": "1971",
-      "background": "https://images.metahub.space/background/medium/tt0067419/img",
-      "cast": [
-        "Alan Alda",
-        "Jacqueline Bisset",
-        "Barbara Parkins"
-      ],
-      "description": "An old, dying satanist arranges to transfer his soul into the body of a young concert pianist.",
-      "director": [
-        "Paul Wendkos"
-      ],
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "6.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0067419/img",
-      "runtime": "115 min"
     },
     {
       "id": "tt0780607",
@@ -277,6 +275,55 @@
       "runtime": "85 min"
     },
     {
+      "id": "tt0067983",
+      "type": "movie",
+      "name": "Whoever Slew Auntie Roo?",
+      "poster": "https://images.metahub.space/poster/medium/tt0067983/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0067983/img",
+      "cast": [
+        "Shelley Winters",
+        "Mark Lester",
+        "Chloe Franks"
+      ],
+      "description": "A demented widow lures unsuspecting children into her mansion in a bizarre \"Hansel and Gretel\" twist.",
+      "director": [
+        "Curtis Harrington"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0067983/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0067419",
+      "type": "movie",
+      "name": "The Mephisto Waltz",
+      "poster": "https://images.metahub.space/poster/medium/tt0067419/img",
+      "releaseInfo": "1971",
+      "background": "https://images.metahub.space/background/medium/tt0067419/img",
+      "cast": [
+        "Alan Alda",
+        "Jacqueline Bisset",
+        "Barbara Parkins"
+      ],
+      "description": "An old, dying satanist arranges to transfer his soul into the body of a young concert pianist.",
+      "director": [
+        "Paul Wendkos"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0067419/img",
+      "runtime": "115 min"
+    },
+    {
       "id": "tt0081617",
       "type": "movie",
       "name": "Terror Train",
@@ -300,6 +347,80 @@
       "imdbRating": "5.8",
       "logo": "https://images.metahub.space/logo/medium/tt0081617/img",
       "runtime": "97 min"
+    },
+    {
+      "id": "tt4728386",
+      "type": "movie",
+      "name": "Killing Ground",
+      "poster": "https://images.metahub.space/poster/medium/tt4728386/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt4728386/img",
+      "cast": [
+        "Aaron Pedersen",
+        "Ian Meadows",
+        "Harriet Dyer"
+      ],
+      "description": "A couple's camping trip turns into a frightening ordeal when they stumble across the scene of a horrific crime.",
+      "director": [
+        "Damien Power"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt4728386/img",
+      "runtime": "88 min"
+    },
+    {
+      "id": "tt2603308",
+      "type": "movie",
+      "name": "Countdown",
+      "poster": "https://images.metahub.space/poster/medium/tt2603308/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2603308/img",
+      "cast": [
+        "Pachara Chirathivat",
+        "Jarinporn Joonkiat",
+        "Pattarasaya Kreuasuwansri"
+      ],
+      "description": "Some young people invite a mysterious stranger to their home for a crazy night of fun on New Year's Eve. The drugs they take start to take effect, but the fun turns into real terror.",
+      "director": [
+        "Baz Poonpiriya"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2603308/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0409182",
+      "type": "movie",
+      "name": "Poseidon",
+      "poster": "https://images.metahub.space/poster/medium/tt0409182/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0409182/img",
+      "cast": [
+        "Richard Dreyfuss",
+        "Kurt Russell",
+        "Emmy Rossum"
+      ],
+      "description": "On New Year's Eve, the luxury ocean liner Poseidon capsizes after being swamped by a rogue wave. The survivors are left to fight for their lives as they attempt to escape the sinking ship.",
+      "director": [
+        "Wolfgang Petersen"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "imdbRating": "5.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0409182/img",
+      "runtime": "98 min"
     },
     {
       "id": "tt3247714",
@@ -353,28 +474,101 @@
       "runtime": "102 min"
     },
     {
-      "id": "tt0409182",
+      "id": "tt0052870",
       "type": "movie",
-      "name": "Poseidon",
-      "poster": "https://images.metahub.space/poster/medium/tt0409182/img",
-      "releaseInfo": "2006",
-      "background": "https://images.metahub.space/background/medium/tt0409182/img",
+      "name": "Guns Girls and Gangsters",
+      "poster": "https://images.metahub.space/poster/medium/tt0052870/img",
+      "releaseInfo": "1959",
+      "background": "https://images.metahub.space/background/medium/tt0052870/img",
       "cast": [
-        "Richard Dreyfuss",
-        "Kurt Russell",
-        "Emmy Rossum"
+        "Mamie Van Doren",
+        "Gerald Mohr",
+        "Lee Van Cleef"
       ],
-      "description": "On New Year's Eve, the luxury ocean liner Poseidon capsizes after being swamped by a rogue wave. The survivors are left to fight for their lives as they attempt to escape the sinking ship.",
+      "description": "In Las Vegas, a group of assorted criminals plans the robbery of an armored truck hauling casino money to the bank.",
       "director": [
-        "Wolfgang Petersen"
+        "Edward L. Cahn"
       ],
       "genres": [
-        "Action",
-        "Adventure",
+        "Crime",
+        "Drama",
         "Thriller"
       ],
-      "imdbRating": "5.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0409182/img",
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0052870/img",
+      "runtime": "70 min"
+    },
+    {
+      "id": "tt0428983",
+      "type": "movie",
+      "name": "Powerless",
+      "poster": "https://images.metahub.space/poster/medium/tt0428983/img",
+      "releaseInfo": "2004",
+      "background": "https://images.metahub.space/background/medium/tt0428983/img",
+      "cast": [
+        "Bethany Wilkins",
+        "Matthew Wilkins",
+        "Matthew B.P. Daniels"
+      ],
+      "description": "When Sarah witnessed the murder of her father in a London back ally her life was shattered. Moving far away from the city was the only thing that seemed to make sense. But moving your life can't always change your life. An overwhe...",
+      "director": [
+        "Matthew B.P. Daniels"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0428983/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0298127",
+      "type": "movie",
+      "name": "Resolution",
+      "poster": "https://images.metahub.space/poster/medium/tt0298127/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0298127/img",
+      "cast": [
+        "Rob Steinberg",
+        "Stephen Polk",
+        "Sam Sorbo"
+      ],
+      "description": "The last night of the millennium and a suicidal man with a bullet in his head and vengeance on his mind makes his way up the long winding drive to a New Years party winding down...but the party has just begun as he will take them ...",
+      "director": [
+        "Jay Nuzum"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "4.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0298127/img",
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt0765460",
+      "type": "movie",
+      "name": "Cover",
+      "poster": "https://images.metahub.space/poster/medium/tt0765460/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0765460/img",
+      "cast": [
+        "Aunjanue Ellis-Taylor",
+        "Razaaq Adoti",
+        "Vivica A. Fox"
+      ],
+      "description": "They are married men that pass H.I.V. to their male or female partners. Many of the men hide behind the vow of marriage, but still desire men. The women know, but have grown accustomed to the extravagant lifestyle.",
+      "director": [
+        "Bill Duke"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0765460/img",
       "runtime": "98 min"
     },
     {
@@ -402,6 +596,198 @@
       "runtime": "94 min"
     },
     {
+      "id": "tt0058402",
+      "type": "movie",
+      "name": "Night Train to Paris",
+      "poster": "https://images.metahub.space/poster/medium/tt0058402/img",
+      "releaseInfo": "1964",
+      "background": "https://images.metahub.space/background/medium/tt0058402/img",
+      "cast": [
+        "Leslie Nielsen",
+        "Aliza Gur",
+        "Dorinda Stevens"
+      ],
+      "description": "Former OSS officer Alan Holiday, now living in London, is visited on New Year's Eve by Catherine Carrel who says she is a close friend of Jules Lemoine who served with Holiday during the war. Lemoine urgently requests that Holiday...",
+      "director": [
+        "Robert Douglas"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0058402/img",
+      "runtime": "65 min"
+    },
+    {
+      "id": "tt1836953",
+      "type": "movie",
+      "name": "The Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt1836953/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt1836953/img",
+      "cast": [
+        "Evan Bass",
+        "Miriam LaChioma",
+        "Al Thompson"
+      ],
+      "description": "Friends head off to the remote island of Martha's Vineyard to celebrate New Year's Eve and reconnect. As tensions rise, an unforeseen presence halts celebrations and instead turns their holiday into a fight to live through to the ...",
+      "director": [
+        "Ritchie Steven Filippi"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1836953/img",
+      "runtime": "79 min"
+    },
+    {
+      "id": "tt1992147",
+      "type": "movie",
+      "name": "Love Sick Love",
+      "poster": "https://images.metahub.space/poster/medium/tt1992147/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt1992147/img",
+      "cast": [
+        "Lindsay Rose Binder",
+        "Jim Gaffigan",
+        "Dean Kapica"
+      ],
+      "description": "A 'boy meets girl' romance that quickly turns into a twisted thriller. Dori, a sexy siren, traps Norman, a slick New York businessman, and forces him to live through a year of holidays to prove they're a perfect couple. But with D...",
+      "director": [
+        "Christian Charles"
+      ],
+      "genres": [
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt1992147/img",
+      "runtime": "83 min"
+    },
+    {
+      "id": "tt0215370",
+      "type": "movie",
+      "name": "Y2K",
+      "poster": "https://images.metahub.space/poster/medium/tt0215370/img",
+      "releaseInfo": "1999",
+      "background": "https://images.metahub.space/background/medium/tt0215370/img",
+      "cast": [
+        "Ken Olin",
+        "Joe Morton",
+        "Kate Vernon"
+      ],
+      "description": "It's millennium eve. At the stroke of midnight the Y2K computer bug kicks in, causing widespread chaos in the US.",
+      "director": [
+        "Dick Lowry"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "imdbRating": "3.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0215370/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt2049554",
+      "type": "movie",
+      "name": "The Exhibitionists",
+      "poster": "https://images.metahub.space/poster/medium/tt2049554/img",
+      "releaseInfo": "2012",
+      "background": "https://images.metahub.space/background/medium/tt2049554/img",
+      "cast": [
+        "Richard Short",
+        "Pepper Binkley",
+        "Ella Rae Peck"
+      ],
+      "description": "Follow filmmaker Walter Todd over 36 deadly hours as he exploits his closest friends and family during a New Year's Eve party, exposing their darkest secrets and sexual perversions. The Exhibitionists is a pulpy exploration of the...",
+      "director": [
+        "Michael Melamedoff"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "3.7",
+      "logo": "https://images.metahub.space/logo/medium/tt2049554/img",
+      "runtime": "88 min"
+    },
+    {
+      "id": "tt21220612",
+      "type": "movie",
+      "name": "Hello",
+      "poster": "https://images.metahub.space/poster/medium/tt21220612/img",
+      "releaseInfo": "2022",
+      "background": "https://images.metahub.space/background/medium/tt21220612/img",
+      "cast": [
+        "Mahdi Cocci",
+        "Autumn Dial",
+        "Horace Dodd"
+      ],
+      "description": "An emotionally unavailable flight attendant meets a potential love interest and later finds out that her \"perfect guy\" has ulterior motives. As the clock ticks down on New Year's Eve, she must fight to keep her murdered ex-boyfrie...",
+      "director": [
+        "Tamara Bass"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "5.3",
+      "logo": "https://images.metahub.space/logo/medium/tt21220612/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt0295925",
+      "type": "movie",
+      "name": "Death, Deceit & Destiny Aboard the Orient Express",
+      "poster": "https://images.metahub.space/poster/medium/tt0295925/img",
+      "releaseInfo": "2001",
+      "background": "https://images.metahub.space/background/medium/tt0295925/img",
+      "cast": [
+        "Richard Grieco",
+        "Nicky Henson",
+        "Barry Flatman"
+      ],
+      "description": "On New Year's Eve, jaded action movie star Jack Chase is traveling on the Orient Express with the rich and famous. Terrorist leader Tarik and his gang take over the train forcing Chase to become the hero he always just pretended t...",
+      "director": [
+        "Mark Roper"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "imdbRating": "2.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0295925/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
+    },
+    {
       "id": "tt0128232",
       "type": "movie",
       "name": "Ghost Keeper",
@@ -426,29 +812,28 @@
       "runtime": "87 min"
     },
     {
-      "id": "tt0058402",
+      "id": "tt0258534",
       "type": "movie",
-      "name": "Night Train to Paris",
-      "poster": "https://images.metahub.space/poster/medium/tt0058402/img",
-      "releaseInfo": "1964",
-      "background": "https://images.metahub.space/background/medium/tt0058402/img",
+      "name": "Pact with the Devil",
+      "poster": "https://images.metahub.space/poster/medium/tt0258534/img",
+      "releaseInfo": "2003",
+      "background": "https://images.metahub.space/background/medium/tt0258534/img",
       "cast": [
-        "Leslie Nielsen",
-        "Aliza Gur",
-        "Dorinda Stevens"
+        "Malcolm McDowell",
+        "Ethan Erickson",
+        "Victoria Sanchez"
       ],
-      "description": "Former OSS officer Alan Holiday, now living in London, is visited on New Year's Eve by Catherine Carrel who says she is a close friend of Jules Lemoine who served with Holiday during the war. Lemoine urgently requests that Holiday...",
+      "description": "A modern retelling of the Oscar Wilde novel.",
       "director": [
-        "Robert Douglas"
+        "Allan A. Goldstein"
       ],
       "genres": [
-        "Drama",
-        "Mystery",
+        "Horror",
         "Thriller"
       ],
-      "imdbRating": "5.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0058402/img",
-      "runtime": "65 min"
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0258534/img",
+      "runtime": "89 min"
     },
     {
       "id": "tt0082806",
@@ -475,77 +860,52 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt2772092",
+      "id": "tt0495042",
       "type": "movie",
-      "name": "Antisocial",
-      "poster": "https://images.metahub.space/poster/medium/tt2772092/img",
-      "releaseInfo": "2013",
-      "background": "https://images.metahub.space/background/medium/tt2772092/img",
+      "name": "Lost Signal",
+      "poster": "https://images.metahub.space/poster/medium/tt0495042/img",
+      "releaseInfo": "2006",
+      "background": "https://images.metahub.space/background/medium/tt0495042/img",
       "cast": [
-        "Michelle Mylett",
-        "Cody Ray Thompson",
-        "Adam Christie"
+        "Al Santos",
+        "Sandra McCoy",
+        "Brian McNamara"
       ],
-      "description": "Five university friends gather at a house party to ring in the New Year. Unbeknownst to them, an epidemic has erupted outside, causing outbreaks around the world.",
+      "description": "After leaving a New Year's Eve party, Kevin (Al Santos) and Tiffany (Sandra McCoy) find themselves battling the elements as well as inner demons as they try to make their way out of the deep forest.",
       "director": [
-        "Cody Calahan"
+        "Brian McNamara"
       ],
       "genres": [
         "Horror",
-        "Sci-Fi",
         "Thriller"
       ],
-      "imdbRating": "4.5",
-      "logo": "https://images.metahub.space/logo/medium/tt2772092/img",
+      "imdbRating": "3.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0495042/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt0973790",
+      "type": "movie",
+      "name": "Steel Trap",
+      "poster": "https://images.metahub.space/poster/medium/tt0973790/img",
+      "releaseInfo": "2007",
+      "background": "https://images.metahub.space/background/medium/tt0973790/img",
+      "cast": [
+        "Georgia Mackenzie",
+        "Mark Wilson",
+        "Pascal Langdale"
+      ],
+      "description": "Seven guests are invited to an after party on the abandoned floor of an office building, handpicked to play a series sadistic and deadly puzzles.",
+      "director": [
+        "Luis Cámara"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0973790/img",
       "runtime": "89 min"
-    },
-    {
-      "id": "tt0298127",
-      "type": "movie",
-      "name": "Resolution",
-      "poster": "https://images.metahub.space/poster/medium/tt0298127/img",
-      "releaseInfo": "2001",
-      "background": "https://images.metahub.space/background/medium/tt0298127/img",
-      "cast": [
-        "Rob Steinberg",
-        "Stephen Polk",
-        "Sam Sorbo"
-      ],
-      "description": "The last night of the millennium and a suicidal man with a bullet in his head and vengeance on his mind makes his way up the long winding drive to a New Years party winding down...but the party has just begun as he will take them ...",
-      "director": [
-        "Jay Nuzum"
-      ],
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "4.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0298127/img",
-      "runtime": "86 min"
-    },
-    {
-      "id": "tt1836953",
-      "type": "movie",
-      "name": "The Eve",
-      "poster": "https://images.metahub.space/poster/medium/tt1836953/img",
-      "releaseInfo": "2015",
-      "background": "https://images.metahub.space/background/medium/tt1836953/img",
-      "cast": [
-        "Evan Bass",
-        "Miriam LaChioma",
-        "Al Thompson"
-      ],
-      "description": "Friends head off to the remote island of Martha's Vineyard to celebrate New Year's Eve and reconnect. As tensions rise, an unforeseen presence halts celebrations and instead turns their holiday into a fight to live through to the ...",
-      "director": [
-        "Ritchie Steven Filippi"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.0",
-      "logo": "https://images.metahub.space/logo/medium/tt1836953/img",
-      "runtime": "79 min"
     },
     {
       "id": "tt0075620",
@@ -573,52 +933,92 @@
       "runtime": "92 min"
     },
     {
-      "id": "tt2049554",
+      "id": "tt2772092",
       "type": "movie",
-      "name": "The Exhibitionists",
-      "poster": "https://images.metahub.space/poster/medium/tt2049554/img",
-      "releaseInfo": "2012",
-      "background": "https://images.metahub.space/background/medium/tt2049554/img",
+      "name": "Antisocial",
+      "poster": "https://images.metahub.space/poster/medium/tt2772092/img",
+      "releaseInfo": "2013",
+      "background": "https://images.metahub.space/background/medium/tt2772092/img",
       "cast": [
-        "Richard Short",
-        "Pepper Binkley",
-        "Ella Rae Peck"
+        "Michelle Mylett",
+        "Cody Ray Thompson",
+        "Adam Christie"
       ],
-      "description": "Follow filmmaker Walter Todd over 36 deadly hours as he exploits his closest friends and family during a New Year's Eve party, exposing their darkest secrets and sexual perversions. The Exhibitionists is a pulpy exploration of the...",
+      "description": "Five university friends gather at a house party to ring in the New Year. Unbeknownst to them, an epidemic has erupted outside, causing outbreaks around the world.",
       "director": [
-        "Michael Melamedoff"
+        "Cody Calahan"
       ],
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "3.7",
-      "logo": "https://images.metahub.space/logo/medium/tt2049554/img",
-      "runtime": "88 min"
-    },
-    {
-      "id": "tt8456656",
-      "type": "movie",
-      "name": "Happy Horror Days",
-      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020",
-      "background": "https://live.metahub.space/background/medium/tt8456656/img",
-      "cast": [
-        "Brooke Bradshaw",
-        "Wesley Alley",
-        "Whitney Alley"
-      ],
-      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
       "genres": [
         "Horror",
-        "Science Fiction",
-        "Mystery",
-        "Thriller",
-        "Fantasy"
+        "Sci-Fi",
+        "Thriller"
       ],
-      "imdbRating": "2.7",
-      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
-      "runtime": "87 min"
+      "imdbRating": "4.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2772092/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt18937782",
+      "type": "movie",
+      "name": "Followers",
+      "poster": "https://images.metahub.space/poster/medium/tt18937782/img",
+      "releaseInfo": "2024",
+      "description": "As the clock strikes midnight on New Year's Eve, the past rises from the dead to claim its revenge. A year after surviving a brutal attack, a social media influencer and her friends find themselves once again in the crosshairs of a dangerous and relentless dark web cult, thirsting for retribution and willing to stop at nothing to get it.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt13449566",
+      "type": "movie",
+      "name": "WJHC AM",
+      "poster": "https://images.metahub.space/poster/medium/tt13449566/img",
+      "releaseInfo": "2022",
+      "description": "A smart a* DJ wants to start a career in radio, but the only place that will hire him is an old Southern Gospel Radio station. His first night shift happens during Y2K AND the rapture. Literally, all hell breaks loose.",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt2914760",
+      "type": "movie",
+      "name": "Malibu Road",
+      "poster": "https://images.metahub.space/poster/medium/tt2914760/img",
+      "releaseInfo": "2021",
+      "description": "Dr. Raymond Forrester, professor of psychology at UCLA, takes student and Hollywood starlet Dorothy Crowder to a Malibu hotel of questionable reputation. The two ingest LSD, sent in a mysterious package to Forrester, and become some of the first Americans to go on a psychedelic experience. The experience takes a turn for the deadly during New Year's Eve 1960 and now the duo must rediscover reality or be trapped in an endless cycle of sex, drugs and murder in 'paradise.'",
+      "genres": [
+        "Romance",
+        "Mystery",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt4887158",
+      "type": "movie",
+      "name": "Living After Midnight",
+      "poster": "https://images.metahub.space/poster/medium/tt4887158/img",
+      "releaseInfo": "2016",
+      "description": "A group of friends go out for a night on the town on New Years Eve. But after one of them is accidentally shot, the remaining three have to come up with a solution while other circumstances get in the way.",
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt0196221",
+      "type": "movie",
+      "name": "Y2K",
+      "poster": "https://images.metahub.space/poster/medium/tt0196221/img",
+      "releaseInfo": "1999",
+      "description": "On the eve of the new millennium, a nervous military leader assembles a team to help him deal with an unforeseen problem, as they are being alerted of a long missing nuclear missile hidden somewhere deep in the jungle which is set to go off in January 2000, due to the millennium bug! It's up to them to race against time to stop it before it is too late and they are doomed!",
+      "genres": [
+        "Action",
+        "Thriller"
+      ]
     }
   ]
 }

@@ -25,6 +25,97 @@
       "imdbRating": "8.1",
       "logo": "https://images.metahub.space/logo/medium/tt0169858/img",
       "runtime": "87 min"
+    },
+    {
+      "id": "tt0057546",
+      "type": "movie",
+      "name": "The Sword in the Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt0057546/img",
+      "releaseInfo": "1963",
+      "background": "https://images.metahub.space/background/medium/tt0057546/img",
+      "cast": [
+        "Rickie Sorensen",
+        "Sebastian Cabot",
+        "Karl Swenson"
+      ],
+      "description": "A poor boy named Arthur learns the power of love, kindness, knowledge and bravery with the help of a wizard called Merlin in the path to become one of the most beloved kings in English history.",
+      "director": [
+        "Wolfgang Reitherman",
+        "Clyde Geronimi",
+        "David Hand"
+      ],
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbRating": "7.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0057546/img",
+      "runtime": "79 min"
+    },
+    {
+      "id": "tt0324572",
+      "type": "movie",
+      "name": "Winnie the Pooh: A Very Merry Pooh Year",
+      "poster": "https://images.metahub.space/poster/medium/tt0324572/img",
+      "releaseInfo": "2002",
+      "background": "https://images.metahub.space/background/medium/tt0324572/img",
+      "cast": [
+        "Jim Cummings",
+        "Peter Cullen",
+        "John Fiedler"
+      ],
+      "description": "Ring in the season with Winnie The Pooh in a holiday adventure.",
+      "director": [
+        "Gary Katona",
+        "Ed Wexler",
+        "Jamie Mitchell"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": "6.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0324572/img",
+      "runtime": "65 min"
+    },
+    {
+      "id": "tt21445686",
+      "type": "movie",
+      "name": "Batman: The Long Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt21445686/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt21445686/img",
+      "cast": [
+        "Jensen Ackles",
+        "Laila Berzins",
+        "Frances Callier"
+      ],
+      "description": "Atrocious serial killings on holidays in Gotham City send The World's Greatest Detective into action - confronting both organized crime and a unified front of classic DC Super-Villains - while attempting to stop the mysterious mur...",
+      "director": [
+        "Chris Palmer"
+      ],
+      "genres": [
+        "Animation",
+        "Action",
+        "Crime"
+      ],
+      "imdbRating": "7.5",
+      "logo": "https://images.metahub.space/logo/medium/tt21445686/img",
+      "runtime": "169 min"
+    },
+    {
+      "id": "tt15440562",
+      "type": "movie",
+      "name": "The New Years Baby",
+      "poster": "https://images.metahub.space/poster/medium/tt15440562/img",
+      "releaseInfo": "2021",
+      "description": "When smart-talking baby, Benny has a play date with his bestie Becca, Benny introduces her to his new invention: a dimension-hopping space console. The duo takes off on an incredible interstellar journey. Meanwhile, Santa Claus is looking for a Holiday hero to rise as the New Years mascot. Hearing this, several Holiday baddies like Frankenstein, Dracula and even the Baby Reaper all have plans to take over the holiday. But Benny is about to change everything.",
+      "genres": [
+        "Family",
+        "Animation"
+      ]
     }
   ]
 }

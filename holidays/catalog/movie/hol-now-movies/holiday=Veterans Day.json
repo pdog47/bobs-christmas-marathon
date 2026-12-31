@@ -123,6 +123,30 @@
       "runtime": "145 min"
     },
     {
+      "id": "tt0203019",
+      "type": "movie",
+      "name": "Men of Honor",
+      "poster": "https://images.metahub.space/poster/medium/tt0203019/img",
+      "releaseInfo": "2000",
+      "background": "https://images.metahub.space/background/medium/tt0203019/img",
+      "cast": [
+        "Cuba Gooding Jr.",
+        "Robert De Niro",
+        "Charlize Theron"
+      ],
+      "description": "Carl Brashear is an ambitious sharecropper who joins the U.S. Navy to become the world's first black master diver. But as he works through diving training, the racist Master Chief sets out to make Carl's journey as difficult as po...",
+      "director": [
+        "George Tillman Jr."
+      ],
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "imdbRating": "7.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0203019/img",
+      "runtime": "129 min"
+    },
+    {
       "id": "tt0277434",
       "type": "movie",
       "name": "We Were Soldiers",
@@ -146,30 +170,6 @@
       "imdbRating": "7.2",
       "logo": "https://images.metahub.space/logo/medium/tt0277434/img",
       "runtime": "138 min"
-    },
-    {
-      "id": "tt0203019",
-      "type": "movie",
-      "name": "Men of Honor",
-      "poster": "https://images.metahub.space/poster/medium/tt0203019/img",
-      "releaseInfo": "2000",
-      "background": "https://images.metahub.space/background/medium/tt0203019/img",
-      "cast": [
-        "Cuba Gooding Jr.",
-        "Robert De Niro",
-        "Charlize Theron"
-      ],
-      "description": "Carl Brashear is an ambitious sharecropper who joins the U.S. Navy to become the world's first black master diver. But as he works through diving training, the racist Master Chief sets out to make Carl's journey as difficult as po...",
-      "director": [
-        "George Tillman Jr."
-      ],
-      "genres": [
-        "Biography",
-        "Drama"
-      ],
-      "imdbRating": "7.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0203019/img",
-      "runtime": "129 min"
     },
     {
       "id": "tt0942385",

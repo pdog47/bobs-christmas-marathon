@@ -1,31 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0060550",
-      "type": "movie",
-      "name": "It's the Great Pumpkin, Charlie Brown",
-      "poster": "https://images.metahub.space/poster/medium/tt0060550/img",
-      "releaseInfo": "1966",
-      "background": "https://images.metahub.space/background/medium/tt0060550/img",
-      "cast": [
-        "Peter Robbins",
-        "Christopher Shea",
-        "Sally Dryer"
-      ],
-      "description": "The Peanuts gang celebrates Halloween while Linus waits for the Great Pumpkin.",
-      "director": [
-        "Bill Melendez"
-      ],
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "imdbRating": "8.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0060550/img",
-      "runtime": "25 min"
-    },
-    {
       "id": "tt0107688",
       "type": "movie",
       "name": "The Nightmare Before Christmas",
@@ -74,6 +49,31 @@
       "imdbRating": "7.8",
       "logo": "https://images.metahub.space/logo/medium/tt0327597/img",
       "runtime": "100 min"
+    },
+    {
+      "id": "tt0060550",
+      "type": "movie",
+      "name": "It's the Great Pumpkin, Charlie Brown",
+      "poster": "https://images.metahub.space/poster/medium/tt0060550/img",
+      "releaseInfo": "1966",
+      "background": "https://images.metahub.space/background/medium/tt0060550/img",
+      "cast": [
+        "Peter Robbins",
+        "Christopher Shea",
+        "Sally Dryer"
+      ],
+      "description": "The Peanuts gang celebrates Halloween while Linus waits for the Great Pumpkin.",
+      "director": [
+        "Bill Melendez"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "imdbRating": "8.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0060550/img",
+      "runtime": "25 min"
     },
     {
       "id": "tt1623288",

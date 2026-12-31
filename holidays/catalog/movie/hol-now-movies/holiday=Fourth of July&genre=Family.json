@@ -26,31 +26,6 @@
       "runtime": "101 min"
     },
     {
-      "id": "tt0068156",
-      "type": "movie",
-      "name": "1776",
-      "poster": "https://images.metahub.space/poster/medium/tt0068156/img",
-      "releaseInfo": "1972",
-      "background": "https://images.metahub.space/background/medium/tt0068156/img",
-      "cast": [
-        "William Daniels",
-        "Howard Da Silva",
-        "Ken Howard"
-      ],
-      "description": "A musical retelling of the American Revolution's political struggle in the Continental Congress to declare independence.",
-      "director": [
-        "Peter H. Hunt"
-      ],
-      "genres": [
-        "Drama",
-        "Family",
-        "History"
-      ],
-      "imdbRating": "7.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0068156/img",
-      "runtime": "141 min"
-    },
-    {
       "id": "tt0035575",
       "type": "movie",
       "name": "Yankee Doodle Dandy",
@@ -74,6 +49,31 @@
       "imdbRating": "7.6",
       "logo": "https://images.metahub.space/logo/medium/tt0035575/img",
       "runtime": "126 min"
+    },
+    {
+      "id": "tt0068156",
+      "type": "movie",
+      "name": "1776",
+      "poster": "https://images.metahub.space/poster/medium/tt0068156/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0068156/img",
+      "cast": [
+        "William Daniels",
+        "Howard Da Silva",
+        "Ken Howard"
+      ],
+      "description": "A musical retelling of the American Revolution's political struggle in the Continental Congress to declare independence.",
+      "director": [
+        "Peter H. Hunt"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "History"
+      ],
+      "imdbRating": "7.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0068156/img",
+      "runtime": "141 min"
     }
   ]
 }

@@ -1,6 +1,369 @@
 {
   "metas": [
     {
+      "id": "tt8998472",
+      "type": "movie",
+      "name": "You Might Be the Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt8998472/img",
+      "releaseInfo": "2018",
+      "background": "https://images.metahub.space/background/medium/tt8998472/img",
+      "cast": [
+        "Fran Kranz",
+        "Alyson Hannigan",
+        "Brittany S. Hall"
+      ],
+      "description": "A camp counselor suffering from blackouts finds himself surrounded by murder victims. He turns to his horror movie enthusiast friend for advice, and to contend with the idea he may be the killer.",
+      "director": [
+        "Brett Simmons"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt8998472/img",
+      "runtime": "92 min"
+    },
+    {
+      "id": "tt2118624",
+      "type": "movie",
+      "name": "The Final Girls",
+      "poster": "https://images.metahub.space/poster/medium/tt2118624/img",
+      "releaseInfo": "2015",
+      "background": "https://images.metahub.space/background/medium/tt2118624/img",
+      "cast": [
+        "Taissa Farmiga",
+        "Malin Akerman",
+        "Adam Devine"
+      ],
+      "description": "A young woman grieving the loss of her mother, a famous scream queen from the 1980s, finds herself pulled into the world of her mom's most famous movie. Reunited, the women must fight off the film's maniacal killer.",
+      "director": [
+        "Todd Strauss-Schulson"
+      ],
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": "6.5",
+      "logo": "https://images.metahub.space/logo/medium/tt2118624/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt2190838",
+      "type": "movie",
+      "name": "Stage Fright",
+      "poster": "https://images.metahub.space/poster/medium/tt2190838/img",
+      "releaseInfo": "2014",
+      "background": "https://images.metahub.space/background/medium/tt2190838/img",
+      "cast": [
+        "Allie MacDonald",
+        "Meat Loaf",
+        "Douglas Smith"
+      ],
+      "description": "A snobby musical theater camp is terrorized by a blood-thirsty killer who hates musical theater.",
+      "director": [
+        "Jerome Sable"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Musical"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt2190838/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0092744",
+      "type": "movie",
+      "name": "Cheerleader Camp",
+      "poster": "https://images.metahub.space/poster/medium/tt0092744/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0092744/img",
+      "cast": [
+        "Betsy Russell",
+        "Leif Garrett",
+        "Lucinda Dickey"
+      ],
+      "description": "A group of cheerleaders become the targets of an unknown killer at a remote summer camp.",
+      "director": [
+        "John Quinn"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "4.7",
+      "logo": "https://images.metahub.space/logo/medium/tt0092744/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0096118",
+      "type": "movie",
+      "name": "Sleepaway Camp II: Unhappy Campers",
+      "poster": "https://images.metahub.space/poster/medium/tt0096118/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0096118/img",
+      "cast": [
+        "Pamela Springsteen",
+        "Renée Estevez",
+        "Tony Higgins"
+      ],
+      "description": "A sex-changed slasher returns as a camp counselor.",
+      "director": [
+        "Michael A. Simpson"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "imdbRating": "5.5",
+      "logo": "https://images.metahub.space/logo/medium/tt0096118/img",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt0134167",
+      "type": "movie",
+      "name": "Twisted Nightmare",
+      "poster": "https://images.metahub.space/poster/medium/tt0134167/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0134167/img",
+      "cast": [
+        "Rhonda Gray",
+        "Cleve Hall",
+        "Robert Padilla"
+      ],
+      "description": "Group of teens visits childhood summer camp. Members start vanishing mysteriously. Survivors suspect link to prior death of disabled child. Hunt for truth as disappearances escalate.",
+      "director": [
+        "Paul Hunt"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0134167/img",
+      "runtime": "94 min"
+    },
+    {
+      "id": "tt0094070",
+      "type": "movie",
+      "name": "Summer Camp Nightmare",
+      "poster": "https://images.metahub.space/poster/medium/tt0094070/img",
+      "releaseInfo": "1986",
+      "background": "https://images.metahub.space/background/medium/tt0094070/img",
+      "cast": [
+        "Chuck Connors",
+        "Charlie Stratton",
+        "Harold Pruett"
+      ],
+      "description": "A group of campers revolt against their strict camp director and take over the camp for themselves.",
+      "director": [
+        "Bert L. Dragin"
+      ],
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0094070/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0086320",
+      "type": "movie",
+      "name": "Sleepaway Camp",
+      "poster": "https://images.metahub.space/poster/medium/tt0086320/img",
+      "releaseInfo": "1983",
+      "background": "https://images.metahub.space/background/medium/tt0086320/img",
+      "cast": [
+        "Felissa Rose",
+        "Jonathan Tiersten",
+        "Karen Fields"
+      ],
+      "description": "Bunks and showers are a mad stabber's beat at a summer camp strictly for teens.",
+      "director": [
+        "Robert Hiltzik"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://images.metahub.space/logo/medium/tt0086320/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt0082118",
+      "type": "movie",
+      "name": "The Burning",
+      "poster": "https://images.metahub.space/poster/medium/tt0082118/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082118/img",
+      "cast": [
+        "Brian Matthews",
+        "Leah Ayres",
+        "Brian Backer"
+      ],
+      "description": "Abusive former summer camp caretaker Cropsy, horribly burned from a prank gone wrong five years earlier, lurks around upstate NY summer Camp Stonewater with garden shears and bent on killing the teenagers responsible for his disfi...",
+      "director": [
+        "Tony Maylam"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0082118/img",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt0082592",
+      "type": "movie",
+      "name": "Just Before Dawn",
+      "poster": "https://images.metahub.space/poster/medium/tt0082592/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082592/img",
+      "cast": [
+        "George Kennedy",
+        "Mike Kellin",
+        "Chris Lemmon"
+      ],
+      "description": "Five young people venture into the backwoods of Oregon to claim a property, and find themselves being stalked by a hulking, machete-wielding psychopath.",
+      "director": [
+        "Jeff Lieberman"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0082592/img",
+      "runtime": "90 min"
+    },
+    {
+      "id": "tt0082696",
+      "type": "movie",
+      "name": "Madman",
+      "poster": "https://images.metahub.space/poster/medium/tt0082696/img",
+      "releaseInfo": "1981",
+      "background": "https://images.metahub.space/background/medium/tt0082696/img",
+      "cast": [
+        "Gaylen Ross",
+        "Tony Nunziata",
+        "Harriet Bass"
+      ],
+      "description": "A legendary psychopathic murderer stalks a summer camp.",
+      "director": [
+        "Joe Giannone"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0082696/img",
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt0080761",
+      "type": "movie",
+      "name": "Friday the 13th",
+      "poster": "https://images.metahub.space/poster/medium/tt0080761/img",
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0080761/img",
+      "cast": [
+        "Betsy Palmer",
+        "Adrienne King",
+        "Jeannine Taylor"
+      ],
+      "description": "A group of teenage camp counselors attempt to re-open an abandoned summer camp with a tragic past, but they are stalked by a mysterious, relentless killer.",
+      "director": [
+        "Sean S. Cunningham"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://images.metahub.space/logo/medium/tt0080761/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt4045450",
+      "type": "movie",
+      "name": "I Know What You Did Last Summer",
+      "poster": "https://images.metahub.space/poster/medium/tt4045450/img",
+      "releaseInfo": "2025",
+      "background": "https://images.metahub.space/background/medium/tt4045450/img",
+      "cast": [
+        "Madelyn Cline",
+        "Chase Sui Wonders",
+        "Jonah Hauer-King"
+      ],
+      "description": "A group of friends are terrorised by a mysterious killer who knows about a gruesome incident from their past.",
+      "director": [
+        "Jennifer Kaytin Robinson"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "imdbRating": "5.1",
+      "logo": "https://images.metahub.space/logo/medium/tt4045450/img"
+    },
+    {
+      "id": "tt10342730",
+      "type": "movie",
+      "name": "Spiral",
+      "poster": "https://images.metahub.space/poster/medium/tt10342730/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt10342730/img",
+      "cast": [
+        "Chris Rock",
+        "Samuel L. Jackson",
+        "Max Minghella"
+      ],
+      "description": "In this new chapter from the Book of Saw, a detective and his partner investigate grisly murders that are eerily reminiscent of the past.",
+      "director": [
+        "Darren Lynn Bousman"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.2",
+      "logo": "https://images.metahub.space/logo/medium/tt10342730/img",
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt9821834",
+      "type": "movie",
+      "name": "Re-Elected",
+      "poster": "https://images.metahub.space/poster/medium/tt9821834/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt9821834/img",
+      "cast": [
+        "Natasha Mercado",
+        "Cameron Gilliam",
+        "Chloe Mikala"
+      ],
+      "description": "Friends battle former U.S. presidents when they come back from the dead as zombies on the Fourth of July.",
+      "director": [
+        "Max Radbill"
+      ],
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "imdbRating": "3.5",
+      "logo": "https://live.metahub.space/logo/medium/tt9821834/img",
+      "runtime": "82 min"
+    },
+    {
       "id": "tt1396484",
       "type": "movie",
       "name": "It",
@@ -2087,367 +2450,6 @@
       "imdbRating": "5.8",
       "logo": "https://images.metahub.space/logo/medium/tt0878695/img",
       "runtime": "79 min"
-    },
-    {
-      "id": "tt1002992",
-      "type": "movie",
-      "name": "House of Fears",
-      "poster": "https://images.metahub.space/poster/medium/tt1002992/img",
-      "releaseInfo": "2007",
-      "background": "https://images.metahub.space/background/medium/tt1002992/img",
-      "cast": [
-        "K. Danor Gerald",
-        "Cydney Neil",
-        "Kelvin Clayton"
-      ],
-      "description": "The night before a local haunted house opens for Halloween, six friends sneak in for a few hours of fun. Soon after entering, they find themselves trapped inside with no way out. Their evening of fun rapidly turns into their worst...",
-      "director": [
-        "Ryan Little"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.6",
-      "logo": "https://images.metahub.space/logo/medium/tt1002992/img",
-      "runtime": "86 min"
-    },
-    {
-      "id": "tt0810444",
-      "type": "movie",
-      "name": "The Pumpkin Karver",
-      "poster": "https://images.metahub.space/poster/medium/tt0810444/img",
-      "releaseInfo": "2006",
-      "background": "https://images.metahub.space/background/medium/tt0810444/img",
-      "cast": [
-        "Michael Zara",
-        "Amy Weber",
-        "Brian Kary"
-      ],
-      "description": "After mistaking him for a masked killer, Jonathan fatally stabbed his sister's boyfriend on Halloween. One year later to the day, the siblings find themselves fighting for their lives against a very familiar masked murderer.",
-      "director": [
-        "Robert Mann"
-      ],
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "3.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0810444/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt0384286",
-      "type": "movie",
-      "name": "Cry Wolf",
-      "poster": "https://images.metahub.space/poster/medium/tt0384286/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0384286/img",
-      "cast": [
-        "Julian Morris",
-        "Lindy Booth",
-        "Jared Padalecki"
-      ],
-      "description": "Eight unsuspecting high school seniors at a posh boarding school, who delight themselves on playing games of lies, come face-to-face with terror and learn that nobody believes a liar - even when they're telling the truth.",
-      "director": [
-        "Jeff Wadlow"
-      ],
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
-      ],
-      "imdbRating": "5.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0384286/img",
-      "runtime": "90 min"
-    },
-    {
-      "id": "tt0428212",
-      "type": "movie",
-      "name": "All Souls Day: Dia de los Muertos",
-      "poster": "https://images.metahub.space/poster/medium/tt0428212/img",
-      "releaseInfo": "2005",
-      "background": "https://images.metahub.space/background/medium/tt0428212/img",
-      "cast": [
-        "Marisa Ramirez",
-        "Travis Wester",
-        "Nichole Hiltz"
-      ],
-      "description": "During a Day of the Dead celebration, the dead come to life to prey upon the living.",
-      "director": [
-        "Jeremy Kasten"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "3.7",
-      "logo": "https://images.metahub.space/logo/medium/tt0428212/img",
-      "runtime": "88 min"
-    },
-    {
-      "id": "tt0356159",
-      "type": "movie",
-      "name": "Hellbent",
-      "poster": "https://images.metahub.space/poster/medium/tt0356159/img",
-      "releaseInfo": "2004",
-      "background": "https://images.metahub.space/background/medium/tt0356159/img",
-      "cast": [
-        "Dylan Fergus",
-        "Bryan Kirkwood",
-        "Hank Harris"
-      ],
-      "description": "Halloween in West Hollywood, two guys making out in a park are interrupted by a serial killer. Later that night, a group of gay kids decide to visit to the site of the murders.",
-      "director": [
-        "Paul Etheredge"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "5.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0356159/img",
-      "runtime": "85 min"
-    },
-    {
-      "id": "tt0380687",
-      "type": "movie",
-      "name": "Satan's Little Helper",
-      "poster": "https://images.metahub.space/poster/medium/tt0380687/img",
-      "releaseInfo": "2004",
-      "background": "https://images.metahub.space/background/medium/tt0380687/img",
-      "cast": [
-        "Alexander Brickel",
-        "Katheryn Winnick",
-        "Stephen Graham"
-      ],
-      "description": "A naive young boy unknowingly becomes the pawn of a serial killer.",
-      "director": [
-        "Jeff Lieberman"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "5.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0380687/img",
-      "runtime": "100 min"
-    },
-    {
-      "id": "tt0251736",
-      "type": "movie",
-      "name": "House of 1000 Corpses",
-      "poster": "https://images.metahub.space/poster/medium/tt0251736/img",
-      "releaseInfo": "2003",
-      "background": "https://images.metahub.space/background/medium/tt0251736/img",
-      "cast": [
-        "Sid Haig",
-        "Karen Black",
-        "Bill Moseley"
-      ],
-      "description": "Two young couples traveling across the backwoods of Texas searching for urban legends of murder end up as prisoners of a bizarre and sadistic backwater family of serial killers.",
-      "director": [
-        "Rob Zombie"
-      ],
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0251736/img",
-      "runtime": "89 min"
-    },
-    {
-      "id": "tt0318040",
-      "type": "movie",
-      "name": "Evil Breed: The Legend of Samhain",
-      "poster": "https://images.metahub.space/poster/medium/tt0318040/img",
-      "releaseInfo": "2003",
-      "background": "https://images.metahub.space/background/medium/tt0318040/img",
-      "cast": [
-        "Bobbie Phillips",
-        "HoJo Rose",
-        "Ginger Lynn"
-      ],
-      "description": "Two American tourists on a romantic camping trip are brutally murdered. A few days later during the ancient festival of Samhain a group of US college students moves into a beautiful cottage surrounded by a lush forest and a majest...",
-      "director": [
-        "Christian Viel"
-      ],
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "imdbRating": "3.2",
-      "logo": "https://images.metahub.space/logo/medium/tt0318040/img",
-      "runtime": "78 min"
-    },
-    {
-      "id": "tt0220506",
-      "type": "movie",
-      "name": "Halloween: Resurrection",
-      "poster": "https://images.metahub.space/poster/medium/tt0220506/img",
-      "releaseInfo": "2002",
-      "background": "https://images.metahub.space/background/medium/tt0220506/img",
-      "cast": [
-        "Jamie Lee Curtis",
-        "Busta Rhymes",
-        "Brad Loree"
-      ],
-      "description": "Three years after he last terrorized his sister, Michael Myers confronts her again, before traveling to Haddonfield to deal with the cast and crew of a reality show which is being broadcast from his old home.",
-      "director": [
-        "Rick Rosenthal"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "3.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0220506/img",
-      "runtime": "89 min"
-    },
-    {
-      "id": "tt0210070",
-      "type": "movie",
-      "name": "Ginger Snaps",
-      "poster": "https://images.metahub.space/poster/medium/tt0210070/img",
-      "releaseInfo": "2000",
-      "background": "https://images.metahub.space/background/medium/tt0210070/img",
-      "cast": [
-        "Emily Perkins",
-        "Katharine Isabelle",
-        "Kris Lemche"
-      ],
-      "description": "Two death-obsessed sisters, outcasts in their suburban neighborhood, must deal with the tragic consequences when one of them is bitten by a deadly werewolf.",
-      "director": [
-        "John Fawcett"
-      ],
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "6.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0210070/img",
-      "runtime": "108 min"
-    },
-    {
-      "id": "tt0138510",
-      "type": "movie",
-      "name": "Idle Hands",
-      "poster": "https://images.metahub.space/poster/medium/tt0138510/img",
-      "releaseInfo": "1999",
-      "background": "https://images.metahub.space/background/medium/tt0138510/img",
-      "cast": [
-        "Devon Sawa",
-        "Seth Green",
-        "Elden Henson"
-      ],
-      "description": "A teenage slacker's right hand becomes possessed with murderous intent.",
-      "director": [
-        "Rodman Flender"
-      ],
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://images.metahub.space/logo/medium/tt0138510/img",
-      "runtime": "92 min"
-    },
-    {
-      "id": "tt0120694",
-      "type": "movie",
-      "name": "Halloween H20: 20 Years Later",
-      "poster": "https://images.metahub.space/poster/medium/tt0120694/img",
-      "releaseInfo": "1998",
-      "background": "https://images.metahub.space/background/medium/tt0120694/img",
-      "cast": [
-        "Jamie Lee Curtis",
-        "Josh Hartnett",
-        "Adam Arkin"
-      ],
-      "description": "Laurie Strode, now the dean of a Northern California private school with an assumed name, must battle the Shape one last time, as the life of her own son hangs in the balance.",
-      "director": [
-        "Steve Miner"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "5.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0120694/img",
-      "runtime": "86 min"
-    },
-    {
-      "id": "tt0113253",
-      "type": "movie",
-      "name": "Halloween: The Curse of Michael Myers",
-      "poster": "https://images.metahub.space/poster/medium/tt0113253/img",
-      "releaseInfo": "1995",
-      "background": "https://images.metahub.space/background/medium/tt0113253/img",
-      "cast": [
-        "Donald Pleasence",
-        "Paul Rudd",
-        "Marianne Hagan"
-      ],
-      "description": "Six years after Michael Myers last terrorized Haddonfield, he returns there in pursuit of his niece, Jamie Lloyd, who has escaped with her newborn child, for which Michael and a mysterious cult have sinister plans.",
-      "director": [
-        "Joe Chappelle"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "4.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0113253/img",
-      "runtime": "88 min"
-    },
-    {
-      "id": "tt0113449",
-      "type": "movie",
-      "name": "Jack-O",
-      "poster": "https://images.metahub.space/poster/medium/tt0113449/img",
-      "releaseInfo": "1995",
-      "background": "https://images.metahub.space/background/medium/tt0113449/img",
-      "cast": [
-        "Linnea Quigley",
-        "Maddisen K. Krown",
-        "Gary Doles"
-      ],
-      "description": "Teens vandalize a grave on Halloween and accidentally free an evil being called Jack-O.",
-      "director": [
-        "Steve Latshaw"
-      ],
-      "genres": [
-        "Horror"
-      ],
-      "imdbRating": "3.5",
-      "logo": "https://images.metahub.space/logo/medium/tt0113449/img",
-      "runtime": "88 min"
-    },
-    {
-      "id": "tt0110667",
-      "type": "movie",
-      "name": "Night of the Demons 2",
-      "poster": "https://images.metahub.space/poster/medium/tt0110667/img",
-      "releaseInfo": "1994",
-      "background": "https://images.metahub.space/background/medium/tt0110667/img",
-      "cast": [
-        "Cristi Harris",
-        "Darin Heames",
-        "Bobby Jacoby"
-      ],
-      "description": "High school students throw a Halloween party in a mansion haunted by a young demon.",
-      "director": [
-        "Brian Trenchard-Smith"
-      ],
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0110667/img",
-      "runtime": "96 min"
     }
   ]
 }

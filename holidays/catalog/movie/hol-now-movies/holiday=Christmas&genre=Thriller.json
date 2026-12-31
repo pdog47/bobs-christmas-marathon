@@ -51,31 +51,6 @@
       "runtime": "127 min"
     },
     {
-      "id": "tt0054687",
-      "type": "movie",
-      "name": "Blast of Silence",
-      "poster": "https://images.metahub.space/poster/medium/tt0054687/img",
-      "releaseInfo": "1961",
-      "background": "https://images.metahub.space/background/medium/tt0054687/img",
-      "cast": [
-        "Allen Baron",
-        "Molly McCarthy",
-        "Larry Tucker"
-      ],
-      "description": "A hired killer from Cleveland has a job to do on a second-string mob boss in New York, but a special girl from his past and a gun dealer with pet rats get in his way.",
-      "director": [
-        "Allen Baron"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "7.4",
-      "logo": "https://images.metahub.space/logo/medium/tt0054687/img",
-      "runtime": "77 min"
-    },
-    {
       "id": "tt0071222",
       "type": "movie",
       "name": "Black Christmas",
@@ -124,6 +99,31 @@
       "imdbRating": "6.7",
       "logo": "https://images.metahub.space/logo/medium/tt12003946/img",
       "runtime": "112 min"
+    },
+    {
+      "id": "tt0054687",
+      "type": "movie",
+      "name": "Blast of Silence",
+      "poster": "https://images.metahub.space/poster/medium/tt0054687/img",
+      "releaseInfo": "1961",
+      "background": "https://images.metahub.space/background/medium/tt0054687/img",
+      "cast": [
+        "Allen Baron",
+        "Molly McCarthy",
+        "Larry Tucker"
+      ],
+      "description": "A hired killer from Cleveland has a job to do on a second-string mob boss in New York, but a special girl from his past and a gun dealer with pet rats get in his way.",
+      "director": [
+        "Allen Baron"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": "7.4",
+      "logo": "https://images.metahub.space/logo/medium/tt0054687/img",
+      "runtime": "77 min"
     },
     {
       "id": "tt4443658",
@@ -175,81 +175,6 @@
       "runtime": "104 min"
     },
     {
-      "id": "tt0039372",
-      "type": "movie",
-      "name": "Fear in the Night",
-      "poster": "https://images.metahub.space/poster/medium/tt0039372/img",
-      "releaseInfo": "1946",
-      "background": "https://live.metahub.space/background/medium/tt0039372/img",
-      "cast": [
-        "Paul Kelly",
-        "DeForest Kelley",
-        "Ann Doran"
-      ],
-      "description": "The dream is unusually vivid: Bank employee Vince Grayson finds himself murdering a man in a sinister octagonal-shaped room lined with mirrors while a mysterious woman breaks into a safe. It is so vivid that Vince suspects it may have really happened. To get the dream off his mind, he goes on a picnic with some relatives. When a thunderstorm forces his party into a nearby mansion, Vince discovers that the bizarre room does exist, and it means nothing but trouble.",
-      "director": [
-        "Maxwell Shane"
-      ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "6.3",
-      "logo": "https://live.metahub.space/logo/medium/tt0039372/img",
-      "runtime": "72 min"
-    },
-    {
-      "id": "tt0068708",
-      "type": "movie",
-      "name": "Home for the Holidays",
-      "poster": "https://images.metahub.space/poster/medium/tt0068708/img",
-      "releaseInfo": "1972",
-      "background": "https://live.metahub.space/background/medium/tt0068708/img",
-      "cast": [
-        "Jessica Walter",
-        "Sally Field",
-        "Jill Haworth"
-      ],
-      "description": "An ailing man summons his four daughters home for Christmas and asks them to kill his new wife, who he suspects is poisoning him.",
-      "director": [
-        "John Llewellyn Moxey"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller",
-        "TV Movie"
-      ],
-      "imdbRating": "6.2",
-      "logo": "https://live.metahub.space/logo/medium/tt0068708/img",
-      "runtime": "73 min"
-    },
-    {
-      "id": "tt0067983",
-      "type": "movie",
-      "name": "Whoever Slew Auntie Roo?",
-      "poster": "https://images.metahub.space/poster/medium/tt0067983/img",
-      "releaseInfo": "1972",
-      "background": "https://images.metahub.space/background/medium/tt0067983/img",
-      "cast": [
-        "Shelley Winters",
-        "Mark Lester",
-        "Chloe Franks"
-      ],
-      "description": "A demented widow lures unsuspecting children into her mansion in a bizarre \"Hansel and Gretel\" twist.",
-      "director": [
-        "Curtis Harrington"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "6.1",
-      "logo": "https://images.metahub.space/logo/medium/tt0067983/img",
-      "runtime": "91 min"
-    },
-    {
       "id": "tt0099740",
       "type": "movie",
       "name": "Hardware",
@@ -273,55 +198,6 @@
       "imdbRating": "6.0",
       "logo": "https://images.metahub.space/logo/medium/tt0099740/img",
       "runtime": "94 min"
-    },
-    {
-      "id": "tt0181012",
-      "type": "movie",
-      "name": "Sole Survivor",
-      "poster": "https://images.metahub.space/poster/medium/tt0181012/img",
-      "releaseInfo": "1984",
-      "background": "https://images.metahub.space/background/medium/tt0181012/img",
-      "cast": [
-        "Anita Skinner",
-        "Caren L. Larkey",
-        "Peggy McClure"
-      ],
-      "description": "The lone survivor of a plane crash is haunted by feeling unworthy to have survived. Dead people start coming after her to collect her.",
-      "director": [
-        "Thom Eberhardt"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "6.0",
-      "logo": "https://images.metahub.space/logo/medium/tt0181012/img",
-      "runtime": "85 min"
-    },
-    {
-      "id": "tt1172571",
-      "type": "movie",
-      "name": "The Children",
-      "poster": "https://images.metahub.space/poster/medium/tt1172571/img",
-      "releaseInfo": "2008",
-      "background": "https://images.metahub.space/background/medium/tt1172571/img",
-      "cast": [
-        "Eva Birthistle",
-        "Stephen Campbell Moore",
-        "Jeremy Sheffield"
-      ],
-      "description": "A relaxing Christmas vacation turns into a terrifying fight for survival as the children begin to turn on their parents.",
-      "director": [
-        "Tom Shankland"
-      ],
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "5.9",
-      "logo": "https://images.metahub.space/logo/medium/tt1172571/img",
-      "runtime": "85 min"
     },
     {
       "id": "tt0804516",
@@ -349,28 +225,53 @@
       "runtime": "98 min"
     },
     {
-      "id": "tt0095125",
+      "id": "tt1172571",
       "type": "movie",
-      "name": "Faceless",
-      "poster": "https://images.metahub.space/poster/medium/tt0095125/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0095125/img",
+      "name": "The Children",
+      "poster": "https://images.metahub.space/poster/medium/tt1172571/img",
+      "releaseInfo": "2008",
+      "background": "https://images.metahub.space/background/medium/tt1172571/img",
       "cast": [
-        "Helmut Berger",
-        "Brigitte Lahaie",
-        "Telly Savalas"
+        "Eva Birthistle",
+        "Stephen Campbell Moore",
+        "Jeremy Sheffield"
       ],
-      "description": "When model Barbara Hallen disappears in France, her father's private detective traces her steps to a private plastic surgery clinic run by Dr.Flamand.",
+      "description": "A relaxing Christmas vacation turns into a terrifying fight for survival as the children begin to turn on their parents.",
       "director": [
-        "Jesús Franco"
+        "Tom Shankland"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "5.9",
+      "logo": "https://images.metahub.space/logo/medium/tt1172571/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt0067983",
+      "type": "movie",
+      "name": "Whoever Slew Auntie Roo?",
+      "poster": "https://images.metahub.space/poster/medium/tt0067983/img",
+      "releaseInfo": "1972",
+      "background": "https://images.metahub.space/background/medium/tt0067983/img",
+      "cast": [
+        "Shelley Winters",
+        "Mark Lester",
+        "Chloe Franks"
+      ],
+      "description": "A demented widow lures unsuspecting children into her mansion in a bizarre \"Hansel and Gretel\" twist.",
+      "director": [
+        "Curtis Harrington"
       ],
       "genres": [
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "5.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0095125/img",
-      "runtime": "98 min"
+      "imdbRating": "6.1",
+      "logo": "https://images.metahub.space/logo/medium/tt0067983/img",
+      "runtime": "91 min"
     },
     {
       "id": "tt0088117",
@@ -397,6 +298,105 @@
       "runtime": "79 min"
     },
     {
+      "id": "tt0039372",
+      "type": "movie",
+      "name": "Fear in the Night",
+      "poster": "https://images.metahub.space/poster/medium/tt0039372/img",
+      "releaseInfo": "1946",
+      "background": "https://live.metahub.space/background/medium/tt0039372/img",
+      "cast": [
+        "Paul Kelly",
+        "DeForest Kelley",
+        "Ann Doran"
+      ],
+      "description": "The dream is unusually vivid: Bank employee Vince Grayson finds himself murdering a man in a sinister octagonal-shaped room lined with mirrors while a mysterious woman breaks into a safe. It is so vivid that Vince suspects it may have really happened. To get the dream off his mind, he goes on a picnic with some relatives. When a thunderstorm forces his party into a nearby mansion, Vince discovers that the bizarre room does exist, and it means nothing but trouble.",
+      "director": [
+        "Maxwell Shane"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "6.3",
+      "logo": "https://live.metahub.space/logo/medium/tt0039372/img",
+      "runtime": "72 min"
+    },
+    {
+      "id": "tt0181012",
+      "type": "movie",
+      "name": "Sole Survivor",
+      "poster": "https://images.metahub.space/poster/medium/tt0181012/img",
+      "releaseInfo": "1984",
+      "background": "https://images.metahub.space/background/medium/tt0181012/img",
+      "cast": [
+        "Anita Skinner",
+        "Caren L. Larkey",
+        "Peggy McClure"
+      ],
+      "description": "The lone survivor of a plane crash is haunted by feeling unworthy to have survived. Dead people start coming after her to collect her.",
+      "director": [
+        "Thom Eberhardt"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "6.0",
+      "logo": "https://images.metahub.space/logo/medium/tt0181012/img",
+      "runtime": "85 min"
+    },
+    {
+      "id": "tt0068708",
+      "type": "movie",
+      "name": "Home for the Holidays",
+      "poster": "https://images.metahub.space/poster/medium/tt0068708/img",
+      "releaseInfo": "1972",
+      "background": "https://live.metahub.space/background/medium/tt0068708/img",
+      "cast": [
+        "Jessica Walter",
+        "Sally Field",
+        "Jill Haworth"
+      ],
+      "description": "An ailing man summons his four daughters home for Christmas and asks them to kill his new wife, who he suspects is poisoning him.",
+      "director": [
+        "John Llewellyn Moxey"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller",
+        "TV Movie"
+      ],
+      "imdbRating": "6.2",
+      "logo": "https://live.metahub.space/logo/medium/tt0068708/img",
+      "runtime": "73 min"
+    },
+    {
+      "id": "tt0095125",
+      "type": "movie",
+      "name": "Faceless",
+      "poster": "https://images.metahub.space/poster/medium/tt0095125/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0095125/img",
+      "cast": [
+        "Helmut Berger",
+        "Brigitte Lahaie",
+        "Telly Savalas"
+      ],
+      "description": "When model Barbara Hallen disappears in France, her father's private detective traces her steps to a private plastic surgery clinic run by Dr.Flamand.",
+      "director": [
+        "Jesús Franco"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0095125/img",
+      "runtime": "98 min"
+    },
+    {
       "id": "tt0085385",
       "type": "movie",
       "name": "Curtains",
@@ -420,6 +420,30 @@
       "imdbRating": "5.6",
       "logo": "https://images.metahub.space/logo/medium/tt0085385/img",
       "runtime": "89 min"
+    },
+    {
+      "id": "tt20114976",
+      "type": "movie",
+      "name": "The Sacrifice Game",
+      "poster": "https://images.metahub.space/poster/medium/tt20114976/img",
+      "releaseInfo": "2023",
+      "background": "https://images.metahub.space/background/medium/tt20114976/img",
+      "cast": [
+        "Mena Massoud",
+        "Olivia Scott Welch",
+        "Chloë Levine"
+      ],
+      "description": "It's bad enough that boarding school students Samantha and Clara can't go home for the holidays, but things take a deadly turn when a murderous gang arrives on their doorstep - just in time for Christmas.",
+      "director": [
+        "Jenn Wexler"
+      ],
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.4",
+      "logo": "https://images.metahub.space/logo/medium/tt20114976/img",
+      "runtime": "99 min"
     },
     {
       "id": "tt0082497",
@@ -471,28 +495,53 @@
       "runtime": "94 min"
     },
     {
-      "id": "tt20114976",
+      "id": "tt0071988",
       "type": "movie",
-      "name": "The Sacrifice Game",
-      "poster": "https://images.metahub.space/poster/medium/tt20114976/img",
-      "releaseInfo": "2023",
-      "background": "https://images.metahub.space/background/medium/tt20114976/img",
+      "name": "Persecution",
+      "poster": "https://images.metahub.space/poster/medium/tt0071988/img",
+      "releaseInfo": "1974",
+      "background": "https://live.metahub.space/background/medium/tt0071988/img",
       "cast": [
-        "Mena Massoud",
-        "Olivia Scott Welch",
-        "Chloë Levine"
+        "Lana Turner",
+        "Trevor Howard",
+        "Ralph Bates"
       ],
-      "description": "It's bad enough that boarding school students Samantha and Clara can't go home for the holidays, but things take a deadly turn when a murderous gang arrives on their doorstep - just in time for Christmas.",
+      "description": "A cat lover (Lana Turner) kills her husband, blackmails her lover (Trevor Howard) and torments her son (Ralph Bates).",
       "director": [
-        "Jenn Wexler"
+        "Don Chaffey"
       ],
       "genres": [
         "Horror",
+        "Drama",
         "Thriller"
       ],
-      "imdbRating": "5.4",
-      "logo": "https://images.metahub.space/logo/medium/tt20114976/img",
-      "runtime": "99 min"
+      "imdbRating": "4.6",
+      "logo": "https://live.metahub.space/logo/medium/tt0071988/img",
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt5565200",
+      "type": "movie",
+      "name": "Let's Kill Grandpa This Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt5565200/img",
+      "releaseInfo": "2017",
+      "background": "https://live.metahub.space/background/medium/tt5565200/img",
+      "cast": [
+        "Diana Bologna",
+        "Alexandra Cohler",
+        "Brian Gianci"
+      ],
+      "description": "A downtrodden unemployed pushover is lured into a sordid family conspiracy to murder his wife's grandfather on Christmas day.",
+      "director": [
+        "Brian Gianci"
+      ],
+      "genres": [
+        "Thriller",
+        "Comedy"
+      ],
+      "imdbRating": "4.2",
+      "logo": "https://live.metahub.space/logo/medium/tt5565200/img",
+      "runtime": "79 min"
     },
     {
       "id": "tt11261830",
@@ -520,29 +569,52 @@
       "runtime": "96 min"
     },
     {
-      "id": "tt12059016",
+      "id": "tt0094969",
       "type": "movie",
-      "name": "Red Snow",
-      "poster": "https://images.metahub.space/poster/medium/tt12059016/img",
-      "releaseInfo": "2021",
-      "background": "https://images.metahub.space/background/medium/tt12059016/img",
+      "name": "Deadly Dreams",
+      "poster": "https://images.metahub.space/poster/medium/tt0094969/img",
+      "releaseInfo": "1988",
+      "background": "https://images.metahub.space/background/medium/tt0094969/img",
       "cast": [
-        "Dennice Cisneros",
-        "Nico Bellamy",
-        "Laura Kennon"
+        "Mitchell Anderson",
+        "Juliette Cummins",
+        "Xander Berkeley"
       ],
-      "description": "A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe.",
+      "description": "From the director of the highly acclaimed \"Body Chemistry,\" comes a frightening excursion into terror. Alex is caught in a web of distrust between his brother, his best friend, a beautiful stranger and the renewed dreams of the sl...",
       "director": [
-        "Sean Nichols Lynch"
+        "Kristine Peterson"
       ],
       "genres": [
-        "Comedy",
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "5.0",
-      "logo": "https://images.metahub.space/logo/medium/tt12059016/img",
-      "runtime": "80 min"
+      "imdbRating": "4.8",
+      "logo": "https://images.metahub.space/logo/medium/tt0094969/img",
+      "runtime": "79 min"
+    },
+    {
+      "id": "tt8456656",
+      "type": "movie",
+      "name": "Happy Horror Days",
+      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
+      "releaseInfo": "2020",
+      "background": "https://live.metahub.space/background/medium/tt8456656/img",
+      "cast": [
+        "Brooke Bradshaw",
+        "Wesley Alley",
+        "Whitney Alley"
+      ],
+      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Mystery",
+        "Thriller",
+        "Fantasy"
+      ],
+      "imdbRating": "2.7",
+      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt0082279",
@@ -569,6 +641,56 @@
       "imdbRating": "4.9",
       "logo": "https://images.metahub.space/logo/medium/tt0082279/img",
       "runtime": "88 min"
+    },
+    {
+      "id": "tt12059016",
+      "type": "movie",
+      "name": "Red Snow",
+      "poster": "https://images.metahub.space/poster/medium/tt12059016/img",
+      "releaseInfo": "2021",
+      "background": "https://images.metahub.space/background/medium/tt12059016/img",
+      "cast": [
+        "Dennice Cisneros",
+        "Nico Bellamy",
+        "Laura Kennon"
+      ],
+      "description": "A struggling vampire romance novelist must defend herself against real-life vampires during Christmas in Lake Tahoe.",
+      "director": [
+        "Sean Nichols Lynch"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": "5.0",
+      "logo": "https://images.metahub.space/logo/medium/tt12059016/img",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt0086449",
+      "type": "movie",
+      "name": "To All a Goodnight",
+      "poster": "https://images.metahub.space/poster/medium/tt0086449/img",
+      "releaseInfo": "1980",
+      "background": "https://images.metahub.space/background/medium/tt0086449/img",
+      "cast": [
+        "Jennifer Runyon",
+        "Forrest Swonsen",
+        "Linda Gentile"
+      ],
+      "description": "Beautiful prep-school students face yuletide horror when a killer in a Santa Claus suit stalks their campus.",
+      "director": [
+        "David Hess"
+      ],
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": "4.6",
+      "logo": "https://images.metahub.space/logo/medium/tt0086449/img",
+      "runtime": "87 min"
     },
     {
       "id": "tt8708304",
@@ -621,28 +743,28 @@
       "runtime": "82 min"
     },
     {
-      "id": "tt0094969",
+      "id": "tt5120400",
       "type": "movie",
-      "name": "Deadly Dreams",
-      "poster": "https://images.metahub.space/poster/medium/tt0094969/img",
-      "releaseInfo": "1988",
-      "background": "https://images.metahub.space/background/medium/tt0094969/img",
+      "name": "Red Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt5120400/img",
+      "releaseInfo": "2016",
+      "background": "https://images.metahub.space/background/medium/tt5120400/img",
       "cast": [
-        "Mitchell Anderson",
-        "Juliette Cummins",
-        "Xander Berkeley"
+        "Dee Wallace",
+        "David Collins",
+        "Sam Campbell"
       ],
-      "description": "From the director of the highly acclaimed \"Body Chemistry,\" comes a frightening excursion into terror. Alex is caught in a web of distrust between his brother, his best friend, a beautiful stranger and the renewed dreams of the sl...",
+      "description": "A mother must protect her family on Christmas Day from a demented stranger who is hell-bent on tearing them apart.",
       "director": [
-        "Kristine Peterson"
+        "Craig Anderson"
       ],
       "genres": [
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "4.8",
-      "logo": "https://images.metahub.space/logo/medium/tt0094969/img",
-      "runtime": "79 min"
+      "imdbRating": "4.3",
+      "logo": "https://images.metahub.space/logo/medium/tt5120400/img",
+      "runtime": "82 min"
     },
     {
       "id": "tt1603257",
@@ -670,102 +792,28 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt0086449",
+      "id": "tt0093974",
       "type": "movie",
-      "name": "To All a Goodnight",
-      "poster": "https://images.metahub.space/poster/medium/tt0086449/img",
-      "releaseInfo": "1980",
-      "background": "https://images.metahub.space/background/medium/tt0086449/img",
+      "name": "Silent Night, Deadly Night Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0093974/img",
+      "releaseInfo": "1987",
+      "background": "https://images.metahub.space/background/medium/tt0093974/img",
       "cast": [
-        "Jennifer Runyon",
-        "Forrest Swonsen",
-        "Linda Gentile"
+        "Eric Freeman",
+        "James Newman",
+        "Elizabeth Kaitan"
       ],
-      "description": "Beautiful prep-school students face yuletide horror when a killer in a Santa Claus suit stalks their campus.",
+      "description": "The now-adult Ricky talks to a psychiatrist about how he became a murderer after his brother, Billy, died, which leads back to Mother Superior.",
       "director": [
-        "David Hess"
-      ],
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdbRating": "4.6",
-      "logo": "https://images.metahub.space/logo/medium/tt0086449/img",
-      "runtime": "87 min"
-    },
-    {
-      "id": "tt0071988",
-      "type": "movie",
-      "name": "Persecution",
-      "poster": "https://images.metahub.space/poster/medium/tt0071988/img",
-      "releaseInfo": "1974",
-      "background": "https://live.metahub.space/background/medium/tt0071988/img",
-      "cast": [
-        "Lana Turner",
-        "Trevor Howard",
-        "Ralph Bates"
-      ],
-      "description": "A cat lover (Lana Turner) kills her husband, blackmails her lover (Trevor Howard) and torments her son (Ralph Bates).",
-      "director": [
-        "Don Chaffey"
-      ],
-      "genres": [
-        "Horror",
-        "Drama",
-        "Thriller"
-      ],
-      "imdbRating": "4.6",
-      "logo": "https://live.metahub.space/logo/medium/tt0071988/img",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt5120400",
-      "type": "movie",
-      "name": "Red Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt5120400/img",
-      "releaseInfo": "2016",
-      "background": "https://images.metahub.space/background/medium/tt5120400/img",
-      "cast": [
-        "Dee Wallace",
-        "David Collins",
-        "Sam Campbell"
-      ],
-      "description": "A mother must protect her family on Christmas Day from a demented stranger who is hell-bent on tearing them apart.",
-      "director": [
-        "Craig Anderson"
+        "Lee Harry"
       ],
       "genres": [
         "Horror",
         "Thriller"
       ],
-      "imdbRating": "4.3",
-      "logo": "https://images.metahub.space/logo/medium/tt5120400/img",
-      "runtime": "82 min"
-    },
-    {
-      "id": "tt5565200",
-      "type": "movie",
-      "name": "Let's Kill Grandpa This Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt5565200/img",
-      "releaseInfo": "2017",
-      "background": "https://live.metahub.space/background/medium/tt5565200/img",
-      "cast": [
-        "Diana Bologna",
-        "Alexandra Cohler",
-        "Brian Gianci"
-      ],
-      "description": "A downtrodden unemployed pushover is lured into a sordid family conspiracy to murder his wife's grandfather on Christmas day.",
-      "director": [
-        "Brian Gianci"
-      ],
-      "genres": [
-        "Thriller",
-        "Comedy"
-      ],
-      "imdbRating": "4.2",
-      "logo": "https://live.metahub.space/logo/medium/tt5565200/img",
-      "runtime": "79 min"
+      "imdbRating": "3.9",
+      "logo": "https://images.metahub.space/logo/medium/tt0093974/img",
+      "runtime": "88 min"
     },
     {
       "id": "tt0102585",
@@ -794,30 +842,6 @@
       "runtime": "97 min"
     },
     {
-      "id": "tt0093974",
-      "type": "movie",
-      "name": "Silent Night, Deadly Night Part 2",
-      "poster": "https://images.metahub.space/poster/medium/tt0093974/img",
-      "releaseInfo": "1987",
-      "background": "https://images.metahub.space/background/medium/tt0093974/img",
-      "cast": [
-        "Eric Freeman",
-        "James Newman",
-        "Elizabeth Kaitan"
-      ],
-      "description": "The now-adult Ricky talks to a psychiatrist about how he became a murderer after his brother, Billy, died, which leads back to Mother Superior.",
-      "director": [
-        "Lee Harry"
-      ],
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": "3.9",
-      "logo": "https://images.metahub.space/logo/medium/tt0093974/img",
-      "runtime": "88 min"
-    },
-    {
       "id": "tt10481868",
       "type": "movie",
       "name": "Black Christmas",
@@ -841,30 +865,6 @@
       "imdbRating": "3.5",
       "logo": "https://images.metahub.space/logo/medium/tt10481868/img",
       "runtime": "92 min"
-    },
-    {
-      "id": "tt8456656",
-      "type": "movie",
-      "name": "Happy Horror Days",
-      "poster": "https://images.metahub.space/poster/medium/tt8456656/img",
-      "releaseInfo": "2020",
-      "background": "https://live.metahub.space/background/medium/tt8456656/img",
-      "cast": [
-        "Brooke Bradshaw",
-        "Wesley Alley",
-        "Whitney Alley"
-      ],
-      "description": "Voices...HORRIFIC Content...Right Here In The Holiday Of Horrors.",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Mystery",
-        "Thriller",
-        "Fantasy"
-      ],
-      "imdbRating": "2.7",
-      "logo": "https://live.metahub.space/logo/medium/tt8456656/img",
-      "runtime": "87 min"
     }
   ]
 }
