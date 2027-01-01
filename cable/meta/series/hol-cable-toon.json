@@ -3,27 +3,19 @@
     "id": "hol-cable-toon",
     "type": "series",
     "name": "02 TOON · Cartoons",
-    "poster": "https://images.metahub.space/poster/medium/tt6524350/img",
-    "background": "https://images.metahub.space/background/medium/tt6524350/img",
-    "description": "ON NOW, till 12:00 AM CT: Big Mouth · Re-New Year's Eve\n12:00 AM: Dilbert · Y2K\n12:30 AM: South Park · Are You There God? It's Me, Jesus\n1:00 AM: The Simpsons · Treehouse of Horror X\n02 TOON · Cartoons · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0118984/img",
+    "background": "https://images.metahub.space/background/medium/tt0118984/img",
+    "description": "ON NOW, till 12:30 AM CT: Dilbert · Y2K\n12:30 AM: South Park · Are You There God? It's Me, Jesus\n1:00 AM: The Simpsons · Treehouse of Horror X\n1:30 AM: King of the Hill · Hillennium\n02 TOON · Cartoons · New Years",
     "genres": [
       "New Years",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt6524350:5:10",
-        "title": "ON NOW · Big Mouth · Re-New Year's Eve",
+        "id": "tt0118984:1:10",
+        "title": "ON NOW · Dilbert · Y2K",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/373/932501.jpg",
-        "released": "2021-11-05T00:00:00.000Z"
-      },
-      {
-        "id": "tt0118984:1:10",
-        "title": "12:00 AM · Dilbert · Y2K",
-        "season": 1,
-        "episode": 2,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013464.jpg",
         "released": "1999-05-03T00:00:00.000Z"
       },
@@ -31,7 +23,7 @@
         "id": "tt0121955:3:16",
         "title": "12:30 AM · South Park · Are You There God? It's Me, Jesus",
         "season": 1,
-        "episode": 3,
+        "episode": 2,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/75/188916.jpg",
         "released": "1999-12-29T00:00:00.000Z"
       },
@@ -39,7 +31,7 @@
         "id": "tt0096697:11:4",
         "title": "1:00 AM · The Simpsons · Treehouse of Horror X",
         "season": 1,
-        "episode": 4,
+        "episode": 3,
         "thumbnail": "https://episodes.metahub.space/tt0096697/11/4/w780.jpg",
         "released": "1999-10-31T00:00:00.000Z"
       },
@@ -47,7 +39,7 @@
         "id": "tt0118375:4:10",
         "title": "1:30 AM · King of the Hill · Hillennium",
         "season": 1,
-        "episode": 5,
+        "episode": 4,
         "thumbnail": "https://episodes.metahub.space/tt0118375/4/10/w780.jpg",
         "released": "1999-12-19T00:00:00.000Z"
       },
@@ -55,7 +47,7 @@
         "id": "tt0118984:1:10",
         "title": "2:00 AM · Dilbert · Y2K",
         "season": 1,
-        "episode": 6,
+        "episode": 5,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013464.jpg",
         "released": "1999-05-03T00:00:00.000Z"
       },
@@ -63,7 +55,7 @@
         "id": "tt1641384:2:1",
         "title": "2:30 AM · Young Justice · Happy New Year",
         "season": 1,
-        "episode": 7,
+        "episode": 6,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/177/444356.jpg",
         "released": "2012-04-28T00:00:00.000Z"
       },
@@ -71,7 +63,7 @@
         "id": "tt0182576:2:3",
         "title": "3:00 AM · Family Guy · Da Boom",
         "season": 1,
-        "episode": 8,
+        "episode": 7,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/89/224051.jpg",
         "released": "1999-12-26T00:00:00.000Z"
       },
@@ -79,7 +71,7 @@
         "id": "tt0096697:22:9",
         "title": "3:30 AM · The Simpsons · Donnie Fatso",
         "season": 1,
-        "episode": 9,
+        "episode": 8,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/42/106329.jpg",
         "released": "2010-12-12T00:00:00.000Z"
       },
@@ -87,7 +79,7 @@
         "id": "tt1710308:5:14",
         "title": "4:00 AM · Regular Show · New Year's Kiss",
         "season": 1,
-        "episode": 10,
+        "episode": 9,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498208.jpg",
         "released": "2013-12-31T00:00:00.000Z"
       },
@@ -95,7 +87,7 @@
         "id": "tt0149460:1:1",
         "title": "4:30 AM · Futurama · Space Pilot 3000",
         "season": 1,
-        "episode": 11,
+        "episode": 10,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/478/1195016.jpg",
         "released": "1999-03-28T00:00:00.000Z"
       },
@@ -103,7 +95,7 @@
         "id": "tt0096697:11:4",
         "title": "5:00 AM · The Simpsons · Treehouse of Horror X",
         "season": 1,
-        "episode": 12,
+        "episode": 11,
         "thumbnail": "https://episodes.metahub.space/tt0096697/11/4/w780.jpg",
         "released": "1999-10-31T00:00:00.000Z"
       },
@@ -111,7 +103,7 @@
         "id": "tt3398228:3:8",
         "title": "5:30 AM · BoJack Horseman · Old Acquaintance",
         "season": 1,
-        "episode": 13,
+        "episode": 12,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/284/711547.jpg",
         "released": "2016-07-22T00:00:00.000Z"
       },
@@ -119,7 +111,7 @@
         "id": "tt1641384:2:1",
         "title": "6:00 AM · Young Justice · Happy New Year",
         "season": 1,
-        "episode": 14,
+        "episode": 13,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/177/444356.jpg",
         "released": "2012-04-28T00:00:00.000Z"
       },
@@ -127,7 +119,7 @@
         "id": "tt0118375:4:10",
         "title": "6:30 AM · King of the Hill · Hillennium",
         "season": 1,
-        "episode": 15,
+        "episode": 14,
         "thumbnail": "https://episodes.metahub.space/tt0118375/4/10/w780.jpg",
         "released": "1999-12-19T00:00:00.000Z"
       },
@@ -135,7 +127,7 @@
         "id": "tt0096697:22:9",
         "title": "7:00 AM · The Simpsons · Donnie Fatso",
         "season": 1,
-        "episode": 16,
+        "episode": 15,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/42/106329.jpg",
         "released": "2010-12-12T00:00:00.000Z"
       },
@@ -143,7 +135,7 @@
         "id": "tt6524350:5:10",
         "title": "7:30 AM · Big Mouth · Re-New Year's Eve",
         "season": 1,
-        "episode": 17,
+        "episode": 16,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/373/932501.jpg",
         "released": "2021-11-05T00:00:00.000Z"
       },
@@ -151,7 +143,7 @@
         "id": "tt0182621:3:2",
         "title": "8:00 AM · The PJs · Scarthroat",
         "season": 1,
-        "episode": 18,
+        "episode": 17,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/9/22950.jpg",
         "released": "2000-12-31T00:00:00.000Z"
       },
@@ -159,7 +151,7 @@
         "id": "tt0118984:1:10",
         "title": "8:30 AM · Dilbert · Y2K",
         "season": 1,
-        "episode": 19,
+        "episode": 18,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013464.jpg",
         "released": "1999-05-03T00:00:00.000Z"
       },
@@ -167,7 +159,7 @@
         "id": "tt3398228:3:8",
         "title": "9:00 AM · BoJack Horseman · Old Acquaintance",
         "season": 1,
-        "episode": 20,
+        "episode": 19,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/284/711547.jpg",
         "released": "2016-07-22T00:00:00.000Z"
       },
@@ -175,7 +167,7 @@
         "id": "tt0976192:2:4",
         "title": "9:30 AM · The Spectacular Spider-Man · Shear Strength",
         "season": 1,
-        "episode": 21,
+        "episode": 20,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/629/1573558.jpg",
         "released": "2009-07-06T00:00:00.000Z"
       },
@@ -183,7 +175,7 @@
         "id": "tt0121955:3:16",
         "title": "10:00 AM · South Park · Are You There God? It's Me, Jesus",
         "season": 1,
-        "episode": 22,
+        "episode": 21,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/75/188916.jpg",
         "released": "1999-12-29T00:00:00.000Z"
       },
@@ -191,7 +183,7 @@
         "id": "tt0182576:2:3",
         "title": "10:30 AM · Family Guy · Da Boom",
         "season": 1,
-        "episode": 23,
+        "episode": 22,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/89/224051.jpg",
         "released": "1999-12-26T00:00:00.000Z"
       },
@@ -199,7 +191,7 @@
         "id": "tt0096697:11:4",
         "title": "11:00 AM · The Simpsons · Treehouse of Horror X",
         "season": 1,
-        "episode": 24,
+        "episode": 23,
         "thumbnail": "https://episodes.metahub.space/tt0096697/11/4/w780.jpg",
         "released": "1999-10-31T00:00:00.000Z"
       },
@@ -207,7 +199,7 @@
         "id": "tt1710308:5:14",
         "title": "11:30 AM · Regular Show · New Year's Kiss",
         "season": 1,
-        "episode": 25,
+        "episode": 24,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498208.jpg",
         "released": "2013-12-31T00:00:00.000Z"
       },
@@ -215,7 +207,7 @@
         "id": "tt0149460:1:1",
         "title": "12:00 PM · Futurama · Space Pilot 3000",
         "season": 1,
-        "episode": 26,
+        "episode": 25,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/478/1195016.jpg",
         "released": "1999-03-28T00:00:00.000Z"
       },
@@ -223,7 +215,7 @@
         "id": "tt3398228:3:8",
         "title": "12:30 PM · BoJack Horseman · Old Acquaintance",
         "season": 1,
-        "episode": 27,
+        "episode": 26,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/284/711547.jpg",
         "released": "2016-07-22T00:00:00.000Z"
       },
@@ -231,7 +223,7 @@
         "id": "tt0121955:3:16",
         "title": "1:00 PM · South Park · Are You There God? It's Me, Jesus",
         "season": 1,
-        "episode": 28,
+        "episode": 27,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/75/188916.jpg",
         "released": "1999-12-29T00:00:00.000Z"
       },
@@ -239,7 +231,7 @@
         "id": "tt0118375:4:10",
         "title": "1:30 PM · King of the Hill · Hillennium",
         "season": 1,
-        "episode": 29,
+        "episode": 28,
         "thumbnail": "https://episodes.metahub.space/tt0118375/4/10/w780.jpg",
         "released": "1999-12-19T00:00:00.000Z"
       },
@@ -247,7 +239,7 @@
         "id": "tt0182621:3:2",
         "title": "2:00 PM · The PJs · Scarthroat",
         "season": 1,
-        "episode": 30,
+        "episode": 29,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/9/22950.jpg",
         "released": "2000-12-31T00:00:00.000Z"
       },
@@ -255,7 +247,7 @@
         "id": "tt1641384:2:1",
         "title": "2:30 PM · Young Justice · Happy New Year",
         "season": 1,
-        "episode": 31,
+        "episode": 30,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/177/444356.jpg",
         "released": "2012-04-28T00:00:00.000Z"
       },
@@ -263,7 +255,7 @@
         "id": "tt0976192:2:4",
         "title": "3:00 PM · The Spectacular Spider-Man · Shear Strength",
         "season": 1,
-        "episode": 32,
+        "episode": 31,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/629/1573558.jpg",
         "released": "2009-07-06T00:00:00.000Z"
       },
@@ -271,7 +263,7 @@
         "id": "tt0149460:1:1",
         "title": "3:30 PM · Futurama · Space Pilot 3000",
         "season": 1,
-        "episode": 33,
+        "episode": 32,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/478/1195016.jpg",
         "released": "1999-03-28T00:00:00.000Z"
       },
@@ -279,7 +271,7 @@
         "id": "tt0182576:2:3",
         "title": "4:00 PM · Family Guy · Da Boom",
         "season": 1,
-        "episode": 34,
+        "episode": 33,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/89/224051.jpg",
         "released": "1999-12-26T00:00:00.000Z"
       },
@@ -287,7 +279,7 @@
         "id": "tt1710308:5:14",
         "title": "4:30 PM · Regular Show · New Year's Kiss",
         "season": 1,
-        "episode": 35,
+        "episode": 34,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498208.jpg",
         "released": "2013-12-31T00:00:00.000Z"
       },
@@ -295,7 +287,7 @@
         "id": "tt0118984:1:10",
         "title": "5:00 PM · Dilbert · Y2K",
         "season": 1,
-        "episode": 36,
+        "episode": 35,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013464.jpg",
         "released": "1999-05-03T00:00:00.000Z"
       },
@@ -303,7 +295,7 @@
         "id": "tt0096697:22:9",
         "title": "5:30 PM · The Simpsons · Donnie Fatso",
         "season": 1,
-        "episode": 37,
+        "episode": 36,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/42/106329.jpg",
         "released": "2010-12-12T00:00:00.000Z"
       },
@@ -311,7 +303,7 @@
         "id": "tt6524350:5:10",
         "title": "6:00 PM · Big Mouth · Re-New Year's Eve",
         "season": 1,
-        "episode": 38,
+        "episode": 37,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/373/932501.jpg",
         "released": "2021-11-05T00:00:00.000Z"
       },
@@ -319,7 +311,7 @@
         "id": "tt0096697:11:4",
         "title": "6:30 PM · The Simpsons · Treehouse of Horror X",
         "season": 1,
-        "episode": 39,
+        "episode": 38,
         "thumbnail": "https://episodes.metahub.space/tt0096697/11/4/w780.jpg",
         "released": "1999-10-31T00:00:00.000Z"
       },
@@ -327,7 +319,7 @@
         "id": "tt0182576:2:3",
         "title": "7:00 PM · Family Guy · Da Boom",
         "season": 1,
-        "episode": 40,
+        "episode": 39,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/89/224051.jpg",
         "released": "1999-12-26T00:00:00.000Z"
       },
@@ -335,7 +327,7 @@
         "id": "tt0118375:4:10",
         "title": "7:30 PM · King of the Hill · Hillennium",
         "season": 1,
-        "episode": 41,
+        "episode": 40,
         "thumbnail": "https://episodes.metahub.space/tt0118375/4/10/w780.jpg",
         "released": "1999-12-19T00:00:00.000Z"
       },
@@ -343,7 +335,7 @@
         "id": "tt6524350:5:10",
         "title": "8:00 PM · Big Mouth · Re-New Year's Eve",
         "season": 1,
-        "episode": 42,
+        "episode": 41,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/373/932501.jpg",
         "released": "2021-11-05T00:00:00.000Z"
       },
@@ -351,7 +343,7 @@
         "id": "tt1641384:2:1",
         "title": "8:30 PM · Young Justice · Happy New Year",
         "season": 1,
-        "episode": 43,
+        "episode": 42,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/177/444356.jpg",
         "released": "2012-04-28T00:00:00.000Z"
       },
@@ -359,7 +351,7 @@
         "id": "tt3398228:3:8",
         "title": "9:00 PM · BoJack Horseman · Old Acquaintance",
         "season": 1,
-        "episode": 44,
+        "episode": 43,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/284/711547.jpg",
         "released": "2016-07-22T00:00:00.000Z"
       },
@@ -367,7 +359,7 @@
         "id": "tt0096697:11:4",
         "title": "9:30 PM · The Simpsons · Treehouse of Horror X",
         "season": 1,
-        "episode": 45,
+        "episode": 44,
         "thumbnail": "https://episodes.metahub.space/tt0096697/11/4/w780.jpg",
         "released": "1999-10-31T00:00:00.000Z"
       },
@@ -375,7 +367,7 @@
         "id": "tt0118984:1:10",
         "title": "10:00 PM · Dilbert · Y2K",
         "season": 1,
-        "episode": 46,
+        "episode": 45,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013464.jpg",
         "released": "1999-05-03T00:00:00.000Z"
       },
@@ -383,7 +375,7 @@
         "id": "tt0149460:1:1",
         "title": "10:30 PM · Futurama · Space Pilot 3000",
         "season": 1,
-        "episode": 47,
+        "episode": 46,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/478/1195016.jpg",
         "released": "1999-03-28T00:00:00.000Z"
       },
@@ -391,7 +383,7 @@
         "id": "tt0976192:2:4",
         "title": "11:00 PM · The Spectacular Spider-Man · Shear Strength",
         "season": 1,
-        "episode": 48,
+        "episode": 47,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/629/1573558.jpg",
         "released": "2009-07-06T00:00:00.000Z"
       },
@@ -399,9 +391,17 @@
         "id": "tt0182621:3:2",
         "title": "11:30 PM · The PJs · Scarthroat",
         "season": 1,
-        "episode": 49,
+        "episode": 48,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/9/22950.jpg",
         "released": "2000-12-31T00:00:00.000Z"
+      },
+      {
+        "id": "tt1710308:5:14",
+        "title": "12:00 AM · Regular Show · New Year's Kiss",
+        "season": 1,
+        "episode": 49,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498208.jpg",
+        "released": "2013-12-31T00:00:00.000Z"
       }
     ]
   }
