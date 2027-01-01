@@ -3,27 +3,19 @@
     "id": "hol-cable-cops",
     "type": "series",
     "name": "04 COPS · Cops, docs and lawyers",
-    "poster": "https://images.metahub.space/poster/medium/tt0804503/img",
-    "background": "https://images.metahub.space/background/medium/tt0804503/img",
-    "description": "ON NOW, till 9:00 PM CT: Mad Men · The Good News\n9:00 PM: The Morning Show · My Least Favorite Year\n10:00 PM: Thirtysomething · Happy New Year\n11:00 PM: My So-Called Life · Resolutions\n04 COPS · Cops, docs and lawyers · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt7203552/img",
+    "background": "https://images.metahub.space/background/medium/tt7203552/img",
+    "description": "ON NOW, till 10:00 PM CT: The Morning Show · My Least Favorite Year\n10:00 PM: Thirtysomething · Happy New Year\n11:00 PM: My So-Called Life · Resolutions\n12:00 AM: Mad Men · The Doorway (1)\n04 COPS · Cops, docs and lawyers · New Years",
     "genres": [
       "New Years",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0804503:4:3",
-        "title": "ON NOW · Mad Men · The Good News",
+        "id": "tt7203552:2:1",
+        "title": "ON NOW · The Morning Show · My Least Favorite Year",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66707.jpg",
-        "released": "2010-08-08T00:00:00.000Z"
-      },
-      {
-        "id": "tt7203552:2:1",
-        "title": "9:00 PM · The Morning Show · My Least Favorite Year",
-        "season": 1,
-        "episode": 2,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/357/894803.jpg",
         "released": "2021-09-17T00:00:00.000Z"
       },
@@ -31,7 +23,7 @@
         "id": "tt0092492:4:10",
         "title": "10:00 PM · Thirtysomething · Happy New Year",
         "season": 1,
-        "episode": 3,
+        "episode": 2,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66487.jpg",
         "released": "1990-12-18T00:00:00.000Z"
       },
@@ -39,7 +31,7 @@
         "id": "tt0108872:1:16",
         "title": "11:00 PM · My So-Called Life · Resolutions",
         "season": 1,
-        "episode": 4,
+        "episode": 3,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/298/746377.jpg",
         "released": "1995-01-05T00:00:00.000Z"
       },
@@ -47,7 +39,7 @@
         "id": "tt0804503:6:1",
         "title": "12:00 AM · Mad Men · The Doorway (1)",
         "season": 1,
-        "episode": 5,
+        "episode": 4,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66769.jpg",
         "released": "2013-04-07T00:00:00.000Z"
       },
@@ -55,7 +47,7 @@
         "id": "tt0773262:7:12",
         "title": "1:00 AM · Dexter · Surprise, Motherfucker!",
         "season": 1,
-        "episode": 6,
+        "episode": 5,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415837.jpg",
         "released": "2012-12-17T00:00:00.000Z"
       },
@@ -63,7 +55,7 @@
         "id": "tt4428122:1:11",
         "title": "2:00 AM · Quantico · Inside",
         "season": 1,
-        "episode": 7,
+        "episode": 6,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/52/130141.jpg",
         "released": "2015-12-13T00:00:00.000Z"
       },
@@ -71,7 +63,7 @@
         "id": "tt0106028:5:11",
         "title": "3:00 AM · Homicide: Life on the Street · The Documentary",
         "season": 1,
-        "episode": 8,
+        "episode": 7,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/17/44969.jpg",
         "released": "1997-01-03T00:00:00.000Z"
       },
@@ -79,7 +71,7 @@
         "id": "tt0092492:4:10",
         "title": "4:00 AM · Thirtysomething · Happy New Year",
         "season": 1,
-        "episode": 9,
+        "episode": 8,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66487.jpg",
         "released": "1990-12-18T00:00:00.000Z"
       },
@@ -87,7 +79,7 @@
         "id": "tt0804503:6:2",
         "title": "5:00 AM · Mad Men · The Doorway (2)",
         "season": 1,
-        "episode": 10,
+        "episode": 9,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66770.jpg",
         "released": "2013-04-07T00:00:00.000Z"
       },
@@ -95,7 +87,7 @@
         "id": "tt7203552:2:1",
         "title": "6:00 AM · The Morning Show · My Least Favorite Year",
         "season": 1,
-        "episode": 11,
+        "episode": 10,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/357/894803.jpg",
         "released": "2021-09-17T00:00:00.000Z"
       },
@@ -103,7 +95,7 @@
         "id": "tt4428122:1:11",
         "title": "7:00 AM · Quantico · Inside",
         "season": 1,
-        "episode": 12,
+        "episode": 11,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/52/130141.jpg",
         "released": "2015-12-13T00:00:00.000Z"
       },
@@ -111,7 +103,7 @@
         "id": "tt0362359:1:14",
         "title": "8:00 AM · The O.C. · The Countdown",
         "season": 1,
-        "episode": 13,
+        "episode": 12,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/300/750866.jpg",
         "released": "2003-12-17T00:00:00.000Z"
       },
@@ -119,7 +111,7 @@
         "id": "tt0368479:1:18",
         "title": "9:00 AM · Cold Case · Resolutions",
         "season": 1,
-        "episode": 14,
+        "episode": 13,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/132/330553.jpg",
         "released": "2004-03-28T00:00:00.000Z"
       },
@@ -127,7 +119,7 @@
         "id": "tt0804503:6:1",
         "title": "10:00 AM · Mad Men · The Doorway (1)",
         "season": 1,
-        "episode": 15,
+        "episode": 14,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66769.jpg",
         "released": "2013-04-07T00:00:00.000Z"
       },
@@ -135,7 +127,7 @@
         "id": "tt0118421:3:8",
         "title": "11:00 AM · Oz · Out o' Time",
         "season": 1,
-        "episode": 16,
+        "episode": 15,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/308/771810.jpg",
         "released": "1999-09-01T00:00:00.000Z"
       },
@@ -143,7 +135,7 @@
         "id": "tt8772296:2:1",
         "title": "12:00 PM · Euphoria · Trying to Get to Heaven Before They Close the Door",
         "season": 1,
-        "episode": 17,
+        "episode": 16,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/388/972312.jpg",
         "released": "2022-01-09T00:00:00.000Z"
       },
@@ -151,7 +143,7 @@
         "id": "tt0804503:6:2",
         "title": "1:00 PM · Mad Men · The Doorway (2)",
         "season": 1,
-        "episode": 18,
+        "episode": 17,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66770.jpg",
         "released": "2013-04-07T00:00:00.000Z"
       },
@@ -159,7 +151,7 @@
         "id": "tt0092492:4:10",
         "title": "2:00 PM · Thirtysomething · Happy New Year",
         "season": 1,
-        "episode": 19,
+        "episode": 18,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66487.jpg",
         "released": "1990-12-18T00:00:00.000Z"
       },
@@ -167,7 +159,7 @@
         "id": "tt0106028:5:11",
         "title": "3:00 PM · Homicide: Life on the Street · The Documentary",
         "season": 1,
-        "episode": 20,
+        "episode": 19,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/17/44969.jpg",
         "released": "1997-01-03T00:00:00.000Z"
       },
@@ -175,7 +167,7 @@
         "id": "tt0397442:5:11",
         "title": "4:00 PM · Gossip Girl · The End of the Affair?",
         "season": 1,
-        "episode": 21,
+        "episode": 20,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/180/452018.jpg",
         "released": "2012-01-16T00:00:00.000Z"
       },
@@ -183,7 +175,7 @@
         "id": "tt0804503:4:3",
         "title": "5:00 PM · Mad Men · The Good News",
         "season": 1,
-        "episode": 22,
+        "episode": 21,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/26/66707.jpg",
         "released": "2010-08-08T00:00:00.000Z"
       },
@@ -191,7 +183,7 @@
         "id": "tt1225901:4:13",
         "title": "6:00 PM · 90210 · Should Old Acquaintance Be Forgot?",
         "season": 1,
-        "episode": 23,
+        "episode": 22,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/358/896035.jpg",
         "released": "2012-01-17T00:00:00.000Z"
       },
@@ -199,7 +191,7 @@
         "id": "tt1958961:3:1",
         "title": "7:00 PM · Lilyhammer · Tiger Boy",
         "season": 1,
-        "episode": 24,
+        "episode": 23,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/174/435294.jpg",
         "released": "2014-10-29T00:00:00.000Z"
       },
@@ -207,9 +199,17 @@
         "id": "tt0979432:3:1",
         "title": "8:00 PM · Boardwalk Empire · Resolution",
         "season": 1,
-        "episode": 25,
+        "episode": 24,
         "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/405/1012550.jpg",
         "released": "2012-09-16T00:00:00.000Z"
+      },
+      {
+        "id": "tt0773262:7:12",
+        "title": "9:00 PM · Dexter · Surprise, Motherfucker!",
+        "season": 1,
+        "episode": 25,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415837.jpg",
+        "released": "2012-12-17T00:00:00.000Z"
       }
     ]
   }
