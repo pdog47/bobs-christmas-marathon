@@ -7,43 +7,43 @@
       "poster": "https://images.metahub.space/poster/medium/tt1561755/img",
       "posterShape": "poster",
       "background": "https://images.metahub.space/background/medium/tt1561755/img",
-      "description": "ON NOW, till 2:00 AM CT: Bob's Burgers · The Bleakening (2)\n2:00 AM: Bob's Burgers · Father of the Bob\n2:30 AM: Bob's Burgers · Nice-Capades\n3:00 AM: Bob's Burgers · Christmas in the Car\n01 BOBS · Bob's Burgers, all day · Christmas"
+      "description": "ON NOW, till 2:30 AM CT: Bob's Burgers · Father of the Bob\n2:30 AM: Bob's Burgers · Nice-Capades\n3:00 AM: Bob's Burgers · Christmas in the Car\n3:30 AM: Bob's Burgers · Bob Rest Ye Merry Gentle-Mannequins\n01 BOBS · Bob's Burgers, all day · Christmas"
     },
     {
       "id": "hol-cable-toon",
       "type": "series",
-      "name": "02 TOON · BoJack Horseman",
-      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+      "name": "02 TOON · Futurama",
+      "poster": "https://images.metahub.space/poster/medium/tt0149460/img",
       "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt3398228/img",
-      "description": "ON NOW, till 2:00 AM CT: BoJack Horseman · Old Acquaintance\n2:00 AM: Futurama · Space Pilot 3000\n2:30 AM: Dilbert · Y2K\n3:00 AM: The Spectacular Spider-Man · Shear Strength\n02 TOON · Cartoons · New Years"
+      "background": "https://images.metahub.space/background/medium/tt0149460/img",
+      "description": "ON NOW, till 2:30 AM CT: Futurama · Space Pilot 3000\n2:30 AM: Dilbert · Y2K\n3:00 AM: The Spectacular Spider-Man · Shear Strength\n3:30 AM: The Simpsons · Donnie Fatso\n02 TOON · Cartoons · New Years"
     },
     {
       "id": "hol-cable-laff",
       "type": "series",
-      "name": "03 LAFF · The Odd Couple",
-      "poster": "https://images.metahub.space/poster/medium/tt0065329/img",
+      "name": "03 LAFF · The Lucy Show",
+      "poster": "https://images.metahub.space/poster/medium/tt0055686/img",
       "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt0065329/img",
-      "description": "ON NOW, till 2:00 AM CT: The Odd Couple · A Night to Dismember\n2:00 AM: The Lucy Show · Chris's New Year's Eve Party\n2:30 AM: Ted Lasso · Don't Jump Around Much Anymore\n3:30 AM: Murphy Brown · What Are You Doing New Year's Eve?\n03 LAFF · Sitcoms · New Years"
+      "background": "https://images.metahub.space/background/medium/tt0055686/img",
+      "description": "ON NOW, till 2:30 AM CT: The Lucy Show · Chris's New Year's Eve Party\n2:30 AM: Ted Lasso · Don't Jump Around Much Anymore\n3:30 AM: Murphy Brown · What Are You Doing New Year's Eve?\n4:00 AM: Designing Women · The First Day of the Last Decade of the Entire Twentieth Century\n03 LAFF · Sitcoms · New Years"
     },
     {
       "id": "hol-cable-cops",
       "type": "series",
-      "name": "04 COPS · Lilyhammer",
-      "poster": "https://images.metahub.space/poster/medium/tt1958961/img",
+      "name": "04 COPS · Homicide: Life on the Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0106028/img",
       "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt1958961/img",
-      "description": "ON NOW, till 2:00 AM CT: Lilyhammer · Tiger Boy\n2:00 AM: Homicide: Life on the Street · The Documentary\n3:00 AM: Quantico · Inside\n4:00 AM: The Morning Show · My Least Favorite Year\n04 COPS · Cops, docs and lawyers · New Years"
+      "background": "https://images.metahub.space/background/medium/tt0106028/img",
+      "description": "ON NOW, till 3:00 AM CT: Homicide: Life on the Street · The Documentary\n3:00 AM: Quantico · Inside\n4:00 AM: The Morning Show · My Least Favorite Year\n5:00 AM: Mad Men · The Doorway (2)\n04 COPS · Cops, docs and lawyers · New Years"
     },
     {
       "id": "hol-cable-myst",
       "type": "series",
-      "name": "05 MYST · A Touch of Frost",
-      "poster": "https://images.metahub.space/poster/medium/tt0108967/img",
+      "name": "05 MYST · Father Brown",
+      "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
       "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt0108967/img",
-      "description": "ON NOW, till 2:00 AM CT: A Touch of Frost · Line of Fire (2)\n2:00 AM: Father Brown · The Red Death\n3:00 AM: Ellery Queen · The Adventure of Auld Lang Syne\n4:00 AM: Death in Paradise · La Murder Le Diable\n05 MYST · Mysteries · New Years"
+      "background": "https://images.metahub.space/background/medium/tt2215842/img",
+      "description": "ON NOW, till 3:00 AM CT: Father Brown · The Red Death\n3:00 AM: Ellery Queen · The Adventure of Auld Lang Syne\n4:00 AM: Death in Paradise · La Murder Le Diable\n5:00 AM: The Man from U.N.C.L.E. · The Adriatic Express Affair\n05 MYST · Mysteries · New Years"
     },
     {
       "id": "hol-cable-zone",
@@ -55,24 +55,24 @@
       "description": "ON NOW, till 2:30 AM CT: Into the Dark · New Year, New You\n2:30 AM: Roswell · A Tale of Two Parties\n3:30 AM: Star Trek: Voyager · 11:59\n4:30 AM: Fear Itself · New Year's Day\n06 ZONE · Spooky and sci-fi · New Years"
     },
     {
-      "id": "tt0104029",
+      "id": "tt27218960",
       "type": "movie",
-      "name": "07 SLAY · Cronos",
-      "poster": "https://images.metahub.space/poster/medium/tt0104029/img",
+      "name": "07 SLAY · Y2K",
+      "poster": "https://images.metahub.space/poster/medium/tt27218960/img",
       "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt0104029/img",
-      "releaseInfo": "1992",
-      "description": "ON NOW, till 2:00 AM CT: Cronos (1992)\n2:00 AM: Y2K (2024)\n4:00 AM: Stonehearst Asylum (2014)\n6:00 AM: Midnighters (2017)\n07 SLAY · Holiday horror movies · New Years"
+      "background": "https://images.metahub.space/background/medium/tt27218960/img",
+      "releaseInfo": "2024",
+      "description": "ON NOW, till 4:00 AM CT: Y2K (2024)\n4:00 AM: Stonehearst Asylum (2014)\n6:00 AM: Midnighters (2017)\n8:00 AM: New Year's Evil (1980)\n07 SLAY · Holiday horror movies · New Years"
     },
     {
-      "id": "tt0100142",
+      "id": "tt1020940",
       "type": "movie",
-      "name": "08 FLIX · Metropolitan",
-      "poster": "https://images.metahub.space/poster/medium/tt0100142/img",
+      "name": "08 FLIX · Between Christmas and New Year's",
+      "poster": "https://images.metahub.space/poster/medium/tt1020940/img",
       "posterShape": "poster",
-      "background": "https://images.metahub.space/background/medium/tt0100142/img",
-      "releaseInfo": "1990",
-      "description": "ON NOW, till 2:00 AM CT: Metropolitan (1990)\n2:00 AM: Between Christmas and New Year's (2000)\n4:00 AM: Cosmopolitan (2003)\n6:00 AM: Survivor (2015)\n08 FLIX · Holiday movies · New Years"
+      "background": "https://images.metahub.space/background/medium/tt1020940/img",
+      "releaseInfo": "2000",
+      "description": "ON NOW, till 4:00 AM CT: Between Christmas and New Year's (2000)\n4:00 AM: Cosmopolitan (2003)\n6:00 AM: Survivor (2015)\n8:00 AM: Bush Christmas (1983)\n08 FLIX · Holiday movies · New Years"
     }
   ]
 }
