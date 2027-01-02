@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T10:30-06:00",
-  "holiday": "New Years",
+  "generated": "2027-01-02T11:00-06:00",
+  "holiday": "Groundhog Day",
   "timezone": "America/Chicago",
   "channels": [
     {
@@ -303,295 +303,325 @@
       "number": 2,
       "call": "TOON",
       "name": "Cartoons",
-      "holiday": "New Years",
+      "holiday": "Christmas",
       "slots": [
         {
           "start": "2027-01-02T06:00-06:00",
-          "end": "2027-01-02T06:30-06:00",
-          "id": "tt0182576:2:3",
-          "title": "Family Guy · Da Boom"
+          "end": "2027-01-02T06:15-06:00",
+          "id": "tt12074628:1:8",
+          "title": "Smiling Friends · Charlie Dies and Doesn't Come Back"
         },
         {
-          "start": "2027-01-02T06:30-06:00",
-          "end": "2027-01-02T07:00-06:00",
-          "id": "tt0976192:2:4",
-          "title": "The Spectacular Spider-Man · Shear Strength"
+          "start": "2027-01-02T06:15-06:00",
+          "end": "2027-01-02T06:45-06:00",
+          "id": "tt1195935:4:6",
+          "title": "The Cleveland Show · 'Tis the Cleveland to Be Sorry"
         },
         {
-          "start": "2027-01-02T07:00-06:00",
+          "start": "2027-01-02T06:45-06:00",
+          "end": "2027-01-02T07:15-06:00",
+          "id": "tt0121955:23:10",
+          "title": "South Park · Christmas Snow"
+        },
+        {
+          "start": "2027-01-02T07:15-06:00",
           "end": "2027-01-02T07:30-06:00",
-          "id": "tt0182621:3:2",
-          "title": "The PJs · Scarthroat"
+          "id": "tt0278877:2:11",
+          "title": "Sealab 2021 · Feast of Alvis"
         },
         {
           "start": "2027-01-02T07:30-06:00",
           "end": "2027-01-02T08:00-06:00",
-          "id": "tt0149460:1:1",
-          "title": "Futurama · Space Pilot 3000"
+          "id": "tt0397306:14:7",
+          "title": "American Dad! · Ninety North, Zero West"
         },
         {
           "start": "2027-01-02T08:00-06:00",
           "end": "2027-01-02T08:30-06:00",
-          "id": "tt0121955:3:16",
-          "title": "South Park · Are You There God? It's Me, Jesus"
+          "id": "tt0096697:20:4",
+          "title": "The Simpsons · Treehouse of Horror XIX"
         },
         {
           "start": "2027-01-02T08:30-06:00",
-          "end": "2027-01-02T09:00-06:00",
-          "id": "tt3398228:3:8",
-          "title": "BoJack Horseman · Old Acquaintance"
+          "end": "2027-01-02T08:45-06:00",
+          "id": "tt0476922:1:1",
+          "title": "Moral Orel · The Best Christmas Ever"
         },
         {
-          "start": "2027-01-02T09:00-06:00",
-          "end": "2027-01-02T09:30-06:00",
-          "id": "tt6524350:5:10",
-          "title": "Big Mouth · Re-New Year's Eve"
+          "start": "2027-01-02T08:45-06:00",
+          "end": "2027-01-02T09:15-06:00",
+          "id": "tt0096697:31:22",
+          "title": "The Simpsons · The Way of the Dog"
         },
         {
-          "start": "2027-01-02T09:30-06:00",
-          "end": "2027-01-02T10:00-06:00",
-          "id": "tt0118984:1:10",
-          "title": "Dilbert · Y2K"
+          "start": "2027-01-02T09:15-06:00",
+          "end": "2027-01-02T09:45-06:00",
+          "id": "tt0118375:2:11",
+          "title": "King of the Hill · The Unbearable Blindness of Laying"
         },
         {
-          "start": "2027-01-02T10:00-06:00",
-          "end": "2027-01-02T10:30-06:00",
-          "id": "tt0118375:4:10",
-          "title": "King of the Hill · Hillennium"
+          "start": "2027-01-02T09:45-06:00",
+          "end": "2027-01-02T10:15-06:00",
+          "id": "tt4215734:2:2",
+          "title": "Be Cool, Scooby-Doo! · Scroogie-Doo"
         },
         {
-          "start": "2027-01-02T10:30-06:00",
-          "end": "2027-01-02T11:00-06:00",
-          "id": "tt0096697:11:4",
-          "title": "The Simpsons · Treehouse of Horror X"
+          "start": "2027-01-02T10:15-06:00",
+          "end": "2027-01-02T10:45-06:00",
+          "id": "tt0096697:9:10",
+          "title": "The Simpsons · Miracle on Evergreen Terrace"
         },
         {
-          "start": "2027-01-02T11:00-06:00",
-          "end": "2027-01-02T11:30-06:00",
-          "id": "tt1641384:2:1",
-          "title": "Young Justice · Happy New Year"
+          "start": "2027-01-02T10:45-06:00",
+          "end": "2027-01-02T11:15-06:00",
+          "id": "tt0121955:8:14",
+          "title": "South Park · Woodland Critter Christmas"
         },
         {
-          "start": "2027-01-02T11:30-06:00",
+          "start": "2027-01-02T11:15-06:00",
+          "end": "2027-01-02T11:45-06:00",
+          "id": "tt0096697:26:9",
+          "title": "The Simpsons · I Won't Be Home for Christmas"
+        },
+        {
+          "start": "2027-01-02T11:45-06:00",
           "end": "2027-01-02T12:00-06:00",
-          "id": "tt1710308:5:14",
-          "title": "Regular Show · New Year's Kiss"
+          "id": "tt0297494:3:11",
+          "title": "Aqua Teen Hunger Force · T-Shirt of the Living Dead"
         },
         {
           "start": "2027-01-02T12:00-06:00",
           "end": "2027-01-02T12:30-06:00",
-          "id": "tt0096697:22:9",
-          "title": "The Simpsons · Donnie Fatso"
+          "id": "tt0182576:3:16",
+          "title": "Family Guy · A Very Special Family Guy Freakin' Christmas"
         },
         {
           "start": "2027-01-02T12:30-06:00",
           "end": "2027-01-02T13:00-06:00",
-          "id": "tt0182621:3:2",
-          "title": "The PJs · Scarthroat"
+          "id": "tt0096697:32:16",
+          "title": "The Simpsons · Manger Things"
         },
         {
           "start": "2027-01-02T13:00-06:00",
           "end": "2027-01-02T13:30-06:00",
-          "id": "tt0121955:3:16",
-          "title": "South Park · Are You There God? It's Me, Jesus"
+          "id": "tt0397306:17:24",
+          "title": "American Dad! · Yule. Tide. Repeat."
         },
         {
           "start": "2027-01-02T13:30-06:00",
           "end": "2027-01-02T14:00-06:00",
-          "id": "tt1641384:2:1",
-          "title": "Young Justice · Happy New Year"
+          "id": "tt0096697:32:10",
+          "title": "The Simpsons · A Springfield Summer Christmas for Christmas"
         },
         {
           "start": "2027-01-02T14:00-06:00",
           "end": "2027-01-02T14:30-06:00",
-          "id": "tt0096697:11:4",
-          "title": "The Simpsons · Treehouse of Horror X"
+          "id": "tt0121955:18:10",
+          "title": "South Park · #HappyHolograms"
         },
         {
           "start": "2027-01-02T14:30-06:00",
           "end": "2027-01-02T15:00-06:00",
-          "id": "tt0118375:4:10",
-          "title": "King of the Hill · Hillennium"
+          "id": "tt0397306:20:22",
+          "title": "American Dad! · Into the Jingleverse"
         },
         {
           "start": "2027-01-02T15:00-06:00",
           "end": "2027-01-02T15:30-06:00",
-          "id": "tt1710308:5:14",
-          "title": "Regular Show · New Year's Kiss"
+          "id": "tt0182576:0:65",
+          "title": "Family Guy · The Peter Clause"
         },
         {
           "start": "2027-01-02T15:30-06:00",
           "end": "2027-01-02T16:00-06:00",
-          "id": "tt0118984:1:10",
-          "title": "Dilbert · Y2K"
+          "id": "tt0121955:2:16",
+          "title": "South Park · Merry Christmas Charlie Manson"
         },
         {
           "start": "2027-01-02T16:00-06:00",
           "end": "2027-01-02T16:30-06:00",
-          "id": "tt0976192:2:4",
-          "title": "The Spectacular Spider-Man · Shear Strength"
+          "id": "tt0182576:18:9",
+          "title": "Family Guy · Christmas is Coming"
         },
         {
           "start": "2027-01-02T16:30-06:00",
           "end": "2027-01-02T17:00-06:00",
-          "id": "tt3398228:3:8",
-          "title": "BoJack Horseman · Old Acquaintance"
+          "id": "tt9140632:2:10",
+          "title": "The Great North · Dip the Halls Adventure"
         },
         {
           "start": "2027-01-02T17:00-06:00",
           "end": "2027-01-02T17:30-06:00",
-          "id": "tt6524350:5:10",
-          "title": "Big Mouth · Re-New Year's Eve"
+          "id": "tt0096697:28:10",
+          "title": "The Simpsons · The Nightmare After Krustmas"
         },
         {
           "start": "2027-01-02T17:30-06:00",
           "end": "2027-01-02T18:00-06:00",
-          "id": "tt0182576:2:3",
-          "title": "Family Guy · Da Boom"
+          "id": "tt8036272:1:10",
+          "title": "Tuca & Bertie · SweetBeak"
         },
         {
           "start": "2027-01-02T18:00-06:00",
           "end": "2027-01-02T18:30-06:00",
-          "id": "tt0149460:1:1",
-          "title": "Futurama · Space Pilot 3000"
+          "id": "tt0397306:7:8",
+          "title": "American Dad! · For Whom the Sleigh Bell Tolls"
         },
         {
           "start": "2027-01-02T18:30-06:00",
-          "end": "2027-01-02T19:00-06:00",
-          "id": "tt0096697:22:9",
-          "title": "The Simpsons · Donnie Fatso"
+          "end": "2027-01-02T18:45-06:00",
+          "id": "tt0839188:3:4",
+          "title": "Metalocalypse · Dethmas"
         },
         {
-          "start": "2027-01-02T19:00-06:00",
+          "start": "2027-01-02T18:45-06:00",
+          "end": "2027-01-02T19:15-06:00",
+          "id": "tt0096697:0:74",
+          "title": "The Simpsons · O C'mon All Ye Faithful"
+        },
+        {
+          "start": "2027-01-02T19:15-06:00",
           "end": "2027-01-02T19:30-06:00",
-          "id": "tt3398228:3:8",
-          "title": "BoJack Horseman · Old Acquaintance"
+          "id": "tt0297494:1:18",
+          "title": "Aqua Teen Hunger Force · Cybernetic Ghost of Christmas Past from the Future"
         },
         {
           "start": "2027-01-02T19:30-06:00",
           "end": "2027-01-02T20:00-06:00",
-          "id": "tt0096697:22:9",
-          "title": "The Simpsons · Donnie Fatso"
+          "id": "tt0121955:3:15",
+          "title": "South Park · Mr. Hankey's Christmas Classics"
         },
         {
           "start": "2027-01-02T20:00-06:00",
           "end": "2027-01-02T20:30-06:00",
-          "id": "tt0121955:3:16",
-          "title": "South Park · Are You There God? It's Me, Jesus"
+          "id": "tt1195935:1:9",
+          "title": "The Cleveland Show · A Cleveland Brown Christmas"
         },
         {
           "start": "2027-01-02T20:30-06:00",
           "end": "2027-01-02T21:00-06:00",
-          "id": "tt1641384:2:1",
-          "title": "Young Justice · Happy New Year"
+          "id": "tt4215734:1:14",
+          "title": "Be Cool, Scooby-Doo! · Scary Christmas"
         },
         {
           "start": "2027-01-02T21:00-06:00",
           "end": "2027-01-02T21:30-06:00",
-          "id": "tt1710308:5:14",
-          "title": "Regular Show · New Year's Kiss"
+          "id": "tt0182576:15:9",
+          "title": "Family Guy · How the Griffin Stole Christmas"
         },
         {
           "start": "2027-01-02T21:30-06:00",
           "end": "2027-01-02T22:00-06:00",
-          "id": "tt0182621:3:2",
-          "title": "The PJs · Scarthroat"
+          "id": "tt0121955:1:9",
+          "title": "South Park · Mr. Hankey, the Christmas Poo"
         },
         {
           "start": "2027-01-02T22:00-06:00",
           "end": "2027-01-02T22:30-06:00",
-          "id": "tt0976192:2:4",
-          "title": "The Spectacular Spider-Man · Shear Strength"
+          "id": "tt0182576:11:8",
+          "title": "Family Guy · Jesus, Mary and Joseph"
         },
         {
           "start": "2027-01-02T22:30-06:00",
           "end": "2027-01-02T23:00-06:00",
-          "id": "tt0149460:1:1",
-          "title": "Futurama · Space Pilot 3000"
+          "id": "tt0096697:15:7",
+          "title": "The Simpsons · 'Tis the Fifteenth Season"
         },
         {
           "start": "2027-01-02T23:00-06:00",
           "end": "2027-01-02T23:30-06:00",
-          "id": "tt0096697:11:4",
-          "title": "The Simpsons · Treehouse of Horror X"
+          "id": "tt0397306:21:9",
+          "title": "American Dad! · Nasty Christmas"
         },
         {
           "start": "2027-01-02T23:30-06:00",
           "end": "2027-01-03T00:00-06:00",
-          "id": "tt0118375:4:10",
-          "title": "King of the Hill · Hillennium"
+          "id": "tt0118375:5:8",
+          "title": "King of the Hill · 'Twas the Nut Before Christmas"
         },
         {
           "start": "2027-01-03T00:00-06:00",
           "end": "2027-01-03T00:30-06:00",
-          "id": "tt6524350:5:10",
-          "title": "Big Mouth · Re-New Year's Eve"
+          "id": "tt0111942:2:4",
+          "title": "Dr. Katz, Professional Therapist · Office Management"
         },
         {
           "start": "2027-01-03T00:30-06:00",
-          "end": "2027-01-03T01:00-06:00",
-          "id": "tt0118984:1:10",
-          "title": "Dilbert · Y2K"
+          "end": "2027-01-03T00:45-06:00",
+          "id": "tt0437745:10:11",
+          "title": "Robot Chicken · Robot Chicken's Santa's Dead (Spoiler Alert) Holiday Murder Thing Special"
         },
         {
-          "start": "2027-01-03T01:00-06:00",
-          "end": "2027-01-03T01:30-06:00",
-          "id": "tt0182576:2:3",
-          "title": "Family Guy · Da Boom"
+          "start": "2027-01-03T00:45-06:00",
+          "end": "2027-01-03T01:15-06:00",
+          "id": "tt0118375:8:7",
+          "title": "King of the Hill · Livin' on Reds, Vitamin C, and Propane"
         },
         {
-          "start": "2027-01-03T01:30-06:00",
-          "end": "2027-01-03T02:00-06:00",
-          "id": "tt6524350:5:10",
-          "title": "Big Mouth · Re-New Year's Eve"
+          "start": "2027-01-03T01:15-06:00",
+          "end": "2027-01-03T01:45-06:00",
+          "id": "tt3398228:0:1",
+          "title": "BoJack Horseman · Sabrina's Christmas Wish"
         },
         {
-          "start": "2027-01-03T02:00-06:00",
-          "end": "2027-01-03T02:30-06:00",
-          "id": "tt0976192:2:4",
-          "title": "The Spectacular Spider-Man · Shear Strength"
+          "start": "2027-01-03T01:45-06:00",
+          "end": "2027-01-03T02:15-06:00",
+          "id": "tt0121955:7:15",
+          "title": "South Park · It's Christmas in Canada"
         },
         {
-          "start": "2027-01-03T02:30-06:00",
-          "end": "2027-01-03T03:00-06:00",
-          "id": "tt1641384:2:1",
-          "title": "Young Justice · Happy New Year"
+          "start": "2027-01-03T02:15-06:00",
+          "end": "2027-01-03T02:45-06:00",
+          "id": "tt0118375:9:2",
+          "title": "King of the Hill · Ms. Wakefield"
         },
         {
-          "start": "2027-01-03T03:00-06:00",
-          "end": "2027-01-03T03:30-06:00",
-          "id": "tt0096697:11:4",
-          "title": "The Simpsons · Treehouse of Horror X"
+          "start": "2027-01-03T02:45-06:00",
+          "end": "2027-01-03T03:15-06:00",
+          "id": "tt0118298:3:4",
+          "title": "Daria · Depth Takes a Holiday"
         },
         {
-          "start": "2027-01-03T03:30-06:00",
-          "end": "2027-01-03T04:00-06:00",
-          "id": "tt0149460:1:1",
-          "title": "Futurama · Space Pilot 3000"
+          "start": "2027-01-03T03:15-06:00",
+          "end": "2027-01-03T03:45-06:00",
+          "id": "tt0182576:9:7",
+          "title": "Family Guy · Road to the North Pole"
         },
         {
-          "start": "2027-01-03T04:00-06:00",
-          "end": "2027-01-03T04:30-06:00",
-          "id": "tt0118375:4:10",
-          "title": "King of the Hill · Hillennium"
+          "start": "2027-01-03T03:45-06:00",
+          "end": "2027-01-03T04:15-06:00",
+          "id": "tt0118375:6:4",
+          "title": "King of the Hill · The Father, the Son, and J.C."
         },
         {
-          "start": "2027-01-03T04:30-06:00",
-          "end": "2027-01-03T05:00-06:00",
-          "id": "tt0182576:2:3",
-          "title": "Family Guy · Da Boom"
+          "start": "2027-01-03T04:15-06:00",
+          "end": "2027-01-03T04:45-06:00",
+          "id": "tt0121955:6:17",
+          "title": "South Park · Red Sleigh Down"
         },
         {
-          "start": "2027-01-03T05:00-06:00",
+          "start": "2027-01-03T04:45-06:00",
+          "end": "2027-01-03T05:15-06:00",
+          "id": "tt0182576:22:9",
+          "title": "Family Guy · The Return of The King (Of Queens)"
+        },
+        {
+          "start": "2027-01-03T05:15-06:00",
           "end": "2027-01-03T05:30-06:00",
-          "id": "tt0182621:3:2",
-          "title": "The PJs · Scarthroat"
+          "id": "tt0420939:1:10",
+          "title": "Stroker & Hoop · I Saw Stroker Killing Santa (a.k.a. A Cold, Dead, White Christmas)"
         },
         {
           "start": "2027-01-03T05:30-06:00",
+          "end": "2027-01-03T05:45-06:00",
+          "id": "tt0457146:11:9",
+          "title": "Squidbillies · The War on The War on Christmas"
+        },
+        {
+          "start": "2027-01-03T05:45-06:00",
           "end": "2027-01-03T06:00-06:00",
-          "id": "tt0121955:3:16",
-          "title": "South Park · Are You There God? It's Me, Jesus"
+          "id": "tt0096697:11:9",
+          "title": "The Simpsons · Grift of the Magi"
         }
       ]
     },
@@ -599,289 +629,295 @@
       "number": 3,
       "call": "LAFF",
       "name": "Sitcoms",
-      "holiday": "New Years",
+      "holiday": "Christmas",
       "slots": [
         {
           "start": "2027-01-02T06:00-06:00",
           "end": "2027-01-02T06:30-06:00",
-          "id": "tt0072554:2:12",
-          "title": "One Day at a Time · Happy New Year"
+          "id": "tt0068098:1:12",
+          "title": "M*A*S*H · Dear Dad"
         },
         {
           "start": "2027-01-02T06:30-06:00",
           "end": "2027-01-02T07:00-06:00",
-          "id": "tt0073955:3:13",
-          "title": "Alice · What're You Doing New Year's Eve?"
+          "id": "tt0098948:5:11",
+          "title": "Wings · Happy Holidays"
         },
         {
           "start": "2027-01-02T07:00-06:00",
           "end": "2027-01-02T07:30-06:00",
-          "id": "tt0072554:5:12",
-          "title": "One Day at a Time · Happy New Year II"
+          "id": "tt2788780:3:9",
+          "title": "Undateable · A Box of Puppies Walks Into a Bar"
         },
         {
           "start": "2027-01-02T07:30-06:00",
           "end": "2027-01-02T08:00-06:00",
-          "id": "tt0386676:7:13",
-          "title": "The Office · Ultimatum"
+          "id": "tt0068098:10:9",
+          "title": "M*A*S*H · 'Twas the Day after Christmas"
         },
         {
           "start": "2027-01-02T08:00-06:00",
           "end": "2027-01-02T08:30-06:00",
-          "id": "tt0460649:1:11",
-          "title": "How I Met Your Mother · The Limo"
+          "id": "tt21433690:1:6",
+          "title": "St. Denis Medical · Ho-Ho-Hollo"
         },
         {
           "start": "2027-01-02T08:30-06:00",
           "end": "2027-01-02T09:00-06:00",
-          "id": "tt0070975:3:11",
-          "title": "Chico and the Man · Ready When You Are, CB"
+          "id": "tt0098948:7:10",
+          "title": "Wings · 'Twas the Heist Before Christmas"
         },
         {
           "start": "2027-01-02T09:00-06:00",
           "end": "2027-01-02T09:30-06:00",
-          "id": "tt3468798:3:10",
-          "title": "Baskets · New Year's Eve"
+          "id": "tt0098904:8:10",
+          "title": "Seinfeld · The Andrea Doria"
         },
         {
           "start": "2027-01-02T09:30-06:00",
           "end": "2027-01-02T10:00-06:00",
-          "id": "tt2543796:2:25",
-          "title": "Girl Meets World · Girl Meets the New Year"
+          "id": "tt0083399:6:12",
+          "title": "Cheers · Christmas Cheers"
         },
         {
           "start": "2027-01-02T10:00-06:00",
           "end": "2027-01-02T10:30-06:00",
-          "id": "tt0460637:4:10",
-          "title": "Everybody Hates Chris · Everybody Hates New Year's Eve"
+          "id": "tt0098800:4:13",
+          "title": "The Fresh Prince of Bel-Air · 'Twas the Night Before Christening"
         },
         {
           "start": "2027-01-02T10:30-06:00",
           "end": "2027-01-02T11:00-06:00",
-          "id": "tt0070991:3:16",
-          "title": "Good Times · A Place to Die"
+          "id": "tt1439629:3:10",
+          "title": "Community · Regional Holiday Music"
         },
         {
           "start": "2027-01-02T11:00-06:00",
           "end": "2027-01-02T11:30-06:00",
-          "id": "tt0066626:6:16",
-          "title": "All in the Family · New Year's Wedding"
+          "id": "tt0098904:6:10",
+          "title": "Seinfeld · The Race"
         },
         {
           "start": "2027-01-02T11:30-06:00",
           "end": "2027-01-02T12:00-06:00",
-          "id": "tt4477976:2:10",
-          "title": "Superstore · Lost and Found"
+          "id": "tt0086687:6:12",
+          "title": "The Cosby Show · Getting to Know You"
         },
         {
           "start": "2027-01-02T12:00-06:00",
           "end": "2027-01-02T12:30-06:00",
-          "id": "tt0094514:2:14",
-          "title": "Murphy Brown · What Are You Doing New Year's Eve?"
+          "id": "tt0157246:8:9",
+          "title": "Will & Grace · A Little Christmas Queer"
         },
         {
           "start": "2027-01-02T12:30-06:00",
           "end": "2027-01-02T13:00-06:00",
-          "id": "tt1442464:3:12",
-          "title": "The Middle · Year of the Hecks"
+          "id": "tt0108778:8:10",
+          "title": "Friends · The One With Monica's Boots"
         },
         {
           "start": "2027-01-02T13:00-06:00",
           "end": "2027-01-02T13:30-06:00",
-          "id": "tt0090418:4:14",
-          "title": "Designing Women · The First Day of the Last Decade of the Entire Twentieth Century (2)"
+          "id": "tt0118364:6:9",
+          "title": "Just Shoot Me! · Christmas? Christmas!"
         },
         {
           "start": "2027-01-02T13:30-06:00",
           "end": "2027-01-02T14:00-06:00",
-          "id": "tt0106004:7:12",
-          "title": "Frasier · RDWRER"
+          "id": "tt0090390:2:13",
+          "title": "ALF · ALF's Special Christmas (2)"
         },
         {
           "start": "2027-01-02T14:00-06:00",
           "end": "2027-01-02T14:30-06:00",
-          "id": "tt0096657:1:9",
-          "title": "Mr. Bean · Do-It-Yourself Mr. Bean"
+          "id": "tt0098800:6:11",
+          "title": "The Fresh Prince of Bel-Air · I, Ooh, Baby, Baby"
         },
         {
           "start": "2027-01-02T14:30-06:00",
           "end": "2027-01-02T15:00-06:00",
-          "id": "tt0105958:3:10",
-          "title": "Boy Meets World · Train of Fools"
+          "id": "tt4477976:4:8",
+          "title": "Superstore · Managers' Conference"
         },
         {
           "start": "2027-01-02T15:00-06:00",
           "end": "2027-01-02T15:30-06:00",
-          "id": "tt0108778:1:10",
-          "title": "Friends · The One with the Monkey"
+          "id": "tt0106004:1:12",
+          "title": "Frasier · Miracle on Third or Fourth Street"
         },
         {
           "start": "2027-01-02T15:30-06:00",
           "end": "2027-01-02T16:00-06:00",
-          "id": "tt0105929:3:2",
-          "title": "Absolutely Fabulous · Happy New Year"
+          "id": "tt0098904:9:10",
+          "title": "Seinfeld · The Strike"
         },
         {
           "start": "2027-01-02T16:00-06:00",
           "end": "2027-01-02T16:30-06:00",
-          "id": "tt2794380:2:7",
-          "title": "Liv and Maddie · New Year's Eve-a-Rooney"
+          "id": "tt0106004:10:10",
+          "title": "Frasier · We Two Kings"
         },
         {
           "start": "2027-01-02T16:30-06:00",
           "end": "2027-01-02T17:00-06:00",
-          "id": "tt1442464:8:10",
-          "title": "The Middle · Escape Orson"
+          "id": "tt0386676:8:10",
+          "title": "The Office · Christmas Wishes"
         },
         {
           "start": "2027-01-02T17:00-06:00",
           "end": "2027-01-02T17:30-06:00",
-          "id": "tt0088576:5:11",
-          "title": "Mr. Belvedere · New Year's"
+          "id": "tt0157246:6:10",
+          "title": "Will & Grace · Fanilow"
         },
         {
           "start": "2027-01-02T17:30-06:00",
           "end": "2027-01-02T18:00-06:00",
-          "id": "tt1480684:4:13",
-          "title": "The League · The Curse of Shiva"
+          "id": "tt0108778:7:9",
+          "title": "Friends · The One With All The Candy"
         },
         {
           "start": "2027-01-02T18:00-06:00",
           "end": "2027-01-02T18:30-06:00",
-          "id": "tt0068098:9:6",
-          "title": "M*A*S*H · A War for All Seasons"
+          "id": "tt1266020:2:12",
+          "title": "Parks and Recreation · Christmas Scandal"
         },
         {
           "start": "2027-01-02T18:30-06:00",
           "end": "2027-01-02T19:00-06:00",
-          "id": "tt8199790:1:7",
-          "title": "Joe Pera Talks with You · Joe Pera Lights Up the Night with You"
+          "id": "tt0090390:1:12",
+          "title": "ALF · Oh, Tannerbaum"
         },
         {
           "start": "2027-01-02T19:00-06:00",
           "end": "2027-01-02T19:30-06:00",
-          "id": "tt1442437:4:11",
-          "title": "Modern Family · New Year's Eve"
+          "id": "tt1850458:1:10",
+          "title": "Whitney · Christmas is Cummings"
         },
         {
           "start": "2027-01-02T19:30-06:00",
+          "end": "2027-01-02T20:00-06:00",
+          "id": "tt0108778:3:10",
+          "title": "Friends · The One Where Rachel Quits"
+        },
+        {
+          "start": "2027-01-02T20:00-06:00",
           "end": "2027-01-02T20:30-06:00",
-          "id": "tt10986410:4:6",
-          "title": "Ted Lasso · Don't Jump Around Much Anymore"
+          "id": "tt0460091:4:13",
+          "title": "My Name Is Earl · Orphan Earl"
         },
         {
           "start": "2027-01-02T20:30-06:00",
           "end": "2027-01-02T21:00-06:00",
-          "id": "tt0118506:3:9",
-          "title": "Veronica's Closet · Veronica's New Year"
+          "id": "tt1843323:1:11",
+          "title": "Up All Night · First Christmas"
         },
         {
           "start": "2027-01-02T21:00-06:00",
           "end": "2027-01-02T21:30-06:00",
-          "id": "tt4288182:2:7",
-          "title": "Atlanta · Champagne Papi"
+          "id": "tt2467372:4:10",
+          "title": "Brooklyn Nine-Nine · Captain Latvia"
         },
         {
           "start": "2027-01-02T21:30-06:00",
           "end": "2027-01-02T22:00-06:00",
-          "id": "tt30826447:1:7",
-          "title": "The Four Seasons · Ski Trip"
+          "id": "tt0098904:4:13",
+          "title": "Seinfeld · The Pick"
         },
         {
           "start": "2027-01-02T22:00-06:00",
           "end": "2027-01-02T22:30-06:00",
-          "id": "tt0284770:4:11",
-          "title": "One on One · Mojo No Mo"
+          "id": "tt0098948:6:11",
+          "title": "Wings · Insanity Claus"
         },
         {
           "start": "2027-01-02T22:30-06:00",
           "end": "2027-01-02T23:00-06:00",
-          "id": "tt0094582:6:11",
-          "title": "The Wonder Years · New Years"
+          "id": "tt0098800:2:13",
+          "title": "The Fresh Prince of Bel-Air · Christmas Show"
         },
         {
           "start": "2027-01-02T23:00-06:00",
           "end": "2027-01-02T23:30-06:00",
-          "id": "tt0108778:5:11",
-          "title": "Friends · The One with All the Resolutions"
+          "id": "tt2467372:3:10",
+          "title": "Brooklyn Nine-Nine · Yippie Kayak"
         },
         {
           "start": "2027-01-02T23:30-06:00",
           "end": "2027-01-03T00:00-06:00",
-          "id": "tt0115082:4:9",
-          "title": "3rd Rock from the Sun · Happy New Dick!"
+          "id": "tt1439629:2:11",
+          "title": "Community · Abed's Uncontrollable Christmas"
         },
         {
           "start": "2027-01-03T00:00-06:00",
           "end": "2027-01-03T00:30-06:00",
-          "id": "tt0055686:1:14",
-          "title": "The Lucy Show · Chris's New Year's Eve Party"
+          "id": "tt0083399:5:25",
+          "title": "Cheers · A House is Not a Home"
         },
         {
           "start": "2027-01-03T00:30-06:00",
           "end": "2027-01-03T01:00-06:00",
-          "id": "tt0072472:2:15",
-          "title": "Barney Miller · Happy New Year"
+          "id": "tt10329046:1:10",
+          "title": "Perfect Harmony · Merry Jaxmas"
         },
         {
           "start": "2027-01-03T01:00-06:00",
           "end": "2027-01-03T01:30-06:00",
-          "id": "tt0092359:4:13",
-          "title": "Full House · Happy New Year"
+          "id": "tt0086770:6:9",
+          "title": "Night Court · The Night Court Before Christmas"
         },
         {
           "start": "2027-01-03T01:30-06:00",
           "end": "2027-01-03T02:00-06:00",
-          "id": "tt0086770:4:11",
-          "title": "Night Court · New Year's Leave"
+          "id": "tt0157246:9:7",
+          "title": "Will & Grace · A Gay Olde Christmas"
         },
         {
           "start": "2027-01-03T02:00-06:00",
           "end": "2027-01-03T02:30-06:00",
-          "id": "tt0115372:4:9",
-          "title": "The Steve Harvey Show · Y2K"
+          "id": "tt0118364:3:10",
+          "title": "Just Shoot Me! · How the Finch Stole Christmas"
         },
         {
           "start": "2027-01-03T02:30-06:00",
           "end": "2027-01-03T03:00-06:00",
-          "id": "tt0090418:1:11",
-          "title": "Designing Women · New Year's Daze"
+          "id": "tt0386676:7:11",
+          "title": "The Office · Classy Christmas (1)"
         },
         {
           "start": "2027-01-03T03:00-06:00",
           "end": "2027-01-03T03:30-06:00",
-          "id": "tt0103484:4:9",
-          "title": "Mad About You · New Year's Eve"
+          "id": "tt0108778:5:10",
+          "title": "Friends · The One With The Inappropriate Sister"
         },
         {
           "start": "2027-01-03T03:30-06:00",
           "end": "2027-01-03T04:00-06:00",
-          "id": "tt0108778:6:10",
-          "title": "Friends · The One with the Routine"
+          "id": "tt0112095:2:10",
+          "title": "NewsRadio · Xmas Story"
         },
         {
           "start": "2027-01-03T04:00-06:00",
           "end": "2027-01-03T04:30-06:00",
-          "id": "tt0387764:7:6",
-          "title": "Peep Show · New Year's Eve"
+          "id": "tt0086770:9:11",
+          "title": "Night Court · Santa on the Lamb"
         },
         {
           "start": "2027-01-03T04:30-06:00",
           "end": "2027-01-03T05:00-06:00",
-          "id": "tt1843323:1:12",
-          "title": "Up All Night · New Year's Eve"
+          "id": "tt0112095:3:10",
+          "title": "NewsRadio · Christmas"
         },
         {
           "start": "2027-01-03T05:00-06:00",
           "end": "2027-01-03T05:30-06:00",
-          "id": "tt0060034:3:13",
-          "title": "That Girl · Should All Our Old Acquaintance Be Forgot"
+          "id": "tt4477976:3:7",
+          "title": "Superstore · Christmas Eve"
         },
         {
           "start": "2027-01-03T05:30-06:00",
           "end": "2027-01-03T06:00-06:00",
-          "id": "tt1492966:3:13",
-          "title": "Louie · New Year's Eve"
+          "id": "tt0118506:2:10",
+          "title": "Veronica's Closet · Veronica's Secret Santa"
         }
       ]
     },
@@ -889,151 +925,151 @@
       "number": 4,
       "call": "COPS",
       "name": "Cops, docs and lawyers",
-      "holiday": "New Years",
+      "holiday": "Christmas",
       "slots": [
         {
           "start": "2027-01-02T06:00-06:00",
           "end": "2027-01-02T07:00-06:00",
-          "id": "tt1958961:3:1",
-          "title": "Lilyhammer · Tiger Boy"
+          "id": "tt0108757:4:10",
+          "title": "ER · Do You See What I See?"
         },
         {
           "start": "2027-01-02T07:00-06:00",
           "end": "2027-01-02T08:00-06:00",
-          "id": "tt7203552:2:1",
-          "title": "The Morning Show · My Least Favorite Year"
+          "id": "tt0458253:7:12",
+          "title": "The Closer · You Have the Right to Remain Jolly"
         },
         {
           "start": "2027-01-02T08:00-06:00",
           "end": "2027-01-02T09:00-06:00",
-          "id": "tt0118421:3:8",
-          "title": "Oz · Out o' Time"
+          "id": "tt0118254:2:10",
+          "title": "Ally McBeal · Making Spirits Bright"
         },
         {
           "start": "2027-01-02T09:00-06:00",
           "end": "2027-01-02T10:00-06:00",
-          "id": "tt0368479:1:18",
-          "title": "Cold Case · Resolutions"
+          "id": "tt0108757:13:11",
+          "title": "ER · City of Mercy"
         },
         {
           "start": "2027-01-02T10:00-06:00",
           "end": "2027-01-02T11:00-06:00",
-          "id": "tt0804503:4:3",
-          "title": "Mad Men · The Good News"
+          "id": "tt0106168:4:11",
+          "title": "Walker, Texas Ranger · The Covenant"
         },
         {
           "start": "2027-01-02T11:00-06:00",
           "end": "2027-01-02T12:00-06:00",
-          "id": "tt1225901:4:13",
-          "title": "90210 · Should Old Acquaintance Be Forgot?"
+          "id": "tt0413573:9:9",
+          "title": "Grey's Anatomy · Run, Baby, Run"
         },
         {
           "start": "2027-01-02T12:00-06:00",
           "end": "2027-01-02T13:00-06:00",
-          "id": "tt0804503:6:1",
-          "title": "Mad Men · The Doorway (1)"
+          "id": "tt0081873:3:12",
+          "title": "Hill Street Blues · Santaclaustraphobia"
         },
         {
           "start": "2027-01-02T13:00-06:00",
           "end": "2027-01-02T14:00-06:00",
-          "id": "tt0397442:5:11",
-          "title": "Gossip Girl · The End of the Affair?"
+          "id": "tt0083437:2:12",
+          "title": "Knight Rider · Silent Knight"
         },
         {
           "start": "2027-01-02T14:00-06:00",
           "end": "2027-01-02T15:00-06:00",
-          "id": "tt0804503:6:2",
-          "title": "Mad Men · The Doorway (2)"
+          "id": "tt1442462:5:10",
+          "title": "The Good Wife · The Decision Tree"
         },
         {
           "start": "2027-01-02T15:00-06:00",
           "end": "2027-01-02T16:00-06:00",
-          "id": "tt0362359:1:14",
-          "title": "The O.C. · The Countdown"
+          "id": "tt0402711:4:10",
+          "title": "Boston Legal · Green Christmas"
         },
         {
           "start": "2027-01-02T16:00-06:00",
           "end": "2027-01-02T17:00-06:00",
-          "id": "tt0773262:7:12",
-          "title": "Dexter · Surprise, Motherfucker!"
+          "id": "tt0108757:8:10",
+          "title": "ER · I'll Be Home for Christmas"
         },
         {
           "start": "2027-01-02T17:00-06:00",
           "end": "2027-01-02T18:00-06:00",
-          "id": "tt4428122:1:11",
-          "title": "Quantico · Inside"
+          "id": "tt5827228:2:10",
+          "title": "Bull · Home for the Holidays"
         },
         {
           "start": "2027-01-02T18:00-06:00",
           "end": "2027-01-02T19:00-06:00",
-          "id": "tt0092492:4:10",
-          "title": "Thirtysomething · Happy New Year"
+          "id": "tt1235099:2:8",
+          "title": "Lie to Me · Secret Santa"
         },
         {
           "start": "2027-01-02T19:00-06:00",
           "end": "2027-01-02T20:00-06:00",
-          "id": "tt0106028:5:11",
-          "title": "Homicide: Life on the Street · The Documentary"
+          "id": "tt0108757:3:10",
+          "title": "ER · Homeless for the Holidays"
         },
         {
           "start": "2027-01-02T20:00-06:00",
           "end": "2027-01-02T21:00-06:00",
-          "id": "tt8772296:2:1",
-          "title": "Euphoria · Trying to Get to Heaven Before They Close the Door"
+          "id": "tt0083395:2:9",
+          "title": "Cagney & Lacey · I'll Be Home for Christmas"
         },
         {
           "start": "2027-01-02T21:00-06:00",
           "end": "2027-01-02T22:00-06:00",
-          "id": "tt0108872:1:16",
-          "title": "My So-Called Life · Resolutions"
+          "id": "tt0108724:2:11",
+          "title": "Chicago Hope · Christmas Truce"
         },
         {
           "start": "2027-01-02T22:00-06:00",
           "end": "2027-01-02T23:00-06:00",
-          "id": "tt0979432:3:1",
-          "title": "Boardwalk Empire · Resolution"
+          "id": "tt0083395:5:11",
+          "title": "Cagney & Lacey · Play It Again, Santa"
         },
         {
           "start": "2027-01-02T23:00-06:00",
           "end": "2027-01-03T00:00-06:00",
-          "id": "tt0804503:6:2",
-          "title": "Mad Men · The Doorway (2)"
+          "id": "tt5827228:4:10",
+          "title": "Bull · Imminent Danger"
         },
         {
           "start": "2027-01-03T00:00-06:00",
           "end": "2027-01-03T01:00-06:00",
-          "id": "tt0092492:4:10",
-          "title": "Thirtysomething · Happy New Year"
+          "id": "tt0112022:7:11",
+          "title": "JAG · Answered Prayers"
         },
         {
           "start": "2027-01-03T01:00-06:00",
           "end": "2027-01-03T02:00-06:00",
-          "id": "tt0397442:5:11",
-          "title": "Gossip Girl · The End of the Affair?"
+          "id": "tt0413573:6:10",
+          "title": "Grey's Anatomy · Holidaze"
         },
         {
           "start": "2027-01-03T02:00-06:00",
           "end": "2027-01-03T03:00-06:00",
-          "id": "tt0108872:1:16",
-          "title": "My So-Called Life · Resolutions"
+          "id": "tt0072567:2:13",
+          "title": "Starsky & Hutch · Little Girl Lost"
         },
         {
           "start": "2027-01-03T03:00-06:00",
           "end": "2027-01-03T04:00-06:00",
-          "id": "tt0979432:3:1",
-          "title": "Boardwalk Empire · Resolution"
+          "id": "tt0458253:7:13",
+          "title": "The Closer · Relative Matters"
         },
         {
           "start": "2027-01-03T04:00-06:00",
           "end": "2027-01-03T05:00-06:00",
-          "id": "tt8772296:2:1",
-          "title": "Euphoria · Trying to Get to Heaven Before They Close the Door"
+          "id": "tt7235466:3:10",
+          "title": "9-1-1 · Christmas Spirit"
         },
         {
           "start": "2027-01-03T05:00-06:00",
           "end": "2027-01-03T06:00-06:00",
-          "id": "tt0804503:6:1",
-          "title": "Mad Men · The Doorway (1)"
+          "id": "tt1936532:3:15",
+          "title": "Major Crimes · Chain Reaction"
         }
       ]
     },
@@ -1041,115 +1077,127 @@
       "number": 5,
       "call": "MYST",
       "name": "Mysteries",
-      "holiday": "New Years",
+      "holiday": "Christmas",
       "slots": [
         {
           "start": "2027-01-02T06:00-06:00",
           "end": "2027-01-02T07:00-06:00",
-          "id": "tt0925266:1:9",
-          "title": "Pushing Daisies · Corpsicle"
+          "id": "tt2215842:5:1",
+          "title": "Father Brown · The Star of Jacob"
         },
         {
           "start": "2027-01-02T07:00-06:00",
+          "end": "2027-01-02T08:00-06:00",
+          "id": "tt0105986:7:11",
+          "title": "Diagnosis Murder · Santa Claude"
+        },
+        {
+          "start": "2027-01-02T08:00-06:00",
           "end": "2027-01-02T09:00-06:00",
-          "id": "tt2701582:7:1",
-          "title": "Endeavour · Oracle"
+          "id": "tt0491738:2:10",
+          "title": "Psych · Gus' Dad May Have Killed An Old Guy!"
         },
         {
           "start": "2027-01-02T09:00-06:00",
           "end": "2027-01-02T10:00-06:00",
-          "id": "tt1888075:9:1",
-          "title": "Death in Paradise · La Murder Le Diable"
+          "id": "tt0080240:4:10",
+          "title": "Magnum, P.I. · Operation: Silent Night"
         },
         {
           "start": "2027-01-02T10:00-06:00",
+          "end": "2027-01-02T11:00-06:00",
+          "id": "tt0083470:4:14",
+          "title": "Remington Steele · Santa Claus is Coming to Steele"
+        },
+        {
+          "start": "2027-01-02T11:00-06:00",
           "end": "2027-01-02T12:00-06:00",
-          "id": "tt0108967:7:2",
-          "title": "A Touch of Frost · Line of Fire (2)"
+          "id": "tt0090481:2:11",
+          "title": "Matlock · The Gift"
         },
         {
           "start": "2027-01-02T12:00-06:00",
           "end": "2027-01-02T14:00-06:00",
-          "id": "tt2259665:1:2",
-          "title": "The Young Montalbano · Capodanno"
+          "id": "tt0310455:4:3",
+          "title": "Foyle's War · Bleak Midwinter"
         },
         {
           "start": "2027-01-02T14:00-06:00",
           "end": "2027-01-02T15:00-06:00",
-          "id": "tt9224216:2:8",
-          "title": "Ms Fisher's Modern Murder Mysteries · New Year's Evil"
+          "id": "tt0078622:5:11",
+          "title": "Hart to Hart · Trust Your Hart"
         },
         {
           "start": "2027-01-02T15:00-06:00",
-          "end": "2027-01-02T16:00-06:00",
-          "id": "tt2215842:9:10",
-          "title": "Father Brown · The Red Death"
-        },
-        {
-          "start": "2027-01-02T16:00-06:00",
           "end": "2027-01-02T17:00-06:00",
-          "id": "tt0072496:1:1",
-          "title": "Ellery Queen · The Adventure of Auld Lang Syne"
+          "id": "tt0094525:6:1",
+          "title": "Agatha Christie's Poirot · Hercule Poirot's Christmas"
         },
         {
           "start": "2027-01-02T17:00-06:00",
           "end": "2027-01-02T18:00-06:00",
-          "id": "tt0057765:2:13",
-          "title": "The Man from U.N.C.L.E. · The Adriatic Express Affair"
+          "id": "tt1091909:18:7",
+          "title": "Murdoch Mysteries · Measure of My Dreams"
         },
         {
           "start": "2027-01-02T18:00-06:00",
-          "end": "2027-01-02T20:00-06:00",
-          "id": "tt2259665:1:2",
-          "title": "The Young Montalbano · Capodanno"
+          "end": "2027-01-02T19:00-06:00",
+          "id": "tt1988386:2:13",
+          "title": "Miss Fisher's Murder Mysteries · Murder Under the Mistletoe"
         },
         {
-          "start": "2027-01-02T20:00-06:00",
+          "start": "2027-01-02T19:00-06:00",
           "end": "2027-01-02T21:00-06:00",
-          "id": "tt2215842:9:10",
-          "title": "Father Brown · The Red Death"
+          "id": "tt0118363:0:2",
+          "title": "Jonathan Creek · Satan's Chimney"
         },
         {
           "start": "2027-01-02T21:00-06:00",
           "end": "2027-01-02T22:00-06:00",
-          "id": "tt1888075:9:1",
-          "title": "Death in Paradise · La Murder Le Diable"
+          "id": "tt0412253:2:10",
+          "title": "Veronica Mars · One Angry Veronica"
         },
         {
           "start": "2027-01-02T22:00-06:00",
           "end": "2027-01-02T23:00-06:00",
-          "id": "tt0072496:1:1",
-          "title": "Ellery Queen · The Adventure of Auld Lang Syne"
+          "id": "tt0312172:6:10",
+          "title": "Monk · Mr. Monk and the Man Who Shot Santa"
         },
         {
           "start": "2027-01-02T23:00-06:00",
+          "end": "2027-01-03T00:00-06:00",
+          "id": "tt1091909:20:8",
+          "title": "Murdoch Mysteries · On a Cold Winter's Night"
+        },
+        {
+          "start": "2027-01-03T00:00-06:00",
           "end": "2027-01-03T01:00-06:00",
-          "id": "tt0108967:7:2",
-          "title": "A Touch of Frost · Line of Fire (2)"
+          "id": "tt0090481:4:13",
+          "title": "Matlock · The Scrooge"
         },
         {
           "start": "2027-01-03T01:00-06:00",
           "end": "2027-01-03T02:00-06:00",
-          "id": "tt0925266:1:9",
-          "title": "Pushing Daisies · Corpsicle"
+          "id": "tt0412253:1:10",
+          "title": "Veronica Mars · An Echolls Family Christmas"
         },
         {
           "start": "2027-01-03T02:00-06:00",
-          "end": "2027-01-03T03:00-06:00",
-          "id": "tt0057765:2:13",
-          "title": "The Man from U.N.C.L.E. · The Adriatic Express Affair"
+          "end": "2027-01-03T04:00-06:00",
+          "id": "tt0094525:3:8",
+          "title": "Agatha Christie's Poirot · The Theft of the Royal Ruby"
         },
         {
-          "start": "2027-01-03T03:00-06:00",
+          "start": "2027-01-03T04:00-06:00",
           "end": "2027-01-03T05:00-06:00",
-          "id": "tt2701582:7:1",
-          "title": "Endeavour · Oracle"
+          "id": "tt0312172:8:16",
+          "title": "Monk · Mr. Monk and the End (2)"
         },
         {
           "start": "2027-01-03T05:00-06:00",
           "end": "2027-01-03T06:00-06:00",
-          "id": "tt9224216:2:8",
-          "title": "Ms Fisher's Modern Murder Mysteries · New Year's Evil"
+          "id": "tt0086765:9:9",
+          "title": "Murder, She Wrote · A Christmas Secret"
         }
       ]
     },
@@ -1157,133 +1205,169 @@
       "number": 6,
       "call": "ZONE",
       "name": "Spooky and sci-fi",
-      "holiday": "New Years",
+      "holiday": "Christmas",
       "slots": [
         {
           "start": "2027-01-02T06:00-06:00",
           "end": "2027-01-02T07:00-06:00",
-          "id": "tt0108968:6:11",
-          "title": "Touched by an Angel · Millennium"
+          "id": "tt0106179:6:6",
+          "title": "The X-Files · How The Ghosts Stole Christmas"
         },
         {
           "start": "2027-01-02T07:00-06:00",
           "end": "2027-01-02T08:00-06:00",
-          "id": "tt0201391:3:10",
-          "title": "Roswell · A Tale of Two Parties"
+          "id": "tt1830617:4:7",
+          "title": "Grimm · The Grimm Who Stole Christmas"
         },
         {
           "start": "2027-01-02T08:00-06:00",
-          "end": "2027-01-02T09:30-06:00",
-          "id": "tt8427140:2:4",
-          "title": "Into the Dark · Midnight Kiss"
+          "end": "2027-01-02T09:00-06:00",
+          "id": "tt0118276:3:10",
+          "title": "Buffy the Vampire Slayer · Amends"
         },
         {
-          "start": "2027-01-02T09:30-06:00",
-          "end": "2027-01-02T10:30-06:00",
-          "id": "tt0112178:5:23",
-          "title": "Star Trek: Voyager · 11:59"
+          "start": "2027-01-02T09:00-06:00",
+          "end": "2027-01-02T10:00-06:00",
+          "id": "tt0108968:1:9",
+          "title": "Touched by an Angel · Fear Not!"
         },
         {
-          "start": "2027-01-02T10:30-06:00",
-          "end": "2027-01-02T11:30-06:00",
-          "id": "tt3581920:2:1",
-          "title": "The Last of Us · Future Days"
+          "start": "2027-01-02T10:00-06:00",
+          "end": "2027-01-02T11:00-06:00",
+          "id": "tt0460681:3:8",
+          "title": "Supernatural · A Very Supernatural Christmas"
         },
         {
-          "start": "2027-01-02T11:30-06:00",
-          "end": "2027-01-02T12:30-06:00",
-          "id": "tt1112285:1:6",
-          "title": "Fear Itself · New Year's Day"
+          "start": "2027-01-02T11:00-06:00",
+          "end": "2027-01-02T12:00-06:00",
+          "id": "tt0106179:5:6",
+          "title": "The X-Files · Christmas Carol"
         },
         {
-          "start": "2027-01-02T12:30-06:00",
+          "start": "2027-01-02T12:00-06:00",
+          "end": "2027-01-02T13:00-06:00",
+          "id": "tt0108968:8:11",
+          "title": "Touched by an Angel · A Winter Carol"
+        },
+        {
+          "start": "2027-01-02T13:00-06:00",
           "end": "2027-01-02T13:30-06:00",
-          "id": "tt0106179:7:4",
-          "title": "The X-Files · Millennium"
+          "id": "tt0086814:3:11",
+          "title": "Tales from the Darkside · Seasons of Belief"
         },
         {
           "start": "2027-01-02T13:30-06:00",
+          "end": "2027-01-02T14:00-06:00",
+          "id": "tt0088478:1:11",
+          "title": "Amazing Stories · Santa '85"
+        },
+        {
+          "start": "2027-01-02T14:00-06:00",
           "end": "2027-01-02T15:00-06:00",
-          "id": "tt8427140:1:4",
-          "title": "Into the Dark · New Year, New You"
+          "id": "tt0108968:5:12",
+          "title": "Touched by an Angel · An Angel on the Roof"
         },
         {
           "start": "2027-01-02T15:00-06:00",
           "end": "2027-01-02T16:00-06:00",
-          "id": "tt3581920:2:1",
-          "title": "The Last of Us · Future Days"
+          "id": "tt0112111:1:13",
+          "title": "The Outer Limits · The Conversion"
         },
         {
           "start": "2027-01-02T16:00-06:00",
           "end": "2027-01-02T17:00-06:00",
-          "id": "tt0106179:7:4",
-          "title": "The X-Files · Millennium"
+          "id": "tt1132290:3:13",
+          "title": "Warehouse 13 · The Greatest Gift"
         },
         {
           "start": "2027-01-02T17:00-06:00",
-          "end": "2027-01-02T18:30-06:00",
-          "id": "tt8427140:2:4",
-          "title": "Into the Dark · Midnight Kiss"
+          "end": "2027-01-02T18:00-06:00",
+          "id": "tt0108968:6:10",
+          "title": "Touched by an Angel · The Christmas Gift"
         },
         {
-          "start": "2027-01-02T18:30-06:00",
-          "end": "2027-01-02T19:30-06:00",
-          "id": "tt1112285:1:6",
-          "title": "Fear Itself · New Year's Day"
+          "start": "2027-01-02T18:00-06:00",
+          "end": "2027-01-02T19:00-06:00",
+          "id": "tt0065327:2:38",
+          "title": "Night Gallery · The Messiah on Mott Street"
         },
         {
-          "start": "2027-01-02T19:30-06:00",
-          "end": "2027-01-02T20:30-06:00",
-          "id": "tt0201391:3:10",
-          "title": "Roswell · A Tale of Two Parties"
+          "start": "2027-01-02T19:00-06:00",
+          "end": "2027-01-02T20:00-06:00",
+          "id": "tt0096684:5:11",
+          "title": "Quantum Leap · Promised Land"
         },
         {
-          "start": "2027-01-02T20:30-06:00",
+          "start": "2027-01-02T20:00-06:00",
+          "end": "2027-01-02T21:00-06:00",
+          "id": "tt1132290:2:13",
+          "title": "Warehouse 13 · Secret Santa"
+        },
+        {
+          "start": "2027-01-02T21:00-06:00",
           "end": "2027-01-02T22:00-06:00",
-          "id": "tt8427140:1:4",
-          "title": "Into the Dark · New Year, New You"
+          "id": "tt0108968:3:14",
+          "title": "Touched by an Angel · The Violin Lesson"
         },
         {
           "start": "2027-01-02T22:00-06:00",
-          "end": "2027-01-02T23:00-06:00",
-          "id": "tt0112178:5:23",
-          "title": "Star Trek: Voyager · 11:59"
+          "end": "2027-01-02T22:30-06:00",
+          "id": "tt0052520:3:37",
+          "title": "The Twilight Zone · The Changing of the Guard"
         },
         {
-          "start": "2027-01-02T23:00-06:00",
+          "start": "2027-01-02T22:30-06:00",
+          "end": "2027-01-02T23:30-06:00",
+          "id": "tt0108968:4:13",
+          "title": "Touched by an Angel · It Came Upon A Midnight Clear"
+        },
+        {
+          "start": "2027-01-02T23:30-06:00",
           "end": "2027-01-03T00:00-06:00",
-          "id": "tt0108968:6:11",
-          "title": "Touched by an Angel · Millennium"
+          "id": "tt0096708:1:2",
+          "title": "Tales from the Crypt · And All Through the House"
         },
         {
           "start": "2027-01-03T00:00-06:00",
           "end": "2027-01-03T01:00-06:00",
-          "id": "tt0106179:7:4",
-          "title": "The X-Files · Millennium"
+          "id": "tt0460644:3:10",
+          "title": "Ghost Whisperer · Holiday Spirit"
         },
         {
           "start": "2027-01-03T01:00-06:00",
           "end": "2027-01-03T02:00-06:00",
-          "id": "tt0112178:5:23",
-          "title": "Star Trek: Voyager · 11:59"
+          "id": "tt0096684:3:10",
+          "title": "Quantum Leap · A Little Miracle"
         },
         {
           "start": "2027-01-03T02:00-06:00",
+          "end": "2027-01-03T02:30-06:00",
+          "id": "tt0086814:4:7",
+          "title": "Tales from the Darkside · The Yattering and Jack"
+        },
+        {
+          "start": "2027-01-03T02:30-06:00",
           "end": "2027-01-03T03:30-06:00",
-          "id": "tt8427140:2:4",
-          "title": "Into the Dark · Midnight Kiss"
+          "id": "tt0108968:2:11",
+          "title": "Touched by an Angel · The Feather"
         },
         {
           "start": "2027-01-03T03:30-06:00",
-          "end": "2027-01-03T04:30-06:00",
-          "id": "tt0201391:3:10",
-          "title": "Roswell · A Tale of Two Parties"
+          "end": "2027-01-03T04:00-06:00",
+          "id": "tt0052520:2:11",
+          "title": "The Twilight Zone · Night of the Meek"
         },
         {
-          "start": "2027-01-03T04:30-06:00",
+          "start": "2027-01-03T04:00-06:00",
+          "end": "2027-01-03T05:00-06:00",
+          "id": "tt0108968:7:10",
+          "title": "Touched by an Angel · An Angel on My Tree"
+        },
+        {
+          "start": "2027-01-03T05:00-06:00",
           "end": "2027-01-03T06:00-06:00",
-          "id": "tt8427140:1:4",
-          "title": "Into the Dark · New Year, New You"
+          "id": "tt1830617:1:7",
+          "title": "Grimm · Let Your Hair Down"
         }
       ]
     },
@@ -1291,79 +1375,79 @@
       "number": 7,
       "call": "SLAY",
       "name": "Holiday horror movies",
-      "holiday": "New Years",
+      "holiday": "Groundhog Day",
       "slots": [
         {
           "start": "2027-01-02T06:00-06:00",
           "end": "2027-01-02T08:00-06:00",
-          "id": "tt5737582",
-          "title": "Midnighters (2017)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-02T08:00-06:00",
           "end": "2027-01-02T10:00-06:00",
-          "id": "tt0082806",
-          "title": "New Year's Evil (1980)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-02T10:00-06:00",
           "end": "2027-01-02T12:00-06:00",
-          "id": "tt0382077",
-          "title": "Hide and Seek (2005)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-02T12:00-06:00",
           "end": "2027-01-02T14:00-06:00",
-          "id": "tt27166743",
-          "title": "Amityville Ripper (2023)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-02T14:00-06:00",
           "end": "2027-01-02T16:00-06:00",
-          "id": "tt13449566",
-          "title": "WJHC AM (2022)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-02T16:00-06:00",
           "end": "2027-01-02T18:00-06:00",
-          "id": "tt2772092",
-          "title": "Antisocial (2013)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-02T18:00-06:00",
           "end": "2027-01-02T20:00-06:00",
-          "id": "tt12597710",
-          "title": "Time's Up (2022)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-02T20:00-06:00",
           "end": "2027-01-02T22:00-06:00",
-          "id": "tt1172571",
-          "title": "The Children (2008)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-02T22:00-06:00",
           "end": "2027-01-03T00:00-06:00",
-          "id": "tt0128232",
-          "title": "Ghost Keeper (1981)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-03T00:00-06:00",
           "end": "2027-01-03T02:00-06:00",
-          "id": "tt27218960",
-          "title": "Y2K (2024)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-03T02:00-06:00",
           "end": "2027-01-03T04:00-06:00",
-          "id": "tt4419364",
-          "title": "Holidays (2016)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         },
         {
           "start": "2027-01-03T04:00-06:00",
           "end": "2027-01-03T06:00-06:00",
-          "id": "tt3390170",
-          "title": "You Better Watch Out! (2013)"
+          "id": "tt4338252",
+          "title": "Groundhog (2017)"
         }
       ]
     },
@@ -1371,79 +1455,79 @@
       "number": 8,
       "call": "FLIX",
       "name": "Holiday movies",
-      "holiday": "New Years",
+      "holiday": "Groundhog Day",
       "slots": [
         {
           "start": "2027-01-02T06:00-06:00",
           "end": "2027-01-02T08:00-06:00",
-          "id": "tt3247714",
-          "title": "Survivor (2015)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-02T08:00-06:00",
           "end": "2027-01-02T10:00-06:00",
-          "id": "tt0085282",
-          "title": "Bush Christmas (1983)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-02T10:00-06:00",
           "end": "2027-01-02T12:00-06:00",
-          "id": "tt0020827",
-          "title": "The Divorcee (1930)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-02T12:00-06:00",
           "end": "2027-01-02T14:00-06:00",
-          "id": "tt0043014",
-          "title": "Sunset Boulevard (1950)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-02T14:00-06:00",
           "end": "2027-01-02T16:00-06:00",
-          "id": "tt15440562",
-          "title": "The New Years Baby (2021)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-02T16:00-06:00",
           "end": "2027-01-02T18:00-06:00",
-          "id": "tt3877844",
-          "title": "Yolki 1914 (2014)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-02T18:00-06:00",
           "end": "2027-01-02T20:00-06:00",
-          "id": "tt1594278",
-          "title": "Close-Up (2011)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-02T20:00-06:00",
           "end": "2027-01-02T22:00-06:00",
-          "id": "tt4513674",
-          "title": "Café Society (2016)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-02T22:00-06:00",
           "end": "2027-01-03T00:00-06:00",
-          "id": "tt2196053",
-          "title": "Something Like Summer (2017)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-03T00:00-06:00",
           "end": "2027-01-03T02:00-06:00",
-          "id": "tt0244970",
-          "title": "Someone Like You (2001)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-03T02:00-06:00",
           "end": "2027-01-03T04:00-06:00",
-          "id": "tt0247645",
-          "title": "The Quickie (2001)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         },
         {
           "start": "2027-01-03T04:00-06:00",
           "end": "2027-01-03T06:00-06:00",
-          "id": "tt21220612",
-          "title": "Hello (2022)"
+          "id": "tt0107048",
+          "title": "Groundhog Day (1993)"
         }
       ]
     }

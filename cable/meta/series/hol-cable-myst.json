@@ -3,165 +3,173 @@
     "id": "hol-cable-myst",
     "type": "series",
     "name": "05 MYST · Mysteries",
-    "poster": "https://images.metahub.space/poster/medium/tt0108967/img",
-    "background": "https://images.metahub.space/background/medium/tt0108967/img",
-    "description": "ON NOW, till 12:00 PM CT: A Touch of Frost · Line of Fire (2)\n12:00 PM: The Young Montalbano · Capodanno\n2:00 PM: Ms Fisher's Modern Murder Mysteries · New Year's Evil\n3:00 PM: Father Brown · The Red Death\n05 MYST · Mysteries · New Years",
+    "poster": "https://images.metahub.space/poster/medium/tt0090481/img",
+    "background": "https://images.metahub.space/background/medium/tt0090481/img",
+    "description": "ON NOW, till 12:00 PM CT: Matlock · The Gift\n12:00 PM: Foyle's War · Bleak Midwinter\n2:00 PM: Hart to Hart · Trust Your Hart\n3:00 PM: Agatha Christie's Poirot · Hercule Poirot's Christmas\n05 MYST · Mysteries · Christmas",
     "genres": [
-      "New Years",
+      "Groundhog Day",
       "Holiday Cable"
     ],
     "videos": [
       {
-        "id": "tt0108967:7:2",
-        "title": "ON NOW · A Touch of Frost · Line of Fire (2)",
+        "id": "tt0090481:2:11",
+        "title": "ON NOW · Matlock · The Gift",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
-        "released": "1999-12-31T00:00:00.000Z"
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/504/1261917.jpg",
+        "released": "1987-12-22T00:00:00.000Z"
       },
       {
-        "id": "tt2259665:1:2",
-        "title": "12:00 PM · The Young Montalbano · Capodanno",
+        "id": "tt0310455:4:3",
+        "title": "12:00 PM · Foyle's War · Bleak Midwinter",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/28/70779.jpg",
-        "released": "2012-03-01T00:00:00.000Z"
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg",
+        "released": "2007-02-11T00:00:00.000Z"
       },
       {
-        "id": "tt9224216:2:8",
-        "title": "2:00 PM · Ms Fisher's Modern Murder Mysteries · New Year's Evil",
+        "id": "tt0078622:5:11",
+        "title": "2:00 PM · Hart to Hart · Trust Your Hart",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/342/855116.jpg",
-        "released": "2021-07-19T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0078622/5/11/w780.jpg",
+        "released": "1983-12-20T00:00:00.000Z"
       },
       {
-        "id": "tt2215842:9:10",
-        "title": "3:00 PM · Father Brown · The Red Death",
+        "id": "tt0094525:6:1",
+        "title": "3:00 PM · Agatha Christie's Poirot · Hercule Poirot's Christmas",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
-        "released": "2022-01-14T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0094525/6/1/w780.jpg",
+        "released": "1995-01-01T00:00:00.000Z"
       },
       {
-        "id": "tt0072496:1:1",
-        "title": "4:00 PM · Ellery Queen · The Adventure of Auld Lang Syne",
+        "id": "tt1091909:18:7",
+        "title": "5:00 PM · Murdoch Mysteries · Measure of My Dreams",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/105/263382.jpg",
-        "released": "1975-09-11T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1091909/18/7/w780.jpg",
+        "released": "2024-11-25T00:00:00.000Z"
       },
       {
-        "id": "tt0057765:2:13",
-        "title": "5:00 PM · The Man from U.N.C.L.E. · The Adriatic Express Affair",
+        "id": "tt1988386:2:13",
+        "title": "6:00 PM · Miss Fisher's Murder Mysteries · Murder Under the Mistletoe",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/285/714671.jpg",
-        "released": "1965-12-17T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1988386/2/13/w780.jpg",
+        "released": "2013-12-22T00:00:00.000Z"
       },
       {
-        "id": "tt2259665:1:2",
-        "title": "6:00 PM · The Young Montalbano · Capodanno",
+        "id": "tt0118363:0:2",
+        "title": "7:00 PM · Jonathan Creek · Satan's Chimney",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/28/70779.jpg",
-        "released": "2012-03-01T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0118363/0/2/w780.jpg",
+        "released": "2001-12-26T00:00:00.000Z"
       },
       {
-        "id": "tt2215842:9:10",
-        "title": "8:00 PM · Father Brown · The Red Death",
+        "id": "tt0412253:2:10",
+        "title": "9:00 PM · Veronica Mars · One Angry Veronica",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
-        "released": "2022-01-14T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0412253/2/10/w780.jpg",
+        "released": "2005-12-08T00:00:00.000Z"
       },
       {
-        "id": "tt1888075:9:1",
-        "title": "9:00 PM · Death in Paradise · La Murder Le Diable",
+        "id": "tt0312172:6:10",
+        "title": "10:00 PM · Monk · Mr. Monk and the Man Who Shot Santa",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://episodes.metahub.space/tt1888075/9/1/w780.jpg",
-        "released": "2020-01-09T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0312172/6/10/w780.jpg",
+        "released": "2007-12-07T00:00:00.000Z"
       },
       {
-        "id": "tt0072496:1:1",
-        "title": "10:00 PM · Ellery Queen · The Adventure of Auld Lang Syne",
+        "id": "tt1091909:20:8",
+        "title": "11:00 PM · Murdoch Mysteries · On a Cold Winter's Night",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/105/263382.jpg",
-        "released": "1975-09-11T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1091909/20/8/w780.jpg",
+        "released": "2026-11-23T00:00:00.000Z"
       },
       {
-        "id": "tt0108967:7:2",
-        "title": "11:00 PM · A Touch of Frost · Line of Fire (2)",
+        "id": "tt0090481:4:13",
+        "title": "12:00 AM · Matlock · The Scrooge",
         "season": 1,
         "episode": 11,
-        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
-        "released": "1999-12-31T00:00:00.000Z"
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316515.jpg",
+        "released": "1989-12-19T00:00:00.000Z"
       },
       {
-        "id": "tt0925266:1:9",
-        "title": "1:00 AM · Pushing Daisies · Corpsicle",
+        "id": "tt0412253:1:10",
+        "title": "1:00 AM · Veronica Mars · An Echolls Family Christmas",
         "season": 1,
         "episode": 12,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/116/291783.jpg",
-        "released": "2007-12-12T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0412253/1/10/w780.jpg",
+        "released": "2004-12-15T00:00:00.000Z"
       },
       {
-        "id": "tt0057765:2:13",
-        "title": "2:00 AM · The Man from U.N.C.L.E. · The Adriatic Express Affair",
+        "id": "tt0094525:3:8",
+        "title": "2:00 AM · Agatha Christie's Poirot · The Theft of the Royal Ruby",
         "season": 1,
         "episode": 13,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/285/714671.jpg",
-        "released": "1965-12-17T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0094525/3/8/w780.jpg",
+        "released": "1991-02-24T00:00:00.000Z"
       },
       {
-        "id": "tt2701582:7:1",
-        "title": "3:00 AM · Endeavour · Oracle",
+        "id": "tt0312172:8:16",
+        "title": "4:00 AM · Monk · Mr. Monk and the End (2)",
         "season": 1,
         "episode": 14,
-        "thumbnail": "https://episodes.metahub.space/tt2701582/7/1/w780.jpg",
-        "released": "2020-02-09T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0312172/8/16/w780.jpg",
+        "released": "2009-12-04T00:00:00.000Z"
       },
       {
-        "id": "tt9224216:2:8",
-        "title": "5:00 AM · Ms Fisher's Modern Murder Mysteries · New Year's Evil",
+        "id": "tt0086765:9:9",
+        "title": "5:00 AM · Murder, She Wrote · A Christmas Secret",
         "season": 1,
         "episode": 15,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/342/855116.jpg",
-        "released": "2021-07-19T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0086765/9/9/w780.jpg",
+        "released": "1992-12-13T00:00:00.000Z"
       },
       {
-        "id": "tt2215842:9:10",
-        "title": "6:00 AM · Father Brown · The Red Death",
+        "id": "tt0312172:5:9",
+        "title": "6:00 AM · Monk · Mr. Monk Meets His Dad",
         "season": 1,
         "episode": 16,
-        "thumbnail": "https://episodes.metahub.space/tt2215842/9/10/w780.jpg",
-        "released": "2022-01-14T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt0312172/5/9/w780.jpg",
+        "released": "2006-11-17T00:00:00.000Z"
       },
       {
-        "id": "tt9224216:2:8",
-        "title": "7:00 AM · Ms Fisher's Modern Murder Mysteries · New Year's Evil",
+        "id": "tt1475582:3:3",
+        "title": "7:00 AM · Sherlock · His Last Vow",
         "season": 1,
         "episode": 17,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/342/855116.jpg",
-        "released": "2021-07-19T00:00:00.000Z"
+        "thumbnail": "https://episodes.metahub.space/tt1475582/3/3/w780.jpg",
+        "released": "2014-01-12T00:00:00.000Z"
       },
       {
-        "id": "tt0072496:1:1",
-        "title": "8:00 AM · Ellery Queen · The Adventure of Auld Lang Syne",
+        "id": "tt0090481:4:13",
+        "title": "9:00 AM · Matlock · The Scrooge",
         "season": 1,
         "episode": 18,
-        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/105/263382.jpg",
-        "released": "1975-09-11T00:00:00.000Z"
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316515.jpg",
+        "released": "1989-12-19T00:00:00.000Z"
       },
       {
-        "id": "tt0108967:7:2",
-        "title": "9:00 AM · A Touch of Frost · Line of Fire (2)",
+        "id": "tt1091909:0:145",
+        "title": "10:00 AM · Murdoch Mysteries · Once Upon a Murdoch Christmas",
         "season": 1,
         "episode": 19,
-        "thumbnail": "https://episodes.metahub.space/tt0108967/7/2/w780.jpg",
-        "released": "1999-12-31T00:00:00.000Z"
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg",
+        "released": "2016-12-12T00:00:00.000Z"
+      },
+      {
+        "id": "tt0088612:2:10",
+        "title": "11:00 AM · Spenser: For Hire · The Hopes and Fears",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/521/1303521.jpg",
+        "released": "1986-12-20T00:00:00.000Z"
       }
     ]
   }
